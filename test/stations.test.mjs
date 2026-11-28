@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
-import { ASSUMED, parseCsv, readStations, stationBand, stationFrequencies, stationKind, stationLabel, stationLayers } from '../js/stations.js';
+import { ASSUMED, layerNotices, parseCsv, readStations, stationBand, stationFrequencies, stationKind, stationLabel, stationLayers } from '../js/stations.js';
 
 const sheet = readFileSync(new URL('../data/stations.csv', import.meta.url), 'utf8');
 
@@ -56,6 +56,26 @@ test('the 4x4 and SAR layers: every site on the October 2025 maps, and no freque
     for (const name of ['output_mhz', 'input_mhz', 'tone']) assert.equal(row[col(name)] ?? '', '', `${row[col('name')]}: ${name} must stay empty`);
     assert.doesNotMatch(row.join(' '), /\d{3}[.,]\d{2,3}\s*(MHz)?/i, `${row[col('name')]}: no frequency in the text`);
   }
+});
+
+test('the ÍRA APRS layer: eight on 144.800, the one with no usable position kept off the map', () => {
+  const { stations, problems } = readStations(sheet);
+  assert.deepEqual(problems, []);
+  const aprs = stationLayers(stations).find((l) => l.id === 'ira-aprs');
+  assert.equal(aprs.name, 'ÍRA APRS');
+  assert.equal(aprs.stations.length, 8);
+  for (const s of aprs.stations) assert.equal(s.outputMHz, 144.8);
+  const byId = Object.fromEntries(stations.map((s) => [s.id, s]));
+  assert.equal(stationLabel(byId.TF1APA), 'TF1APA Búrfell · 2 m APRS');
+  assert.equal(byId['TF1SS-1'], undefined);
+});
+
+test('the notices follow the layers that are on: the general one, then each layer\'s rule once', () => {
+  assert.deepEqual(layerNotices([]), []);
+  assert.deepEqual(layerNotices(['ira']), ['notice.data', 'notice.amateur']);
+  assert.deepEqual(layerNotices(new Set(['ira', 'ira-aprs'])), ['notice.data', 'notice.amateur']);
+  assert.deepEqual(layerNotices(['sar', 'f4x4', 'ira-aprs']), ['notice.data', 'notice.sar', 'notice.f4x4', 'notice.amateur']);
+  assert.deepEqual(layerNotices(['meshcore']), ['notice.data'], 'a layer with no rule of its own still gets the general notice');
 });
 
 test('figures missing from the sheet are filled in and flagged as assumed', () => {

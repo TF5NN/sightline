@@ -14,6 +14,23 @@ import { ANTENNAS, BANDS, RADIOS, antennasFor, mirrorStations, settingsForBand }
 // works; it is named after that word.
 export const layerName = (id) => named(`layer.${id}`, id);
 
+// What may be said about using the stations on a layer: a key in js/strings.js, or nothing.
+// ÍRA's repeaters and APRS share one notice.
+const LAYER_NOTICE = { ira: 'notice.amateur', 'ira-aprs': 'notice.amateur', sar: 'notice.sar', f4x4: 'notice.f4x4' };
+export const layerNotice = (layerId) => LAYER_NOTICE[layerId] ?? null;
+
+/** The notices to show for the layers that are on: the general one first, then each layer's own, once each. */
+export function layerNotices(layerIds) {
+  const ids = [...layerIds];
+  if (ids.length === 0) return [];
+  const keys = ['notice.data'];
+  for (const id of ids) {
+    const key = layerNotice(id);
+    if (key && !keys.includes(key)) keys.push(key);
+  }
+  return keys;
+}
+
 // Used where the sheet has no figure. The app says so next to each one.
 export const ASSUMED = { powerW: 25, gainDbi: 6, heightM: 10, cableDb: 0 };
 
