@@ -55,6 +55,8 @@ import {
   validOverride,
 } from './settings.js';
 import {
+  layerNotice,
+  layerNotices,
   readStations,
   stationBand,
   stationFrequencies,
@@ -91,6 +93,7 @@ const $ = (id) => document.getElementById(id);
 const el = {
   hint: $('hint'),
   stationsLine: $('stations-line'),
+  layerNotices: $('layer-notices'),
   sightLine: $('sight-line'),
   chart: $('chart'),
   readout: $('readout'),
@@ -337,6 +340,19 @@ function detailLine(label, value, note = '') {
   return line;
 }
 
+/**
+ * Every station on the layers that are on whose marker is within a finger's width of this one.
+ * Different layers often share a mountain (ÍRA, 4x4 and SAR on Bláfjöll), and only the top
+ * marker can be tapped, so its card lists them all.
+ */
+function stationsNear(marker) {
+  const here = map.latLngToContainerPoint(marker.getLatLng());
+  const near = sites.filter((site) => site.marker === marker || (map.hasLayer(site.marker) && map.latLngToContainerPoint(site.marker.getLatLng()).distanceTo(here) < 16));
+  // The tapped marker's own stations first.
+  near.sort((x, y) => (y.marker === marker) - (x.marker === marker));
+  return near.flatMap((site) => site.stations);
+}
+
 /** What a tap on a site shows: every station there, one card each. */
 function sitePopup(stations) {
   const box = document.createElement('div');
@@ -390,6 +406,14 @@ function stationCard(station) {
     if (notesText !== station.notesIs) notes.lang = 'en';
     box.append(notes);
   }
+  // Who may use this station (licence, members only ...).
+  const rule = layerNotice(station.layer);
+  if (rule) {
+    const line = document.createElement('p');
+    line.className = 'rule';
+    line.textContent = t(rule);
+    box.append(line);
+  }
 
   const buttons = document.createElement('p');
   buttons.className = 'use';
@@ -417,6 +441,20 @@ function useStation(station, index) {
   state.settings = settingsWithStation(state.settings, station, index);
   showSettings();
   pathChanged();
+}
+
+/** Under the map: the notices for the station layers that are on (see layerNotices in js/stations.js). */
+function showLayerNotices() {
+  const keys = layerNotices(state.layersOn);
+  el.layerNotices.hidden = keys.length === 0;
+  el.layerNotices.replaceChildren(
+    ...keys.map((key) => {
+      const line = document.createElement('p');
+      if (key === 'notice.data') line.className = 'general';
+      line.textContent = t(key);
+      return line;
+    }),
+  );
 }
 
 /** Under the hint: which stations the two points are on, and how to work them. */
@@ -586,7 +624,7 @@ async function loadStations() {
             offset: [0, -10],
           })
             .setLatLng(marker.getLatLng())
-            .setContent(sitePopup(here))
+            .setContent(sitePopup(stationsNear(marker)))
             .openOn(map);
         });
         marker.addTo(group);
@@ -606,6 +644,7 @@ async function loadStations() {
 
 map.on('overlayadd overlayremove', () => {
   state.layersOn = new Set([...stationGroups].filter(([, group]) => map.hasLayer(group)).map(([id]) => id));
+  showLayerNotices();
   writeAddress();
   refreshSight();
 });
@@ -1342,6 +1381,7 @@ document.addEventListener('langchange', () => {
   buildLayersControl();
   showHint();
   showStationsLine();
+  showLayerNotices();
   showSettings();
   if (state.shown && state.draft) render();
   else showLinkResults();

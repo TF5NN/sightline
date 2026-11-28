@@ -386,12 +386,16 @@ def main():
             page.wait_for_function("sightline.state.stations.length > 0", timeout=10000)
             dots = "document.querySelectorAll('.station-dot').length"
             check(page.evaluate(dots) == 0, f"{name}: no stations on the map until a layer is switched on")
+            check(not page.is_visible("#layer-notices"), f"{name}: no notices under the map while no layer is on")
             overlay = "document.querySelector('.leaflet-control-layers-overlays input')"
             check("ÍRA repeaters" in page.evaluate("document.querySelector('.leaflet-control-layers-overlays').textContent"), f"{name}: the ÍRA layer is offered")
             page.evaluate(f"{overlay}.click()")
             page.wait_for_function(f"{dots} === 8", timeout=5000)
             check("layers=ira" in page.url and page.evaluate("sightline.state.stations.filter((s) => s.layer === 'ira').length") == 9,
                   f"{name}: nine ÍRA repeaters show at eight sites, and the layer is kept in the address")
+            notices = page.inner_text("#layer-notices") if page.is_visible("#layer-notices") else ""
+            check("No responsibility is taken" in notices and "amateur radio licence is required" in notices and "SAR" not in notices,
+                  f"{name}: with the ÍRA layer on, the notices under the map say who may use it")
             page.evaluate("sightline.map.setView([63.97639, -21.635], 11)")
             page.wait_for_timeout(400)
             page.locator("#map").scroll_into_view_if_needed()
@@ -408,6 +412,7 @@ def main():
             fits = page.evaluate("(() => { const p = document.querySelector('.leaflet-popup').getBoundingClientRect(); const m = document.getElementById('map').getBoundingClientRect(); return p.left >= m.left && p.right <= m.right; })()")
             check(fits, f"{name}: the popup fits inside the map")
             check("10 m above ground (assumed)" in " ".join(popup.split()) and "25 W" in popup, f"{name}: assumed figures are marked as assumed")
+            check("amateur radio licence is required" in popup, f"{name}: the station's card says a licence is needed to transmit")
             check(card.locator(".use button").count() == 1, f"{name}: with no points yet the station can only become A")
             card.locator(".use button[data-end='a']").click()
             page.wait_for_function("sightline.state.waypoints.length === 1", timeout=5000)

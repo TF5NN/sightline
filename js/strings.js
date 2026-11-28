@@ -279,6 +279,24 @@ export const STRINGS = {
   'layer.f4x4': { en: '4x4 club repeaters', is: 'Endurvarpar 4x4' },
   'layer.sar': { en: 'SAR repeaters', is: 'Endurvarpar björgunarsveita' },
   'layer.meshcore': { en: 'MeshCore repeaters', is: 'MeshCore-endurvarpar' },
+  // Shown under the map while station layers are on, and the layer's own one on each station's card.
+  // The date is when the sheet was last checked: change it when the data is checked again.
+  'notice.data': {
+    en: 'Station details are given in good faith, to the best of my knowledge as of 28 November 2026. No responsibility is taken for their accuracy or for how they are used.',
+    is: 'Upplýsingar um stöðvar eru birtar í góðri trú, eftir minni bestu vitneskju 28. nóvember 2026. Engin ábyrgð er tekin á réttmæti þeirra eða notkun.',
+  },
+  'notice.amateur': {
+    en: 'ÍRA repeaters and APRS: an amateur radio licence is required to transmit.',
+    is: 'Endurvarpar og APRS ÍRA: radíóamatörleyfi þarf til að senda.',
+  },
+  'notice.sar': {
+    en: 'SAR repeaters: the public may use them for safety communications (öryggissamskipti) only, with a certified commercial VHF radio.',
+    is: 'Endurvarpar björgunarsveita: almenningur má aðeins nota þá til öryggissamskipta, og þá með vottaðri talstöð fyrir atvinnutíðnir.',
+  },
+  'notice.f4x4': {
+    en: '4x4 club repeaters: for members of Ferðaklúbburinn 4x4 only. Channel 45 is open to everyone. A certified commercial VHF radio is required.',
+    is: 'Endurvarpar 4x4: aðeins fyrir félaga í Ferðaklúbbnum 4x4. Rás 45 er opin öllum. Vottuð talstöð fyrir atvinnutíðnir er skilyrði.',
+  },
   'station.power': { en: 'Power', is: 'Afl' },
   'station.antenna': { en: 'Antenna', is: 'Loftnet' },
   'station.height': { en: 'Height', is: 'Hæð' },

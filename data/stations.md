@@ -43,6 +43,15 @@ the word unless a proper name is listed for it in `js/strings.js`, in English
 and Icelandic, as `layer.` followed by the word; `ira`, `ira-aprs`, `f4x4`, `sar` and `meshcore` already have
 names.
 
+## The notices
+
+While any layer is on, a box under the map says the details are given in
+good faith as of a date, and what each layer's stations may be used for (a
+licence, members only ...). The same rule shows on each station's card. The
+wording is in `js/strings.js`, in English and Icelandic, under `notice.`; which
+layer gets which notice is at the top of `js/stations.js`. **Change the date in
+`notice.data` whenever the sheet is checked again.**
+
 ## Good to know when editing
 
 - Either commas or semicolons between columns work, and decimal commas
@@ -58,6 +67,10 @@ Layer `ira`: ÍRA's voice and digital repeaters, from
 <https://www.ira.is/endurvarpar/> and the ÍRA annual report 2026. Nine are
 shown. Antenna heights are not published anywhere, and antenna types for only
 two, so most of those are the assumed figures above.
+
+Layer `ira-aprs`: ÍRA's APRS digipeaters and iGates on 144.800 MHz, from the
+ÍRA annual report 2026. Eight are shown; TF1SS-1 is kept off the map because
+its published locator does not match its site.
 
 Layers `f4x4` and `sar`: the Ferðaklúbburinn 4x4 repeaters (11) and the
 Landsbjörg search-and-rescue repeaters (43, of which 35 are shown; the 8

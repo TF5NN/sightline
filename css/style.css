@@ -1500,6 +1500,36 @@ html[lang='is'] .station-popup > .station-card > .detail {
   background: var(--green-dark);
 }
 
+/* Under the map while station layers are on: whose stations they are, and who may use them. */
+.layer-notices {
+  padding: 8px 11px;
+  font-size: 0.82rem;
+  color: var(--amber-ink);
+  background: var(--amber-soft);
+  border-top: 1px solid var(--amber-line);
+}
+
+.layer-notices p {
+  margin: 0;
+}
+
+.layer-notices p + p {
+  margin-top: 4px;
+}
+
+.layer-notices .general {
+  color: var(--muted);
+}
+
+.station-popup .rule {
+  margin-top: 8px;
+  padding: 6px 8px;
+  font-size: 0.8rem;
+  color: var(--amber-ink);
+  background: var(--amber-soft);
+  border-radius: 5px;
+}
+
 .stations-line {
   margin: 0 0 10px;
   padding: 9px 11px;
