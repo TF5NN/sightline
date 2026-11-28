@@ -450,8 +450,18 @@ function showLayerNotices() {
   el.layerNotices.replaceChildren(
     ...keys.map((key) => {
       const line = document.createElement('p');
-      if (key === 'notice.data') line.className = 'general';
       line.textContent = t(key);
+      if (key === 'notice.data') {
+        // And an invitation to send better data, through the About page in the page's language.
+        line.className = 'general';
+        const link = document.createElement('a');
+        link.href = t('notice.betterUrl');
+        link.target = '_blank';
+        link.rel = 'noopener';
+        link.textContent = t('notice.betterLink');
+        const [before, after] = t('notice.better').split('{link}');
+        line.append(` ${before}`, link, after);
+      }
       return line;
     }),
   );

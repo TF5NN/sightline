@@ -396,6 +396,8 @@ def main():
             notices = page.inner_text("#layer-notices") if page.is_visible("#layer-notices") else ""
             check("No responsibility is taken" in notices and "amateur radio licence is required" in notices and "SAR" not in notices,
                   f"{name}: with the ÍRA layer on, the notices under the map say who may use it")
+            check(page.get_attribute("#layer-notices a", "href") == "https://tf5nn.github.io/about/" and "please share it with me." in notices,
+                  f"{name}: the notices ask for better data, with a link to the About page")
             page.evaluate("sightline.map.setView([63.97639, -21.635], 11)")
             page.wait_for_timeout(400)
             page.locator("#map").scroll_into_view_if_needed()
