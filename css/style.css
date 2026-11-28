@@ -1517,6 +1517,11 @@ html[lang='is'] .station-popup > .station-card > .detail {
   margin-top: 4px;
 }
 
+.layer-notices a {
+  color: inherit;
+  text-decoration: underline;
+}
+
 .layer-notices .general {
   color: var(--muted);
 }

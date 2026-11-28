@@ -285,6 +285,10 @@ export const STRINGS = {
     en: 'Station details are given in good faith, to the best of my knowledge as of 28 November 2026. No responsibility is taken for their accuracy or for how they are used.',
     is: 'Upplýsingar um stöðvar eru birtar í góðri trú, eftir minni bestu vitneskju 28. nóvember 2026. Engin ábyrgð er tekin á réttmæti þeirra eða notkun.',
   },
+  // After notice.data, with {link} as a link to the About page in the page's language.
+  'notice.better': { en: 'If you have better information, please {link}.', is: 'Ef þú hefur betri upplýsingar, endilega {link}.' },
+  'notice.betterLink': { en: 'share it with me', is: 'deildu þeim með mér' },
+  'notice.betterUrl': { en: 'https://tf5nn.github.io/about/', is: 'https://tf5nn.github.io/is/about/' },
   'notice.amateur': {
     en: 'ÍRA repeaters and APRS: an amateur radio licence is required to transmit.',
     is: 'Endurvarpar og APRS ÍRA: radíóamatörleyfi þarf til að senda.',
