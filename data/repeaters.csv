@@ -20,57 +20,57 @@ Network,Site,Ch / Callsign,Type / freq,Status (Oct 2025 maps / ÍRA Feb 2026),La
 ÍRA APRS,"Kjarnaskógur, Akureyri",TF5SS,APRS iGate 144.800,Active,65.6475,-18.10633,,,,,,High,ÍRA annual report,
 ÍRA APRS,Þorbjarnarfell (Grindavík),TF8APA,APRS digi 144.800,Active,63.8643,-22.441,244,,,,,High,OSM summit (ÍRA gives 244 m),
 ÍRA APRS,Úlfljótsfjall,TF1SS-1,APRS digi 144.800,Active,,,248,,,,,None,,"Report's locator (IP14ej) doesn't match the name, so no coordinates given."
-F4x4,Drangajökull,Rás 44,"VHF repeater (duplex, commercial band)",Active,66.1512,-22.2595,,696,,,Y,Low,LMÍ glacier centroid,"Exact spot on/at the glacier unknown, so check the coordinates."
-F4x4,Svínárhnjúkur,Rás 46,"VHF repeater (duplex, commercial band)",Active,66.02483,-18.22559,,1031,,,Y,Medium,LMÍ name + DEM summit,
-F4x4,Vaðlaheiði,Rás 44,"VHF repeater (duplex, commercial band)",Active,65.73028,-18.00722,550,630,,,,Medium,Assumed same site as ÍRA TF5RPD,
-F4x4,Náttmálafjall,Rás 46,"VHF repeater (duplex, commercial band)",Active,65.41949,-13.76516,,656,,,Y,Medium,LMÍ name + DEM summit,Between Borgarfjörður eystri and Húsavík (east).
+F4x4,Drangajökull,Rás 44,"VHF repeater (duplex, commercial band)",Active,66.16430,-22.18450,851,696,,,Y,High,OSM summit (Hrolleifsborg),
+F4x4,Svínárhnjúkur,Rás 46,"VHF repeater (duplex, commercial band)",Active,66.01500,-18.18967,1067,1031,,,Y,High,Known site coordinates,
+F4x4,Vaðlaheiði,Rás 44,"VHF repeater (duplex, commercial band)",Active,65.73028,-18.00722,610,630,,,,Medium,Assumed same site as ÍRA TF5RPD,
+F4x4,Náttmálafjall,Rás 46,"VHF repeater (duplex, commercial band)",Active,65.41863,-13.77442,676,656,,,Y,High,Known site coordinates,Between Borgarfjörður eystri and Húsavík (east).
 F4x4,Tröllakirkja (Holtavörðuheiði),Rás 42,"VHF repeater (duplex, commercial band)",Active,65.00483,-21.18781,1001,980,,,Y,Medium,OSM summit,Ch 42 is owned by Ferðafélag Íslands; 4x4 members may use it.
-F4x4,Strútur,Rás 44,"VHF repeater (duplex, commercial band)",Active,64.749,-20.6813,937,921,,,,High,OSM summit (same peak as TF2RPJ),
+F4x4,Strútur,Rás 44,"VHF repeater (duplex, commercial band)",Active,64.74867,-20.67890,938,921,,,,High,Known site coordinates,
 F4x4,Ásgarðsfjall (Kerlingarfjöll),Rás 44,"VHF repeater (duplex, commercial band)",Active,64.68074,-19.28229,929,911,,,,Medium,OSM summit,
-F4x4,Fjórðungsalda,Rás 44,"VHF repeater (duplex, commercial band)",Active,64.87494,-18.00694,976,958,,,,High,OSM summit; OSM mast 40 m away,
-F4x4,Hlöðufell,Rás 58,"VHF repeater (duplex, commercial band)",Active,64.41979,-20.53418,1186,1169,,,Y,High,OSM summit,
-F4x4,Bláfjöll,Rás 46,"VHF repeater (duplex, commercial band)",Active,63.97639,-21.635,690,683,,,,Medium,Assumed same site as ÍRA TF3RPB,
-F4x4,Reykjafjöll (by Hrafntinnusker),Rás 42,"VHF repeater (duplex, commercial band)",Active,63.92048,-19.13387,,1134,,,Y,Medium,LMÍ name + DEM summit,Map says 'Reykjafjall'; the one near Hrafntinnusker matches the map position. Ch 42 is FÍ's.
-Landsbjörg (SAR),Fannalágafjall,Rás 2,VHF repeater (SAR system),Active,66.39552,-22.5353,,,,,,Low,Estimated from map (±10 km),Not found in LMÍ or OSM place names.
-Landsbjörg (SAR),Snæfjall (Snæfjallaströnd),Rás 1,VHF repeater (SAR system),Active,66.1804,-22.79981,751,734,,,,Medium,OSM summit,
-Landsbjörg (SAR),Þverfjall (Breiðadalsheiði),Rás 4,VHF repeater (SAR system),Active,66.04257,-23.30457,,732,,,,Medium,OSM summit,Neyðarlínan telecom site.
-Landsbjörg (SAR),Háafell,Rás 3,VHF repeater (SAR system),Active,65.90943,-21.54397,,786,,,,Low,LMÍ name + DEM summit,Several Háafells; picked the one nearest the map dot.
-Landsbjörg (SAR),Hænuvíkurháls,Rás 1,VHF repeater (SAR system),Active,65.61416,-24.26723,,348,,,,Medium,OSM telecom mast on the pass,A forum user says the Landsbjörg map has this one placed wrong.
-Landsbjörg (SAR),Hornatær,Rás 2,VHF repeater (SAR system),Active,65.61392,-23.29236,,714,,,,Medium,LMÍ name + DEM summit,
-Landsbjörg (SAR),Skeggöxl,Rás 4,VHF repeater (SAR system),Active,65.26097,-21.99199,,803,,,,Medium,LMÍ name + DEM summit,
-Landsbjörg (SAR),Gufuskálar,Rás 3,VHF repeater (SAR system),Active,64.9073,-23.9224,,9,,,,Medium,OSM mast (412 m guyed mast),Repeater height on the mast isn't published; it could be high up.
-Landsbjörg (SAR),Geitlandsjökull,Rás 9,VHF repeater (SAR system),Active,64.59608,-20.60131,1390,1354,,,,Medium,OSM summit,Exact spot on/at the glacier unknown.
-Landsbjörg (SAR),Bláfell (Kjölur),Rás 3,VHF repeater (SAR system),Active,64.48827,-19.85835,1204,1164,,,,Medium,OSM summit,A 2021 forum post said it had been removed; it's back on the 2025 map.
-Landsbjörg (SAR),Skarðsheiði,Rás 2,VHF repeater (SAR system),INACTIVE,64.48051,-21.69075,,1028,,,,Low,LMÍ name + DEM summit,
-Landsbjörg (SAR),Bláfjöll,Rás 1,VHF repeater (SAR system),Active,63.97639,-21.635,690,683,,,,Medium,Assumed same site as ÍRA TF3RPB,
-Landsbjörg (SAR),Þorbjörn (Grindavík),Rás 9,VHF repeater (SAR system),INACTIVE,63.86399,-22.43745,229,205,,,,High,OSM telecom mast,
-Landsbjörg (SAR),Eyjafjallajökull,Rás 2,VHF repeater (SAR system),INACTIVE,63.6252,-19.5975,,1571,,,,Low,LMÍ glacier centroid,Exact spot unknown.
-Landsbjörg (SAR),Vestmannaeyjar,Rás 4,VHF repeater (SAR system),Active,63.44828,-20.28693,,68,,,,Low,Nearest OSM telecom mast on Heimaey,The repeater might be on Heimaklettur (283 m) or Stórhöfði instead.
-Landsbjörg (SAR),Hatta,Rás 3,VHF repeater (SAR system),Active,63.44,-19.00728,515,486,,,,Medium,LMÍ/OSM summit,Above Vík.
-Landsbjörg (SAR),Hjörleifshöfði,Rás 2,VHF repeater (SAR system),Active,63.41672,-18.74309,,215,,,,Medium,LMÍ name + DEM summit,
-Landsbjörg (SAR),Tindastóll,Rás 2,VHF repeater (SAR system),Active,65.8168,-19.75804,,995,,,,Medium,LMÍ ridge + DEM summit,
-Landsbjörg (SAR),Jörundarfell,Rás 2,VHF repeater (SAR system),Active,65.46553,-20.26057,1038,1013,,,,Medium,OSM summit,
-Landsbjörg (SAR),Mælifellshnjúkur,Rás 1,VHF repeater (SAR system),Active,65.3888,-19.35162,1147,1106,,,,Medium,OSM summit (Skagafjörður),
-Landsbjörg (SAR),Illviðrahnjúkur (Siglufjörður?),Rás 12,VHF repeater (SAR system),Active,66.04082,-18.96997,,,,,,Low,Estimated from map (±10 km),Probably the Illviðrishnjúkur above Siglufjörður; check the coordinates.
-Landsbjörg (SAR),Hestgarðsfjall,Rás 3,VHF repeater (SAR system),Active,66.03951,-18.82637,,,,,,Low,Estimated from map (±10 km),Not found in LMÍ/OSM names.
-Landsbjörg (SAR),Kerahnjúkur,Rás 4,VHF repeater (SAR system),Active,66.03894,-18.60231,,1026,,,,Medium,LMÍ name + DEM,
-Landsbjörg (SAR),Skíðadalur,Rás 9,VHF repeater (SAR system),Active,65.8157,-18.6133,,,,,,Low,LMÍ valley centroid,Map labels a valley; the actual mountain isn't known.
-Landsbjörg (SAR),Vaðlaheiði,Rás 1,VHF repeater (SAR system),Active,65.73028,-18.00722,550,630,,,,Medium,Assumed same site as ÍRA TF5RPD,
-Landsbjörg (SAR),Kerling (Eyjafjörður),Rás 3,VHF repeater (SAR system),Active,65.5574,-18.2539,1536,1535,,,,Medium,OSM summit,
-Landsbjörg (SAR),Húsavíkurfjall,Rás 1,VHF repeater (SAR system),INACTIVE,66.04599,-17.30355,417,402,,,,High,OSM tower on summit,
-Landsbjörg (SAR),Vesturdalur,Rás 2,VHF repeater (SAR system),INACTIVE,65.93073,-16.53809,,,,,,Low,Estimated from map (±10 km),Valley in Jökulsárgljúfur; exact spot unknown.
-Landsbjörg (SAR),Viðarfjall,Rás 2,VHF repeater (SAR system),Active,66.25998,-15.77665,,390,,,,Medium,LMÍ name + DEM summit,
-Landsbjörg (SAR),Gunnólfsvíkurfjall,Rás 3,VHF repeater (SAR system),Active,66.14373,-15.09063,719,717,,,,High,OSM summit,Former radar site.
-Landsbjörg (SAR),Dýjafjall,Rás 2,VHF repeater (SAR system),Active,65.74751,-14.42467,719,712,,,,Low,OSM summit,Map dot sits ~30 km further north; a forum user says the map has it placed wrong.
-Landsbjörg (SAR),Herðubreið,Rás 4,VHF repeater (SAR system),Active,65.17492,-16.3462,1682,,,,,Medium,OSM summit,"The DEM at 90 m reads only 1543 m on this steep peak, so use 1682."
-Landsbjörg (SAR),Gagnheiði,Rás 1,VHF repeater (SAR system),CHECK (see notes),65.22333,-14.258,,940,,,,Medium,OSM telecom mast,"One of Gagnheiði/Oddsskarð is red (inactive) on the map, and the labels make it ambiguous which."
-Landsbjörg (SAR),Oddsskarð,Rás 3,VHF repeater (SAR system),CHECK (see notes),65.0711,-13.8932,700,,,,,Low,OSM pass node,See Gagnheiði note. The pass is shown; the repeater may be on a nearby peak.
-Landsbjörg (SAR),Snæfell,Rás 3,VHF repeater (SAR system),INACTIVE,64.79652,-15.56252,1833,1798,,,,Medium,LMÍ + DEM summit,
-Landsbjörg (SAR),Sendill,Rás 2,VHF repeater (SAR system),INACTIVE,64.5905,-15.34219,,,,,,Low,Estimated from map (±10 km),A 2021 forum post said it had been removed.
+F4x4,Fjórðungsalda,Rás 44,"VHF repeater (duplex, commercial band)",Active,64.87020,-18.00173,972,958,,,,High,Known site coordinates,
+F4x4,Hlöðufell,Rás 58,"VHF repeater (duplex, commercial band)",Active,64.41792,-20.53620,1186,1169,,,Y,High,Known site coordinates,
+F4x4,Bláfjöll,Rás 46,"VHF repeater (duplex, commercial band)",Active,63.97750,-21.63367,698,683,,,,High,Known site coordinates,
+F4x4,Reykjafjöll (by Hrafntinnusker),Rás 42,"VHF repeater (duplex, commercial band)",Active,63.92107,-19.14057,1174,1134,,,Y,High,Known site coordinates,Map says 'Reykjafjall'; the one near Hrafntinnusker matches the map position. Ch 42 is FÍ's.
+Landsbjörg (SAR),Fannalágarfjall,Rás 2,VHF repeater (SAR system),Active,66.40093,-22.76958,618,,,,,High,Known site coordinates,Map spells it 'Fannalágafjall'.
+Landsbjörg (SAR),Snæfjall (Snæfjallaströnd),Rás 1,VHF repeater (SAR system),Active,66.18767,-22.78540,793,734,,,,High,Known site coordinates,
+Landsbjörg (SAR),Þverfjall (Breiðadalsheiði),Rás 4,VHF repeater (SAR system),Active,66.04533,-23.30410,785,732,,,,High,Known site coordinates; matches the OSM summit,
+Landsbjörg (SAR),Háafell,Rás 3,VHF repeater (SAR system),Active,65.91100,-21.54968,783,786,,,,High,Known site coordinates,
+Landsbjörg (SAR),Hænuvíkurháls,Rás 1,VHF repeater (SAR system),Active,65.60110,-24.18588,400,348,,,,High,Known site coordinates,A forum user says the Landsbjörg map has this one placed wrong.
+Landsbjörg (SAR),Hornatær,Rás 2,VHF repeater (SAR system),Active,65.62542,-23.25485,703,714,,,,High,Known site coordinates,
+Landsbjörg (SAR),Skeggöxl,Rás 4,VHF repeater (SAR system),Active,65.26360,-21.98638,815,803,,,,High,Known site coordinates,
+Landsbjörg (SAR),Gufuskálar,Rás 3,VHF repeater (SAR system),Active,64.90567,-23.93867,510,9,,,,High,Known site coordinates,Repeater height on the mast isn't published; it could be high up.
+Landsbjörg (SAR),Geitlandsjökull,Rás 9,VHF repeater (SAR system),Active,64.59743,-20.58993,1400,1354,,,,High,Known site coordinates,
+Landsbjörg (SAR),Bláfell (Kjölur),Rás 3,VHF repeater (SAR system),Active,64.48817,-19.85870,1204,1164,,,,High,Known site coordinates,A 2021 forum post said it had been removed; it's back on the 2025 map.
+Landsbjörg (SAR),Skarðsheiði,Rás 2,VHF repeater (SAR system),INACTIVE,64.46923,-21.75338,1054,1028,,,,High,Known site coordinates,
+Landsbjörg (SAR),Bláfjöll,Rás 1,VHF repeater (SAR system),Active,63.97750,-21.63367,698,683,,,,High,Known site coordinates,
+Landsbjörg (SAR),Þorbjörn (Grindavík),Rás 9,VHF repeater (SAR system),INACTIVE,63.86347,-22.44003,243,205,,,,High,Known site coordinates,
+Landsbjörg (SAR),Eyjafjallajökull,Rás 2,VHF repeater (SAR system),INACTIVE,63.63843,-19.63692,1497,1571,,,,High,Known site coordinates,
+Landsbjörg (SAR),Vestmannaeyjar,Rás 4,VHF repeater (SAR system),Active,63.42113,-20.27698,186,68,,,,High,Known site coordinates,
+Landsbjörg (SAR),Hatta,Rás 3,VHF repeater (SAR system),Active,63.44007,-19.00658,504,486,,,,High,Known site coordinates,Above Vík.
+Landsbjörg (SAR),Hjörleifshöfði,Rás 2,VHF repeater (SAR system),Active,63.41993,-18.74498,235,215,,,,High,Known site coordinates,
+Landsbjörg (SAR),Tindastóll,Rás 2,VHF repeater (SAR system),Active,65.81853,-19.77070,989,995,,,,High,Known site coordinates,
+Landsbjörg (SAR),Jörundarfell,Rás 2,VHF repeater (SAR system),Active,65.46527,-20.26063,1038,1013,,,,High,Known site coordinates,
+Landsbjörg (SAR),Mælifellshnjúkur,Rás 1,VHF repeater (SAR system),Active,65.38450,-19.35755,1138,1106,,,,High,Known site coordinates,
+Landsbjörg (SAR),Illviðrishnjúkur (Siglufjörður),Rás 12,VHF repeater (SAR system),Active,66.13423,-18.99348,895,,,,,High,Known site coordinates,Map spells it 'Illviðrahnúkur'. The peak above Siglufjörður.
+Landsbjörg (SAR),Hestgarðsfjall,Rás 3,VHF repeater (SAR system),Active,66.1342,-18.8393,,,,,,Low,"Map dot, shifted by the same offset the map has at Illviðrishnjúkur (±3 km)","Not found in LMÍ/OSM names. Sits right next to Illviðrishnjúkur on the map, so probably on the mountains between Siglufjörður and Héðinsfjörður. Moved Nov 2026 from a rough estimate about 10 km south."
+Landsbjörg (SAR),Kerahnjúkur,Rás 4,VHF repeater (SAR system),Active,66.03894,-18.60231,1097,1026,,,,Medium,LMÍ name + DEM,
+Landsbjörg (SAR),Skíðadalur,Rás 9,VHF repeater (SAR system),Active,65.81887,-18.65885,1220,,,,,High,Known site coordinates,
+Landsbjörg (SAR),Vaðlaheiði,Rás 1,VHF repeater (SAR system),Active,65.73028,-18.00722,610,630,,,,Medium,Assumed same site as ÍRA TF5RPD,
+Landsbjörg (SAR),Kerling (Eyjafjörður),Rás 3,VHF repeater (SAR system),Active,65.55590,-18.25082,1538,1535,,,,High,Known site coordinates,
+Landsbjörg (SAR),Húsavíkurfjall,Rás 1,VHF repeater (SAR system),INACTIVE,66.04480,-17.30027,500,402,,,,High,Known site coordinates,
+Landsbjörg (SAR),Vesturdalur,Rás 2,VHF repeater (SAR system),INACTIVE,65.93913,-16.56305,254,,,,,High,Known site coordinates,
+Landsbjörg (SAR),Viðarfjall,Rás 2,VHF repeater (SAR system),Active,66.26078,-15.77912,410,390,,,,High,Known site coordinates,
+Landsbjörg (SAR),Gunnólfsvíkurfjall,Rás 3,VHF repeater (SAR system),Active,66.15117,-15.08933,719,717,,,,High,Known site coordinates,Former radar site.
+Landsbjörg (SAR),Dýjafjall,Rás 2,VHF repeater (SAR system),Active,65.74888,-14.42682,717,712,,,,High,Known site coordinates,The 2025 map dot sits about 30 km further north; this position matches the OSM summit.
+Landsbjörg (SAR),Herðubreið,Rás 4,VHF repeater (SAR system),Active,65.18167,-16.34543,1682,,,,,High,Known site coordinates,"The DEM at 90 m reads only 1543 m on this steep peak, so use 1682."
+Landsbjörg (SAR),Gagnheiði,Rás 1,VHF repeater (SAR system),Active,65.22373,-14.26163,949,940,,,,High,Known site coordinates,Map has a black dot and a red dot next to each other here. By position the black (active) one is Gagnheiði and the red (inactive) one is Oddsskarð.
+Landsbjörg (SAR),Oddsskarð,Rás 3,VHF repeater (SAR system),INACTIVE,65.06230,-13.88077,1000,,,,,High,Known site coordinates,Red (inactive) dot on the map; see the Gagnheiði note.
+Landsbjörg (SAR),Snæfell,Rás 3,VHF repeater (SAR system),INACTIVE,64.79800,-15.57000,1833,1798,,,,High,Known site coordinates,
+Landsbjörg (SAR),Sendill,Rás 2,VHF repeater (SAR system),INACTIVE,64.57118,-15.38830,1587,,,,,High,Known site coordinates,A 2021 forum post said it had been removed.
 Landsbjörg (SAR),Kjarrdalsheiði,Rás 4,VHF repeater (SAR system),Active,64.51363,-15.1155,,697,,,,Low,LMÍ heath + DEM high point,
-Landsbjörg (SAR),Kaldárnúpur,Rás 3,VHF repeater (SAR system),Active,64.2513,-15.99136,,1372,,,,Medium,LMÍ name + DEM summit,
-Landsbjörg (SAR),Kristínartindar,Rás 4,VHF repeater (SAR system),Active,64.06926,-16.92611,1126,1059,,,,Medium,OSM summit,Skaftafell.
-Landsbjörg (SAR),Ingólfshöfði,Rás 4,VHF repeater (SAR system),Active,63.8017,-16.6366,,,,,,Medium,Lighthouse on the headland,
-Landsbjörg (SAR),Grímsfjall (Vatnajökull),Rás 3,VHF repeater (SAR system),Active,64.39657,-17.29959,,1672,,,,Medium,LMÍ name + DEM,Next to the Grímsvötn research huts.
-Landsbjörg (SAR),Skrokkalda,Rás 2,VHF repeater (SAR system),Active,64.55696,-18.37769,922,915,,,,High,OSM mast on summit,A 2021 forum post called it inactive; the 2025 map shows it as active.
-Landsbjörg (SAR),Vatnsfell,Rás 4,VHF repeater (SAR system),Active,64.19832,-18.97278,,718,,,,Medium,OSM telecom mast,A 2021 forum post called it inactive; the 2025 map shows it as active.
+Landsbjörg (SAR),Kaldárnúpur,Rás 3,VHF repeater (SAR system),Active,64.25137,-15.96658,1420,1372,,,,High,Known site coordinates,
+Landsbjörg (SAR),Kristínartindar,Rás 4,VHF repeater (SAR system),Active,64.06780,-16.92700,1126,1059,,,,High,Known site coordinates,Skaftafell.
+Landsbjörg (SAR),Ingólfshöfði,Rás 4,VHF repeater (SAR system),Active,63.80157,-16.63745,50,,,,,High,Known site coordinates,
+Landsbjörg (SAR),Grímsfjall (Vatnajökull),Rás 3,VHF repeater (SAR system),Active,64.40683,-17.26583,1732,1672,,,,High,Known site coordinates,
+Landsbjörg (SAR),Skrokkalda,Rás 2,VHF repeater (SAR system),Active,64.56355,-18.34995,898,915,,,,High,Known site coordinates,A 2021 forum post called it inactive; the 2025 map shows it as active.
+Landsbjörg (SAR),Vatnsfell,Rás 4,VHF repeater (SAR system),Active,64.19522,-18.97385,730,718,,,,High,Known site coordinates,A 2021 forum post called it inactive; the 2025 map shows it as active.

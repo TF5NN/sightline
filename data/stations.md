@@ -31,6 +31,7 @@ end's power, antenna and height from this sheet.
 | `source` | Where the information came from. | |
 | `notes` | Anything worth knowing. Shown in the details. | |
 | `notes_is` | The same notes in Icelandic, shown when the app is in Icelandic. | The English `notes`. |
+| `id` | A unique name for share links, for example `SAR-Bláfjöll`. Only needed when the callsign repeats, as channel names such as `Rás 1` do. | The callsign, or else the site name. |
 
 Where a figure is assumed, the app says so next to it.
 
@@ -57,3 +58,17 @@ Layer `ira`: ÍRA's voice and digital repeaters, from
 <https://www.ira.is/endurvarpar/> and the ÍRA annual report 2026. Nine are
 shown. Antenna heights are not published anywhere, and antenna types for only
 two, so most of those are the assumed figures above.
+
+Layers `f4x4` and `sar`: the Ferðaklúbburinn 4x4 repeaters (11) and the
+Landsbjörg search-and-rescue repeaters (43, of which 35 are shown; the 8
+marked inactive on the map are kept with `no` under `show`). Sites and status
+from the repeater maps on <https://www.f4x4.is/nefndir/fjarskiptanefnd/>
+(8 October 2025), positions as described in `data/README.md`. Power,
+antenna and height are not published, so the assumed figures above are used.
+The callsign column holds the channel
+(`Rás 44`), so each line has an `id`.
+
+**No frequencies or tones go on these lines.** The clubs do not publish
+them. The app then works the link out on the 2 m band, which is close
+enough to these VHF channels for a path estimate. The automatic check fails
+if a frequency is added to a `f4x4` or `sar` line.

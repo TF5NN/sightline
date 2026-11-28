@@ -390,7 +390,7 @@ def main():
             check("ÍRA repeaters" in page.evaluate("document.querySelector('.leaflet-control-layers-overlays').textContent"), f"{name}: the ÍRA layer is offered")
             page.evaluate(f"{overlay}.click()")
             page.wait_for_function(f"{dots} === 8", timeout=5000)
-            check("layers=ira" in page.url and page.evaluate("sightline.state.stations.length") == 9,
+            check("layers=ira" in page.url and page.evaluate("sightline.state.stations.filter((s) => s.layer === 'ira').length") == 9,
                   f"{name}: nine ÍRA repeaters show at eight sites, and the layer is kept in the address")
             page.evaluate("sightline.map.setView([63.97639, -21.635], 11)")
             page.wait_for_timeout(400)
