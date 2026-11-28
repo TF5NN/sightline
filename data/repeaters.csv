@@ -20,34 +20,34 @@ Network,Site,Ch / Callsign,Type / freq,Status (Oct 2025 maps / ÍRA Feb 2026),La
 ÍRA APRS,"Kjarnaskógur, Akureyri",TF5SS,APRS iGate 144.800,Active,65.6475,-18.10633,,,,,,High,ÍRA annual report,
 ÍRA APRS,Þorbjarnarfell (Grindavík),TF8APA,APRS digi 144.800,Active,63.8643,-22.441,244,,,,,High,OSM summit (ÍRA gives 244 m),
 ÍRA APRS,Úlfljótsfjall,TF1SS-1,APRS digi 144.800,Active,,,248,,,,,None,,"Report's locator (IP14ej) doesn't match the name, so no coordinates given."
-F4x4,Drangajökull,Rás 44,"VHF repeater (duplex, commercial band)",Active,66.16430,-22.18450,851,696,,,Y,High,OSM summit (Hrolleifsborg),
+F4x4,Drangajökull,Rás 44,"VHF repeater (duplex, commercial band)",Active,66.16430,-22.18450,851,696,,"15 W, 3.9 dB antenna",Y,High,OSM summit (Hrolleifsborg),
 F4x4,Svínárhnjúkur,Rás 46,"VHF repeater (duplex, commercial band)",Active,66.01500,-18.18967,1067,1031,,,Y,High,Known site coordinates,
 F4x4,Vaðlaheiði,Rás 44,"VHF repeater (duplex, commercial band)",Active,65.73028,-18.00722,610,630,,,,Medium,Assumed same site as ÍRA TF5RPD,
-F4x4,Náttmálafjall,Rás 46,"VHF repeater (duplex, commercial band)",Active,65.41863,-13.77442,676,656,,,Y,High,Known site coordinates,Between Borgarfjörður eystri and Húsavík (east).
+F4x4,Náttmálafjall,Rás 46,"VHF repeater (duplex, commercial band)",Active,65.41863,-13.77442,676,656,9,Antenna on a 9 m pole,Y,High,Known site coordinates,Between Borgarfjörður eystri and Húsavík (east).
 F4x4,Tröllakirkja (Holtavörðuheiði),Rás 42,"VHF repeater (duplex, commercial band)",Active,65.00483,-21.18781,1001,980,,,Y,Medium,OSM summit,Ch 42 is owned by Ferðafélag Íslands; 4x4 members may use it.
-F4x4,Strútur,Rás 44,"VHF repeater (duplex, commercial band)",Active,64.74867,-20.67890,938,921,,,,High,Known site coordinates,
+F4x4,Strútur,Rás 44,"VHF repeater (duplex, commercial band)",Active,64.74867,-20.67890,938,921,7,5 m collinear 9 dB on a 7 m pole,,High,Known site coordinates,
 F4x4,Ásgarðsfjall (Kerlingarfjöll),Rás 44,"VHF repeater (duplex, commercial band)",Active,64.68074,-19.28229,929,911,,,,Medium,OSM summit,
-F4x4,Fjórðungsalda,Rás 44,"VHF repeater (duplex, commercial band)",Active,64.87020,-18.00173,972,958,,,,High,Known site coordinates,
+F4x4,Fjórðungsalda,Rás 44,"VHF repeater (duplex, commercial band)",Active,64.87020,-18.00173,972,958,,"25 W, 5 m collinear 9.5 dB at the top of a mast",,High,Known site coordinates,
 F4x4,Hlöðufell,Rás 58,"VHF repeater (duplex, commercial band)",Active,64.41792,-20.53620,1186,1169,,,Y,High,Known site coordinates,
 F4x4,Bláfjöll,Rás 46,"VHF repeater (duplex, commercial band)",Active,63.97750,-21.63367,698,683,,,,High,Known site coordinates,
 F4x4,Reykjafjöll (by Hrafntinnusker),Rás 42,"VHF repeater (duplex, commercial band)",Active,63.92107,-19.14057,1174,1134,,,Y,High,Known site coordinates,Map says 'Reykjafjall'; the one near Hrafntinnusker matches the map position. Ch 42 is FÍ's.
 Landsbjörg (SAR),Fannalágarfjall,Rás 2,VHF repeater (SAR system),Active,66.40093,-22.76958,618,,,,,High,Known site coordinates,Map spells it 'Fannalágafjall'.
 Landsbjörg (SAR),Snæfjall (Snæfjallaströnd),Rás 1,VHF repeater (SAR system),Active,66.18767,-22.78540,793,734,,,,High,Known site coordinates,
-Landsbjörg (SAR),Þverfjall (Breiðadalsheiði),Rás 4,VHF repeater (SAR system),Active,66.04533,-23.30410,785,732,,,,High,Known site coordinates; matches the OSM summit,
+Landsbjörg (SAR),Þverfjall (Breiðadalsheiði),Rás 4,VHF repeater (SAR system),Active,66.04533,-23.30410,785,732,,"25 W, 5 m collinear 9 dB",,High,Known site coordinates; matches the OSM summit,
 Landsbjörg (SAR),Háafell,Rás 3,VHF repeater (SAR system),Active,65.91100,-21.54968,783,786,,,,High,Known site coordinates,
-Landsbjörg (SAR),Hænuvíkurháls,Rás 1,VHF repeater (SAR system),Active,65.60110,-24.18588,400,348,,,,High,Known site coordinates,A forum user says the Landsbjörg map has this one placed wrong.
+Landsbjörg (SAR),Hænuvíkurháls,Rás 1,VHF repeater (SAR system),Active,65.60110,-24.18588,400,348,,"25 W, 3.9 dB antenna",,High,Known site coordinates,A forum user says the Landsbjörg map has this one placed wrong.
 Landsbjörg (SAR),Hornatær,Rás 2,VHF repeater (SAR system),Active,65.62542,-23.25485,703,714,,,,High,Known site coordinates,
 Landsbjörg (SAR),Skeggöxl,Rás 4,VHF repeater (SAR system),Active,65.26360,-21.98638,815,803,,,,High,Known site coordinates,
-Landsbjörg (SAR),Gufuskálar,Rás 3,VHF repeater (SAR system),Active,64.90567,-23.93867,510,9,,,,High,Known site coordinates,Repeater height on the mast isn't published; it could be high up.
+Landsbjörg (SAR),Gufuskálar,Rás 3,VHF repeater (SAR system),Active,64.90567,-23.93867,510,9,412,"Dipole facing west, at the top of the 412 m mast",,High,Known site coordinates,At the top of the 412 m mast.
 Landsbjörg (SAR),Geitlandsjökull,Rás 9,VHF repeater (SAR system),Active,64.59743,-20.58993,1400,1354,,,,High,Known site coordinates,
-Landsbjörg (SAR),Bláfell (Kjölur),Rás 3,VHF repeater (SAR system),Active,64.48817,-19.85870,1204,1164,,,,High,Known site coordinates,A 2021 forum post said it had been removed; it's back on the 2025 map.
+Landsbjörg (SAR),Bláfell (Kjölur),Rás 3,VHF repeater (SAR system),Active,64.48817,-19.85870,1204,1164,,25 W,,High,Known site coordinates,A 2021 forum post said it had been removed; it's back on the 2025 map.
 Landsbjörg (SAR),Skarðsheiði,Rás 2,VHF repeater (SAR system),INACTIVE,64.46923,-21.75338,1054,1028,,,,High,Known site coordinates,
 Landsbjörg (SAR),Bláfjöll,Rás 1,VHF repeater (SAR system),Active,63.97750,-21.63367,698,683,,,,High,Known site coordinates,
 Landsbjörg (SAR),Þorbjörn (Grindavík),Rás 9,VHF repeater (SAR system),INACTIVE,63.86347,-22.44003,243,205,,,,High,Known site coordinates,
 Landsbjörg (SAR),Eyjafjallajökull,Rás 2,VHF repeater (SAR system),INACTIVE,63.63843,-19.63692,1497,1571,,,,High,Known site coordinates,
-Landsbjörg (SAR),Vestmannaeyjar,Rás 4,VHF repeater (SAR system),Active,63.42113,-20.27698,186,68,,,,High,Known site coordinates,
+Landsbjörg (SAR),Vestmannaeyjar,Rás 4,VHF repeater (SAR system),Active,63.42113,-20.27698,186,68,,"25 W, dipole",,High,Known site coordinates,
 Landsbjörg (SAR),Hatta,Rás 3,VHF repeater (SAR system),Active,63.44007,-19.00658,504,486,,,,High,Known site coordinates,Above Vík.
-Landsbjörg (SAR),Hjörleifshöfði,Rás 2,VHF repeater (SAR system),Active,63.41993,-18.74498,235,215,,,,High,Known site coordinates,
+Landsbjörg (SAR),Hjörleifshöfði,Rás 2,VHF repeater (SAR system),Active,63.41993,-18.74498,235,215,,Dipole,,High,Known site coordinates,
 Landsbjörg (SAR),Tindastóll,Rás 2,VHF repeater (SAR system),Active,65.81853,-19.77070,989,995,,,,High,Known site coordinates,
 Landsbjörg (SAR),Jörundarfell,Rás 2,VHF repeater (SAR system),Active,65.46527,-20.26063,1038,1013,,,,High,Known site coordinates,
 Landsbjörg (SAR),Mælifellshnjúkur,Rás 1,VHF repeater (SAR system),Active,65.38450,-19.35755,1138,1106,,,,High,Known site coordinates,
@@ -70,7 +70,7 @@ Landsbjörg (SAR),Sendill,Rás 2,VHF repeater (SAR system),INACTIVE,64.57118,-15
 Landsbjörg (SAR),Kjarrdalsheiði,Rás 4,VHF repeater (SAR system),Active,64.51363,-15.1155,,697,,,,Low,LMÍ heath + DEM high point,
 Landsbjörg (SAR),Kaldárnúpur,Rás 3,VHF repeater (SAR system),Active,64.25137,-15.96658,1420,1372,,,,High,Known site coordinates,
 Landsbjörg (SAR),Kristínartindar,Rás 4,VHF repeater (SAR system),Active,64.06780,-16.92700,1126,1059,,,,High,Known site coordinates,Skaftafell.
-Landsbjörg (SAR),Ingólfshöfði,Rás 4,VHF repeater (SAR system),Active,63.80157,-16.63745,50,,,,,High,Known site coordinates,
+Landsbjörg (SAR),Ingólfshöfði,Rás 4,VHF repeater (SAR system),Active,63.80157,-16.63745,50,,,"Mat 160, 3.9 dB",,High,Known site coordinates,
 Landsbjörg (SAR),Grímsfjall (Vatnajökull),Rás 3,VHF repeater (SAR system),Active,64.40683,-17.26583,1732,1672,,,,High,Known site coordinates,
 Landsbjörg (SAR),Skrokkalda,Rás 2,VHF repeater (SAR system),Active,64.56355,-18.34995,898,915,,,,High,Known site coordinates,A 2021 forum post called it inactive; the 2025 map shows it as active.
 Landsbjörg (SAR),Vatnsfell,Rás 4,VHF repeater (SAR system),Active,64.19522,-18.97385,730,718,,,,High,Known site coordinates,A 2021 forum post called it inactive; the 2025 map shows it as active.

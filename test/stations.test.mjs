@@ -44,6 +44,8 @@ test('the 4x4 and SAR layers: every site on the October 2025 maps, and no freque
   assert.equal(byLayer.sar.stations.length, 35, 'the 8 marked inactive are in the sheet but not shown');
   const byId = Object.fromEntries(stations.map((s) => [s.id, s]));
   assert.equal(stationLabel(byId['4x4-Strútur']), 'Rás 44 Strútur · VHF');
+  assert.equal(byId['4x4-Strútur'].heightM, 7);
+  assert.equal(byId['SAR-Gufuskálar'].heightM, 412);
   assert.equal(byId['SAR-Bláfjöll'].callsign, 'Rás 1');
   assert.equal(byId['SAR-Oddsskarð'], undefined, 'inactive on the map');
   // The clubs do not publish their frequencies, so the sheet must not either: no frequency or tone on these lines, shown or not.

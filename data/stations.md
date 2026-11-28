@@ -64,7 +64,8 @@ Landsbjörg search-and-rescue repeaters (43, of which 35 are shown; the 8
 marked inactive on the map are kept with `no` under `show`). Sites and status
 from the repeater maps on <https://www.f4x4.is/nefndir/fjarskiptanefnd/>
 (8 October 2025), positions as described in `data/README.md`. Power,
-antenna and height are not published, so the assumed figures above are used.
+antenna and height are filled in where known; elsewhere the assumed figures
+above are used.
 The callsign column holds the channel
 (`Rás 44`), so each line has an `id`.
 
@@ -72,3 +73,6 @@ The callsign column holds the channel
 them. The app then works the link out on the 2 m band, which is close
 enough to these VHF channels for a path estimate. The automatic check fails
 if a frequency is added to a `f4x4` or `sar` line.
+
+Where an antenna gain is given as "dB" it is used as dBi as it stands; if it
+is really dBd, those stations are about 2 dB better than shown.

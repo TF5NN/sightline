@@ -25,8 +25,8 @@ Compiled November 2026.
 
 ## Caveats
 
-- **Antenna height above ground is not published anywhere.** The column is
-  empty; fill in or use a default.
+- **Antenna height above ground is known for only a few sites.** Elsewhere the
+  column is empty; fill in or use a default.
 - `DEM elev.` is from the 90 m model and reads low on sharp peaks. Prefer the
   stated/OSM elevation, or read the 2 m / 10 m data at the point.
 - Check `Coord confidence` and `Notes`. "Low" rows are estimated from the map
