@@ -15,10 +15,10 @@ Network,Site,Ch / Callsign,Type / freq,Status (Oct 2025 maps / ÍRA Feb 2026),La
 ÍRA APRS,Reynisfjall,TF1APB,APRS digi 144.800,No longer active (Nov 2026),63.41417,-19.02833,340,,,,,High,ÍRA annual report,
 ÍRA APRS,Landeyjar,TF1MT-1,APRS digi/iGate 144.800,Active,63.5845,-20.15133,,,,,,High,ÍRA annual report,
 ÍRA APRS,"Skeljanes, Reykjavík",TF3IRA-1,APRS 144.800,Active (Nov 2025),64.1255,-21.94967,,,,Diamond SX-200N,,High,ÍRA annual report,
-ÍRA APRS,"Hraunbær, Reykjavík",TF3RPF,APRS digi 144.800,Active,64.12,-21.8095,,,,,,High,ÍRA annual report,
+ÍRA APRS,"Hraunbær, Reykjavík",TF3RPF,APRS digi 144.800,Not heard on aprs.fi in 24 h (28 Nov 2026),64.12,-21.8095,,,,,,High,ÍRA annual report,
 ÍRA APRS,Vaðlaheiði,TF5APA,APRS digi 144.800,Active,65.7425,-18.001,,,,,,High,ÍRA annual report,
 ÍRA APRS,"Kjarnaskógur, Akureyri",TF5SS,APRS iGate 144.800,Active,65.6475,-18.10633,,,,,,High,ÍRA annual report,
-ÍRA APRS,Þorbjarnarfell (Grindavík),TF8APA,APRS digi 144.800,Active,63.8643,-22.441,244,,,,,High,OSM summit (ÍRA gives 244 m),
+ÍRA APRS,Þorbjarnarfell (Grindavík),TF8APA,APRS digi 144.800,Not heard on aprs.fi in 24 h (28 Nov 2026),63.8643,-22.441,244,,,,,High,OSM summit (ÍRA gives 244 m),
 ÍRA APRS,Úlfljótsfjall,TF1SS-1,APRS digi 144.800,Active,,,248,,,,,None,,"Report's locator (IP14ej) doesn't match the name, so no coordinates given."
 F4x4,Drangajökull,Rás 44,"VHF repeater (duplex, commercial band)",Active,66.16430,-22.18450,851,696,,"15 W, 3.9 dB antenna",Y,High,OSM summit (Hrolleifsborg),
 F4x4,Svínárhnjúkur,Rás 46,"VHF repeater (duplex, commercial band)",Active,66.01500,-18.18967,1067,1031,,,Y,High,Known site coordinates,

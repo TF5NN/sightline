@@ -13,10 +13,10 @@ ira-aprs,yes,TF1APA,Búrfell,APRS,144.800,,,64.07950,-19.81850,,,,,,active,high,
 ira-aprs,no,TF1APB,Reynisfjall,APRS,144.800,,,63.41417,-19.02833,,,,,,off air,high,ÍRA annual report 2026,Digipeater. No longer active (November 2026).,Stafvarpi. Ekki lengur virkur (nóvember 2026).,
 ira-aprs,yes,TF1MT-1,Landeyjar,APRS,144.800,,,63.58450,-20.15133,,,,,,active,high,ÍRA annual report 2026,Digipeater and iGate.,Stafvarpi og netgátt.,
 ira-aprs,yes,TF3IRA-1,Skeljanes,APRS,144.800,,,64.12550,-21.94967,,Diamond SX-200N,,,,active,high,ÍRA annual report 2026,ÍRA club station.,Klúbbstöð ÍRA.,
-ira-aprs,yes,TF3RPF,Hraunbær,APRS,144.800,,,64.12000,-21.80950,,,,,,active,high,ÍRA annual report 2026,Digipeater.,Stafvarpi.,
+ira-aprs,no,TF3RPF,Hraunbær,APRS,144.800,,,64.12000,-21.80950,,,,,,off air,high,ÍRA annual report 2026,Digipeater. Not heard on aprs.fi in 24 hours (28 November 2026).,Stafvarpi. Heyrðist ekki á aprs.fi í 24 klst. (28. nóvember 2026).,
 ira-aprs,yes,TF5APA,Vaðlaheiði,APRS,144.800,,,65.74250,-18.00100,,,,,,active,high,ÍRA annual report 2026,Digipeater.,Stafvarpi.,
 ira-aprs,yes,TF5SS,Kjarnaskógur,APRS,144.800,,,65.64750,-18.10633,,,,,,active,high,ÍRA annual report 2026,iGate.,Netgátt.,
-ira-aprs,yes,TF8APA,Þorbjarnarfell,APRS,144.800,,,63.86430,-22.44100,,,,,,active,high,ÍRA annual report 2026,Digipeater.,Stafvarpi.,
+ira-aprs,no,TF8APA,Þorbjarnarfell,APRS,144.800,,,63.86430,-22.44100,,,,,,off air,high,ÍRA annual report 2026,Digipeater. Not heard on aprs.fi in 24 hours (28 November 2026).,Stafvarpi. Heyrðist ekki á aprs.fi í 24 klst. (28. nóvember 2026).,
 ira-aprs,no,TF1SS-1,Úlfljótsfjall,APRS,144.800,,,,,,,,,,active,,ÍRA annual report 2026,"Digipeater. The published locator does not match the site name, so no position is given.","Stafvarpi. Uppgefinn reitur passar ekki við staðarheitið, svo engin staðsetning er gefin.",
 f4x4,yes,Rás 44,Drangajökull,VHF,,,,66.16430,-22.18450,15,3.9 dB antenna,3.9,,,active,high,"F4x4 repeater map, 8 Oct 2025; position: OSM summit (Hrolleifsborg)",Solar powered.,Knúinn sólarorku.,4x4-Drangajökull
 f4x4,yes,Rás 46,Svínárhnjúkur,VHF,,,,66.01500,-18.18967,,,,,,active,high,"F4x4 repeater map, 8 Oct 2025; position: Known site coordinates",Solar powered.,Knúinn sólarorku.,4x4-Svínárhnjúkur
