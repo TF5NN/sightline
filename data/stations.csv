@@ -10,7 +10,7 @@ ira,yes,TF3RVK,Perlan,FM,439.900,432.900,88.5,64.12900,-21.91870,25,Quarter-wave
 ira,yes,TF3DMR,Skeljanes,DMR,439.850,434.850,CC1,64.12550,-21.94967,,UHF antenna on the club mast,,,,active,high,ÍRA annual report 2026,Brandmeister 274002. Sources disagree on which of the two frequencies is the output.,Brandmeister 274002. Heimildum ber ekki saman um á hvorri tíðninni endurvarpinn sendir.,
 ira,no,TF3RPK,Skálafell,FM,145.575,,,64.23889,-21.46472,,,,,,off air,high,ÍRA,Off the air since 3 November 2023.,Ekki í loftinu síðan 3. nóvember 2023.,
 ira-aprs,yes,TF1APA,Búrfell,APRS,144.800,,,64.07950,-19.81850,,,,,,active,high,ÍRA annual report 2026,Digipeater.,Stafvarpi.,
-ira-aprs,yes,TF1APB,Reynisfjall,APRS,144.800,,,63.41417,-19.02833,,,,,,active,high,ÍRA annual report 2026,Digipeater.,Stafvarpi.,
+ira-aprs,no,TF1APB,Reynisfjall,APRS,144.800,,,63.41417,-19.02833,,,,,,off air,high,ÍRA annual report 2026,Digipeater. No longer active (November 2026).,Stafvarpi. Ekki lengur virkur (nóvember 2026).,
 ira-aprs,yes,TF1MT-1,Landeyjar,APRS,144.800,,,63.58450,-20.15133,,,,,,active,high,ÍRA annual report 2026,Digipeater and iGate.,Stafvarpi og netgátt.,
 ira-aprs,yes,TF3IRA-1,Skeljanes,APRS,144.800,,,64.12550,-21.94967,,Diamond SX-200N,,,,active,high,ÍRA annual report 2026,ÍRA club station.,Klúbbstöð ÍRA.,
 ira-aprs,yes,TF3RPF,Hraunbær,APRS,144.800,,,64.12000,-21.80950,,,,,,active,high,ÍRA annual report 2026,Digipeater.,Stafvarpi.,

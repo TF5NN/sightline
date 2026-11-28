@@ -69,8 +69,9 @@ shown. Antenna heights are not published anywhere, and antenna types for only
 two, so most of those are the assumed figures above.
 
 Layer `ira-aprs`: ÍRA's APRS digipeaters and iGates on 144.800 MHz, from the
-ÍRA annual report 2026. Eight are shown; TF1SS-1 is kept off the map because
-its published locator does not match its site.
+ÍRA annual report 2026 (status as of February 2026). Seven are shown: TF1APB on
+Reynisfjall is no longer active (November 2026), and TF1SS-1 is kept off the map
+because its published locator does not match its site.
 
 Layers `f4x4` and `sar`: the Ferðaklúbburinn 4x4 repeaters (11) and the
 Landsbjörg search-and-rescue repeaters (43, of which 35 are shown; the 8

@@ -58,16 +58,17 @@ test('the 4x4 and SAR layers: every site on the October 2025 maps, and no freque
   }
 });
 
-test('the ÍRA APRS layer: eight on 144.800, the one with no usable position kept off the map', () => {
+test('the ÍRA APRS layer: seven on 144.800; off-air ones and the one with no usable position kept off the map', () => {
   const { stations, problems } = readStations(sheet);
   assert.deepEqual(problems, []);
   const aprs = stationLayers(stations).find((l) => l.id === 'ira-aprs');
   assert.equal(aprs.name, 'ÍRA APRS');
-  assert.equal(aprs.stations.length, 8);
+  assert.equal(aprs.stations.length, 7);
   for (const s of aprs.stations) assert.equal(s.outputMHz, 144.8);
   const byId = Object.fromEntries(stations.map((s) => [s.id, s]));
   assert.equal(stationLabel(byId.TF1APA), 'TF1APA Búrfell · 2 m APRS');
   assert.equal(byId['TF1SS-1'], undefined);
+  assert.equal(byId.TF1APB, undefined, 'Reynisfjall is no longer active');
 });
 
 test('the notices follow the layers that are on: the general one, then each layer\'s rule once', () => {
