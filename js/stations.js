@@ -97,8 +97,9 @@ export function readStations(text) {
     };
     const outputMHz = frequency('output_mhz');
     const inputMHz = frequency('input_mhz');
-    // What links and the page use to tell stations apart.
-    let id = (callsign || name).replace(/[^\p{L}\p{N}-]+/gu, '-').replace(/^-|-$/g, '') || `line-${line}`;
+    // What links and the page use to tell stations apart: the sheet's own id if it has one,
+    // else the callsign (channel names such as "Rás 1" repeat, so those lines carry an id).
+    let id = (get('id') || callsign || name).replace(/[^\p{L}\p{N}-]+/gu, '-').replace(/^-|-$/g, '') || `line-${line}`;
     while (used.has(id.toLowerCase())) id += '-2';
     used.add(id.toLowerCase());
 
