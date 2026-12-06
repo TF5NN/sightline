@@ -547,7 +547,8 @@ async function refreshSight() {
 
 // --- look around from point A (Iceland only) -----------------------------------
 
-const lookAround = createLookAround(el.lookView, el.lookFacing);
+// The terrain is drawn by the shared terrain code's view.js, from the same place as the layers.
+const lookAround = createLookAround(el.lookView, el.lookFacing, { viewUrl: () => `${layersUrl}view.js` });
 
 /** Open the view from A: the skyline, with the stations on the layers that are showing, and point B, marked on it. */
 async function openLookAround() {
@@ -562,10 +563,11 @@ async function openLookAround() {
       return;
     }
     const from = { lat: a.lat, lon: a.lon, antennaMetres: state.settings.a.height };
-    // closeDetail: the closest 500 m from the 10 m data, with the ground counted from 10 m out, as
-    // in Northbound. Without it the nearest 100 m is left out, and on a hilltop or slope the
-    // hillside beside the point, which is the real skyline there, goes missing.
-    const horizon = await layers.horizon({ ...from, closeDetail: true });
+    // What the drawing needs (lookaround.js): the depth of the ground in front of the skyline, and
+    // closeDetail, the closest 500 m from the 10 m data with the ground counted from 10 m out, as in
+    // Northbound. Without it the nearest 100 m is left out, and on a hilltop or slope the hillside
+    // beside the point, which is the real skyline there, goes missing.
+    const horizon = await layers.horizon({ ...(await lookAround.horizonOptions()), ...from, closeDetail: true });
     el.lookNearest.textContent = String(horizon.nearestMetres ?? 100);
     const marks = [];
     for (const site of sites.filter((s) => state.layersOn.has(s.layer))) {
@@ -583,10 +585,11 @@ async function openLookAround() {
         yaw = seen.bearingDegrees;
       }
     }
-    lookAround.show(horizon, marks, yaw);
     el.lookDialog.showModal();
+    await lookAround.show(horizon, marks, yaw);
   } catch (error) {
     console.warn('Could not open the look-around view', error);
+    if (el.lookDialog.open) el.lookDialog.close();
     setStatus(() => t('status.lookFailed'), true);
   } finally {
     el.look.textContent = t('map.look');

@@ -55,6 +55,10 @@
   --ground: #b9c4b3;
   --grid: #d6dfd8;
   --sky: #f4f7f2;
+  /* The terrain in the look-around view (drawn by the terrain code's view.js): nearest ground, farthest, and the skyline and ridge lines */
+  --look-near: #3b4732;
+  --look-far: #a9b9c6;
+  --look-line: #1d2419;
   --sun: #e9b84a;
   --sun-edge: #c9962a;
   --moon: #e6e9ee;
@@ -126,6 +130,9 @@
   --ground: #3b4c42;
   --grid: #2a3b35;
   --sky: #17262a;
+  --look-near: #1a2016;
+  --look-far: #55636e;
+  --look-line: #c9d3c2;
   --sun: #e9b84a;
   --sun-edge: #c9962a;
   --moon: #d9dde3;
@@ -867,9 +874,11 @@ dialog li {
 }
 
 .look-view {
+  position: relative;
   display: block;
   width: 100%;
-  height: auto;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 8px;
   cursor: grab;
@@ -880,6 +889,20 @@ dialog li {
 
 .look-view:active {
   cursor: grabbing;
+}
+
+/* Three layers, one over the other: sky and grid, the terrain, and the marks. */
+.look-view > svg,
+.look-view > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.look-view > canvas[hidden] {
+  display: none;
 }
 
 .look-sky {
@@ -918,6 +941,15 @@ dialog li {
 .look-bearing {
   font: 400 6.5px var(--mono);
   fill: var(--text);
+}
+
+/* Compass letters and bearings stand on the ground: a rim of sky colour keeps them readable on it. */
+.look-cardinal,
+.look-bearing {
+  paint-order: stroke;
+  stroke: var(--sky);
+  stroke-width: 2.5px;
+  stroke-linejoin: round;
 }
 
 .look-degree {

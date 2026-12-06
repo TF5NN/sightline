@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { facingWords, picture } from '../js/lookaround.js';
+import { facingWords, layers, picture } from '../js/lookaround.js';
 import { compass, frame, ground, horizonAngle, line, project } from '../js/panorama.js';
 
 // A made-up skyline: a 10 degree wall to the north, flat elsewhere, one value per 90 degrees.
@@ -44,4 +44,15 @@ test('the picture marks stations and point B, and keeps close names apart', () =
   assert.equal(heights.length, 2);
   assert.ok(Math.abs(heights[0] - heights[1]) >= 8, 'two names side by side are on different lines');
   assert.equal(facingWords({ yaw: 68.2, pitch: 12 }), 'Looking ENE · 68° · 12° up');
+});
+
+test('the picture comes in two layers, with the terrain between them', () => {
+  const marks = [{ az: 10, el: 1, label: 'TF3RPA', kind: 'good' }];
+  const { back, front } = layers({ yaw: 15, pitch: 12 }, wall, marks);
+  assert.ok(back.includes('look-sky') && back.includes('look-grid'), 'the sky and the grid are behind');
+  assert.ok(!back.includes('look-ground') && !front.includes('look-ground'), 'the terrain itself is left to view.js');
+  assert.ok(front.includes('look-level') && front.includes('look-mark') && !front.includes('look-sky'), 'the marks are in front');
+  const flat = layers({ yaw: 15, pitch: 12 }, wall, marks, { ground: true });
+  assert.ok(flat.back.endsWith('class="look-ground"/>'), 'without view.js the flat terrain ends the back layer');
+  assert.equal(picture({ yaw: 15, pitch: 12 }, wall, marks), flat.back + flat.front);
 });
