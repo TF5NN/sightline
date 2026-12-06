@@ -337,17 +337,18 @@ export const STRINGS = {
   'look.title': { en: 'Look around from A', is: 'Útsýni frá A' },
   'look.close': { en: 'Close look around', is: 'Loka útsýninu' },
   'look.note1': {
-    en: "Drag to look around. This is the terrain's skyline from point A at its antenna height, drawn from coarse terrain data (Iceland only). Stations on the layers that are showing, and point B, stand where they are: green should work, amber marginal, red unlikely. One with no line of sight is drawn behind the ground. Buildings, trees and ground closer than",
-    is: 'Dragðu til að líta í kring. Þetta er sjóndeildarhringurinn frá punkti A í loftnetshæð, teiknaður úr grófum landgögnum (aðeins á Íslandi). Stöðvar á þeim lögum sem sjást, og punktur B, standa þar sem þær eru: grænt ætti að virka, gult er tæpt, rautt ólíklegt. Stöð sem er ekki í sjónlínu er teiknuð á bak við landið. Byggingar, tré og land nær en',
+    en: "Drag to look around, pinch to zoom. This is the terrain's skyline from point A at its antenna height, drawn from coarse terrain data (Iceland only). Stations on the layers that are showing, and point B, stand where they are: green should work, amber marginal, red unlikely. One with no line of sight is drawn behind the ground. Buildings, trees and ground closer than",
+    is: 'Dragðu til að líta í kring, klíptu til að þysja. Þetta er sjóndeildarhringurinn frá punkti A í loftnetshæð, teiknaður úr grófum landgögnum (aðeins á Íslandi). Stöðvar á þeim lögum sem sjást, og punktur B, standa þar sem þær eru: grænt ætti að virka, gult er tæpt, rautt ólíklegt. Stöð sem er ekki í sjónlínu er teiknuð á bak við landið. Byggingar, tré og land nær en',
   },
   'look.note2': {
     en: 'm are not included; on a slope, point A has to be right to a few metres.',
     is: 'm eru ekki tekin með; í halla þarf punktur A að vera réttur upp á fáeina metra.',
   },
   'look.facing': { en: 'Looking {direction} · {bearing}° · {pitch}° up', is: 'Horft í {direction} · {bearing}° · {pitch}° upp' },
+  'look.facingDown': { en: 'Looking {direction} · {bearing}° · {pitch}° down', is: 'Horft í {direction} · {bearing}° · {pitch}° niður' },
   'look.aria': {
-    en: 'View from point A towards {direction}, tilted {pitch} degrees up. Drag or use the arrow keys to look around.',
-    is: 'Útsýni frá punkti A í átt {direction}, hallað {pitch} gráður upp. Dragðu eða notaðu örvatakkana til að líta í kring.',
+    en: 'View from point A towards {direction}, tilted {pitch} degrees up. Drag or use the arrow keys to look around; pinch, or + and −, to zoom.',
+    is: 'Útsýni frá punkti A í átt {direction}, hallað {pitch} gráður upp. Dragðu eða notaðu örvatakkana til að líta í kring; klíptu, eða + og −, til að þysja.',
   },
   // Compass points: north, east, south, west (norður, austur, suður, vestur).
   'compass.N': { en: 'N', is: 'N' },
