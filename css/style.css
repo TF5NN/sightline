@@ -58,6 +58,7 @@
   /* The terrain in the look-around view (drawn by the terrain code's view.js): nearest ground, farthest, and the skyline and ridge lines */
   --look-near: #3b4732;
   --look-far: #a9b9c6;
+  --look-sea: #35566f;
   --look-line: #1d2419;
   --sun: #e9b84a;
   --sun-edge: #c9962a;
@@ -132,6 +133,7 @@
   --sky: #17262a;
   --look-near: #1a2016;
   --look-far: #55636e;
+  --look-sea: #172836;
   --look-line: #c9d3c2;
   --sun: #e9b84a;
   --sun-edge: #c9962a;
