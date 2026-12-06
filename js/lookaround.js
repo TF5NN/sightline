@@ -121,11 +121,11 @@ export function picture(camera, horizon, marks) {
 export const facingWords = (camera) =>
   t('look.facing', { direction: t(`compass.${compass(camera.yaw)}`), bearing: Math.round(camera.yaw) % 360, pitch: Math.round(camera.pitch) });
 
-/** The terrain's colours, from the stylesheet (--look-near, --look-far, --look-sea, --look-line), so they follow the theme. */
+/** The terrain's colours, from the stylesheet (--look-near, --look-far, --look-sea, --look-ice, --look-line), so they follow the theme. */
 function paletteFrom(element) {
   const style = getComputedStyle(element);
   const read = (name, fallback) => style.getPropertyValue(name).trim() || fallback;
-  return { near: read('--look-near', '#3b4732'), far: read('--look-far', '#a9b9c6'), sea: read('--look-sea', '#35566f'), line: read('--look-line', '#1d2419'), ground: read('--ground', '#b9c4b3') };
+  return { near: read('--look-near', '#3b4732'), far: read('--look-far', '#a9b9c6'), sea: read('--look-sea', '#35566f'), ice: read('--look-ice', '#f2f5f7'), line: read('--look-line', '#1d2419'), ground: read('--ground', '#b9c4b3') };
 }
 
 /**
@@ -165,7 +165,7 @@ export function createLookAround(element, facing, options = {}) {
   function loadShared() {
     if (!shared && options.viewUrl) {
       shared = import(/* @vite-ignore */ options.viewUrl())
-        .then((module) => ({ module, settings: module.settingsFor(PRESET, { sea: true, palette: paletteFrom(element) }) }))
+        .then((module) => ({ module, settings: module.settingsFor(PRESET, { sea: true, ice: true, palette: paletteFrom(element) }) }))
         .catch((error) => {
           console.warn('Could not load the terrain drawing; drawing the plain skyline instead', error);
           return null;
