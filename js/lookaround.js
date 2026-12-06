@@ -1,5 +1,6 @@
 // The look-around view: the terrain as seen from point A, with the stations and
-// point B marked where they stand. Dragging (or the arrow keys) turns the view.
+// point B marked where they stand. Dragging (or the arrow keys) turns the view; pinching (or
+// Ctrl and the wheel, a laptop's trackpad pinch, or + and −) zooms it.
 //
 // It is drawn in three layers inside the element it is given:
 //   back   an <svg>: the sky and the elevation grid
@@ -16,9 +17,12 @@ import { compass, frame, ground, horizonAngle, line, project } from './panorama.
 
 const WIDTH = 400;
 const HEIGHT = 300;
-const FIELD = 110; // degrees across the view, as frame() assumes
+const FIELD = 110; // degrees across the view, unzoomed
+const MIN_FIELD = 20; // zoomed in all the way: about 5.5 times
+const MAX_FIELD = 140; // zoomed out all the way
 const MAX_PITCH = 75;
-const view = frame(WIDTH, HEIGHT, FIELD);
+const MIN_PITCH = -30; // from a mountain, much of what there is to see is below the level line
+const RAD = Math.PI / 180;
 const turn = (degrees) => ((degrees % 360) + 360) % 360;
 const escape = (text) => String(text).replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]);
 const ring = (el) => Array.from({ length: 121 }, (_, i) => ({ az: i * 3, el }));
@@ -34,16 +38,45 @@ const PRESET = 'standard';
  *   something to point out: a station (coloured by whether A can work it) or point B
  */
 
+/** Keeps a field of view within the zoom's reach. */
+const fieldWithin = (field) => Math.max(MIN_FIELD, Math.min(MAX_FIELD, field));
+const pitchWithin = (pitch) => Math.max(MIN_PITCH, Math.min(MAX_PITCH, pitch));
+
+/** The direction at a point of the picture: the reverse of project() (stereographic, as panorama.js). */
+function directionAt(camera, f, px, py) {
+  const X = (px - f.width / 2) / (2 * f.scale), Y = (f.height / 2 - py) / (2 * f.scale), r2 = X * X + Y * Y;
+  const x = (2 * X) / (1 + r2), y = (2 * Y) / (1 + r2), z = (1 - r2) / (1 + r2), p = camera.pitch * RAD;
+  const up = y * Math.cos(p) + z * Math.sin(p), ahead = -y * Math.sin(p) + z * Math.cos(p);
+  return { az: turn(camera.yaw + Math.atan2(x, ahead) / RAD), el: Math.asin(Math.max(-1, Math.min(1, up))) / RAD };
+}
+
+/**
+ * The camera zoomed to `field` degrees across, turned so that the direction `target` lands on the
+ * point (px, py) of the picture: under the fingers of a pinch, or the mouse.
+ */
+export function zoomedTo(camera, field, target, px, py) {
+  let next = { ...camera, field: fieldWithin(field) };
+  const f = frame(WIDTH, HEIGHT, next.field), perPixel = 1 / f.scale / RAD;
+  for (let i = 0; i < 4; i++) { // a few small corrections: near enough to exact after two
+    const p = project(next, f, target.az, target.el);
+    if (!p) break;
+    next = { ...next, yaw: turn(next.yaw + (p[0] - px) * perPixel), pitch: pitchWithin(next.pitch - (p[1] - py) * perPixel) };
+  }
+  return next;
+}
+
 /**
  * The picture for one direction of view, as SVG markup in two parts: what lies behind the terrain
  * (the sky and the grid) and what lies in front of it (the level line, compass marks, stations and B).
- * @param {{ yaw: number, pitch: number }} camera
+ * @param {{ yaw: number, pitch: number, field?: number }} camera  field: degrees across, 110 unless zoomed
  * @param {{ angles: ArrayLike<number>, stepDegrees: number }} horizon
  * @param {Mark[]} marks
  * @param {{ ground?: boolean }} [options]  ground: also draw the terrain as one flat shape, at the end of back
  * @returns {{ back: string, front: string }}
  */
 export function layers(camera, horizon, marks, { ground: withGround = false } = {}) {
+  const field = camera.field ?? FIELD;
+  const view = frame(WIDTH, HEIGHT, field);
   const at = (az, el, margin = 30) => {
     const p = project(camera, view, az, el);
     return p && p[0] > -margin && p[0] < WIDTH + margin && p[1] > -margin && p[1] < HEIGHT + margin ? p : null;
@@ -62,7 +95,8 @@ export function layers(camera, horizon, marks, { ground: withGround = false } = 
   if (withGround) back.push(`<path d="${ground(camera, view, horizon)}" class="look-ground"/>`);
 
   const front = [`<path d="${line(camera, view, ring(0))}" class="look-level"/>`];
-  for (let az = 0; az < 360; az += 15) {
+  // Zoomed in, a tick every 5 degrees, so there are still a few in view.
+  for (let az = 0; az < 360; az += field < 45 ? 5 : 15) {
     const a = at(az, 0);
     const b = at(az, -1.5);
     const label = at(az, -5);
@@ -117,9 +151,13 @@ export function picture(camera, horizon, marks) {
   return back + front;
 }
 
-/** One line under the picture: which way the view faces. */
-export const facingWords = (camera) =>
-  t('look.facing', { direction: t(`compass.${compass(camera.yaw)}`), bearing: Math.round(camera.yaw) % 360, pitch: Math.round(camera.pitch) });
+/** One line under the picture: which way the view faces, and how far it is zoomed in, if at all. */
+export const facingWords = (camera) => {
+  const pitch = Math.round(camera.pitch);
+  const words = t(pitch < 0 ? 'look.facingDown' : 'look.facing', { direction: t(`compass.${compass(camera.yaw)}`), bearing: Math.round(camera.yaw) % 360, pitch: Math.abs(pitch) });
+  const zoom = Math.round((FIELD / (camera.field ?? FIELD)) * 10) / 10;
+  return zoom === 1 ? words : `${words} · ${zoom}×`;
+};
 
 /** The terrain's colours, from the stylesheet (--look-near, --look-far, --look-sea, --look-line), so they follow the theme. */
 function paletteFrom(element) {
@@ -140,10 +178,12 @@ function paletteFrom(element) {
  * }}
  */
 export function createLookAround(element, facing, options = {}) {
-  let camera = { yaw: 0, pitch: 12 };
+  let camera = { yaw: 0, pitch: 12, field: FIELD };
   let horizon = null;
   let marks = [];
-  let drag = null;
+  let drag = null; // one finger (or the mouse) down: turning
+  let pinch = null; // two fingers down: zooming
+  const pointers = new Map(); // pointerId -> where it is
   const ns = 'http://www.w3.org/2000/svg';
   const back = document.createElementNS(ns, 'svg');
   const front = document.createElementNS(ns, 'svg');
@@ -185,28 +225,83 @@ export function createLookAround(element, facing, options = {}) {
   }
   function draw() {
     // With view.js the marks are drawn when it draws the terrain, in the same frame, so the two never part.
-    if (drawn === 'terrain') terrainView.setCamera({ yaw: camera.yaw, pitch: camera.pitch, fieldDegrees: FIELD });
+    if (drawn === 'terrain') terrainView.setCamera({ yaw: camera.yaw, pitch: camera.pitch, fieldDegrees: camera.field });
     else drawMarks();
   }
   const move = (yaw, pitch) => {
-    camera = { yaw: turn(yaw), pitch: Math.max(0, Math.min(MAX_PITCH, pitch)) };
+    camera = { ...camera, yaw: turn(yaw), pitch: pitchWithin(pitch) };
     draw();
   };
+  /** Zoom to `field`, keeping what is at the point (px, py) of the picture where it is. */
+  const zoomAround = (field, px, py) => {
+    camera = zoomedTo(camera, field, directionAt(camera, frame(WIDTH, HEIGHT, camera.field), px, py), px, py);
+    draw();
+  };
+  /** A point on the page, in the picture's own units (400 × 300). */
+  const inPicture = (clientX, clientY) => {
+    const r = element.getBoundingClientRect();
+    return [((clientX - r.left) / r.width) * WIDTH, ((clientY - r.top) / r.height) * HEIGHT];
+  };
+
+  // One finger turns the view, two zoom it. When fingers come and go, the gesture starts again
+  // from where things are, so nothing jumps.
+  const gap = ([a, b]) => Math.hypot(a.x - b.x, a.y - b.y);
+  const middle = ([a, b]) => inPicture((a.x + b.x) / 2, (a.y + b.y) / 2);
+  function startGesture() {
+    const down = [...pointers.values()];
+    drag = null;
+    pinch = null;
+    // A pinch holds on to the direction between the fingers: it stays between them as they spread
+    // or close, and follows them when they move together.
+    if (down.length >= 2) {
+      const [px, py] = middle(down);
+      pinch = { gap: Math.max(1, gap(down)), field: camera.field, target: directionAt(camera, frame(WIDTH, HEIGHT, camera.field), px, py) };
+    }
+    else if (down.length === 1) {
+      // Degrees turned per pixel dragged, so the scene follows the finger near the centre.
+      const perPixel = (WIDTH / element.getBoundingClientRect().width / frame(WIDTH, HEIGHT, camera.field).scale) * (180 / Math.PI);
+      drag = { x: down[0].x, y: down[0].y, camera, perPixel };
+    }
+  }
   element.addEventListener('pointerdown', (event) => {
     element.setPointerCapture(event.pointerId);
-    // Degrees turned per pixel dragged, so the scene follows the finger near the centre.
-    const perPixel = (WIDTH / element.getBoundingClientRect().width / view.scale) * (180 / Math.PI);
-    drag = { x: event.clientX, y: event.clientY, camera, perPixel };
+    pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    startGesture();
   });
   element.addEventListener('pointermove', (event) => {
-    if (drag) move(drag.camera.yaw - (event.clientX - drag.x) * drag.perPixel, drag.camera.pitch + (event.clientY - drag.y) * drag.perPixel);
+    if (!pointers.has(event.pointerId)) return;
+    pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    if (pinch) {
+      const down = [...pointers.values()], [px, py] = middle(down);
+      camera = zoomedTo(camera, (pinch.field * pinch.gap) / Math.max(1, gap(down)), pinch.target, px, py);
+      draw();
+    }
+    else if (drag) move(drag.camera.yaw - (event.clientX - drag.x) * drag.perPixel, drag.camera.pitch + (event.clientY - drag.y) * drag.perPixel);
   });
-  for (const type of ['pointerup', 'pointercancel']) element.addEventListener(type, () => (drag = null));
+  for (const type of ['pointerup', 'pointercancel']) {
+    element.addEventListener(type, (event) => {
+      pointers.delete(event.pointerId);
+      startGesture();
+    });
+  }
+  // A laptop's trackpad pinch arrives as the wheel with Ctrl held, as does Ctrl and a mouse wheel.
+  // The wheel alone still scrolls the page.
+  element.addEventListener('wheel', (event) => {
+    if (!event.ctrlKey) return;
+    event.preventDefault();
+    zoomAround(camera.field * Math.exp(event.deltaY * 0.01), ...inPicture(event.clientX, event.clientY));
+  }, { passive: false });
   element.addEventListener('keydown', (event) => {
     const step = { ArrowLeft: [-10, 0], ArrowRight: [10, 0], ArrowUp: [0, 5], ArrowDown: [0, -5] }[event.key];
-    if (!step) return;
+    const scale = { '+': 0.8, '=': 0.8, '-': 1.25, '_': 1.25 }[event.key];
+    if (!step && !scale) return;
     event.preventDefault();
-    move(camera.yaw + step[0], camera.pitch + step[1]);
+    if (step) move(camera.yaw + step[0] * (camera.field / FIELD), camera.pitch + step[1] * (camera.field / FIELD));
+    else {
+      // Towards the skyline straight ahead, where there is something to see, or the middle.
+      const sky = horizon && project(camera, frame(WIDTH, HEIGHT, camera.field), camera.yaw, horizonAngle(horizon, camera.yaw));
+      zoomAround(camera.field * scale, WIDTH / 2, sky && sky[1] > 0 && sky[1] < HEIGHT ? sky[1] : HEIGHT / 2);
+    }
   });
   // The terrain's colours follow the light and dark theme.
   document.addEventListener('themechange', () => {
@@ -233,6 +328,7 @@ export function createLookAround(element, facing, options = {}) {
         terrainView.setSettings({ palette: settings.palette });
         terrainView.setScene(s.module.buildScene(horizon, settings));
       }
+      camera = { ...camera, field: FIELD }; // each look starts unzoomed
       move(yaw, 12);
       drawMarks();
     },
