@@ -69,7 +69,7 @@ import {
 } from './stations.js';
 import { count as fmtCount, lang, named, t } from './i18n.js';
 import { createLookAround } from './lookaround.js';
-import { LAYERS_URL, SAME_SPOT, bestOf, estimateLink, estimateWords, openLayers } from './sight.js';
+import { LAYERS_URL, SAME_SPOT, bestOf, estimateLink, estimateWords, openBackground, openLayers } from './sight.js';
 import { ownDraft } from './owndraft.js';
 import { createTerrain } from './terrain.js';
 
@@ -528,7 +528,7 @@ async function refreshSight() {
   el.sightLine.hidden = true;
   if (!key) return;
   try {
-    const layers = await openLayers(layersUrl);
+    const layers = await openBackground(layersUrl);
     for (const site of shown) {
       const estimates = await estimateSite(layers, a, site);
       if (key !== sightFromA.key) return; // A has moved on meanwhile
@@ -550,6 +550,22 @@ async function refreshSight() {
 // The terrain is drawn by the shared terrain code's view.js, from the same place as the layers.
 const lookAround = createLookAround(el.lookView, el.lookFacing, { viewUrl: () => `${layersUrl}view.js` });
 
+/** The last horizon worked out, so that looking again from the same spot is quick. */
+let lastHorizon = { key: '', horizon: null };
+
+/**
+ * Get the look-around ready while point A is placed but nobody is looking: start the terrain's
+ * worker and fetch the drawing code, so that pressing the button only has the horizon left to do.
+ */
+function warmLookAround() {
+  if (!state.waypoints[0]) return;
+  const later = globalThis.requestIdleCallback ?? ((go) => setTimeout(go, 500));
+  later(() => {
+    openBackground(layersUrl).catch(() => {});
+    lookAround.horizonOptions().catch(() => {});
+  });
+}
+
 /** Open the view from A: the skyline, with the stations on the layers that are showing, and point B, marked on it. */
 async function openLookAround() {
   const [a, b] = state.waypoints;
@@ -557,7 +573,7 @@ async function openLookAround() {
   el.look.disabled = true;
   el.look.textContent = t('look.reading');
   try {
-    const layers = await openLayers(layersUrl);
+    const layers = await openBackground(layersUrl);
     if (!(await layers.covers(a.lat, a.lon))) {
       setStatus(() => t('status.lookOutside'), true);
       return;
@@ -567,7 +583,10 @@ async function openLookAround() {
     // closeDetail, the closest 500 m from the 10 m data with the ground counted from 10 m out, as in
     // Northbound. Without it the nearest 100 m is left out, and on a hilltop or slope the hillside
     // beside the point, which is the real skyline there, goes missing.
-    const horizon = await layers.horizon({ ...(await lookAround.horizonOptions()), ...from, closeDetail: true });
+    const options = { ...(await lookAround.horizonOptions()), ...from, closeDetail: true };
+    const key = JSON.stringify(options);
+    if (lastHorizon.key !== key) lastHorizon = { key, horizon: await layers.horizon(options) };
+    const { horizon } = lastHorizon;
     el.lookNearest.textContent = String(horizon.nearestMetres ?? 100);
     const marks = [];
     for (const site of sites.filter((s) => state.layersOn.has(s.layer))) {
@@ -902,6 +921,7 @@ function pathChanged() {
 async function update() {
   writeAddress();
   refreshSight();
+  warmLookAround();
   // Anything still downloading for the old situation is no longer wanted.
   state.controller?.abort();
   state.run += 1;

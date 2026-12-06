@@ -31,22 +31,42 @@ const EARTH_RADIUS = 6371008.8;
  *   terrainLossDb: number, lineOfSight: boolean, kind: Kind }} Estimate
  */
 
-let opened = null;
+/** Open once and share; a failed attempt is forgotten so the next call tries again. */
+function once(open) {
+  let opened = null;
+  return () => {
+    if (!opened) {
+      const attempt = open();
+      attempt.catch(() => {
+        if (opened === attempt) opened = null;
+      });
+      opened = attempt;
+    }
+    return opened;
+  };
+}
+const opener = new Map();
+const openWith = (key, open) => {
+  if (!opener.has(key)) opener.set(key, once(open));
+  return opener.get(key)();
+};
 
 /**
- * Open the terrain layers (once; later calls reuse them). Rejects when they cannot be reached.
+ * Open the terrain layers on the page (once; later calls reuse them). Rejects when they cannot be
+ * reached. This one has everything, detail() and stats included, but its sums hold up the page.
  * @param {string} [baseUrl]
  */
-export function openLayers(baseUrl = LAYERS_URL) {
-  if (!opened) {
-    const attempt = import(`${baseUrl}horizon.js`).then((module) => module.openTerrain(baseUrl));
-    attempt.catch(() => {
-      if (opened === attempt) opened = null; // try again next time
-    });
-    opened = attempt;
-  }
-  return opened;
-}
+export const openLayers = (baseUrl = LAYERS_URL) =>
+  openWith(`page ${baseUrl}`, () => import(`${baseUrl}horizon.js`).then((module) => module.openTerrain(baseUrl)));
+
+/**
+ * The same layers worked out in a web worker beside the page (background.js), so the page stays
+ * smooth while a horizon or a station's profile is worked out: covers, horizon, sight and profile,
+ * each giving a Promise. Where a worker cannot start, background.js quietly works on the page.
+ * @param {string} [baseUrl]
+ */
+export const openBackground = (baseUrl = LAYERS_URL) =>
+  openWith(`worker ${baseUrl}`, () => import(`${baseUrl}background.js`).then((module) => module.openTerrainInBackground(baseUrl)));
 
 /**
  * What a link margin means for the colour of a station.
