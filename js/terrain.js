@@ -26,7 +26,7 @@ export function createTerrain({
 } = {}) {
   if (!GeoTIFF) throw new Error('createTerrain needs the GeoTIFF library');
 
-  const files = new Map(); // file address -> promise of an opened file (or a "not available" note)
+  const files = new Map(); // file address -> promise of an opened file (or a lasting "not available" note)
   const areas = new Map(); // quarter of the grid -> promise of the files that cover it
   const blocks = new Map(); // "address#column,row" -> promise of one block of heights
   const stats = { filesOpened: 0, filesMissing: 0, filesBlocked: 0, blocksFetched: 0, blocksReused: 0 };
@@ -37,14 +37,27 @@ export function createTerrain({
     // The library could not open the file. Ask the server directly, once, to
     // learn whether the file simply does not exist (normal: sea, or south of
     // the covered area) or whether the browser was not allowed to reach it.
+    //
+    // `lasting` says whether the answer will still hold next time. The server
+    // saying the file is not there (the real storage answers 403) does. No
+    // answer at all, a server error or a read cut short may be gone a moment
+    // later, on a phone in the field especially.
     try {
       const response = await fetchImpl(url, { headers: { Range: 'bytes=0-15' } });
-      if (response.ok) return { available: false, reason: 'unreadable', detail: String(error) };
-      return { available: false, reason: 'missing', detail: `HTTP ${response.status}` };
+      if (response.ok) return { available: false, reason: 'unreadable', lasting: false, detail: String(error) };
+      const { status } = response;
+      const lasting = status >= 400 && status < 500 && status !== 408 && status !== 429;
+      return { available: false, reason: 'missing', lasting, detail: `HTTP ${status}` };
     } catch (probeError) {
-      return { available: false, reason: 'blocked', detail: String(probeError) };
+      return { available: false, reason: 'blocked', lasting: false, detail: String(probeError) };
     }
   }
+
+  /**
+   * Whether a file failed for a passing reason, and should be tried again next time.
+   * @param {{ available: boolean, lasting?: boolean }} file
+   */
+  const tryAgainLater = (file) => !file.available && !file.lasting;
 
   function openFile(url) {
     if (files.has(url)) return files.get(url);
@@ -78,6 +91,11 @@ export function createTerrain({
       }
     })();
     files.set(url, promise);
+    // A file that failed for a passing reason is forgotten once the attempt is over, so the next
+    // path tries it again, instead of it counting as out of reach until the page is reloaded.
+    promise.then((file) => {
+      if (tryAgainLater(file) && files.get(url) === promise) files.delete(url);
+    });
     return promise;
   }
 
@@ -95,19 +113,21 @@ export function createTerrain({
   function filesForArea(layerId, x, y) {
     const key = areaKey(layerId, x, y);
     if (!areas.has(key)) {
-      areas.set(
-        key,
-        (async () => {
-          const opened = [];
-          for (const candidate of tileCandidates(layerId, x, y, baseUrl)) {
-            const file = await openFile(candidate.url);
-            opened.push(file);
-            // Stop at the first real file that contains the position we were asked about.
-            if (file.available && covers(file, x, y)) break;
-          }
-          return opened;
-        })(),
-      );
+      const promise = (async () => {
+        const opened = [];
+        for (const candidate of tileCandidates(layerId, x, y, baseUrl)) {
+          const file = await openFile(candidate.url);
+          opened.push(file);
+          // Stop at the first real file that contains the position we were asked about.
+          if (file.available && covers(file, x, y)) break;
+        }
+        return opened;
+      })();
+      areas.set(key, promise);
+      // If any file here is to be tried again (see openFile), so is this list.
+      promise.then((opened) => {
+        if (opened.some(tryAgainLater) && areas.get(key) === promise) areas.delete(key);
+      });
     }
     return areas.get(key);
   }
