@@ -14,7 +14,7 @@ import { STANDARD_K, linkEstimate } from './radio.js';
 import { resolveRadio } from './settings.js';
 import { settingsWithStation } from './stations.js';
 
-/** Where the terrain layers live. The page address can name another place with ?horizon=, for tests. */
+/** Where the terrain layers live. For tests, ?horizon= in the page address names another place (on this computer only). */
 export const LAYERS_URL = 'https://tf5nn.github.io/terrain/v1/';
 
 /** Closer than this, a station is taken to be where the point itself is, in metres. */

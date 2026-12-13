@@ -4,13 +4,14 @@
 //   - How big are the internal blocks, and how long does each take to arrive?
 // It prints a plain report that can be copied and sent on.
 
+import { localOverride } from './overrides.js';
 import { buildProfile, pathSamples } from './profile.js';
 import { toGrid } from './projection.js';
 import { createTerrain } from './terrain.js';
 import { DEFAULT_BASE_URL, tileCandidates } from './tiles.js';
 
 const { GeoTIFF } = globalThis;
-const override = new URLSearchParams(location.search).get('terrain');
+const override = localOverride('terrain');
 const BASE = override || DEFAULT_BASE_URL;
 
 // Esja summit area to central Reykjavik: about 18 km, mountain to sea level.

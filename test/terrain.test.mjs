@@ -80,6 +80,44 @@ test('an unreachable server is reported as blocked, not as missing data', async 
   assert.equal(res.problems.blocked, 1);
 });
 
+test('a file that could not be reached is tried again on the next path', async () => {
+  // A phone that loses its connection for a moment: the first path finds nothing, the next one works.
+  let online = false;
+  const offline = () => Promise.reject(new TypeError('fetch failed'));
+  const flaky = { fromUrl: (url) => (online ? GeoTIFF.fromUrl(url) : offline()) };
+  const fetchImpl = (url, init) => (online ? fetch(url, init) : offline());
+  const terrain = createTerrain({ GeoTIFF: flaky, baseUrl: server.url, fetchImpl });
+  const p = { x: xc, y: yc };
+  const first = await terrain.sample('10m', [p]);
+  assert.ok(Number.isNaN(first.heights[0]));
+  assert.equal(first.problems.blocked, 1);
+  online = true;
+  const second = await terrain.sample('10m', [p]);
+  assert.equal(second.coverage, 1);
+  near(second.heights[0], truth(xc, yc), 0.05);
+});
+
+test('a server error is tried again, but a file the server says is not there is remembered', async () => {
+  // First the server has a bad moment (503), then it gives its real answers.
+  let failing = true;
+  const flaky = { fromUrl: (url) => (failing ? Promise.reject(new Error('HTTP 503')) : GeoTIFF.fromUrl(url)) };
+  const fetchImpl = (url, init) => (failing ? Promise.resolve(new Response(null, { status: 503 })) : fetch(url, init));
+  const terrain = createTerrain({ GeoTIFF: flaky, baseUrl: server.url, fetchImpl });
+  const p = { x: xc, y: yc };
+  assert.ok(Number.isNaN((await terrain.sample('10m', [p])).heights[0]));
+  failing = false;
+  near((await terrain.sample('10m', [p])).heights[0], truth(xc, yc), 0.05);
+
+  // Open ocean has no file. The server says so (403) once, and is not asked again.
+  const sea = toGrid(62.0, -30.0);
+  const before = server.log.length;
+  assert.equal((await terrain.sample('10m', [sea])).problems.missing, 1);
+  const asked = server.log.length;
+  assert.ok(asked > before);
+  await terrain.sample('10m', [sea]);
+  assert.equal(server.log.length, asked, 'a file that is not there should not be asked for again');
+});
+
 test('only the blocks under the path are downloaded, and they are reused', async () => {
   const terrain = newTerrain();
   const pts = [];

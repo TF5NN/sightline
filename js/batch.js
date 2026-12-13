@@ -14,11 +14,12 @@ import { seaLevelOffset } from './geoid.js';
 import { buildProfile, composeTrack, detailSpacing, fillGaps, heightRange, stretchSamples } from './profile.js';
 import { detailStretches, linkEstimate, subtractStretches } from './radio.js';
 import { resolveRadio, settingsForBand } from './settings.js';
+import { localOverride } from './overrides.js';
 import { createTerrain } from './terrain.js';
 
 const { GeoTIFF } = globalThis;
 const $ = (id) => document.getElementById(id);
-const override = new URLSearchParams(location.search).get('terrain');
+const override = localOverride('terrain');
 
 const DRAFT_MAX_SAMPLES = 4000;
 const MAX_SAMPLES = 20000;

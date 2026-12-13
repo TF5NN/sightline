@@ -71,6 +71,7 @@ import { count as fmtCount, lang, named, t } from './i18n.js';
 import { createLookAround } from './lookaround.js';
 import { LAYERS_URL, SAME_SPOT, bestOf, estimateLink, estimateWords, openBackground, openLayers } from './sight.js';
 import { ownDraft } from './owndraft.js';
+import { localOverride } from './overrides.js';
 import { createTerrain } from './terrain.js';
 
 const { L, GeoTIFF, Plotly } = globalThis;
@@ -136,8 +137,8 @@ const POWER_FIELDS = { 'power-a': 'powerA', 'power-b': 'powerB' };
 
 // --- state -------------------------------------------------------------------
 
-// For development: ?terrain=http://localhost:8081 reads tiles from another address.
-const terrainOverride = new URLSearchParams(location.search).get('terrain');
+// For development: ?terrain=http://localhost:8081 reads tiles from another address (on this computer only).
+const terrainOverride = localOverride('terrain');
 const terrain = createTerrain(terrainOverride ? { GeoTIFF, baseUrl: terrainOverride } : { GeoTIFF });
 
 const state = {
@@ -488,8 +489,9 @@ function showStationsLine() {
 
 // --- which stations can be seen from point A (a first look, Iceland only) ------
 
-// For development and the checks: ?horizon=http://localhost:8082/v1/ reads the terrain layers from another address.
-const layersUrl = new URLSearchParams(location.search).get('horizon') ?? LAYERS_URL;
+// For development and the checks: ?horizon=http://localhost:8082/v1/ reads the terrain layers from another
+// address. On this computer only: the layers include code, and the page runs it (see js/overrides.js).
+const layersUrl = localOverride('horizon') ?? LAYERS_URL;
 // For comparing the two sources of the draft: ?draft=arcticdem reads it from ArcticDEM even in Iceland.
 const draftSource = new URLSearchParams(location.search).get('draft');
 const siteKey = (station) => `${station.lat},${station.lon}`;
