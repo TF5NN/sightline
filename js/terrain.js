@@ -118,8 +118,9 @@ export function createTerrain({
         for (const candidate of tileCandidates(layerId, x, y, baseUrl)) {
           const file = await openFile(candidate.url);
           opened.push(file);
-          // Stop at the first real file that contains the position we were asked about.
-          if (file.available && covers(file, x, y)) break;
+          // Stop once a file covers this spot, or when the primary file does not exist / cannot be reached
+          // (avoids probing alternate 2 m quarter spellings that generate wasted 403 requests on S3).
+          if (!file.available || covers(file, x, y)) break;
         }
         return opened;
       })();
@@ -236,13 +237,19 @@ export function createTerrain({
   /**
    * How much a path would cost to load: number of blocks, how many are
    * already in memory, and the download size of the rest in bytes.
+   * @param {string} layerId
+   * @param {{x: number, y: number}[]} gridPoints
+   * @param {{ signal?: AbortSignal }} [options]
    */
-  async function estimate(layerId, gridPoints) {
+  async function estimate(layerId, gridPoints, { signal } = {}) {
+    if (signal?.aborted) throw new DOMException('Cancelled', 'AbortError');
     const { needed, problems } = await plan(layerId, gridPoints);
+    if (signal?.aborted) throw new DOMException('Cancelled', 'AbortError');
     let bytes = 0;
     let toFetch = 0;
     const sizeTables = new Map();
     for (const [key, { file, bx, by }] of needed) {
+      if (signal?.aborted) throw new DOMException('Cancelled', 'AbortError');
       if (blocks.has(key)) continue;
       toFetch += 1;
       if (!sizeTables.has(file.url)) {

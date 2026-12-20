@@ -267,7 +267,9 @@ DEMs provided by the Polar Geospatial Center under NSF-OPP awards 1043681,
 1559691, 1542736, 1810976, and 2129685.
 
 Porter, Claire, et al., 2023, "ArcticDEM, Version 4.1",
-https://doi.org/10.7910/DVN/3VDC4W, Harvard Dataverse, V1.
+https://doi.org/10.7910/DVN/3VDC4W, Harvard Dataverse, V1
+(CC BY 4.0: https://creativecommons.org/licenses/by/4.0/; Iceland layers in
+TF5NN/terrain are resampled and geoid-adjusted derivatives).
 
 Map tiles © OpenStreetMap contributors. Sea-level model: EGM96, via the
 egm96-universal package. Made by TF5NN.

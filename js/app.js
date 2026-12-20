@@ -590,9 +590,12 @@ async function openLookAround() {
     if (lastHorizon.key !== key) lastHorizon = { key, horizon: await layers.horizon(options) };
     const { horizon } = lastHorizon;
     el.lookNearest.textContent = String(horizon.nearestMetres ?? 100);
+    const sightKey = `${a.lat},${a.lon},${[...state.layersOn].sort()},${JSON.stringify(state.settings)}`;
+    const reuseSight = sightFromA.key === sightKey;
     const marks = [];
     for (const site of sites.filter((s) => state.layersOn.has(s.layer))) {
-      const estimates = await estimateSite(layers, a, site);
+      const cached = reuseSight && site.stations.every((s) => sightFromA.stations.has(s.id));
+      const estimates = cached ? site.stations.map((s) => sightFromA.stations.get(s.id)) : await estimateSite(layers, a, site);
       if (!estimates) continue;
       const best = bestOf(estimates);
       const label = [...new Set(site.stations.map((s) => s.callsign || s.name))].join(' / ');
@@ -685,6 +688,11 @@ map.on('overlayadd overlayremove', () => {
 
 // --- page address (so a setup can be shared as a link) -----------------------
 
+let lastWrittenHash = '';
+const rememberHash = () => {
+  lastWrittenHash = location.hash;
+};
+
 function writeAddress() {
   const parts = state.waypoints.map(
     (wp, i) => `${LABELS[i].toLowerCase()}=${wp.lat.toFixed(5)},${wp.lon.toFixed(5)}`,
@@ -697,6 +705,7 @@ function writeAddress() {
   const layers = state.stations.length ? [...state.layersOn] : state.layersWanted;
   if (layers.length) parts.push(`layers=${layers.map(encodeURIComponent).join(',')}`);
   history.replaceState(null, '', `#${parts.join('&')}`);
+  rememberHash();
 }
 
 function readAddress() {
@@ -839,8 +848,8 @@ function showLinkResults() {
   $('r-distance').textContent = fmtDistance(track.total);
   $('r-verdict').textContent = named(`verdict.${link.verdict.key}`, link.verdict.word);
   el.verdictBox.classList.add(link.verdict.key);
-  $('r-margin').textContent = `${signed(link.margin)} dB`;
-  $('r-received').textContent = `${signed(link.received)} dBm`;
+  $('r-margin').textContent = Number.isFinite(link.margin) ? `${signed(link.margin)} dB` : '–';
+  $('r-received').textContent = Number.isFinite(link.received) ? `${signed(link.received)} dBm` : '–';
   $('r-fsl').textContent = fmtDb(link.freeSpaceLoss);
   const edges = link.diffraction.edges.length;
   $('r-diffraction').textContent =
@@ -1015,7 +1024,7 @@ async function update() {
       const grid = sets.flatMap((s) => s.grid);
 
       if (pass === 0) setStatus(() => t('status.checking'));
-      const cost = await terrain.estimate('2m', grid);
+      const cost = await terrain.estimate('2m', grid, { signal: controller.signal });
       if (!stillCurrent()) return;
       if (cost.blocks === 0) {
         setStatus(() => t('status.no2m', { summary: dataSummary() }));
@@ -1148,7 +1157,10 @@ function settingsChanged() {
   clearTimeout(settingsTimer);
   settingsTimer = setTimeout(() => {
     if (state.draft) update();
-    else writeAddress();
+    else {
+      writeAddress();
+      refreshSight();
+    }
   }, 250);
 }
 
@@ -1368,10 +1380,6 @@ window.addEventListener('resize', () => {
   }, 200);
 });
 
-let lastWrittenHash = '';
-const rememberHash = () => {
-  lastWrittenHash = location.hash;
-};
 window.addEventListener('hashchange', () => {
   if (location.hash === lastWrittenHash) return; // our own update, not a pasted link
   start(readAddress());
