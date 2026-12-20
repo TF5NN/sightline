@@ -426,8 +426,8 @@ main {
 }
 
 #map {
-  height: 46vh;
-  min-height: 280px;
+  height: 60vh;
+  min-height: 400px;
 }
 
 .map-tools {
@@ -1173,8 +1173,9 @@ html[lang='is']:not(.i18n-ready) .app-shell {
   }
 
   #map {
-    height: 42vh;
-    height: 42dvh;
+    height: 52vh;
+    height: 52dvh;
+    min-height: 300px;
   }
 
   .map-tools button {
