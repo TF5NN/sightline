@@ -13,7 +13,8 @@
 // Changing a setting redoes the sums at once and only downloads more terrain
 // if the new settings need stretches that were not loaded before.
 //
-// L (Leaflet), GeoTIFF and Plotly are loaded by index.html before this file.
+// L (Leaflet) is loaded by index.html before this file; Plotly and GeoTIFF
+// are loaded on demand by js/vendor.js so the map opens right away.
 
 import { clearProfile, drawProfile, isCompact } from './chart.js';
 import { geodesicDistance, pointAlong } from './geo.js';
@@ -73,8 +74,9 @@ import { LAYERS_URL, SAME_SPOT, bestOf, estimateLink, estimateWords, openBackgro
 import { ownDraft } from './owndraft.js';
 import { localOverride } from './overrides.js';
 import { createTerrain } from './terrain.js';
+import { loadGeoTIFF, loadPlotly } from './vendor.js';
 
-const { L, GeoTIFF, Plotly } = globalThis;
+const { L } = globalThis;
 
 // --- fixed choices -----------------------------------------------------------
 
@@ -139,7 +141,23 @@ const POWER_FIELDS = { 'power-a': 'powerA', 'power-b': 'powerB' };
 
 // For development: ?terrain=http://localhost:8081 reads tiles from another address (on this computer only).
 const terrainOverride = localOverride('terrain');
-const terrain = createTerrain(terrainOverride ? { GeoTIFF, baseUrl: terrainOverride } : { GeoTIFF });
+let terrainInstance = null;
+let terrainLoading = null;
+function getTerrain() {
+  if (terrainInstance) return Promise.resolve(terrainInstance);
+  if (!terrainLoading) {
+    terrainLoading = loadGeoTIFF()
+      .then((GeoTIFF) => {
+        terrainInstance = createTerrain(terrainOverride ? { GeoTIFF, baseUrl: terrainOverride } : { GeoTIFF });
+        return terrainInstance;
+      })
+      .catch((error) => {
+        terrainLoading = null;
+        throw error;
+      });
+  }
+  return terrainLoading;
+}
 
 const state = {
   waypoints: [], // { lat, lon }, at most two for now
@@ -563,6 +581,7 @@ function warmLookAround() {
   if (!state.waypoints[0]) return;
   const later = globalThis.requestIdleCallback ?? ((go) => setTimeout(go, 500));
   later(() => {
+    loadPlotly().catch(() => {});
     openBackground(layersUrl).catch(() => {});
     lookAround.horizonOptions().catch(() => {});
   });
@@ -792,7 +811,8 @@ function render() {
 
   idleReadout();
   state.compact = isCompact(el.chart);
-  drawProfile(Plotly, el.chart, view, {
+  if (globalThis.Plotly) {
+    drawProfile(globalThis.Plotly, el.chart, view, {
     onHover: (index) => {
       if (index >= n) return;
       el.readout.classList.remove('idle');
@@ -813,6 +833,7 @@ function render() {
       idleReadout();
     },
   });
+  }
 
   if (link) drawProblemsOnMap(track, link.path.status, linkOpen);
   else problemLines.clearLayers();
@@ -884,7 +905,7 @@ function hideProfile() {
   el.loadDetail.hidden = true;
   hoverDot.remove();
   problemLines.clearLayers();
-  clearProfile(Plotly, el.chart);
+  if (globalThis.Plotly) clearProfile(globalThis.Plotly, el.chart);
   showLinkResults();
 }
 
@@ -969,17 +990,23 @@ async function update() {
         }
         if (!stillCurrent()) return;
       }
-      draft ??= await buildProfile({
-        terrain,
-        a,
-        b,
-        layerId: '10m',
-        maxSamples: DRAFT_MAX_SAMPLES,
-        signal: controller.signal,
-      });
+      if (!draft) {
+        const terrain = await getTerrain();
+        if (!stillCurrent()) return;
+        draft = await buildProfile({
+          terrain,
+          a,
+          b,
+          layerId: '10m',
+          maxSamples: DRAFT_MAX_SAMPLES,
+          signal: controller.signal,
+        });
+      }
       if (!stillCurrent()) return;
       // Holes in the draft are filled from the 32 m layer.
       if (draft.coverage < 1) {
+        const terrain = await getTerrain();
+        if (!stillCurrent()) return;
         const coarse = await buildProfile({
           terrain,
           a,
@@ -998,6 +1025,8 @@ async function update() {
       }
       state.draft = draft;
     }
+    await loadPlotly();
+    if (!stillCurrent()) return;
     render();
     if (!state.shown.link) {
       setStatus(() => t('status.noEnds'), true);
@@ -1009,6 +1038,8 @@ async function update() {
       setStatus(() => t('status.done10m', { summary: dataSummary() }));
       return;
     }
+    const terrain = await getTerrain();
+    if (!stillCurrent()) return;
     for (let pass = 0; pass < DETAIL_PASSES; pass++) {
       const { track, link } = state.shown;
       const wanted =
@@ -1438,4 +1469,11 @@ document.addEventListener('langchange', () => {
   lookAround.refresh();
 });
 
-globalThis.sightline = { state, terrain, map, sightFromA };
+globalThis.sightline = {
+  state,
+  get terrain() {
+    return terrainInstance;
+  },
+  map,
+  sightFromA,
+};

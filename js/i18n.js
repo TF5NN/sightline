@@ -50,15 +50,15 @@ export const count = (n) => (current === 'is' ? Math.round(n).toLocaleString('en
 /** Put the words for the language in use on every marked element under `root`. */
 export function translatePage(root = page) {
   if (!root) return;
-  for (const node of root.querySelectorAll('[data-i18n]')) node.textContent = t(node.dataset.i18n);
+  for (const node of root.querySelectorAll('[data-i18n]')) node.textContent = t(node.getAttribute('data-i18n') ?? '');
   for (const node of root.querySelectorAll('[data-i18n-attr]')) {
-    for (const pair of node.dataset.i18nAttr.split(';')) {
+    for (const pair of (node.getAttribute('data-i18n-attr') ?? '').split(';')) {
       const [attribute, key] = pair.split(':').map((part) => part.trim());
       if (attribute && key) node.setAttribute(attribute, t(key));
     }
   }
   for (const button of root.querySelectorAll('.lang-switch [data-lang]')) {
-    button.setAttribute('aria-pressed', String(button.dataset.lang === current));
+    button.setAttribute('aria-pressed', String(button.getAttribute('data-lang') === current));
   }
 }
 
@@ -81,6 +81,6 @@ if (page) {
   translatePage();
   page.documentElement.classList.add('i18n-ready');
   for (const button of page.querySelectorAll('.lang-switch [data-lang]')) {
-    button.addEventListener('click', () => setLang(button.dataset.lang));
+    button.addEventListener('click', () => setLang(button.getAttribute('data-lang') ?? ''));
   }
 }

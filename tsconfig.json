@@ -23,6 +23,11 @@
     "js/radio.js",
     "js/profile.js",
     "js/settings.js",
-    "js/terrain.js"
+    "js/terrain.js",
+    "js/owndraft.js",
+    "js/sight.js",
+    "js/stations.js",
+    "js/overrides.js",
+    "js/panorama.js"
   ]
 }

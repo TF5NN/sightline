@@ -211,8 +211,8 @@ export function stationBand(station) {
  * The settings as they are once one end of the link is put on a station: the band follows the
  * station, the two ends become different stations, and that end takes the station's power,
  * antenna gain, cable loss and height. The settings given are left as they were.
- * @param {object} settings the app's settings (see js/settings.js)
- * @param {object} station one station from readStations
+ * @param {any} settings the app's settings (see js/settings.js)
+ * @param {any} station one station from readStations
  * @param {0 | 1} index 0 for point A, 1 for point B
  */
 export function settingsWithStation(settings, station, index) {
