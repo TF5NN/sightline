@@ -69,6 +69,7 @@ import {
   layerName,
 } from './stations.js';
 import { count as fmtCount, lang, named, t } from './i18n.js';
+import { createCoverage } from './coverage.js';
 import { createLookAround } from './lookaround.js';
 import { LAYERS_URL, SAME_SPOT, bestOf, estimateLink, estimateWords, openBackground, openLayers } from './sight.js';
 import { ownDraft } from './owndraft.js';
@@ -98,6 +99,8 @@ const el = {
   stationsLine: $('stations-line'),
   layerNotices: $('layer-notices'),
   sightLine: $('sight-line'),
+  coverageLine: $('coverage-line'),
+  coverageNote: $('coverage-note'),
   chart: $('chart'),
   readout: $('readout'),
   legend: $('legend'),
@@ -114,6 +117,7 @@ const el = {
   swap: $('swap'),
   clear: $('clear'),
   look: $('look'),
+  coverage: $('coverage'),
   lookDialog: $('look-dialog'),
   lookView: $('look-view'),
   lookFacing: $('look-facing'),
@@ -642,6 +646,64 @@ async function openLookAround() {
 el.look.addEventListener('click', openLookAround);
 el.lookClose.addEventListener('click', () => el.lookDialog.close());
 
+// --- single-point radio coverage heatmap (Iceland only, opt-in toggle) ----------
+
+const currentTheme = () => (document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
+let coverageInfo = { status: 'off' };
+
+function renderCoverageUi() {
+  const on = coverage.active;
+  el.coverage.setAttribute('aria-pressed', String(on));
+  el.coverage.textContent = coverageInfo.status === 'loading' ? t('coverage.reading') : t('map.coverage');
+  const ready = on && coverageInfo.status === 'ready';
+  el.coverageLine.hidden = !ready;
+  // Let the user set antenna heights and the remote station even when only point A is placed.
+  el.bareControls.hidden = !state.shown && !on;
+  if (ready) {
+    const radius = Math.round(coverageInfo.radiusMetres / 1000);
+    const height = roundTo(state.settings.b.height, 1);
+    el.coverageNote.textContent = coverageInfo.oneWay
+      ? t('coverage.noteOneWay', {
+          radius,
+          height,
+          direction: t(coverageInfo.oneWay === 'aToB' ? 'dir.aToB' : 'dir.bToA'),
+        })
+      : t('coverage.note', { radius, height });
+  }
+}
+
+const coverage = createCoverage({
+  L,
+  map,
+  layersUrl,
+  onState: (info) => {
+    coverageInfo = info;
+    if (info.status === 'outside') {
+      coverage.clear();
+      setStatus(() => t('coverage.outside'), true);
+      return;
+    }
+    if (info.status === 'error') {
+      coverage.clear();
+      setStatus(() => t('coverage.failed'), true);
+      return;
+    }
+    renderCoverageUi();
+  },
+});
+
+function refreshCoverage() {
+  if (!coverage.active) return;
+  coverage.update(state.waypoints[0] ?? null, radioFromSettings(), currentTheme());
+}
+
+el.coverage.addEventListener('click', () => {
+  const a = state.waypoints[0];
+  if (!a) return;
+  coverage.setActive(!coverage.active, a, radioFromSettings(), currentTheme());
+  renderCoverageUi();
+});
+
 /** Switch on the station layers with these ids (once the sheet has loaded). */
 function showLayers(ids) {
   for (const [id, group] of stationGroups) {
@@ -900,7 +962,7 @@ function hideProfile() {
   el.chart.hidden = true;
   el.readout.hidden = true;
   el.legend.hidden = true;
-  el.bareControls.hidden = true;
+  el.bareControls.hidden = !coverage.active;
   el.readout.textContent = '';
   el.loadDetail.hidden = true;
   hoverDot.remove();
@@ -941,6 +1003,9 @@ function pathChanged() {
   el.swap.disabled = state.waypoints.length < 2;
   el.clear.disabled = state.waypoints.length === 0;
   el.look.disabled = state.waypoints.length === 0;
+  el.coverage.disabled = state.waypoints.length === 0;
+  if (state.waypoints.length === 0) coverage.clear();
+  else refreshCoverage();
   showHint();
   state.draft = null;
   state.stretches = [];
@@ -1187,6 +1252,7 @@ let settingsTimer = null;
 function settingsChanged() {
   clearTimeout(settingsTimer);
   settingsTimer = setTimeout(() => {
+    refreshCoverage();
     if (state.draft) update();
     else {
       writeAddress();
@@ -1446,6 +1512,7 @@ loadStations();
 // The chart takes its colours in script, so it is drawn again when the theme changes.
 document.addEventListener('themechange', () => {
   if (state.shown) render();
+  coverage.recolor(currentTheme());
 });
 
 // The EN / IS switch was pressed. js/i18n.js has already changed the fixed text; this writes
@@ -1457,6 +1524,7 @@ document.addEventListener('langchange', () => {
   showStationsLine();
   showLayerNotices();
   showSettings();
+  renderCoverageUi();
   if (state.shown && state.draft) render();
   else showLinkResults();
   if (!el.loadDetail.hidden && state.pendingSize) el.loadDetail.textContent = t('detail.loadSize', { size: state.pendingSize() });
@@ -1476,4 +1544,5 @@ globalThis.sightline = {
   },
   map,
   sightFromA,
+  coverage,
 };

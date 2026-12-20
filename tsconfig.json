@@ -28,6 +28,7 @@
     "js/sight.js",
     "js/stations.js",
     "js/overrides.js",
-    "js/panorama.js"
+    "js/panorama.js",
+    "js/coverage-math.js"
   ]
 }
