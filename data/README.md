@@ -36,3 +36,19 @@ Compiled November 2026.
 - **Frequencies for the 4x4 and SAR repeaters are deliberately left out.** The
   clubs do not publish them. An automatic check fails if one appears in
   `stations.csv`.
+
+# Icelandic place names (`data/places/`)
+
+`data/places/` holds first-letter TSV shards (`a.tsv` … `z.tsv`, `_.tsv`) used
+by Sightline's collapsible place search (`js/places.js`). Nothing is downloaded
+on page load; a shard is fetched only when the user opens search and types a
+place name.
+
+- **Source:** IS 50V Örnefni (`IS_50V:v_ornefni_klasi`), provided by
+  [Náttúrufræðistofnun](https://www.natt.is/) (formerly Landmælingar Íslands).
+- **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+- **Modifications:** Filtered to extant entries (`Er til`), primary and
+  alternate names (`tvinefni`) folded to ASCII first-letter shards with WGS84
+  point/centroid coordinates rounded to 4 decimal places (`~11 m`), feature
+  word (`nafnberi`) and display scale (`birtingarkvardi`).
+- **Rebuild:** `python3 tools/make_places.py data/places`

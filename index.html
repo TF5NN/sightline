@@ -12,9 +12,9 @@
     />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
-    <link rel="stylesheet" href="css/style.css?v=2" />
-    <script src="js/lang.js?v=2"></script>
-    <script src="js/theme.js?v=2"></script>
+    <link rel="stylesheet" href="css/style.css?v=3" />
+    <script src="js/lang.js?v=3"></script>
+    <script src="js/theme.js?v=3"></script>
   </head>
   <body>
     <div class="app-shell">
@@ -51,6 +51,21 @@
 
     <main>
       <section class="map-wrap" aria-label="Map" data-i18n-attr="aria-label:map.label">
+        <details id="place-search" class="place-search">
+          <summary><span data-i18n="search.toggle">Find place or station</span></summary>
+          <div class="place-search-body">
+            <input
+              id="place-input"
+              type="search"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="Place name (e.g. Hatta), station, grid (HP94) or coordinates…"
+              data-i18n-attr="placeholder:search.placeholder;aria-label:search.toggle"
+            />
+            <ul id="place-results" class="place-results" role="listbox" hidden></ul>
+            <p id="place-status" class="place-status" hidden></p>
+          </div>
+        </details>
         <div id="map"></div>
         <div class="map-tools">
           <button id="locate" type="button" title="Place a point where you are" data-i18n="map.locate" data-i18n-attr="title:map.locateTitle">My location</button>
@@ -302,6 +317,10 @@
         <p>
           Repeater details: <a href="https://www.ira.is/endurvarpar/" target="_blank" rel="noopener">ÍRA</a>, with antenna
           heights and types assumed where they are not published.
+          Icelandic place names: <a href="https://www.natt.is/" target="_blank" rel="noopener">Náttúrufræðistofnun</a>
+          (formerly Landmælingar Íslands), IS 50V Örnefni,
+          <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>
+          (indexed into first-letter search files with point/centroid coordinates).
           Map tiles © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors.
           Satellite pictures: <a href="https://cloudless.eox.at" target="_blank" rel="noopener">EOxCloudless</a> by
           <a href="https://eox.at" target="_blank" rel="noopener">EOX IT Services GmbH</a> (contains modified Copernicus Sentinel
@@ -364,6 +383,10 @@
         <p>
           Upplýsingar um endurvarpa: <a href="https://www.ira.is/endurvarpar/" target="_blank" rel="noopener">ÍRA</a>, en
           loftnetshæðir og -gerðir eru ágiskaðar þar sem þær hafa ekki verið birtar.
+          Íslensk örnefni: <a href="https://www.natt.is/" target="_blank" rel="noopener">Náttúrufræðistofnun</a>
+          (áður Landmælingar Íslands), IS 50V Örnefni,
+          <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>
+          (sett upp í leitarhæfar bókstafaskrár með punktahnitum).
           Kortagrunnur © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> og þátttakendur.
           Loftmyndir: <a href="https://cloudless.eox.at" target="_blank" rel="noopener">EOxCloudless</a> frá
           <a href="https://eox.at" target="_blank" rel="noopener">EOX IT Services GmbH</a> (contains modified Copernicus Sentinel
@@ -376,7 +399,7 @@
     </dialog>
 
     <script src="vendor/leaflet/leaflet.js"></script>
-    <script type="module" src="js/app.js?v=2"></script>
+    <script type="module" src="js/app.js?v=3"></script>
     <!-- Anonymous visit counting (GoatCounter): no cookies, country-level only. The path is fixed, so the
          points and settings in the page address are never sent. See README, Data and privacy. -->
     <script data-goatcounter="https://tf5nn.goatcounter.com/count" data-goatcounter-settings='{"path": "/sightline/"}'

@@ -44,6 +44,18 @@ export const STRINGS = {
   'map.shareTitle': { en: 'Copy a link that opens this path with all its settings', is: 'Afrita tengil sem opnar þessa leið með öllum stillingum' },
   'map.background.map': { en: 'Map', is: 'Kort' },
   'map.background.sat': { en: 'Satellite', is: 'Loftmynd' },
+  'search.toggle': { en: 'Find place or station', is: 'Leita að stað eða stöð' },
+  'search.placeholder': {
+    en: 'Place name (e.g. Hatta), station, grid (HP94) or coordinates…',
+    is: 'Örnefni (t.d. Hatta), stöð, reitur (HP94) eða hnit…',
+  },
+  'search.loading': { en: 'Loading place names…', is: 'Sæki örnefni…' },
+  'search.none': { en: 'No matching place or station found.', is: 'Enginn staður eða stöð fannst.' },
+  'search.failed': { en: 'Could not load the place names list.', is: 'Ekki tókst að sækja örnefnaskrána.' },
+  'search.set': { en: 'Set {end}', is: 'Setja {end}' },
+  'search.station': { en: 'station', is: 'stöð' },
+  'search.grid': { en: 'grid square', is: 'staðsetningarreitur' },
+  'search.coords': { en: 'coordinates', is: 'hnit' },
 
   // --- the terrain profile ------------------------------------------------------------
   'profile.label': { en: 'Terrain profile', is: 'Hæðarsnið' },

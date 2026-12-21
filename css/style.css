@@ -425,6 +425,135 @@ main {
   background: var(--white);
 }
 
+/* Compact collapsible place-name search bar above the map. */
+.place-search {
+  border-bottom: 1px solid var(--line);
+  background: var(--white);
+}
+
+.place-search > summary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--muted);
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.place-search > summary::-webkit-details-marker {
+  display: none;
+}
+
+.place-search > summary::before {
+  content: '▸';
+  font-size: 0.8rem;
+  transition: transform 0.12s ease;
+}
+
+.place-search[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+.place-search > summary:hover {
+  color: var(--ink);
+  background: var(--wash);
+}
+
+.place-search-body {
+  padding: 6px 10px 10px;
+  border-top: 1px solid var(--line);
+  background: var(--wash);
+}
+
+#place-input {
+  width: 100%;
+  font: inherit;
+  font-size: 0.92rem;
+  color: var(--ink);
+  background: var(--white);
+  border: 1px solid var(--line-strong);
+  border-radius: 5px;
+  padding: 8px 10px;
+  min-height: 38px;
+}
+
+#place-input:focus {
+  outline: 2px solid var(--green);
+  outline-offset: 1px;
+  border-color: var(--green);
+}
+
+.place-results {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--white);
+  overflow: hidden;
+}
+
+.place-results li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 8px;
+  border-top: 1px solid var(--line);
+}
+
+.place-results li:first-child {
+  border-top: 0;
+}
+
+.place-pick {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+  text-align: left;
+  background: none;
+  border: 0;
+  padding: 4px 2px;
+  min-height: 34px;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.place-pick:hover {
+  background: none;
+  color: var(--green);
+}
+
+.place-meta {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.place-actions {
+  display: inline-flex;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.place-actions button {
+  padding: 4px 10px;
+  min-height: 32px;
+  font-size: 0.82rem;
+}
+
+.place-status {
+  margin: 6px 2px 0;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
 #map {
   height: 60vh;
   min-height: 400px;

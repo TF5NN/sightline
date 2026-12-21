@@ -74,6 +74,7 @@ import { createLookAround } from './lookaround.js';
 import { LAYERS_URL, SAME_SPOT, bestOf, estimateLink, estimateWords, openBackground, openLayers } from './sight.js';
 import { ownDraft } from './owndraft.js';
 import { localOverride } from './overrides.js';
+import { createPlaceSearcher, formatPlaceKind, relativeWhere } from './places.js';
 import { createTerrain } from './terrain.js';
 import { loadGeoTIFF, loadPlotly } from './vendor.js';
 
@@ -123,6 +124,10 @@ const el = {
   lookFacing: $('look-facing'),
   lookNearest: $('look-nearest'),
   lookClose: $('look-close'),
+  placeSearch: $('place-search'),
+  placeInput: $('place-input'),
+  placeResults: $('place-results'),
+  placeStatus: $('place-status'),
   share: $('share'),
   about: $('about'),
   aboutOpen: $('about-open'),
@@ -723,6 +728,154 @@ el.coverage.addEventListener('click', () => {
   }
   coverage.setActive(turningOn, a, radioFromSettings(), currentTheme());
   renderCoverageUi();
+});
+
+// --- place name & station search (IS 50V Örnefni + local stations + coords/grid) ---
+
+const placeSearcher = createPlaceSearcher();
+const searchPreview = L.circleMarker([0, 0], {
+  radius: 9,
+  color: '#267c62',
+  weight: 2.5,
+  fillColor: '#267c62',
+  fillOpacity: 0.2,
+  interactive: false,
+});
+let searchTimer = null;
+let searchRun = 0;
+let lastSearchItems = [];
+
+function clearSearchPreview() {
+  searchPreview.remove();
+}
+
+function previewPlace(item) {
+  searchPreview.setLatLng([item.lat, item.lon]).addTo(map);
+  map.setView([item.lat, item.lon], Math.max(map.getZoom(), 11));
+}
+
+function placeFromSearch(item, index) {
+  clearSearchPreview();
+  if (item.source === 'station' && item.station) {
+    useStation(item.station, index);
+  } else {
+    state.waypoints[index] = { lat: item.lat, lon: item.lon };
+    pathChanged();
+  }
+  map.setView([item.lat, item.lon], Math.max(map.getZoom(), 10));
+  el.placeSearch.open = false;
+}
+
+function describePlace(item) {
+  const parts = [];
+  if (item.source === 'station') parts.push(stationKind(item.station) || t('search.station'));
+  else if (item.source === 'direct') parts.push(t(item.kind === 'grid' ? 'search.grid' : 'search.coords'));
+  else if (item.kind) parts.push(formatPlaceKind(item.kind, lang()));
+
+  const ref = state.waypoints[0] ?? (() => {
+    const c = map.getCenter();
+    return { lat: c.lat, lon: c.lng };
+  })();
+  const rel = relativeWhere(ref, item);
+  if (rel.km >= 0.5) {
+    const dist = rel.km < 10 ? `${rel.km.toFixed(1)} km` : `${Math.round(rel.km)} km`;
+    parts.push(`${dist} ${t(`compass.${rel.compass}`)}`);
+  }
+  parts.push(`${item.lat.toFixed(3)}, ${item.lon.toFixed(3)}`);
+  return parts.join(' · ');
+}
+
+function renderSearchResults(items) {
+  lastSearchItems = items;
+  if (items.length === 0) {
+    el.placeResults.hidden = true;
+    el.placeResults.replaceChildren();
+    return;
+  }
+  const ends = state.waypoints.length === 0 ? [0] : [0, 1];
+  el.placeResults.replaceChildren(
+    ...items.map((item) => {
+      const li = document.createElement('li');
+      const pick = document.createElement('button');
+      pick.type = 'button';
+      pick.className = 'place-pick';
+      const title = document.createElement('span');
+      title.textContent = item.name;
+      const meta = document.createElement('span');
+      meta.className = 'place-meta';
+      meta.textContent = describePlace(item);
+      pick.append(title, meta);
+      pick.addEventListener('click', () => previewPlace(item));
+
+      const actions = document.createElement('span');
+      actions.className = 'place-actions';
+      for (const index of ends) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = t('search.set', { end: LABELS[index] });
+        btn.addEventListener('click', () => placeFromSearch(item, index));
+        actions.append(btn);
+      }
+      li.append(pick, actions);
+      return li;
+    }),
+  );
+  el.placeResults.hidden = false;
+}
+
+async function runPlaceSearch() {
+  const query = el.placeInput.value.trim();
+  const run = ++searchRun;
+  if (query.length < 2) {
+    renderSearchResults([]);
+    el.placeStatus.hidden = true;
+    return;
+  }
+  el.placeStatus.textContent = t('search.loading');
+  el.placeStatus.hidden = false;
+  try {
+    const c = map.getCenter();
+    const center = state.waypoints[0] ?? { lat: c.lat, lon: c.lng };
+    const items = await placeSearcher.search({ query, stations: state.stations, center, limit: 8 });
+    if (run !== searchRun) return;
+    renderSearchResults(items);
+    if (items.length === 0) {
+      el.placeStatus.textContent = t('search.none');
+      el.placeStatus.hidden = false;
+    } else {
+      el.placeStatus.hidden = true;
+    }
+  } catch (error) {
+    if (run !== searchRun) return;
+    console.warn('Place search failed', error);
+    renderSearchResults([]);
+    el.placeStatus.textContent = t('search.failed');
+    el.placeStatus.hidden = false;
+  }
+}
+
+el.placeSearch.addEventListener('toggle', () => {
+  if (el.placeSearch.open) {
+    el.placeInput.focus();
+    if (lastSearchItems.length) renderSearchResults(lastSearchItems);
+  } else {
+    clearSearchPreview();
+  }
+});
+
+el.placeInput.addEventListener('input', () => {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(runPlaceSearch, 100);
+});
+
+el.placeInput.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    el.placeSearch.open = false;
+    clearSearchPreview();
+  } else if (event.key === 'Enter' && lastSearchItems.length > 0) {
+    event.preventDefault();
+    previewPlace(lastSearchItems[0]);
+  }
 });
 
 /** Switch on the station layers with these ids (once the sheet has loaded). */
@@ -1546,6 +1699,7 @@ document.addEventListener('langchange', () => {
   showLayerNotices();
   showSettings();
   renderCoverageUi();
+  if (el.placeSearch.open && lastSearchItems.length) renderSearchResults(lastSearchItems);
   if (state.shown && state.draft) render();
   else showLinkResults();
   if (!el.loadDetail.hidden && state.pendingSize) el.loadDetail.textContent = t('detail.loadSize', { size: state.pendingSize() });

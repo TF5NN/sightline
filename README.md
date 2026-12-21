@@ -106,6 +106,8 @@ Sentinel-2, CC BY-NC-SA 4.0: free for non-commercial use with credit).
 | `js/tiles.js` | Where the files live and how they are named. The one place to change if PGC changes its layout |
 | `js/radio.js` | Curvature, Fresnel zone, diffraction, link budget, and where 2 m data is worth fetching. Pure maths |
 | `js/stations.js` | Reads the stations sheet and names the layers |
+| `js/places.js` | Client-side search over Icelandic place names (`data/places/`), stations, coordinates and Maidenhead grid squares |
+| `js/coverage-math.js`, `js/coverage-terrain.js`, `js/coverage-worker.js`, `js/coverage.js` | Single-point radio coverage heatmap overlay (Iceland, from `tf5nn/terrain`) |
 | `js/panorama.js`, `js/lookaround.js` | The look-around view: where each direction lands in the picture, and the drawing |
 | `js/owndraft.js` | The first draft of a profile from the shared terrain layers, where they cover the path |
 | `js/sight.js` | Which stations point A can work: opens the shared terrain layers, runs the link estimate on a coarse profile, words the answer |
@@ -272,4 +274,8 @@ https://doi.org/10.7910/DVN/3VDC4W, Harvard Dataverse, V1
 TF5NN/terrain are resampled and geoid-adjusted derivatives).
 
 Map tiles © OpenStreetMap contributors. Sea-level model: EGM96, via the
-egm96-universal package. Made by TF5NN.
+egm96-universal package. Icelandic place names: IS 50V Örnefni by
+[Náttúrufræðistofnun](https://www.natt.is/) (formerly Landmælingar Íslands),
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (indexed into
+first-letter search shards in `data/places/` with point/centroid coordinates).
+Made by TF5NN.
