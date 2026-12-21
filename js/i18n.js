@@ -50,11 +50,14 @@ export const count = (n) => (current === 'is' ? Math.round(n).toLocaleString('en
 /** Put the words for the language in use on every marked element under `root`. */
 export function translatePage(root = page) {
   if (!root) return;
-  for (const node of root.querySelectorAll('[data-i18n]')) node.textContent = t(node.getAttribute('data-i18n') ?? '');
+  for (const node of root.querySelectorAll('[data-i18n]')) {
+    const key = node.getAttribute('data-i18n') ?? '';
+    if (has(key)) node.textContent = t(key);
+  }
   for (const node of root.querySelectorAll('[data-i18n-attr]')) {
     for (const pair of (node.getAttribute('data-i18n-attr') ?? '').split(';')) {
       const [attribute, key] = pair.split(':').map((part) => part.trim());
-      if (attribute && key) node.setAttribute(attribute, t(key));
+      if (attribute && key && has(key)) node.setAttribute(attribute, t(key));
     }
   }
   for (const button of root.querySelectorAll('.lang-switch [data-lang]')) {

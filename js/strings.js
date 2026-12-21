@@ -66,12 +66,12 @@ export const STRINGS = {
   'coverage.good': { en: 'good (10–20 dB)', is: 'gott (10–20 dB)' },
   'coverage.marginal': { en: 'marginal (0–10 dB)', is: 'tæpt (0–10 dB)' },
   'coverage.note': {
-    en: "Up to {radius} km, coarse terrain (Iceland only) with B's station at {height} m. Urban noise and buildings are not included; tap any spot as B for the full 2 m profile.",
-    is: 'Allt að {radius} km, úr grófum landgögnum (aðeins á Íslandi) með stöðina í B í {height} m hæð. Truflanir í þéttbýli og byggingar eru ekki teknar með; smelltu á stað sem B fyrir fullt 2 m hæðarsnið.',
+    en: '{setup} · Reaches up to ~{radius} km on coarse terrain (Iceland only). Urban noise and buildings are not included; tap any spot as B for the full 2 m profile.',
+    is: '{setup} · Nær allt að ~{radius} km á grófum landgögnum (aðeins á Íslandi). Truflanir í þéttbýli og byggingar eru ekki teknar með; smelltu á stað sem B fyrir fullt 2 m hæðarsnið.',
   },
   'coverage.noteOneWay': {
-    en: "Up to {radius} km, one-way ({direction}), coarse terrain (Iceland only) with B's station at {height} m. Tap any spot as B for the full 2 m profile.",
-    is: 'Allt að {radius} km, í aðra áttina ({direction}), úr grófum landgögnum (aðeins á Íslandi) með stöðina í B í {height} m hæð. Smelltu á stað sem B fyrir fullt 2 m hæðarsnið.',
+    en: '{setup} · One-way ({direction}), reaches up to ~{radius} km on coarse terrain (Iceland only). Tap any spot as B for the full 2 m profile.',
+    is: '{setup} · Í aðra áttina ({direction}), nær allt að ~{radius} km á grófum landgögnum (aðeins á Íslandi). Smelltu á stað sem B fyrir fullt 2 m hæðarsnið.',
   },
   'coverage.outside': {
     en: 'Coverage works on land in Iceland only, and point A is outside it.',

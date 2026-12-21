@@ -5,10 +5,17 @@
 // Tweaking power, antenna gain, cable loss or receiver sensitivity recolors the
 // cached canvas in ~15 ms without refetching terrain tiles.
 
-import { COVERAGE_PALETTE, autoRadius, linkBudget, rasterizeCoverage } from './coverage-math.js';
+import {
+  COVERAGE_PALETTE,
+  MIN_COVERAGE_RADIUS,
+  autoRadius,
+  linkBudget,
+  rasterizeCoverage,
+  reachedRadius,
+} from './coverage-math.js';
 import { runCoverageSweep } from './coverage-worker.js';
 
-const CANVAS_SIZE = 512;
+const CANVAS_SIZE = 640;
 
 /**
  * Create a coverage heatmap controller bound to a Leaflet map.
@@ -49,11 +56,23 @@ export function createCoverage({ L, map, layersUrl, onState }) {
 
   function paint(sweep, radio, theme) {
     const { budget, oneWay } = linkBudget(radio);
+    const actualMetres = reachedRadius({
+      distances: sweep.distances,
+      pathLoss: sweep.pathLoss,
+      numRays: sweep.numRays,
+      budget,
+    });
+    // Tight-fit the canvas around the actual signal extent (with a small 4% margin so edges breathe)
+    // so short-range radios stay sharp while high-site links extend naturally up to 350 km.
+    const displayRadius =
+      actualMetres > 0
+        ? Math.min(sweep.radiusMetres, Math.max(MIN_COVERAGE_RADIUS, Math.ceil((actualMetres * 1.04) / 1000) * 1000))
+        : MIN_COVERAGE_RADIUS;
     const palette = theme === 'dark' ? COVERAGE_PALETTE.dark : COVERAGE_PALETTE.light;
     const { rgba, width, height, bounds } = rasterizeCoverage({
       lat: sweep.lat,
       lon: sweep.lon,
-      radiusMetres: sweep.radiusMetres,
+      radiusMetres: displayRadius,
       numRays: sweep.numRays,
       distances: sweep.distances,
       pathLoss: sweep.pathLoss,
@@ -75,7 +94,8 @@ export function createCoverage({ L, map, layersUrl, onState }) {
     overlay = L.imageOverlay(url, leafletBounds, { interactive: false, opacity: 1 }).addTo(map);
     onState?.({
       status: 'ready',
-      radiusMetres: sweep.radiusMetres,
+      radiusMetres: actualMetres,
+      sweepRadiusMetres: sweep.radiusMetres,
       oneWay,
       bytesFetched: sweep.bytesFetched,
     });

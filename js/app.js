@@ -651,6 +651,19 @@ el.lookClose.addEventListener('click', () => el.lookDialog.close());
 const currentTheme = () => (document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
 let coverageInfo = { status: 'off' };
 
+function coverageSetupSummary() {
+  const s = state.settings;
+  const band = named(`band.${s.band}`, BANDS[s.band].label);
+  const describeEnd = (end) => {
+    const r = named(`radio.${end.radio}`, RADIOS[end.radio].label);
+    const a = named(`antenna.${end.antenna}`, ANTENNAS[end.antenna].label);
+    return `${r}, ${a} (${roundTo(end.height, 1)} m)`;
+  };
+  if (!s.split && s.a.height === s.b.height) return `${band} · ${describeEnd(s.a)}`;
+  if (!s.split) return `${band} · A: ${describeEnd(s.a)} → B: ${roundTo(s.b.height, 1)} m`;
+  return `${band} · A: ${describeEnd(s.a)} → B: ${describeEnd(s.b)}`;
+}
+
 function renderCoverageUi() {
   const on = coverage.active;
   el.coverage.setAttribute('aria-pressed', String(on));
@@ -661,14 +674,14 @@ function renderCoverageUi() {
   el.bareControls.hidden = !state.shown && !on;
   if (ready) {
     const radius = Math.round(coverageInfo.radiusMetres / 1000);
-    const height = roundTo(state.settings.b.height, 1);
+    const setup = coverageSetupSummary();
     el.coverageNote.textContent = coverageInfo.oneWay
       ? t('coverage.noteOneWay', {
+          setup,
           radius,
-          height,
           direction: t(coverageInfo.oneWay === 'aToB' ? 'dir.aToB' : 'dir.bToA'),
         })
-      : t('coverage.note', { radius, height });
+      : t('coverage.note', { setup, radius });
   }
 }
 
@@ -700,7 +713,15 @@ function refreshCoverage() {
 el.coverage.addEventListener('click', () => {
   const a = state.waypoints[0];
   if (!a) return;
-  coverage.setActive(!coverage.active, a, radioFromSettings(), currentTheme());
+  const turningOn = !coverage.active;
+  if (turningOn && !state.settings.linkOpen) {
+    // Open the radio panel so the user sees and can change the radio/antenna for A and B.
+    state.settings.linkOpen = true;
+    showSettings();
+    if (state.draft) render();
+    writeAddress();
+  }
+  coverage.setActive(turningOn, a, radioFromSettings(), currentTheme());
   renderCoverageUi();
 });
 
