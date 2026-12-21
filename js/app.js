@@ -121,7 +121,9 @@ const el = {
   coverage: $('coverage'),
   lookDialog: $('look-dialog'),
   lookView: $('look-view'),
+  lookStyles: $('look-styles'),
   lookFacing: $('look-facing'),
+  lookCredit: $('look-credit'),
   lookNearest: $('look-nearest'),
   lookClose: $('look-close'),
   placeSearch: $('place-search'),
@@ -576,11 +578,71 @@ async function refreshSight() {
 
 // --- look around from point A (Iceland only) -----------------------------------
 
-// The terrain is drawn by the shared terrain code's view.js, from the same place as the layers.
-const lookAround = createLookAround(el.lookView, el.lookFacing, { viewUrl: () => `${layersUrl}view.js` });
+const LOOK_STYLE_KEY = 'tf5nn-look-style';
+const LOOK_STYLES = new Set(['shaded', 'sat', 'osm']);
+function readSavedLookStyle() {
+  try {
+    const saved = localStorage.getItem(LOOK_STYLE_KEY);
+    return saved && LOOK_STYLES.has(saved) ? saved : 'shaded';
+  } catch {
+    return 'shaded';
+  }
+}
 
-/** The last horizon worked out, so that looking again from the same spot is quick. */
+let lookTileStatus = null;
+function updateLookCredit() {
+  if (!el.lookCredit) return;
+  if (!lookAround.hasMesh()) {
+    el.lookCredit.textContent = '';
+    return;
+  }
+  const mode = lookAround.getMode();
+  if (lookTileStatus && lookTileStatus.mode === mode && lookTileStatus.loaded < lookTileStatus.total) {
+    el.lookCredit.textContent = t('look.tilesLoading', lookTileStatus);
+    return;
+  }
+  el.lookCredit.textContent = t(`look.credit.${mode}`);
+}
+
+function updateLookStyleButtons() {
+  if (!el.lookStyles) return;
+  const hasMesh = lookAround.hasMesh();
+  el.lookStyles.hidden = !hasMesh;
+  const mode = lookAround.getMode();
+  for (const btn of el.lookStyles.querySelectorAll('button[data-look-style]')) {
+    btn.setAttribute('aria-pressed', String(btn.getAttribute('data-look-style') === mode));
+  }
+  updateLookCredit();
+}
+
+// The terrain is drawn by TF5NN/terrain's shared view.js (3D polar mesh with Shaded 3D / Satellite / OSM,
+// falling back to classic view.js bands when mesh() is unavailable or WebGL is absent).
+const lookAround = createLookAround(el.lookView, el.lookFacing, {
+  viewUrl: () => `${layersUrl}view.js`,
+  initialMode: /** @type {'shaded' | 'sat' | 'osm'} */ (readSavedLookStyle()),
+  onTileStatus: (info) => {
+    lookTileStatus = info;
+    updateLookCredit();
+  },
+});
+
+el.lookStyles?.addEventListener('click', (event) => {
+  const btn = event.target instanceof Element ? event.target.closest('button[data-look-style]') : null;
+  const style = btn?.getAttribute('data-look-style');
+  if (!style || !LOOK_STYLES.has(style)) return;
+  try {
+    localStorage.setItem(LOOK_STYLE_KEY, style);
+  } catch {
+    /* private browsing */
+  }
+  lookAround.setMode(/** @type {'shaded' | 'sat' | 'osm'} */ (style));
+  updateLookStyleButtons();
+});
+updateLookStyleButtons();
+
+/** The last horizon and 3D mesh worked out, so looking again from the same spot is instant. */
 let lastHorizon = { key: '', horizon: null };
+let lastMesh = { key: '', mesh: null };
 
 /**
  * Get the look-around ready while point A is placed but nobody is looking: start the terrain's
@@ -617,6 +679,17 @@ async function openLookAround() {
     const key = JSON.stringify(options);
     if (lastHorizon.key !== key) lastHorizon = { key, horizon: await layers.horizon(options) };
     const { horizon } = lastHorizon;
+    // Build the 3D polar mesh in the same worker right after horizon() so it reuses the worker's
+    // tile cache with zero extra downloads for shared tiles. Falls back cleanly if mesh() isn't published yet.
+    const meshKey = `${layersUrl}|${a.lat.toFixed(6)},${a.lon.toFixed(6)},${state.settings.a.height}`;
+    if (typeof layers.mesh === 'function' && lastMesh.key !== meshKey) {
+      const built = await layers.mesh(from).catch((err) => {
+        console.warn('Could not build 3D terrain mesh; falling back to classic view', err);
+        return null;
+      });
+      if (built) lastMesh = { key: meshKey, mesh: built };
+    }
+    const mesh = lastMesh.key === meshKey ? lastMesh.mesh : null;
     el.lookNearest.textContent = String(horizon.nearestMetres ?? 100);
     const sightKey = `${a.lat},${a.lon},${[...state.layersOn].sort()},${JSON.stringify(state.settings)}`;
     const reuseSight = sightFromA.key === sightKey;
@@ -638,7 +711,8 @@ async function openLookAround() {
       }
     }
     el.lookDialog.showModal();
-    await lookAround.show(horizon, marks, yaw);
+    await lookAround.show(horizon, marks, yaw, mesh);
+    updateLookStyleButtons();
   } catch (error) {
     console.warn('Could not open the look-around view', error);
     if (el.lookDialog.open) el.lookDialog.close();
@@ -1711,6 +1785,7 @@ document.addEventListener('langchange', () => {
     // The message was about a result that has since gone: the next step writes a new one.
   }
   lookAround.refresh();
+  updateLookCredit();
 });
 
 globalThis.sightline = {
@@ -1721,4 +1796,5 @@ globalThis.sightline = {
   map,
   sightFromA,
   coverage,
+  lookAround,
 };

@@ -371,6 +371,14 @@ export const STRINGS = {
   // --- look around ------------------------------------------------------------------------
   'look.title': { en: 'Look around from A', is: 'Útsýni frá A' },
   'look.close': { en: 'Close look around', is: 'Loka útsýninu' },
+  'look.style.label': { en: 'Terrain look', is: 'Útlit lands' },
+  'look.style.shaded': { en: 'Shaded 3D', is: 'Skyggt 3D' },
+  'look.style.sat': { en: 'Satellite', is: 'Gervitungl' },
+  'look.style.osm': { en: 'OSM', is: 'OSM' },
+  'look.credit.shaded': { en: '3D hillshaded terrain (ArcticDEM / IS 50V water)', is: 'Skyggt 3D landslag (ArcticDEM / IS 50V vatnafar)' },
+  'look.credit.sat': { en: 'Satellite: EOxCloudless (Sentinel-2, CC BY-NC-SA 4.0)', is: 'Gervitungl: EOxCloudless (Sentinel-2, CC BY-NC-SA 4.0)' },
+  'look.credit.osm': { en: 'Map overlay: © OpenStreetMap contributors', is: 'Kortayfirlag: © OpenStreetMap þátttakendur' },
+  'look.tilesLoading': { en: 'Loading map tiles {loaded}/{total}…', is: 'Sæki kortflísar {loaded}/{total}…' },
   'look.note1': {
     en: "Drag to look around, pinch to zoom. This is the terrain's skyline from point A at its antenna height, drawn from coarse terrain data (Iceland only). Stations on the layers that are showing, and point B, stand where they are: green should work, amber marginal, red unlikely. One with no line of sight is drawn behind the ground. Buildings, trees and ground closer than",
     is: 'Dragðu til að líta í kring, klíptu til að þysja. Þetta er sjóndeildarhringurinn frá punkti A í loftnetshæð, teiknaður úr grófum landgögnum (aðeins á Íslandi). Stöðvar á þeim lögum sem sjást, og punktur B, standa þar sem þær eru: grænt ætti að virka, gult er tæpt, rautt ólíklegt. Stöð sem er ekki í sjónlínu er teiknuð á bak við landið. Byggingar, tré og land nær en',

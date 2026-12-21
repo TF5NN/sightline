@@ -1004,6 +1004,76 @@ dialog li {
   max-width: none;
 }
 
+.look-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  margin-bottom: 10px;
+  padding-right: 36px;
+}
+
+.look-head h2 {
+  margin: 0;
+}
+
+.look-styles {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--sky);
+}
+
+.look-styles[hidden] {
+  display: none;
+}
+
+.look-styles button {
+  border: 0;
+  border-right: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  color: var(--text);
+  font: 500 0.8rem var(--sans, inherit);
+  padding: 5px 10px;
+  min-height: 30px;
+  cursor: pointer;
+}
+
+.look-styles button:last-child {
+  border-right: 0;
+}
+
+.look-styles button:hover {
+  background: var(--line);
+}
+
+.look-styles button[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.look-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 12px;
+  margin: 8px 0 6px;
+}
+
+.look-meta .look-facing {
+  margin: 0;
+}
+
+.look-credit {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--text-soft);
+}
+
 .dialog-close {
   float: right;
   min-width: 34px;
