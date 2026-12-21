@@ -15,11 +15,15 @@ import { buildProfile, composeTrack, detailSpacing, fillGaps, heightRange, stret
 import { detailStretches, linkEstimate, subtractStretches } from './radio.js';
 import { resolveRadio, settingsForBand } from './settings.js';
 import { localOverride } from './overrides.js';
+import { ownDraft } from './owndraft.js';
+import { LAYERS_URL, openLayers } from './sight.js';
 import { createTerrain } from './terrain.js';
 
 const { GeoTIFF } = globalThis;
 const $ = (id) => document.getElementById(id);
 const override = localOverride('terrain');
+const layersUrl = localOverride('horizon') ?? LAYERS_URL;
+const draftSource = new URLSearchParams(location.search).get('draft');
 
 const DRAFT_MAX_SAMPLES = 4000;
 const MAX_SAMPLES = 20000;
@@ -30,8 +34,17 @@ const SATURATED_SNR = 8; // above about this, a LoRa receiver's SNR figure stops
 let controller = null;
 
 /** Terrain and link for one pair of stations. */
-async function checkPair(terrain, a, b, radio, detail, signal) {
-  const draft = await buildProfile({ terrain, a, b, layerId: '10m', maxSamples: DRAFT_MAX_SAMPLES, signal });
+async function checkPair(terrain, layers, a, b, radio, detail, signal) {
+  let draft = null;
+  if (layers) {
+    try {
+      draft = await ownDraft({ layers, a, b, maxSamples: DRAFT_MAX_SAMPLES });
+    } catch {
+      draft = null;
+    }
+    if (signal?.aborted) throw new DOMException('Cancelled', 'AbortError');
+  }
+  draft ??= await buildProfile({ terrain, a, b, layerId: '10m', maxSamples: DRAFT_MAX_SAMPLES, signal });
   if (draft.coverage < 1) {
     const coarse = await buildProfile({ terrain, a, b, layerId: '32m', maxSamples: DRAFT_MAX_SAMPLES, signal });
     fillGaps(draft, coarse);
@@ -58,7 +71,7 @@ async function checkPair(terrain, a, b, radio, detail, signal) {
     const spacing = detailSpacing(wanted, draft.heights.length, MAX_SAMPLES);
     const sets = missing.map(([from, to]) => stretchSamples(a, b, track.total, from, to, spacing));
     const grid = sets.flatMap((s) => s.grid);
-    const cost = await terrain.estimate('2m', grid);
+    const cost = await terrain.estimate('2m', grid, { signal });
     if (cost.blocks === 0) break;
     if (cost.bytesToFetch > LARGE_DETAIL_BYTES) {
       note = '2 m detail skipped (large)';
@@ -132,6 +145,14 @@ async function run() {
   const snrLimit = radio.sensA - noiseFloor; // the weakest SNR this spreading factor can decode
 
   const terrain = createTerrain(override ? { GeoTIFF, baseUrl: override, maxCachedBlocks: 250 } : { GeoTIFF, maxCachedBlocks: 250 });
+  let layers = null;
+  if (draftSource !== 'arcticdem') {
+    try {
+      layers = await openLayers(layersUrl);
+    } catch {
+      layers = null;
+    }
+  }
   controller = new AbortController();
   $('run').disabled = true;
   $('stop').disabled = false;
@@ -147,7 +168,7 @@ async function run() {
     progress.textContent = `Pair ${p + 1} of ${pairs.length}: ${a.name} to ${b.name}… (${terrain.stats.blocksFetched} terrain blocks read so far)`;
     const row = { a, b, km: geodesicDistance(a, b) / 1000, measured: input.measured.get([a.id, b.id].sort().join('|')) ?? null };
     try {
-      const { link, note } = await checkPair(terrain, a, b, radio, detail, controller.signal);
+      const { link, note } = await checkPair(terrain, layers, a, b, radio, detail, controller.signal);
       row.note = note ?? '';
       if (link) {
         row.snr = link.received - noiseFloor;

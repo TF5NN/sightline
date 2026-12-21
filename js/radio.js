@@ -221,8 +221,8 @@ export function bullingtonLoss({ distances, terrain, tipA, tipB, freqMHz }) {
 
   let v;
   let where;
-  if (slopeA < slopeDirect) {
-    // B is visible from A: take the point that intrudes most into the path.
+  if (slopeA <= slopeDirect) {
+    // B is visible from A (or just grazing the line of sight): take the point that intrudes most.
     v = -Infinity;
     for (let i = 1; i < last; i++) {
       if (Number.isNaN(terrain[i])) continue;
@@ -241,7 +241,9 @@ export function bullingtonLoss({ distances, terrain, tipA, tipB, freqMHz }) {
       if (Number.isNaN(terrain[i])) continue;
       slopeB = Math.max(slopeB, (terrain[i] - tipB) / (total - distances[i]));
     }
-    where = (tipB - tipA + slopeB * total) / (slopeA + slopeB);
+    const denom = slopeA + slopeB;
+    if (!(denom > 0)) return none;
+    where = (tipB - tipA + slopeB * total) / denom;
     const height = tipA + slopeA * where;
     const line = tipA + slopeDirect * where;
     v = diffractionParameter(freqMHz, height - line, where, total - where);
@@ -315,6 +317,7 @@ export function linkEstimate({ distances, ground, radio }) {
   const sensA = radio.sensA ?? radio.sensitivity;
   const sensB = radio.sensB ?? radio.sensitivity;
   const direction = (powerW, sensitivity) => {
+    if (!(powerW > 0)) return { received: -Infinity, margin: -Infinity };
     const received = wattsToDbm(powerW) - pathLoss;
     return { received, margin: received - sensitivity };
   };

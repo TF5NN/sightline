@@ -426,8 +426,8 @@ main {
 }
 
 #map {
-  height: 46vh;
-  min-height: 280px;
+  height: 60vh;
+  min-height: 400px;
 }
 
 .map-tools {
@@ -440,6 +440,17 @@ main {
 
 #share {
   margin-left: auto;
+}
+
+#coverage[aria-pressed='true'] {
+  background: var(--green-dark);
+  border-color: var(--green-dark);
+  color: var(--tint);
+}
+
+#coverage[aria-pressed='true']:hover:not(:disabled) {
+  background: var(--green);
+  border-color: var(--green);
 }
 
 /* The map / satellite chooser in the corner of the map. */
@@ -1162,8 +1173,9 @@ html[lang='is']:not(.i18n-ready) .app-shell {
   }
 
   #map {
-    height: 42vh;
-    height: 42dvh;
+    height: 52vh;
+    height: 52dvh;
+    min-height: 300px;
   }
 
   .map-tools button {
@@ -1423,6 +1435,34 @@ html[lang='is']:not(.i18n-ready) .app-shell {
 .sight-line small {
   flex-basis: 100%;
   color: var(--muted);
+}
+
+.coverage-line i {
+  border-radius: 3px;
+}
+
+.coverage-line i.cov-solid {
+  background: rgb(22 134 84 / 0.78);
+}
+
+.coverage-line i.cov-good {
+  background: rgb(72 182 118 / 0.65);
+}
+
+.coverage-line i.cov-marginal {
+  background: rgb(222 148 14 / 0.65);
+}
+
+:root[data-theme='dark'] .coverage-line i.cov-solid {
+  background: rgb(54 196 132 / 0.78);
+}
+
+:root[data-theme='dark'] .coverage-line i.cov-good {
+  background: rgb(76 172 134 / 0.65);
+}
+
+:root[data-theme='dark'] .coverage-line i.cov-marginal {
+  background: rgb(232 166 38 / 0.65);
 }
 
 .station-popup .sight {

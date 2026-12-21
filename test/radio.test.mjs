@@ -5,6 +5,7 @@ import {
   STATUS_CLEAR,
   STATUS_GRAZING,
   analysePath,
+  bullingtonLoss,
   dbmToWatts,
   detailStretches,
   diffractionLoss,
@@ -329,4 +330,24 @@ test('an end that only receives makes the link one-way, judged in the direction 
   const twoWay = linkEstimate({ distances, ground, radio: { ...base, powerA: 1000, powerB: 5 } });
   assert.equal(twoWay.oneWay, null);
   assert.equal(twoWay.weaker, 'bToA');
+});
+
+test('Bullington: terrain exactly grazing the line of sight gives 6 dB plus allowance (not NaN)', () => {
+  const { distances, ground } = flatPath(10000, 100, 0);
+  ground[0] = 100;
+  ground[distances.length - 1] = 100;
+  ground[50] = 100; // touches the exact line of sight at midpoint
+  const b = bullingtonLoss({ distances, terrain: ground, tipA: 100, tipB: 100, freqMHz: 145.5 });
+  near(b.knifeEdge, 6.02, 0.05);
+  assert.ok(b.allowance > 6 && b.total > 12, `got ${JSON.stringify(b)}`);
+});
+
+test('two receive-only ends do not produce NaN', () => {
+  const { distances, ground } = flatPath(5000, 100, 0);
+  const link = linkEstimate({
+    distances, ground,
+    radio: { freqMHz: 98, powerA: 0, powerB: 0, gainA: 0, gainB: 0, cableA: 0, cableB: 0, heightA: 2, heightB: 2, sensA: -95, sensB: -95 },
+  });
+  assert.equal(link.margin, -Infinity);
+  assert.equal(link.verdict.key, 'unlikely');
 });

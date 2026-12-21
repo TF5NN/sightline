@@ -228,3 +228,18 @@ test('mixed profile: sample spacing widens to respect the sample limit', async (
   const wide = detailSpacing([[0, 119000]], 4000, 20000);
   assert.ok(wide > 7.4 && wide < 7.5, `spacing ${wide}`);
 });
+
+test('missing 2 m quarter does not double-probe alternate spelling, and estimate honours AbortSignal', async () => {
+  const terrain = newTerrain();
+  // A non-diagonal missing 2 m quarter (open ocean) should only try its primary spelling.
+  const sea = toGrid(62.0, -30.0);
+  const before = server.log.length;
+  const res = await terrain.sample('2m', [sea]);
+  assert.equal(res.problems.missing, 1);
+  const paths = new Set(server.log.slice(before).map((r) => r.path));
+  assert.equal(paths.size, 1, `should only probe primary 2 m spelling, got ${[...paths]}`);
+
+  const ac = new AbortController();
+  ac.abort();
+  await assert.rejects(() => terrain.estimate('2m', [{ x: xc, y: yc }], { signal: ac.signal }), { name: 'AbortError' });
+});

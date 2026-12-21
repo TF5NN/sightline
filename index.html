@@ -57,6 +57,7 @@
           <button id="swap" type="button" disabled data-i18n="map.swap">Swap A and B</button>
           <button id="clear" type="button" disabled data-i18n="map.clear">Clear</button>
           <button id="look" type="button" disabled title="See the skyline from point A (Iceland only)" data-i18n="map.look" data-i18n-attr="title:map.lookTitle">Look around</button>
+          <button id="coverage" type="button" disabled aria-pressed="false" title="Show likely radio coverage from point A (Iceland only)" data-i18n="map.coverage" data-i18n-attr="title:map.coverageTitle">Coverage</button>
           <button id="share" type="button" title="Copy a link that opens this path with all its settings" data-i18n="map.share" data-i18n-attr="title:map.shareTitle">Share</button>
         </div>
         <div id="layer-notices" class="layer-notices" role="note" hidden></div>
@@ -71,6 +72,13 @@
           <span><i class="sight-marginal"></i><span data-i18n="sight.marginal">marginal</span></span>
           <span><i class="sight-unlikely"></i><span data-i18n="sight.unlikely">unlikely</span></span>
           <small data-i18n="sight.note">A first estimate of the radio link from coarse terrain data, with your station at A. Tap a station and use it as B for the full profile.</small>
+        </p>
+        <p id="coverage-line" class="sight-line coverage-line" hidden>
+          <span data-i18n="coverage.title">Coverage from A, estimated:</span>
+          <span><i class="cov-solid"></i><span data-i18n="coverage.solid">solid (20+ dB)</span></span>
+          <span><i class="cov-good"></i><span data-i18n="coverage.good">good (10–20 dB)</span></span>
+          <span><i class="cov-marginal"></i><span data-i18n="coverage.marginal">marginal (0–10 dB)</span></span>
+          <small id="coverage-note"></small>
         </p>
 
         <div id="chart" class="chart" hidden></div>
@@ -288,7 +296,8 @@
         </p>
         <p>
           Porter, Claire, et al., 2023, “ArcticDEM, Version 4.1”,
-          <a href="https://doi.org/10.7910/DVN/3VDC4W" target="_blank" rel="noopener">https://doi.org/10.7910/DVN/3VDC4W</a>, Harvard Dataverse, V1.
+          <a href="https://doi.org/10.7910/DVN/3VDC4W" target="_blank" rel="noopener">https://doi.org/10.7910/DVN/3VDC4W</a>, Harvard Dataverse, V1
+          (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; Iceland draft and overview layers are resampled and geoid-adjusted derivatives).
         </p>
         <p>
           Repeater details: <a href="https://www.ira.is/endurvarpar/" target="_blank" rel="noopener">ÍRA</a>, with antenna
@@ -349,7 +358,8 @@
         </p>
         <p>
           Porter, Claire, et al., 2023, “ArcticDEM, Version 4.1”,
-          <a href="https://doi.org/10.7910/DVN/3VDC4W" target="_blank" rel="noopener">https://doi.org/10.7910/DVN/3VDC4W</a>, Harvard Dataverse, V1.
+          <a href="https://doi.org/10.7910/DVN/3VDC4W" target="_blank" rel="noopener">https://doi.org/10.7910/DVN/3VDC4W</a>, Harvard Dataverse, V1
+          (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>; drög og yfirlit fyrir Ísland eru endurvalin og sjávarmálsleiðrétt afleiða).
         </p>
         <p>
           Upplýsingar um endurvarpa: <a href="https://www.ira.is/endurvarpar/" target="_blank" rel="noopener">ÍRA</a>, en
@@ -366,8 +376,6 @@
     </dialog>
 
     <script src="vendor/leaflet/leaflet.js"></script>
-    <script src="vendor/geotiff.js"></script>
-    <script src="vendor/plotly-basic.min.js"></script>
     <script type="module" src="js/app.js"></script>
     <!-- Anonymous visit counting (GoatCounter): no cookies, country-level only. The path is fixed, so the
          points and settings in the page address are never sent. See README, Data and privacy. -->

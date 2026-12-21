@@ -210,7 +210,7 @@ const OVERRIDE_ADDRESS = {
 };
 
 const LIMITS = {
-  freqMHz: [1, 100000], powerA: [0.000001, 100000], powerB: [0.000001, 100000],
+  freqMHz: [1, 100000], powerA: [0, 100000], powerB: [0, 100000],
   gainA: [-30, 60], gainB: [-30, 60], cableA: [0, 100], cableB: [0, 100],
   sensA: [-200, 0], sensB: [-200, 0], height: [0, 1000],
 };

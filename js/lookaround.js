@@ -204,12 +204,14 @@ export function createLookAround(element, facing, options = {}) {
   let drawn = 'flat'; // how the terrain is drawn: 'terrain' (view.js on the canvas) or 'flat' (one shape in the svg)
   function loadShared() {
     if (!shared && options.viewUrl) {
-      shared = import(/* @vite-ignore */ options.viewUrl())
+      const attempt = import(/* @vite-ignore */ options.viewUrl())
         .then((module) => ({ module, settings: module.settingsFor(PRESET, { sea: true, ice: true, palette: paletteFrom(element) }) }))
         .catch((error) => {
           console.warn('Could not load the terrain drawing; drawing the plain skyline instead', error);
+          if (shared === attempt) shared = null;
           return null;
         });
+      shared = attempt;
     }
     return shared ?? Promise.resolve(null);
   }

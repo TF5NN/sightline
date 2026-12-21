@@ -38,6 +38,8 @@ export const STRINGS = {
   'map.clear': { en: 'Clear', is: 'Hreinsa' },
   'map.look': { en: 'Look around', is: 'Útsýni' },
   'map.lookTitle': { en: 'See the skyline from point A (Iceland only)', is: 'Sjá sjóndeildarhringinn frá punkti A (aðeins á Íslandi)' },
+  'map.coverage': { en: 'Coverage', is: 'Útbreiðsla' },
+  'map.coverageTitle': { en: 'Show likely radio coverage from point A (Iceland only)', is: 'Sýna líklega útbreiðslu frá punkti A (aðeins á Íslandi)' },
   'map.share': { en: 'Share', is: 'Deila' },
   'map.shareTitle': { en: 'Copy a link that opens this path with all its settings', is: 'Afrita tengil sem opnar þessa leið með öllum stillingum' },
   'map.background.map': { en: 'Map', is: 'Kort' },
@@ -57,6 +59,27 @@ export const STRINGS = {
   'sight.note': {
     en: 'A first estimate of the radio link from coarse terrain data, with your station at A. Tap a station and use it as B for the full profile.',
     is: 'Fyrsta mat á sambandinu út frá grófum landgögnum, með þína stöð í A. Smelltu á stöð og notaðu hana sem B til að fá fullt hæðarsnið.',
+  },
+  'coverage.reading': { en: 'Mapping coverage…', is: 'Reikna útbreiðslu…' },
+  'coverage.title': { en: 'Coverage from A, estimated:', is: 'Útbreiðsla frá A, áætluð:' },
+  'coverage.solid': { en: 'solid (20+ dB)', is: 'traust (20+ dB)' },
+  'coverage.good': { en: 'good (10–20 dB)', is: 'gott (10–20 dB)' },
+  'coverage.marginal': { en: 'marginal (0–10 dB)', is: 'tæpt (0–10 dB)' },
+  'coverage.note': {
+    en: "Up to {radius} km, coarse terrain (Iceland only) with B's station at {height} m. Urban noise and buildings are not included; tap any spot as B for the full 2 m profile.",
+    is: 'Allt að {radius} km, úr grófum landgögnum (aðeins á Íslandi) með stöðina í B í {height} m hæð. Truflanir í þéttbýli og byggingar eru ekki teknar með; smelltu á stað sem B fyrir fullt 2 m hæðarsnið.',
+  },
+  'coverage.noteOneWay': {
+    en: "Up to {radius} km, one-way ({direction}), coarse terrain (Iceland only) with B's station at {height} m. Tap any spot as B for the full 2 m profile.",
+    is: 'Allt að {radius} km, í aðra áttina ({direction}), úr grófum landgögnum (aðeins á Íslandi) með stöðina í B í {height} m hæð. Smelltu á stað sem B fyrir fullt 2 m hæðarsnið.',
+  },
+  'coverage.outside': {
+    en: 'Coverage works on land in Iceland only, and point A is outside it.',
+    is: 'Útbreiðslukortið virkar aðeins á Íslandi og punktur A er utan þess.',
+  },
+  'coverage.failed': {
+    en: 'Could not load the terrain for the coverage map. Check the connection and try again.',
+    is: 'Ekki tókst að sækja landgögn fyrir útbreiðslukortið. Athugaðu tenginguna og reyndu aftur.',
   },
   'legend.los': { en: 'Line of sight', is: 'Sjónlína' },
   'legend.blocked': { en: 'Blocked', is: 'Hindrun' },

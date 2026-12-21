@@ -13,7 +13,8 @@
 // Changing a setting redoes the sums at once and only downloads more terrain
 // if the new settings need stretches that were not loaded before.
 //
-// L (Leaflet), GeoTIFF and Plotly are loaded by index.html before this file.
+// L (Leaflet) is loaded by index.html before this file; Plotly and GeoTIFF
+// are loaded on demand by js/vendor.js so the map opens right away.
 
 import { clearProfile, drawProfile, isCompact } from './chart.js';
 import { geodesicDistance, pointAlong } from './geo.js';
@@ -68,13 +69,15 @@ import {
   layerName,
 } from './stations.js';
 import { count as fmtCount, lang, named, t } from './i18n.js';
+import { createCoverage } from './coverage.js';
 import { createLookAround } from './lookaround.js';
 import { LAYERS_URL, SAME_SPOT, bestOf, estimateLink, estimateWords, openBackground, openLayers } from './sight.js';
 import { ownDraft } from './owndraft.js';
 import { localOverride } from './overrides.js';
 import { createTerrain } from './terrain.js';
+import { loadGeoTIFF, loadPlotly } from './vendor.js';
 
-const { L, GeoTIFF, Plotly } = globalThis;
+const { L } = globalThis;
 
 // --- fixed choices -----------------------------------------------------------
 
@@ -96,6 +99,8 @@ const el = {
   stationsLine: $('stations-line'),
   layerNotices: $('layer-notices'),
   sightLine: $('sight-line'),
+  coverageLine: $('coverage-line'),
+  coverageNote: $('coverage-note'),
   chart: $('chart'),
   readout: $('readout'),
   legend: $('legend'),
@@ -112,6 +117,7 @@ const el = {
   swap: $('swap'),
   clear: $('clear'),
   look: $('look'),
+  coverage: $('coverage'),
   lookDialog: $('look-dialog'),
   lookView: $('look-view'),
   lookFacing: $('look-facing'),
@@ -139,7 +145,23 @@ const POWER_FIELDS = { 'power-a': 'powerA', 'power-b': 'powerB' };
 
 // For development: ?terrain=http://localhost:8081 reads tiles from another address (on this computer only).
 const terrainOverride = localOverride('terrain');
-const terrain = createTerrain(terrainOverride ? { GeoTIFF, baseUrl: terrainOverride } : { GeoTIFF });
+let terrainInstance = null;
+let terrainLoading = null;
+function getTerrain() {
+  if (terrainInstance) return Promise.resolve(terrainInstance);
+  if (!terrainLoading) {
+    terrainLoading = loadGeoTIFF()
+      .then((GeoTIFF) => {
+        terrainInstance = createTerrain(terrainOverride ? { GeoTIFF, baseUrl: terrainOverride } : { GeoTIFF });
+        return terrainInstance;
+      })
+      .catch((error) => {
+        terrainLoading = null;
+        throw error;
+      });
+  }
+  return terrainLoading;
+}
 
 const state = {
   waypoints: [], // { lat, lon }, at most two for now
@@ -563,6 +585,7 @@ function warmLookAround() {
   if (!state.waypoints[0]) return;
   const later = globalThis.requestIdleCallback ?? ((go) => setTimeout(go, 500));
   later(() => {
+    loadPlotly().catch(() => {});
     openBackground(layersUrl).catch(() => {});
     lookAround.horizonOptions().catch(() => {});
   });
@@ -590,9 +613,12 @@ async function openLookAround() {
     if (lastHorizon.key !== key) lastHorizon = { key, horizon: await layers.horizon(options) };
     const { horizon } = lastHorizon;
     el.lookNearest.textContent = String(horizon.nearestMetres ?? 100);
+    const sightKey = `${a.lat},${a.lon},${[...state.layersOn].sort()},${JSON.stringify(state.settings)}`;
+    const reuseSight = sightFromA.key === sightKey;
     const marks = [];
     for (const site of sites.filter((s) => state.layersOn.has(s.layer))) {
-      const estimates = await estimateSite(layers, a, site);
+      const cached = reuseSight && site.stations.every((s) => sightFromA.stations.has(s.id));
+      const estimates = cached ? site.stations.map((s) => sightFromA.stations.get(s.id)) : await estimateSite(layers, a, site);
       if (!estimates) continue;
       const best = bestOf(estimates);
       const label = [...new Set(site.stations.map((s) => s.callsign || s.name))].join(' / ');
@@ -619,6 +645,64 @@ async function openLookAround() {
 }
 el.look.addEventListener('click', openLookAround);
 el.lookClose.addEventListener('click', () => el.lookDialog.close());
+
+// --- single-point radio coverage heatmap (Iceland only, opt-in toggle) ----------
+
+const currentTheme = () => (document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
+let coverageInfo = { status: 'off' };
+
+function renderCoverageUi() {
+  const on = coverage.active;
+  el.coverage.setAttribute('aria-pressed', String(on));
+  el.coverage.textContent = coverageInfo.status === 'loading' ? t('coverage.reading') : t('map.coverage');
+  const ready = on && coverageInfo.status === 'ready';
+  el.coverageLine.hidden = !ready;
+  // Let the user set antenna heights and the remote station even when only point A is placed.
+  el.bareControls.hidden = !state.shown && !on;
+  if (ready) {
+    const radius = Math.round(coverageInfo.radiusMetres / 1000);
+    const height = roundTo(state.settings.b.height, 1);
+    el.coverageNote.textContent = coverageInfo.oneWay
+      ? t('coverage.noteOneWay', {
+          radius,
+          height,
+          direction: t(coverageInfo.oneWay === 'aToB' ? 'dir.aToB' : 'dir.bToA'),
+        })
+      : t('coverage.note', { radius, height });
+  }
+}
+
+const coverage = createCoverage({
+  L,
+  map,
+  layersUrl,
+  onState: (info) => {
+    coverageInfo = info;
+    if (info.status === 'outside') {
+      coverage.clear();
+      setStatus(() => t('coverage.outside'), true);
+      return;
+    }
+    if (info.status === 'error') {
+      coverage.clear();
+      setStatus(() => t('coverage.failed'), true);
+      return;
+    }
+    renderCoverageUi();
+  },
+});
+
+function refreshCoverage() {
+  if (!coverage.active) return;
+  coverage.update(state.waypoints[0] ?? null, radioFromSettings(), currentTheme());
+}
+
+el.coverage.addEventListener('click', () => {
+  const a = state.waypoints[0];
+  if (!a) return;
+  coverage.setActive(!coverage.active, a, radioFromSettings(), currentTheme());
+  renderCoverageUi();
+});
 
 /** Switch on the station layers with these ids (once the sheet has loaded). */
 function showLayers(ids) {
@@ -685,6 +769,11 @@ map.on('overlayadd overlayremove', () => {
 
 // --- page address (so a setup can be shared as a link) -----------------------
 
+let lastWrittenHash = '';
+const rememberHash = () => {
+  lastWrittenHash = location.hash;
+};
+
 function writeAddress() {
   const parts = state.waypoints.map(
     (wp, i) => `${LABELS[i].toLowerCase()}=${wp.lat.toFixed(5)},${wp.lon.toFixed(5)}`,
@@ -697,6 +786,7 @@ function writeAddress() {
   const layers = state.stations.length ? [...state.layersOn] : state.layersWanted;
   if (layers.length) parts.push(`layers=${layers.map(encodeURIComponent).join(',')}`);
   history.replaceState(null, '', `#${parts.join('&')}`);
+  rememberHash();
 }
 
 function readAddress() {
@@ -783,7 +873,8 @@ function render() {
 
   idleReadout();
   state.compact = isCompact(el.chart);
-  drawProfile(Plotly, el.chart, view, {
+  if (globalThis.Plotly) {
+    drawProfile(globalThis.Plotly, el.chart, view, {
     onHover: (index) => {
       if (index >= n) return;
       el.readout.classList.remove('idle');
@@ -804,6 +895,7 @@ function render() {
       idleReadout();
     },
   });
+  }
 
   if (link) drawProblemsOnMap(track, link.path.status, linkOpen);
   else problemLines.clearLayers();
@@ -839,8 +931,8 @@ function showLinkResults() {
   $('r-distance').textContent = fmtDistance(track.total);
   $('r-verdict').textContent = named(`verdict.${link.verdict.key}`, link.verdict.word);
   el.verdictBox.classList.add(link.verdict.key);
-  $('r-margin').textContent = `${signed(link.margin)} dB`;
-  $('r-received').textContent = `${signed(link.received)} dBm`;
+  $('r-margin').textContent = Number.isFinite(link.margin) ? `${signed(link.margin)} dB` : '–';
+  $('r-received').textContent = Number.isFinite(link.received) ? `${signed(link.received)} dBm` : '–';
   $('r-fsl').textContent = fmtDb(link.freeSpaceLoss);
   const edges = link.diffraction.edges.length;
   $('r-diffraction').textContent =
@@ -870,12 +962,12 @@ function hideProfile() {
   el.chart.hidden = true;
   el.readout.hidden = true;
   el.legend.hidden = true;
-  el.bareControls.hidden = true;
+  el.bareControls.hidden = !coverage.active;
   el.readout.textContent = '';
   el.loadDetail.hidden = true;
   hoverDot.remove();
   problemLines.clearLayers();
-  clearProfile(Plotly, el.chart);
+  if (globalThis.Plotly) clearProfile(globalThis.Plotly, el.chart);
   showLinkResults();
 }
 
@@ -911,6 +1003,9 @@ function pathChanged() {
   el.swap.disabled = state.waypoints.length < 2;
   el.clear.disabled = state.waypoints.length === 0;
   el.look.disabled = state.waypoints.length === 0;
+  el.coverage.disabled = state.waypoints.length === 0;
+  if (state.waypoints.length === 0) coverage.clear();
+  else refreshCoverage();
   showHint();
   state.draft = null;
   state.stretches = [];
@@ -960,17 +1055,23 @@ async function update() {
         }
         if (!stillCurrent()) return;
       }
-      draft ??= await buildProfile({
-        terrain,
-        a,
-        b,
-        layerId: '10m',
-        maxSamples: DRAFT_MAX_SAMPLES,
-        signal: controller.signal,
-      });
+      if (!draft) {
+        const terrain = await getTerrain();
+        if (!stillCurrent()) return;
+        draft = await buildProfile({
+          terrain,
+          a,
+          b,
+          layerId: '10m',
+          maxSamples: DRAFT_MAX_SAMPLES,
+          signal: controller.signal,
+        });
+      }
       if (!stillCurrent()) return;
       // Holes in the draft are filled from the 32 m layer.
       if (draft.coverage < 1) {
+        const terrain = await getTerrain();
+        if (!stillCurrent()) return;
         const coarse = await buildProfile({
           terrain,
           a,
@@ -989,6 +1090,8 @@ async function update() {
       }
       state.draft = draft;
     }
+    await loadPlotly();
+    if (!stillCurrent()) return;
     render();
     if (!state.shown.link) {
       setStatus(() => t('status.noEnds'), true);
@@ -1000,6 +1103,8 @@ async function update() {
       setStatus(() => t('status.done10m', { summary: dataSummary() }));
       return;
     }
+    const terrain = await getTerrain();
+    if (!stillCurrent()) return;
     for (let pass = 0; pass < DETAIL_PASSES; pass++) {
       const { track, link } = state.shown;
       const wanted =
@@ -1015,7 +1120,7 @@ async function update() {
       const grid = sets.flatMap((s) => s.grid);
 
       if (pass === 0) setStatus(() => t('status.checking'));
-      const cost = await terrain.estimate('2m', grid);
+      const cost = await terrain.estimate('2m', grid, { signal: controller.signal });
       if (!stillCurrent()) return;
       if (cost.blocks === 0) {
         setStatus(() => t('status.no2m', { summary: dataSummary() }));
@@ -1147,8 +1252,12 @@ let settingsTimer = null;
 function settingsChanged() {
   clearTimeout(settingsTimer);
   settingsTimer = setTimeout(() => {
+    refreshCoverage();
     if (state.draft) update();
-    else writeAddress();
+    else {
+      writeAddress();
+      refreshSight();
+    }
   }, 250);
 }
 
@@ -1368,10 +1477,6 @@ window.addEventListener('resize', () => {
   }, 200);
 });
 
-let lastWrittenHash = '';
-const rememberHash = () => {
-  lastWrittenHash = location.hash;
-};
 window.addEventListener('hashchange', () => {
   if (location.hash === lastWrittenHash) return; // our own update, not a pasted link
   start(readAddress());
@@ -1407,6 +1512,7 @@ loadStations();
 // The chart takes its colours in script, so it is drawn again when the theme changes.
 document.addEventListener('themechange', () => {
   if (state.shown) render();
+  coverage.recolor(currentTheme());
 });
 
 // The EN / IS switch was pressed. js/i18n.js has already changed the fixed text; this writes
@@ -1418,6 +1524,7 @@ document.addEventListener('langchange', () => {
   showStationsLine();
   showLayerNotices();
   showSettings();
+  renderCoverageUi();
   if (state.shown && state.draft) render();
   else showLinkResults();
   if (!el.loadDetail.hidden && state.pendingSize) el.loadDetail.textContent = t('detail.loadSize', { size: state.pendingSize() });
@@ -1430,4 +1537,12 @@ document.addEventListener('langchange', () => {
   lookAround.refresh();
 });
 
-globalThis.sightline = { state, terrain, map, sightFromA };
+globalThis.sightline = {
+  state,
+  get terrain() {
+    return terrainInstance;
+  },
+  map,
+  sightFromA,
+  coverage,
+};
