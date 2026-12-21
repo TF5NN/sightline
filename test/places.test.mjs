@@ -43,17 +43,21 @@ test('parseDirectLocation reads lat/lon pairs and Maidenhead grid locators', () 
   assert.equal(parseDirectLocation('99, -20'), null);
 });
 
-test('real IS 50V shards find Hatta, Esja, Þverfellshorn and rank Búrfell by prominence and proximity', () => {
+test('real IS 50V shards find Hatta, Esja, Þverfellshorn and snap to OSM peaks when available', () => {
   const hShard = parseShard(readFileSync(new URL('../data/places/h.tsv', import.meta.url), 'utf8'));
-  const hatta = searchPlaces({ query: 'hatta', entries: hShard });
+  const osmShard = parseShard(readFileSync(new URL('../data/places/osm.tsv', import.meta.url), 'utf8'));
+  const hatta = searchPlaces({ query: 'hatta', entries: hShard, osmEntries: osmShard });
   assert.equal(hatta[0].name, 'Hatta');
   assert.equal(hatta[0].kind, 'fjall');
-  // Snapped to Hatta's surveyed summit (~500 m), not the base polygon centroid down the west slope.
-  assert.ok(Math.abs(hatta[0].lat - 63.4406) < 0.002 && Math.abs(hatta[0].lon - -19.0067) < 0.002);
+  // Snapped dead onto OSM's ▲ Hatta 515 m node, with elevation attached and no duplicate row.
+  assert.ok(Math.abs(hatta[0].lat - 63.44069) < 0.0001 && Math.abs(hatta[0].lon - -19.00787) < 0.0001);
+  assert.equal(hatta[0].ele, 515);
+  assert.equal(hatta.filter((x) => x.name === 'Hatta').length, 1);
 
   const tShard = parseShard(readFileSync(new URL('../data/places/t.tsv', import.meta.url), 'utf8'));
-  const thver = searchPlaces({ query: 'thverfellshorn', entries: tShard });
+  const thver = searchPlaces({ query: 'thverfellshorn', entries: tShard, osmEntries: osmShard });
   assert.equal(thver[0].name, 'Þverfellshorn');
+  assert.equal(thver[0].ele, 840);
 
   const bShard = parseShard(readFileSync(new URL('../data/places/b.tsv', import.meta.url), 'utf8'));
   const nearRvk = searchPlaces({ query: 'burfell', entries: bShard, center: { lat: 64.05, lon: -21.8 } });

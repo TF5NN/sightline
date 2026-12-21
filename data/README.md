@@ -56,3 +56,15 @@ place name.
   `IS_50V:haedarpunktar` and (where no surveyed point sits on the peak) the
   highest 40 m cell in `TF5NN/terrain` (ArcticDEM v4.1, CC BY 4.0).
 - **Rebuild:** `python3 tools/make_places.py data/places --terrain-dir /path/to/terrain/v1`
+
+### OpenStreetMap peak & settlement overlay (`data/places/osm.tsv`)
+
+Kept as a separate file from the LMÍ IS 50V shards (forming a Collective
+Database) so matching searches snap directly onto the peak triangles and town
+labels shown on the OpenStreetMap background map, while keeping ODbL and
+CC BY 4.0 cleanly separated.
+
+- **Source:** © [OpenStreetMap](https://www.openstreetmap.org/copyright)
+  contributors, via [Geofabrik](https://download.geofabrik.de/europe/iceland.html).
+- **License:** [Open Database License (ODbL 1.0)](https://opendatacommons.org/licenses/odbl/).
+- **Rebuild:** `python3 tools/make_osm_places.py /path/to/iceland-latest.osm.pbf data/places/osm.tsv`

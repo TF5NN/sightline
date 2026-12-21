@@ -771,6 +771,7 @@ function describePlace(item) {
   if (item.source === 'station') parts.push(stationKind(item.station) || t('search.station'));
   else if (item.source === 'direct') parts.push(t(item.kind === 'grid' ? 'search.grid' : 'search.coords'));
   else if (item.kind) parts.push(formatPlaceKind(item.kind, lang()));
+  if (Number.isFinite(item.ele)) parts.push(`${item.ele} m`);
 
   const ref = state.waypoints[0] ?? (() => {
     const c = map.getCenter();
