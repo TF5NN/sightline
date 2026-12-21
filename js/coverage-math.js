@@ -10,7 +10,16 @@
 // directly against js/radio.js.
 
 import { MEAN_EARTH_RADIUS } from './geo.js';
-import { STANDARD_K, diffractionParameter, freeSpaceLoss, knifeEdgeLoss, wavelength, wattsToDbm } from './radio.js';
+import {
+  STANDARD_K,
+  diffractionParameter,
+  freeSpaceLoss,
+  knifeEdgeLoss,
+  smoothBullingtonLoss,
+  sphericalEarthLoss,
+  wavelength,
+  wattsToDbm,
+} from './radio.js';
 
 const DEG = Math.PI / 180;
 const RAD_TO_DEG = 180 / Math.PI;
@@ -137,22 +146,38 @@ export function coverageRings(radiusMetres) {
  */
 export function createRayState({ groundA, heightA, heightB, freqMHz, k = STANDARD_K }) {
   return {
+    groundA,
     tipA: groundA + heightA,
     heightB,
     freqMHz,
+    fGHz: freqMHz / 1000,
+    apKm: (k * MEAN_EARTH_RADIUS) / 1000,
     inv2kR: 1 / (2 * k * MEAN_EARTH_RADIUS),
     lambda: wavelength(freqMHz),
     maxSlopeA: -Infinity,
     obsDist: 0,
-    // Upper convex hull of (x, g') seen so far along this ray.
+    // Upper convex hull of curved-Earth (x, g') seen so far along this ray.
     hx: /** @type {number[]} */ ([]),
     hy: /** @type {number[]} */ ([]),
+    // Incremental ITU-R P.1812-6 smooth-Earth state:
+    //   v1, v2: running trapezoidal integrals (Eqs. 85-86) in km / m
+    //   fhx, fhy: upper convex hull of flat (dKm, ground) for O(|hull|) hobs & alphaObr
+    //   maxFlatSlopeA: running max of (ground - tipA) / dKm for O(1) alphaObt
+    prevDKm: 0,
+    prevH: groundA,
+    v1: 0,
+    v2: 0,
+    seaCount: 0,
+    interiorCount: 0,
+    maxFlatSlopeA: -Infinity,
+    fhx: /** @type {number[]} */ ([]),
+    fhy: /** @type {number[]} */ ([]),
   };
 }
 
 /**
  * Advance a ray state over a slice of samples [startIndex .. endIndex) and write total
- * path loss (free-space loss + Bullington diffraction with ITU allowance, in dB) into `out`.
+ * path loss (free-space loss + ITU-R P.1812-6 Delta-Bullington diffraction, in dB) into `out`.
  *
  * @param {ReturnType<typeof createRayState>} state
  * @param {ArrayLike<number>} distances metres from A
@@ -162,7 +187,8 @@ export function createRayState({ groundA, heightA, heightB, freqMHz, k = STANDAR
  * @param {number} endIndex
  */
 export function advanceRay(state, distances, ground, out, startIndex, endIndex) {
-  const { tipA, heightB, freqMHz, inv2kR, hx, hy } = state;
+  const { groundA, tipA, heightB, freqMHz, fGHz, apKm, inv2kR, hx, hy, fhx, fhy } = state;
+  const checkSpherical = apKm > 0 && apKm <= 1e6;
   for (let i = startIndex; i < endIndex; i++) {
     const x = distances[i];
     const g = ground[i - startIndex];
@@ -170,17 +196,18 @@ export function advanceRay(state, distances, ground, out, startIndex, endIndex) 
       out[i] = Infinity;
       continue;
     }
+    const dKm = x / 1000;
     const drop = x * x * inv2kR;
     const gPrime = g - drop;
     const tipBPrime = gPrime + heightB;
     const slopeDirect = (tipBPrime - tipA) / x;
 
-    let terrainLoss = 0;
+    // 1. Bullington + ITU broad-terrain allowance on actual curved-Earth hull.
+    let bullTotal = 0;
     const hullLen = hx.length;
     if (hullLen > 0) {
       let v = -Infinity;
       if (state.maxSlopeA <= slopeDirect) {
-        // Line of sight is clear or just grazing: check upper-hull vertices for Fresnel intrusion.
         for (let h = 0; h < hullLen; h++) {
           const d1 = hx[h];
           const line = tipA + slopeDirect * d1;
@@ -188,7 +215,6 @@ export function advanceRay(state, distances, ground, out, startIndex, endIndex) 
           if (vi > v) v = vi;
         }
       } else {
-        // Obstructed: find steepest backward tangent from (x, tipB') to the upper convex hull.
         let slopeB = -Infinity;
         for (let h = 0; h < hullLen; h++) {
           const s = (hy[h] - tipBPrime) / (x - hx[h]);
@@ -205,14 +231,85 @@ export function advanceRay(state, distances, ground, out, startIndex, endIndex) 
       }
       const ke = knifeEdgeLoss(v);
       if (ke > 0) {
-        const allowance = (1 - Math.exp(-ke / 6)) * (10 + 0.02 * (x / 1000));
-        terrainLoss = ke + allowance;
+        const allowance = (1 - Math.exp(-ke / 6)) * (10 + 0.02 * dKm);
+        bullTotal = ke + allowance;
       }
     }
 
-    out[i] = freeSpaceLoss(freqMHz, x) + terrainLoss;
+    // 2. Incremental ITU-R P.1812-6 spherical-Earth Delta-Bullington correction:
+    //    delta = max(0, L_dsph - L_bulls) using running v1/v2 integrals and the flat-ground upper hull.
+    const dd = dKm - state.prevDKm;
+    const v1Here = state.v1 + dd * (g + state.prevH);
+    const v2Here = state.v2 + dd * (g * (2 * dKm + state.prevDKm) + state.prevH * (dKm + 2 * state.prevDKm));
 
-    // Update steepest horizon ray from A and append (x, g') to the upper convex hull.
+    let deltaSph = 0;
+    if (checkSpherical && state.interiorCount > 0) {
+      const hst = (2 * v1Here * dKm - v2Here) / (dKm * dKm);
+      const hsr = (v2Here - v1Here * dKm) / (dKm * dKm);
+      const hrs = g + heightB;
+      const chordSlope = (hrs - tipA) / dKm;
+
+      let hobs = -Infinity;
+      let alphaObr = -Infinity;
+      const fhLen = fhx.length;
+      for (let h = 0; h < fhLen; h++) {
+        const dk = fhx[h];
+        const rem = dKm - dk;
+        if (!(rem > 0)) continue;
+        const hh = fhy[h] - (tipA + chordSlope * dk);
+        if (hh > hobs) hobs = hh;
+        const ar = hh / rem;
+        if (ar > alphaObr) alphaObr = ar;
+      }
+      const alphaObt = state.maxFlatSlopeA - chordSlope;
+
+      let hstp = hst;
+      let hsrp = hsr;
+      if (hobs > 0 && alphaObt + alphaObr > 0) {
+        const gt = alphaObt / (alphaObt + alphaObr);
+        const gr = alphaObr / (alphaObt + alphaObr);
+        hstp = hst - hobs * gt;
+        hsrp = hsr - hobs * gr;
+      }
+      const hstd = hstp >= groundA ? groundA : hstp;
+      const hsrd = hsrp > g ? g : hsrp;
+      const hte = Math.max(1, tipA - hstd);
+      const hre = Math.max(1, hrs - hsrd);
+      const omega = state.seaCount / state.interiorCount;
+      const ldsph = sphericalEarthLoss(dKm, hte, hre, apKm, fGHz, omega);
+      if (ldsph > 0) {
+        const lbulls = smoothBullingtonLoss(dKm, hte, hre, apKm, fGHz);
+        if (ldsph > lbulls) deltaSph = ldsph - lbulls;
+      }
+    }
+
+    out[i] = freeSpaceLoss(freqMHz, x) + bullTotal + deltaSph;
+
+    // Commit running smooth-Earth integrals & sea count for subsequent steps (this sample is now interior).
+    state.v1 = v1Here;
+    state.v2 = v2Here;
+    state.prevDKm = dKm;
+    state.prevH = g;
+    state.interiorCount += 1;
+    if (g <= 0.5) state.seaCount += 1;
+
+    // Update steepest flat-ground slope from tipA and flat-ground upper convex hull.
+    const flatSlope = (g - tipA) / dKm;
+    if (flatSlope > state.maxFlatSlopeA) state.maxFlatSlopeA = flatSlope;
+    while (fhx.length >= 2) {
+      const m = fhx.length;
+      const cross = (fhx[m - 1] - fhx[m - 2]) * (g - fhy[m - 2]) - (fhy[m - 1] - fhy[m - 2]) * (dKm - fhx[m - 2]);
+      if (cross >= 0) {
+        fhx.pop();
+        fhy.pop();
+      } else {
+        break;
+      }
+    }
+    fhx.push(dKm);
+    fhy.push(g);
+
+    // Update steepest curved-Earth horizon ray from A and curved upper convex hull.
     const slopeHere = (gPrime - tipA) / x;
     if (slopeHere > state.maxSlopeA) {
       state.maxSlopeA = slopeHere;

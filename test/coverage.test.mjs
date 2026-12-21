@@ -12,7 +12,7 @@ import {
   reachedRadius,
   sweepRay,
 } from '../js/coverage-math.js';
-import { STANDARD_K, bullingtonLoss, earthBulge, freeSpaceLoss, linkEstimate } from '../js/radio.js';
+import { STANDARD_K, deltaBullingtonLoss, earthBulge, freeSpaceLoss, linkEstimate } from '../js/radio.js';
 
 const near = (actual, expected, tol, label = '') =>
   assert.ok(Math.abs(actual - expected) <= tol, `${label}: expected ${expected} ± ${tol}, got ${actual}`);
@@ -63,7 +63,7 @@ test('linkBudget and autoRadius match radio.js and clamp sensibly', () => {
   near(linkBudget(fm).budget, 60 + 5 + 95, 0.05);
 });
 
-test('convex-hull ray sweep matches bullingtonLoss from radio.js across terrain shapes', () => {
+test('convex-hull ray sweep matches deltaBullingtonLoss from radio.js across terrain shapes', () => {
   const distances = Float32Array.from({ length: 200 }, (_, i) => (i + 1) * 100); // 100 m .. 20 km
 
   // Build terrain with: a ridge at 5 km, a valley at 8 km, a taller ridge at 12 km, and flat land to 20 km.
@@ -81,7 +81,7 @@ test('convex-hull ray sweep matches bullingtonLoss from radio.js across terrain 
   const freqMHz = 145.5;
   const { pathLoss } = sweepRay({ distances, ground, groundA, heightA, heightB, freqMHz, k: STANDARD_K });
 
-  // Compare against radio.js bullingtonLoss + freeSpaceLoss at several distances:
+  // Compare against radio.js deltaBullingtonLoss + freeSpaceLoss at several distances:
   // before ridge1, behind ridge1 (valley), atop ridge2, and behind ridge2.
   for (const idx of [25, 55, 75, 119, 150, 199]) {
     const subDist = new Float64Array(idx + 2);
@@ -97,14 +97,16 @@ test('convex-hull ray sweep matches bullingtonLoss from radio.js across terrain 
     for (let j = 0; j < idx + 2; j++) {
       terrain[j] = subGround[j] + earthBulge(subDist[j], total - subDist[j], STANDARD_K);
     }
-    const refBull = bullingtonLoss({
+    const refDelta = deltaBullingtonLoss({
       distances: subDist,
+      ground: subGround,
       terrain,
-      tipA: groundA + heightA,
-      tipB: subGround[idx + 1] + heightB,
+      heightA,
+      heightB,
       freqMHz,
+      k: STANDARD_K,
     });
-    const expected = freeSpaceLoss(freqMHz, total) + refBull.total;
+    const expected = freeSpaceLoss(freqMHz, total) + refDelta.total;
     near(pathLoss[idx], expected, 0.05, `at ${total} m`);
   }
 });
@@ -200,27 +202,32 @@ test('rasterizeCoverage maps Solid, Good, Marginal and transparent Unlikely onto
   assert.equal(rings[rings.length - 1].to, 30000);
 });
 
-test('sweepRay matches linkEstimate free-space + Bullington on flat sea', () => {
-  const distances = buildDistances(20000);
-  const ground = new Float32Array(distances.length).fill(0);
-  const { pathLoss } = sweepRay({
-    distances,
-    ground,
-    groundA: 0,
-    heightA: 50,
-    heightB: 10,
-    freqMHz: 145.5,
-    k: STANDARD_K,
-  });
-  const fullDist = Float64Array.from([0, ...distances]);
-  const fullGround = new Float32Array(fullDist.length).fill(0);
-  const link = linkEstimate({
-    distances: fullDist,
-    ground: fullGround,
-    radio: { ...radio2m, heightA: 50, heightB: 10 },
-  });
-  const expected = link.freeSpaceLoss + link.bullington.total;
-  near(pathLoss[distances.length - 1], expected, 0.05, '20 km flat sea');
+test('sweepRay matches linkEstimate free-space + Delta-Bullington on short and beyond-horizon flat sea', () => {
+  for (const [distM, hA, hB] of [
+    [20000, 50, 10],
+    [220000, 515, 1.5],
+  ]) {
+    const distances = buildDistances(distM);
+    const ground = new Float32Array(distances.length).fill(0);
+    const { pathLoss } = sweepRay({
+      distances,
+      ground,
+      groundA: 0,
+      heightA: hA,
+      heightB: hB,
+      freqMHz: 145.5,
+      k: STANDARD_K,
+    });
+    const fullDist = Float64Array.from([0, ...distances]);
+    const fullGround = new Float32Array(fullDist.length).fill(0);
+    const link = linkEstimate({
+      distances: fullDist,
+      ground: fullGround,
+      radio: { ...radio2m, heightA: hA, heightB: hB },
+    });
+    const expected = link.freeSpaceLoss + link.deltaBullington.total;
+    near(pathLoss[distances.length - 1], expected, 0.05, `${distM / 1000} km flat sea`);
+  }
   const b = coverageBounds(64.15, -21.94, 20000);
   assert.ok(b.east - b.west > b.north - b.south, 'high latitude bounds are wider in longitude degrees');
 });
