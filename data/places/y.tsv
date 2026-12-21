@@ -1,17 +1,17 @@
 Ytra-Gilsárvatn	65.0322	-15.1863	vatnasvæði	500
-Ytri-Dyngjufjöll	65.1021	-17.0045	fjall	500
-Ytri-Hágöng	66.0945	-17.8390	fjall	500
+Ytri-Dyngjufjöll	65.0205	-17.0568	fjall	500
+Ytri-Hágöng	66.0896	-17.8448	fjall	500
 Ytri-Sauðá	64.7949	-15.1705	á	500
 Ytri-Rangá	63.9523	-20.1185	á	250
 Ytri-Þverá	65.5695	-17.9440	á	250
 Ysta-Rjúkandi	65.3507	-15.0732	á	100
-Ytrafjall (Otradalsfjall)	65.6615	-23.5994	fjall	100
+Ytrafjall (Otradalsfjall)	65.6472	-23.6414	fjall	100
 Ytri-Almenningsá	65.7645	-15.0775	á	100
 Ytri-Bláfellsá	63.7046	-18.7877	á	100
 Ytri-Haugakvísl	65.1680	-20.3196	lækur	100
 Ytri-Heiðará	64.8518	-15.3251	á	100
 Ytri-Hrútá	65.6804	-15.5260	á	100
-Ytri-Kálfafjöll	66.0630	-15.5245	fjall	100
+Ytri-Kálfafjöll	66.0506	-15.5573	fjall	100
 Ytri-Lambá	65.1631	-17.4061	á	100
 Ytri-Lambadalsá	65.3476	-14.2113	á	100
 Ytri-Sauðá	64.9168	-14.8091	lækur	100
@@ -22,11 +22,11 @@ Ytri-Vegakvísl	65.0944	-15.2362	kvísl	100
 Ytriflói	65.6338	-16.9518	flói	100
 Ytrikvísl	64.9987	-20.6758	á	100
 Ytrikvísl	63.4522	-19.2206	kvísl	100
-Ytrimúli	65.0827	-17.5378	fjall	100
+Ytrimúli	65.0731	-17.5507	fjall	100
 Yxná	63.9874	-17.7891	á	100
 Yðsti-Lækur	65.2108	-20.8806	lækur	50
 Yfirsetuholt	64.6322	-22.3203	holt	50
-Yggla	66.1290	-18.0133	fjall	50
+Yggla	66.1289	-18.0154	fjall	50
 Ýmudalsá	65.0371	-13.6485	á	50
 Ýmudalsbrún	65.0375	-13.6448	brún	50
 Ýmudalur	65.0446	-13.6459	dalur	50
@@ -39,7 +39,7 @@ Ysta-Básgil	65.4178	-18.3085	gil	50
 Ysta-Dýjagjá	64.9824	-14.5644	gjá	50
 Ysta-Kambgil	64.8883	-14.4673	gil	50
 Ysta-Kinnargil	65.7006	-17.7928	gil	50
-Ysta-Klettafjall	65.0975	-14.4438	fjall	50
+Ysta-Klettafjall	65.0900	-14.4294	fjall	50
 Ysta-Klettagil	65.0620	-15.6029	gil	50
 Ysta-Lambárgil	66.0607	-18.0359	gil	50
 Ysta-Selgil	65.3113	-18.3028	gil	50
@@ -95,10 +95,10 @@ Ytra-Blágil	64.8921	-14.4348	gil	50
 Ytra-Botnagil	65.8531	-18.0559	gil	50
 Ytra-Breiðageiragil	65.7182	-19.0705	gil	50
 Ytra-Dalkotsgil	65.3029	-19.0827	gil	50
-Ytra-Dýjafell	64.8921	-15.2832	fell	50
-Ytra-Dyrfjall	65.5199	-13.9506	fjall	50
+Ytra-Dýjafell	64.8877	-15.2734	fell	50
+Ytra-Dyrfjall	65.5196	-13.9517	fjall	50
 Ytra-Efstabæjartungugil	64.4903	-21.3828	gil	50
-Ytra-Eyvindarfjall	65.0535	-15.3681	fjall	50
+Ytra-Eyvindarfjall	65.0452	-15.3832	fjall	50
 Ytra-Fljótsgil	65.0493	-17.6613	gil	50
 Ytra-Fossgil	65.4102	-18.1430	gil	50
 Ytra-Gerðagil	65.8189	-17.9207	gil	50
@@ -109,10 +109,10 @@ Ytra-Grjótgil	65.2673	-19.5381	gil	50
 Ytra-Grjótlækjargil	65.6334	-17.5505	gil	50
 Ytra-Grundargil	65.8637	-17.9602	skora	50
 Ytra-Hafsvallalækjargil	65.8802	-20.2665	gil	50
-Ytra-Hálsafjall	64.5773	-14.7455	fjall	50
+Ytra-Hálsafjall	64.5837	-14.7399	fjall	50
 Ytra-Hálsakotsgil	65.3415	-19.1265	gil	50
 Ytra-Hamarsgil	65.7226	-17.7229	gil	50
-Ytra-Hanskafell	65.1865	-19.4774	fell	50
+Ytra-Hanskafell	65.1839	-19.4729	fell	50
 Ytra-Háuskriðugil	65.3664	-18.2829	gil	50
 Ytra-Heftingargilsdrag	65.7192	-19.3019	gil	50
 Ytra-Hnúksgil	65.8801	-17.9433	skora	50
@@ -128,8 +128,8 @@ Ytra-Iðunnarstaðagil (Iðunnarstaðagil)	64.4978	-21.2634	gil	50
 Ytra-Illagil	65.3806	-20.4820	gil	50
 Ytra-Ingunef	64.5543	-14.8353	nes	50
 Ytra-Járnhryggsgil	65.3065	-18.2675	gil	50
-Ytra-Jökulfell	64.6787	-14.7016	fell	50
-Ytra-Kálfafell	64.9753	-15.5565	fell	50
+Ytra-Jökulfell	64.6708	-14.7098	fell	50
+Ytra-Kálfafell	64.9732	-15.5593	fell	50
 Ytra-Kaplagil	65.5367	-19.2636	gil	50
 Ytra-Katlagil	64.4802	-21.8569	gil	50
 Ytra-Kofagil	65.6709	-17.8929	gil	50
@@ -152,20 +152,20 @@ Ytra-Mógil (Heimara-Mógil)	65.4305	-17.7313	gil	50
 Ytra-Móvik	66.3042	-16.3113	mói	50
 Ytra-Móvíkurgil	65.7356	-14.4076	gil	50
 Ytra-Nesgil	65.7371	-17.9527	gil	50
-Ytra-Norðmelsfjall	65.8043	-16.3195	fjall	50
+Ytra-Norðmelsfjall	65.8000	-16.3162	fjall	50
 Ytra-Rauðagil	64.5255	-21.4434	gil	50
 Ytra-Rauðagil	65.9433	-18.8577	gil	50
 Ytra-Rauðmelsgil	65.7147	-17.6843	gil	50
-Ytra-Rjúpnafell	65.3258	-13.7802	fell	50
+Ytra-Rjúpnafell	65.3249	-13.7783	fell	50
 Ytra-Sandgil	65.4615	-18.1331	gil	50
 Ytra-Seleyrargil	64.5161	-21.8831	lækur	50
-Ytra-Selfjall	65.6513	-19.0203	fjall	50
+Ytra-Selfjall	65.6570	-19.0147	fjall	50
 Ytra-Selgil	65.6529	-19.0089	gil	50
 Ytra-Selgil	65.2621	-18.2233	gil	50
 Ytra-Skálagil	65.7082	-19.3043	gil	50
 Ytra-Skálargilslækur	65.3137	-18.2687	lækur	50
 Ytra-Skarð	66.1582	-22.7285	skarð	50
-Ytra-Skiptafell	65.1468	-19.3839	fell	50
+Ytra-Skiptafell	65.1408	-19.3775	fell	50
 Ytra-Skjaldarskriðugil	65.7647	-19.0302	gil	50
 Ytra-Smáragil	65.5135	-17.7405	gil	50
 Ytra-Spóholtsgil	64.7518	-20.9011	gil	50
@@ -189,13 +189,13 @@ Ytra-Tungugil	66.0241	-18.2535	gil	50
 Ytra-Uppsalaskarð (Lambaskarð)	65.5730	-18.0012	skarð	50
 Ytra-Urðarvatn	65.2242	-18.3398	vatnasvæði	50
 Ytra-Vesturgil	65.6081	-17.8812	gil	50
-Ytraárfjall (Ytrafjall)	66.1080	-18.7216	fjall	50
+Ytraárfjall (Ytrafjall)	66.1090	-18.7444	fjall	50
 Ytrabarð	65.9497	-17.5067	bakki	50
-Ytrafell	66.2535	-22.8031	fell	50
+Ytrafell	66.2527	-22.8085	fell	50
 Ytrafellsmúli	65.1460	-22.3072	rani	50
 Ytrafjall	64.3322	-15.2225	rani	50
-Ytrafjall	65.5378	-13.8660	fjall	50
-Ytrafjall	66.1080	-18.7216	fjall	50
+Ytrafjall	65.5447	-13.8823	fjall	50
+Ytrafjall	66.1090	-18.7444	fjall	50
 Ytragil	65.8168	-23.7775	gil	50
 Ytragil	64.7261	-21.0062	gil	50
 Ytragil	63.9595	-20.3270	gil	50
@@ -204,7 +204,7 @@ Ytragil (Ytra-Miðgil)	65.8845	-16.4621	gil	50
 Ytrahraun	63.9642	-20.1628	hraun	50
 Ytrahraun	65.8381	-17.3695	hraun	50
 Ytrahraun	65.6357	-14.4812	urð	50
-Ytrárfjall (Ytrafjall)	66.1080	-18.7216	fjall	50
+Ytrárfjall (Ytrafjall)	66.1090	-18.7444	fjall	50
 Ytrasíki (Baugsstaðasíki)	63.8200	-20.9409	síki	50
 Ytraskarð	65.5941	-21.4524	skarð	50
 Ytraskot	65.0712	-14.1425	skál	50
@@ -212,7 +212,7 @@ Ytravatn	65.5054	-17.3332	stöðuvatn	50
 Ytri- Grjótá	65.5380	-15.0793	á	50
 Ytri- Víðá	65.5548	-15.0379	á	50
 Ytri-Ærlækur	65.2766	-15.1580	lækur	50
-Ytri-Áreiðarfjall	66.1143	-23.3817	fjall	50
+Ytri-Áreiðarfjall	66.1215	-23.3547	fjall	50
 Ytri-Ásabrún	65.9153	-16.4855	brekka	50
 Ytri-Atleyjarmelar	63.6727	-18.7269	melur	50
 Ytri-Axlir (Axlir)	65.4376	-15.5223	öxl	50
@@ -250,10 +250,10 @@ Ytri-Einirlækur	65.3130	-18.9845	lækur	50
 Ytri-Eyjará	65.7629	-20.2396	á	50
 Ytri-Eyrará	64.9984	-13.9946	á	50
 Ytri-Eyrarselskvísl	64.9725	-15.2021	kvísl	50
-Ytri-Festi	64.4950	-21.4151	fjall	50
+Ytri-Festi	64.4937	-21.4181	fjall	50
 Ytri-Festi	66.1829	-18.9258	gil	50
 Ytri-Fjallakvísl	65.0603	-15.4374	kvísl	50
-Ytri-Fjallshali	65.1552	-15.9887	hryggur	50
+Ytri-Fjallshali	65.1559	-15.9870	hryggur	50
 Ytri-Fjallshali	65.0756	-15.3425	háls	50
 Ytri-Fjárhúslækur	65.0748	-14.8906	lækur	50
 Ytri-Flesjará	64.9919	-13.7709	á	50
@@ -271,10 +271,10 @@ Ytri-Gilsárkvísl (Ytrikvísl)	65.4945	-13.8794	kvísl	50
 Ytri-Gláma	65.5033	-14.3187	mýri	50
 Ytri-Glymjandadalsá	65.1116	-14.4709	á	50
 Ytri-Grasá	65.6401	-19.0898	á	50
-Ytri-Grasárdalshnjúkur	65.6252	-19.1183	hnjúkur	50
+Ytri-Grasárdalshnjúkur	65.6236	-19.1263	hnjúkur	50
 Ytri-Grasárdalur	65.6299	-19.1295	dalur	50
 Ytri-Grensáskvísl	65.0569	-20.8010	kvísl	50
-Ytri-Grímsstaðanúpur	65.5557	-16.0615	fjall	50
+Ytri-Grímsstaðanúpur	65.5551	-16.0553	fjall	50
 Ytri-Grjótá	65.1795	-14.2599	á	50
 Ytri-Grjótárbotn	65.6441	-19.9037	botn	50
 Ytri-Grjótárdalur	65.7374	-19.0534	dalur	50
@@ -290,7 +290,7 @@ Ytri-Gullgróf	64.8245	-14.3612	gróf	50
 Ytri-Gvendarstaðaá	65.8072	-17.5959	á	50
 Ytri-Hádegisá	65.2477	-14.0025	á	50
 Ytri-Hæðalækur	65.2599	-19.0818	lækur	50
-Ytri-Hágangur	65.8878	-15.1276	fjall	50
+Ytri-Hágangur	65.8859	-15.1310	fjall	50
 Ytri-Hagi	65.3731	-17.0984	hagi	50
 Ytri-Hálá	64.8422	-14.1313	á	50
 Ytri-Hálsmýrarlækur	65.2041	-15.5670	lækur	50
@@ -303,7 +303,7 @@ Ytri-Hesteyrará	65.2148	-13.8462	á	50
 Ytri-Heystæðislækur	65.5814	-14.5535	lækur	50
 Ytri-Hlíðarlækur	65.6118	-14.5192	lækur	50
 Ytri-Hnauslækur	65.2767	-15.3406	lækur	50
-Ytri-Hnefill	65.1677	-15.4741	fjall	50
+Ytri-Hnefill	65.1657	-15.4713	fjall	50
 Ytri-Hnjúká	65.3707	-19.4164	á	50
 Ytri-Höfðagilsá	65.9644	-17.9010	á	50
 Ytri-Höfðahúsaá	64.9248	-13.8277	kvísl	50
@@ -312,7 +312,7 @@ Ytri-Hólar	64.1325	-21.4162	eldstöð	50
 Ytri-Höltnalækur (Ytri-Krossalækur)	64.9250	-13.9718	lækur	50
 Ytri-Hrauná (Litla-Hrauná)	65.3726	-13.8203	á	50
 Ytri-Hraundalur	64.8551	-14.1088	dalur	50
-Ytri-Hraunkúla	65.2063	-19.1449	hæð	50
+Ytri-Hraunkúla	65.2097	-19.1428	hæð	50
 Ytri-Hraunlækur	65.1870	-19.0553	lækur	50
 Ytri-Hraunlækur	65.4807	-22.1389	lækur	50
 Ytri-Húsadalslækur	64.9214	-23.3106	lækur	50
@@ -331,7 +331,7 @@ Ytri-Jökulbotnar	64.9981	-14.1144	botn	50
 Ytri-Jökulsá	65.9987	-17.8060	á	50
 Ytri-Kálfadalur	65.3717	-19.3508	dalur	50
 Ytri-Kálfahjallalækur	65.7400	-18.3355	lækur	50
-Ytri-Kárahnjúkur	64.9702	-15.7397	hnjúkur	50
+Ytri-Kárahnjúkur	64.9694	-15.7420	hnjúkur	50
 Ytri-Kjálkalækur	65.1833	-20.4836	lækur	50
 Ytri-Klaufarklettar	65.6936	-19.2748	klettabelti	50
 Ytri-Kollhólslækur	65.9129	-17.8888	lækur	50
@@ -378,7 +378,7 @@ Ytri-Sauðá	65.5757	-15.0029	á	50
 Ytri-Sauðabanalækur	65.0621	-15.0157	lækur	50
 Ytri-Sauðdalsá	64.7077	-14.4031	á	50
 Ytri-Sauðklettur	66.0301	-16.6443	klettur	50
-Ytri-Selbunga	65.6011	-17.2170	hæð	50
+Ytri-Selbunga	65.6013	-17.2166	hæð	50
 Ytri-Selgilsdrög	65.7152	-17.9677	drög	50
 Ytri-Sellækur	65.6563	-20.6743	lækur	50
 Ytri-Sellækur	65.0895	-21.0016	lækur	50
@@ -388,7 +388,7 @@ Ytri-Sellækur	64.9516	-15.0100	lækur	50
 Ytri-Sellækur	65.5307	-22.2642	lækur	50
 Ytri-Sellækur	65.2594	-15.1871	lækur	50
 Ytri-Sellandslækur (Ytri-Lækur)	65.8777	-14.8045	lækur	50
-Ytri-Seti	66.0134	-18.5422	fjall	50
+Ytri-Seti	66.0178	-18.5542	fjall	50
 Ytri-Silungalækur	65.4071	-17.1166	lækur	50
 Ytri-Skagahlíðar	66.0243	-23.8072	hlíð	50
 Ytri-Skagi	65.4352	-14.1098	hlíð	50
@@ -489,7 +489,7 @@ Ytriháls	66.2093	-16.2240	háls	50
 Ytriháls	66.3095	-15.8880	háls	50
 Ytrihálsar	66.2361	-16.2774	háls	50
 Ytrihnjúkar (Úthnjúkar)	65.9971	-17.2951	hnjúkur	50
-Ytrihnjúkur	65.7873	-17.5529	hnjúkur	50
+Ytrihnjúkur	65.7876	-17.5523	hnjúkur	50
 Ytrihvilftará	66.4192	-22.8882	lækur	50
 Ytrikíll (Kíll)	65.9627	-17.5545	síki	50
 Ytriklofi	64.7526	-20.8961	lækur	50
@@ -509,21 +509,21 @@ Ytrimosar	65.1884	-17.4941	graslendi	50
 Ytrimosar	65.8784	-17.6536	hlíð	50
 Ytripartur	65.1418	-14.7821	urð	50
 Ytriskálarfjall	65.9033	-17.5893	hlíð	50
-Ytrisveinar	65.7396	-16.4534	hæð	50
+Ytrisveinar	65.7357	-16.4442	hæð	50
 Ytrivöllur	63.8939	-20.3229	völlur	50
 Yxnadalur	63.5368	-19.5274	dalur	50
 Yxnadalur	65.6349	-14.6494	dalur	50
 Yxnagil	65.0188	-14.4327	gil	50
 Yxnárgljúfur	63.9838	-17.7980	gljúfur	50
-Yxnároddar	63.9798	-17.7944	hnjúkur	50
-Yxnároddasker	63.9889	-17.7605	hæð	50
+Yxnároddar	63.9806	-17.7915	hnjúkur	50
+Yxnároddasker	63.9906	-17.7540	hæð	50
 Yðsta-Fossvatn	65.1173	-20.9817	stöðuvatn	25
 Yðsta-Nauthæð	65.1193	-20.8400	holt	25
 Yfirseturimi	64.0697	-20.4723	tún	25
 Ýmujökull	63.7855	-19.5526	jökull	25
 Ýmuskarð	63.9625	-21.0573	skarð	25
 Ýmustaðablá	65.0298	-13.6422	votlendi	25
-Ýmutindur	65.0447	-13.6281	tindur	25
+Ýmutindur	65.0467	-13.6284	tindur	25
 Yrjasker	64.0671	-20.0339	eyja	25
 Yrjatangi	64.0618	-19.9340	sandur	25
 Yrjatangi	64.0632	-20.0234	nes	25
@@ -547,8 +547,8 @@ Ysta-Töng	65.9652	-17.5457	holt	25
 Ystaborg	65.4356	-20.7306	holt	25
 Ystadalsbót	65.8034	-24.0584	vík	25
 Ystadalsgjá	66.4638	-22.4529	gjá	25
-Ystafell	65.3997	-16.1461	fell	25
-Ystafell	64.6287	-14.7324	fell	25
+Ystafell	65.3995	-16.1455	fell	25
+Ystafell	64.6303	-14.7307	fell	25
 Ystaflæði	66.0900	-17.3368	mýri	25
 Ystagerðisgil	66.0019	-18.2610	gil	25
 Ystagil	66.1797	-22.0626	gil	25
@@ -563,7 +563,7 @@ Ystagróf	65.0100	-14.6837	læna	25
 Ystagróf	65.6718	-17.1956	lækur	25
 Ystagróf	65.6786	-17.2111	lækur	25
 Ystahall	65.3424	-14.3092	brekka	25
-Ystahólsfjall	65.6440	-17.8100	fjall	25
+Ystahólsfjall	65.6460	-17.8023	fjall	25
 Ystahólsgil	65.6439	-17.8033	gil	25
 Ystahraun	65.6314	-17.1635	hraun	25
 Ystahró	65.9659	-17.5399	holt	25
@@ -599,7 +599,7 @@ Ysti-Kvíagilsklofi	65.8384	-17.9106	gil	25
 Ysti-Selgilsflái	65.3072	-18.2986	brekka	25
 Ysti-Sveigur	65.5213	-17.0172	grund	25
 Ysti-Þverdalur	65.7314	-18.7020	dalur	25
-Ystiás	65.8855	-17.8488	ás	25
+Ystiás	65.8864	-17.8505	ás	25
 Ystidalur	65.4800	-13.7141	dalur	25
 Ystidalur	66.4590	-22.4603	dalur	25
 Ystifleki	65.8849	-17.3983	brekka	25
@@ -634,11 +634,11 @@ Ystulágargarður	65.9074	-18.3503	garður	25
 Ysturandarmór	65.7795	-17.8944	mói	25
 Ystutjarnarflói	65.0174	-22.2934	mýri	25
 Ystutjarnir	66.3235	-16.4540	tjörn	25
-Ystuvíkurhnjúkur	65.8280	-18.0301	hnjúkur	25
-Ýsufell	65.6253	-23.2573	fell	25
+Ystuvíkurhnjúkur	65.8281	-18.0305	hnjúkur	25
+Ýsufell	65.6265	-23.2593	fell	25
 Ýsugil	65.6044	-24.2322	gil	25
 Ytra-Áslækjargil	65.4812	-13.8391	gil	25
-Ytra-Bæjarfjall	64.1221	-21.1364	fjall	25
+Ytra-Bæjarfjall	64.1229	-21.1395	fjall	25
 Ytra-Bæjargil	65.6378	-17.5569	gil	25
 Ytra-Bæjargil	65.7693	-14.4453	gil	25
 Ytra-Bæjargil (Bæjargil)	65.7499	-17.4209	gil	25
@@ -669,7 +669,7 @@ Ytra-Grjót	65.6338	-19.0099	skriða	25
 Ytra-Grjóthólagil	65.8345	-17.7866	gil	25
 Ytra-Grundargil	65.6398	-17.5549	gil	25
 Ytra-Háaleiti	64.9952	-15.0323	hóll	25
-Ytra-Hakafell	64.5301	-14.7338	fell	25
+Ytra-Hakafell	64.5253	-14.7442	fell	25
 Ytra-Hnefagil	64.2883	-21.7896	gil	25
 Ytra-Högnadalsvatn	66.2138	-15.8227	stöðuvatn	25
 Ytra-Hökulvíkurgil	64.7967	-13.9227	gil	25
@@ -677,7 +677,7 @@ Ytra-Hólagil	65.5906	-17.7290	gil	25
 Ytra-Hólkotsgil	65.6383	-17.1595	gil	25
 Ytra-Hólmavatn	65.0760	-20.7725	stöðuvatn	25
 Ytra-Hólmsholt	64.3085	-22.0255	holt	25
-Ytra-Horn	63.7689	-18.2637	hæð	25
+Ytra-Horn	63.7681	-18.2685	hæð	25
 Ytra-Hrafnagil	65.5601	-20.7509	gil	25
 Ytra-Hraun	65.5375	-17.0133	hraun	25
 Ytra-Hraunnef	66.1945	-16.0712	hraun	25
@@ -704,14 +704,14 @@ Ytra-Lásvíkurgil	66.1080	-23.4265	gil	25
 Ytra-Leiti	65.3732	-17.3826	tún	25
 Ytra-Leitisgróf	65.3717	-17.3906	lækur	25
 Ytra-Lón	65.1733	-14.6673	drag	25
-Ytra-Miðfell	64.6306	-14.7476	fell	25
+Ytra-Miðfell	64.6332	-14.7486	fell	25
 Ytra-Miðleiði	66.4955	-16.3779	mói	25
 Ytra-Mjósund	64.9760	-15.1489	sund	25
 Ytra-Mynni	65.1607	-15.8547	skarð	25
 Ytra-Myrkholt	64.3051	-20.2128	holt	25
 Ytra-Nes	65.1614	-14.5179	graslendi	25
 Ytra-Nesvatn	66.0465	-20.3399	stöðuvatn	25
-Ytra-Nónfjall	66.0732	-15.1850	hóll	25
+Ytra-Nónfjall	66.0710	-15.1839	hóll	25
 Ytra-Nóngil	65.4578	-17.4384	gil	25
 Ytra-Nóngil	64.8460	-14.2807	gil	25
 Ytra-Öskugil	64.8318	-14.4002	gil	25
@@ -733,10 +733,10 @@ Ytra-Stekkjargil	65.4934	-23.2774	gil	25
 Ytra-Stöðugil	64.4768	-21.2914	gil	25
 Ytra-Stóragil	65.6880	-17.8880	gil	25
 Ytra-Strengsgil	66.1474	-18.9335	gil	25
-Ytra-Súluskarð (Syðravarp)	65.4999	-13.6760	hryggur	25
-Ytra-Þórubólahraun (Ytra-Þórubólshraun)	64.8125	-14.1852	ás	25
-Ytra-Þórubólshraun	64.8125	-14.1852	ás	25
-Ytra-Þórunnarfjall	65.8766	-16.4452	fjall	25
+Ytra-Súluskarð (Syðravarp)	65.4994	-13.6757	hryggur	25
+Ytra-Þórubólahraun (Ytra-Þórubólshraun)	64.8122	-14.1840	ás	25
+Ytra-Þórubólshraun	64.8122	-14.1840	ás	25
+Ytra-Þórunnarfjall	65.8746	-16.4453	fjall	25
 Ytra-Tókugil	64.6670	-14.4660	gil	25
 Ytra-Torfholt	63.9483	-20.7543	holt	25
 Ytra-Treggjaldakast	65.4476	-23.6741	sker	25
@@ -745,7 +745,7 @@ Ytrabakkatún	65.9253	-17.5250	tún	25
 Ytradrag	65.8694	-17.4707	hvammur	25
 Ytraengi	65.4649	-13.7188	engi	25
 YTrafell (Grábrókarfell)	64.7731	-21.5454	gígur	25
-Ytrafjall	65.5320	-13.7014	fjall	25
+Ytrafjall	65.5345	-13.7019	fjall	25
 Ytragerðisgil	65.7262	-17.6033	gil	25
 Ytragil	65.8722	-17.4686	gil	25
 Ytragil	65.7199	-17.2341	gil	25
@@ -760,7 +760,7 @@ Ytragil	65.7640	-17.8562	gil	25
 Ytragilsbrún	65.7560	-17.2447	brún	25
 Ytragilslækur	65.7048	-18.1224	lækur	25
 Ytragilsmelur	64.7167	-20.9974	melur	25
-Ytrahorn	66.1653	-16.3140	fjall	25
+Ytrahorn	66.1646	-16.3126	fjall	25
 Ytrahraun	65.6361	-22.6938	urð	25
 Ytraklif	65.4380	-21.0403	klif	25
 Ytraklif	65.9880	-17.4105	gönguslóði	25
@@ -798,7 +798,7 @@ Ytri-Bakkalág	65.6339	-17.5190	tún	25
 Ytri-Bakkalág	65.6579	-17.5335	laut	25
 Ytri-Bakkar (Túnbakkar)	65.6167	-22.6747	bakki	25
 Ytri-Básgilsrimi	65.4172	-18.3152	rimi	25
-Ytri-Bjarghóll	65.7117	-16.8598	hóll	25
+Ytri-Bjarghóll	65.7116	-16.8578	hóll	25
 Ytri-Blettur	65.7042	-19.2008	graslendi	25
 Ytri-Bolli (Bollar)	65.5537	-23.7980	laut	25
 Ytri-Borgargerðishjalli	65.0121	-14.1921	hjalli	25
@@ -811,16 +811,16 @@ Ytri-Breiðumýrargarður	65.0569	-14.9007	garður	25
 Ytri-Bringuhólmi (Bringuhólmi)	65.5181	-18.1279	hólmi	25
 Ytri-Brúarkelda	65.3303	-14.3638	lækur	25
 Ytri-Brúavík	65.9052	-17.4278	vík	25
-Ytri-Brunahryggur (Ytri-Brunnahryggur)	65.6324	-23.4468	hryggur	25
-Ytri-Brunnahryggur	65.6324	-23.4468	hryggur	25
+Ytri-Brunahryggur (Ytri-Brunnahryggur)	65.6312	-23.4489	hryggur	25
+Ytri-Brunnahryggur	65.6312	-23.4489	hryggur	25
 Ytri-Búlandshöfn	64.6484	-14.3322	vík	25
-Ytri-Bunga	65.9706	-16.4464	hóll	25
+Ytri-Bunga	65.9712	-16.4469	hóll	25
 Ytri-Bungur	65.7048	-18.2357	hóll	25
-Ytri-Bungur	65.6502	-17.8875	bunga	25
+Ytri-Bungur	65.6497	-17.8910	bunga	25
 Ytri-Dagmálabotnar	65.2582	-13.9622	botn	25
 Ytri-Dýjalækur	65.7858	-17.8808	lækur	25
 Ytri-Dyr	63.9657	-22.7527	sund	25
-Ytri-Eggjar	64.1194	-21.7991	hæð	25
+Ytri-Eggjar	64.1205	-21.8015	hæð	25
 Ytri-Eggjatjörn	65.6449	-16.9888	tjörn	25
 Ytri-Engihjalli	65.0897	-13.6101	hjalli	25
 Ytri-Ey	65.0787	-22.5408	eyja	25
@@ -828,7 +828,7 @@ Ytri-Eyja	66.5115	-16.2488	eyja	25
 Ytri-Eyrar	65.5360	-17.0314	engjastykki	25
 Ytri-Eyri	65.3818	-17.3740	eyri	25
 Ytri-Fálkagilskverk	65.3264	-18.3147	laut	25
-Ytri-Fálkahæð (Fálkahæð)	65.7702	-19.2109	hóll	25
+Ytri-Fálkahæð (Fálkahæð)	65.7708	-19.2107	hóll	25
 Ytri-Fanndalur	64.8151	-13.9958	dalur	25
 Ytri-Fattirimi	63.7515	-18.3361	rani	25
 Ytri-Fellsmýri	65.7405	-17.2967	mýri	25
@@ -841,7 +841,7 @@ Ytri-Folaldalág	64.7460	-20.8740	lækur	25
 Ytri-Fosslækjarjökull	65.9753	-17.7336	jökull	25
 Ytri-Fosslækjarskál	65.9789	-17.7183	skál	25
 Ytri-Fosslækur	65.0641	-20.7308	lækur	25
-Ytri-Fýluskálarhnjúkur	66.1119	-18.8510	hnjúkur	25
+Ytri-Fýluskálarhnjúkur	66.1121	-18.8546	hnjúkur	25
 Ytri-Galtarvíkurlækur	64.3440	-21.8029	lækur	25
 Ytri-Garður	65.9282	-16.5591	garður	25
 Ytri-Garður	64.9234	-15.2320	garður	25
@@ -853,7 +853,7 @@ Ytri-Grænur	65.6911	-19.1230	graslendi	25
 Ytri-Gránuklettar	64.8563	-14.1996	klettur	25
 Ytri-Grasaskál	65.4625	-20.7859	skál	25
 Ytri-Grasdalur	65.6037	-13.8989	dalur	25
-Ytri-Grenshæð	65.1230	-20.9065	ás	25
+Ytri-Grenshæð	65.1229	-20.9096	ás	25
 Ytri-Grund	65.5438	-16.9829	grund	25
 Ytri-Grundartjörn Syðri	65.4874	-20.1142	tjörn	25
 Ytri-Grunnavatnsborg	65.1556	-20.8419	holt	25
@@ -881,23 +881,23 @@ Ytri-Hlíðardalsá	65.6224	-24.0418	á	25
 Ytri-Hnausholtslækur	65.7914	-17.8857	lækur	25
 Ytri-Hnúkgilslækur	65.8778	-17.9485	lækur	25
 Ytri-Hólafarvegur	63.6706	-18.2999	árfarvegur	25
-Ytri-Hólar	66.0374	-18.9992	hóll	25
+Ytri-Hólar	66.0362	-18.9965	hóll	25
 Ytri-Hólmi	65.0024	-14.9648	hólmi	25
 Ytri-Holtagróf	65.6416	-17.5534	gil	25
 Ytri-Hörgur	65.4967	-17.5039	klettabelti	25
 Ytri-Hringur	65.0039	-15.5803	drag	25
-Ytri-Hríshöfði	65.5570	-13.9567	höfði	25
+Ytri-Hríshöfði	65.5589	-13.9641	höfði	25
 Ytri-Hrísmýri	65.7462	-19.2754	mýri	25
 Ytri-Hrossabrekkur	65.6210	-22.7069	brekka	25
-Ytri-Hrosshæð	64.4830	-21.4242	hæð	25
-Ytri-Hrútaskálahnjúkur	65.7618	-18.9073	hnjúkur	25
+Ytri-Hrosshæð	64.4820	-21.4221	hæð	25
+Ytri-Hrútaskálahnjúkur	65.7586	-18.8960	hnjúkur	25
 Ytri-Hrúteyjarsker	65.4172	-22.1968	skerjaklasi	25
-Ytri-Hryggur	65.8379	-17.9050	hryggur	25
+Ytri-Hryggur	65.8391	-17.9094	hryggur	25
 Ytri-Húsadalur	64.9227	-23.3078	dalur	25
 Ytri-Húsadalur	65.4605	-21.8469	dalur	25
 Ytri-Húsalækur	65.4712	-17.4189	lækur	25
 Ytri-Húsalækur	66.2782	-22.2289	lækur	25
-Ytri-Hvammshnjúkur	65.6885	-19.1446	hnjúkur	25
+Ytri-Hvammshnjúkur	65.6859	-19.1493	hnjúkur	25
 Ytri-Hvannagilsklofar (Ytri-Klofar)	65.5574	-13.8954	gil	25
 Ytri-Hvestudalur	66.4304	-22.9846	dalur	25
 Ytri-Indriðabakki	64.3831	-15.3049	bakki	25
@@ -926,7 +926,7 @@ Ytri-Lágar	64.0187	-20.5549	tún	25
 Ytri-Lambáröxl	65.3523	-17.8261	öxl	25
 Ytri-Lambavellir	65.0877	-14.4736	graslendi	25
 Ytri-Lambhagalækur	65.9848	-18.3870	lækur	25
-Ytri-Langhóll	65.6800	-16.8322	hóll	25
+Ytri-Langhóll	65.6790	-16.8335	hóll	25
 Ytri-Laut	65.0486	-13.9387	laut	25
 Ytri-Leiðarhöfðavík	65.0411	-14.0200	vík	25
 Ytri-Leyningar	63.7631	-18.5411	gil	25
@@ -957,25 +957,25 @@ Ytri-Rauðalækur	64.6795	-14.3541	lækur	25
 Ytri-Rauðamelskúla	64.8767	-22.3433	gígur	25
 Ytri-Reiðholt (Reiðholt)	64.7008	-21.4092	holt	25
 Ytri-Sandhæð	65.9552	-17.2627	melur	25
-Ytri-Sandhryggur	64.2793	-21.7047	hryggur	25
+Ytri-Sandhryggur	64.2755	-21.7040	hryggur	25
 Ytri-Sandrækt	64.3821	-14.8205	tún	25
 Ytri-Sandur	63.9423	-20.1676	graslendi	25
-Ytri-Sauðahraun	65.5045	-14.1100	ás	25
-Ytri-Sauðhöfði	65.4581	-13.9593	hóll	25
+Ytri-Sauðahraun	65.5068	-14.1072	ás	25
+Ytri-Sauðhöfði	65.4593	-13.9646	hóll	25
 Ytri-Selbotnar	65.9198	-17.9175	botn	25
 Ytri-Selflói	65.4089	-21.9044	tún	25
-Ytri-Selhæðir	65.2484	-21.7579	hæð	25
+Ytri-Selhæðir	65.2496	-21.7566	hæð	25
 Ytri-Selhlíð	65.6150	-17.4746	hlíð	25
 Ytri-Selvíðralækur	65.5559	-17.4982	lækur	25
 Ytri-Selvík	65.9642	-21.4144	vík	25
 Ytri-Seyrugil	65.7562	-17.9205	gil	25
-Ytri-Sjónarás	65.2275	-14.3936	ás	25
+Ytri-Sjónarás	65.2263	-14.3957	ás	25
 Ytri-Sjónarhólsmýri	66.1585	-17.2469	mýri	25
 Ytri-Skakkagilstunga	65.3792	-17.4004	brekka	25
 Ytri-Skarðalág	65.9438	-17.3547	lág	25
 Ytri-Skarðsbotn	65.2813	-13.6522	botn	25
 Ytri-Skeiðispartur	65.9286	-17.8468	engi	25
-Ytri-Skinney	64.2379	-15.4836	hóll	25
+Ytri-Skinney	64.2380	-15.4845	hóll	25
 Ytri-Skógargirðing	65.0775	-14.8887	skógur	25
 Ytri-Skógur	65.6716	-23.2696	skógur	25
 Ytri-Skollasandur	65.5091	-20.5517	sandur	25
@@ -1014,15 +1014,15 @@ Ytri-Þröng	65.5483	-14.5350	skora	25
 Ytri-Þurárengjar	63.9479	-21.2423	engjastykki	25
 Ytri-Þurármýri	63.9594	-21.2572	mýri	25
 Ytri-Þverár	65.0713	-13.6830	á	25
-Ytri-Þverártindur	65.2079	-14.0773	tindur	25
+Ytri-Þverártindur	65.2092	-14.0775	tindur	25
 Ytri-Tunga	66.0584	-16.3888	tunga	25
 Ytri-Tungur	65.7002	-18.2824	mói	25
 Ytri-Vallagreni	65.3891	-20.8801	graslendi	25
 Ytri-Vallakvíslar	65.4057	-20.8422	kvísl	25
 Ytri-Vallmóar	66.0637	-17.3015	mói	25
 Ytri-Varphólmi	65.7329	-19.5468	hólmi	25
-Ytri-Vatnsendaskálahnjúkur	66.0982	-18.7726	hnjúkur	25
-Ytri-Vatnshóll	65.6433	-17.2200	hóll	25
+Ytri-Vatnsendaskálahnjúkur	66.0965	-18.7743	hnjúkur	25
+Ytri-Vatnshóll	65.6436	-17.2196	hóll	25
 Ytri-Vatnsskál	65.2954	-18.3620	skál	25
 Ytri-Vegargeiri	65.7150	-17.5158	slóði	25
 Ytri-Víðátta	63.8761	-16.5781	engjastykki	25
@@ -1033,7 +1033,7 @@ Ytriáll (Ytri-Áll)	65.5208	-22.7619	mýri	25
 Ytriárdalur	66.0972	-18.6759	dalur	25
 Ytriárengi	66.0878	-18.7250	engi	25
 Ytriárhlass	66.0920	-18.7206	skriða	25
-Ytriárhólar	66.0961	-18.7098	hóll	25
+Ytriárhólar	66.0969	-18.7154	hóll	25
 Ytribæjarlækur	65.7448	-17.6011	lækur	25
 Ytribarðagróf (Veitubarðagróf)	65.3907	-17.3534	gróf	25
 Ytribót	64.6503	-14.9657	graslendi	25
@@ -1041,10 +1041,10 @@ Ytribotn	65.8880	-20.1802	botn	25
 Ytribotnar	65.5602	-13.8828	botn	25
 Ytribotnar (Ytradrag)	65.8694	-17.4707	hvammur	25
 Ytribrekkur	64.5609	-21.5553	brekka	25
-Ytribróðir (Nyrðribróðir)	65.9340	-17.7809	fjall	25
+Ytribróðir (Nyrðribróðir)	65.9342	-17.7793	fjall	25
 Ytribugur	64.7653	-14.6263	bugða	25
 Ytribugur	65.2263	-19.0561	bugða	25
-Ytridalshæð	66.1450	-16.4094	hæð	25
+Ytridalshæð	66.1474	-16.4031	hæð	25
 Ytridalskinn	66.1470	-16.4133	brekka	25
 Ytridalur	65.7716	-16.0760	dalur	25
 Ytridalur	66.1461	-16.4119	dalur	25
@@ -1082,8 +1082,8 @@ Ytrihöfn	66.0919	-15.0978	vík	25
 Ytrihöfn	66.0736	-17.2650	mói	25
 Ytrihólar	65.6699	-14.6291	hóll	25
 Ytrihólar	65.3859	-18.1499	hóll	25
-Ytrihólar	65.9494	-17.3213	hóll	25
-Ytrihóllinn	65.3469	-18.2675	hóll	25
+Ytrihólar	65.9505	-17.3200	hóll	25
+Ytrihóllinn	65.3472	-18.2695	hóll	25
 Ytrihryggsflaga	65.9751	-17.4712	graslendi	25
 Ytrihryggur	65.9742	-17.4676	hryggur	25
 Ytrihryggur	65.6011	-18.1217	melur	25
@@ -1126,7 +1126,7 @@ Ytrisléttur	65.4223	-19.2840	tún	25
 Ytristekkir	65.6366	-21.4399	graslendi	25
 Ytristígur	63.9623	-21.2608	gönguslóði	25
 Ytristokkur (Ytriskurður)	63.7232	-19.9287	dys	25
-Ytristrákur (Nyrðribróðir)	65.9340	-17.7809	fjall	25
+Ytristrákur (Nyrðribróðir)	65.9342	-17.7793	fjall	25
 Ytrisund	65.7300	-17.9409	hlíð	25
 Ytritangi	65.2527	-19.6979	nes	25
 Ytritorfa	65.5047	-17.4463	tún	25
@@ -1143,28 +1143,28 @@ Ytrivogar	65.5756	-16.9530	vogur	25
 Ytrivöllur (Völlur)	63.9010	-20.3232	tún	25
 Ytrivörður	65.6281	-22.6865	holt	25
 Ytrraengi	65.0527	-14.8487	graslendi	25
-Yxnafell (Exnesfell)	65.4752	-14.1793	fell	25
+Yxnafell (Exnesfell)	65.4744	-14.1756	fell	25
 Yxnagilsbásar	64.9493	-14.4194	gljúfur	25
 Yxnaskarð	64.2930	-15.0554	skarð	25
 Yxnavatnsbakki	65.9600	-17.5113	bakki	25
 Yxnigil	65.5838	-13.8775	gil	25
-Yðsta-Kúla	65.3386	-20.9561	hóll	10
+Yðsta-Kúla	65.3388	-20.9561	hóll	10
 Yðstadrag	65.2987	-21.0388	drag	10
-Yðstakast	65.1855	-20.9006	hóll	10
+Yðstakast	65.1855	-20.9010	hóll	10
 Yðstavatn	65.3121	-21.0074	stöðuvatn	10
-Yðsti-Grafarhóll (Ytri-Grafarhóll)	65.1942	-21.0303	hóll	10
-Yðsti-Hesthóll	65.1607	-20.8698	hóll	10
-Yðsti-Hesthóll	65.1627	-20.8705	hóll	10
-Yðsti-Hóll	65.1338	-20.7327	hóll	10
+Yðsti-Grafarhóll (Ytri-Grafarhóll)	65.1940	-21.0289	hóll	10
+Yðsti-Hesthóll	65.1609	-20.8692	hóll	10
+Yðsti-Hesthóll	65.1631	-20.8705	hóll	10
+Yðsti-Hóll	65.1339	-20.7325	hóll	10
 Yðsti-Ketill	65.2713	-20.8420	laut	10
-Yðsti-Miðdegishóll	65.2428	-20.7165	hóll	10
-Yðsti-Oddsstaðahóll	65.1929	-20.9813	hóll	10
-Yðsti-Stafhóll	65.2888	-20.8743	hóll	10
+Yðsti-Miðdegishóll	65.2428	-20.7170	hóll	10
+Yðsti-Oddsstaðahóll	65.1928	-20.9814	hóll	10
+Yðsti-Stafhóll	65.2888	-20.8746	hóll	10
 Yðstiketill	65.1528	-20.8824	laut	10
 Yðstikjölur	65.1392	-20.9021	holt	10
 Yfirferðin	63.6921	-18.8619	vað	10
 Yfirfit	65.0206	-14.5893	fit	10
-Yfirsetuhóll	64.0109	-20.2039	hóll	10
+Yfirsetuhóll	64.0109	-20.2038	hóll	10
 Yfirsetuhús	64.7843	-21.4168	mannvirkjaleifar - hús	10
 Yfirsetuklettur	63.9693	-17.5508	klettur	10
 Yfirsetuklettur	64.6446	-21.4908	klettur	10
@@ -1197,7 +1197,7 @@ Yrjasker	64.0628	-20.0311	sker	10
 Yrjur	64.0607	-20.0308	mannvirkjaleifar - hús	10
 Yrpa	65.7855	-21.7452	tjörn	10
 Yrphóll	64.0508	-20.2598	hóll	10
-Yrphóll	63.9001	-22.0522	hóll	10
+Yrphóll	63.9005	-22.0525	hóll	10
 Yrpholt	63.9758	-20.2752	holt	10
 Yrpubarð	64.3008	-21.6095	barð	10
 Yrpuholt	63.8922	-20.8087	mannvirkjaleifar - hús	10
@@ -1206,7 +1206,7 @@ Yrpuhvammur	64.2827	-21.5475	hvammur	10
 Yrpulág	64.2304	-20.5951	laut	10
 Yrpupyttur	63.9340	-20.3463	kelda	10
 Yrpupyttur	63.9451	-20.3231	dý	10
-Yrpurimi (Syðstirimi)	64.2012	-20.3208	hóll	10
+Yrpurimi (Syðstirimi)	64.2013	-20.3208	hóll	10
 Yrpuurð	65.3178	-14.5855	urð	10
 Ýrufoss	64.0868	-21.0077	foss	10
 Ýrumýri	64.0859	-21.0054	mýri	10
@@ -1229,7 +1229,7 @@ Ysta-Lyngeyjarholt	65.1782	-22.6250	holt	10
 Ysta-Ribba	64.6639	-14.2759	sker	10
 Ysta-Rot	65.0927	-14.5815	lón	10
 Ysta-Selásgreni	65.5822	-14.5115	greni	10
-Ysta-Sjónarhraun	65.0817	-14.7529	hæð	10
+Ysta-Sjónarhraun	65.0809	-14.7525	hæð	10
 Ysta-Skjól	64.3267	-15.2168	hóll	10
 Ysta-Slétta	65.0256	-13.8383	tún	10
 Ysta-Snið	65.3488	-14.2871	skora	10
@@ -1251,11 +1251,11 @@ Ystabæliskot	63.5187	-19.6631	mannvirkjaleifar - hús	10
 Ystabásflúð	66.2236	-16.4595	flúðir	10
 Ystaból	63.8760	-16.6125	hvammur	10
 Ystaborg	65.5225	-16.9548	gígur	10
-Ystaborg	65.9106	-18.3449	hæð	10
+Ystaborg	65.9107	-18.3449	hæð	10
 Ystaborg	65.3591	-19.1663	klettur	10
 Ystabreið	64.9266	-23.3264	mýri	10
 Ystabrík	65.7305	-19.5291	brún	10
-Ystabunga	65.7908	-17.5522	bunga	10
+Ystabunga	65.7909	-17.5518	bunga	10
 Ystadokk	65.6755	-17.1962	dæld	10
 Ystaey	65.3866	-22.1715	eyja	10
 Ystaey	65.3933	-22.7701	eyja	10
@@ -1376,7 +1376,7 @@ Ystaurð	66.1331	-18.3191	urð	10
 Ystavallarbrekkur	65.4834	-21.9431	brekka	10
 Ystavatn	65.2918	-20.9118	stöðuvatn	10
 Ystavatn	65.3281	-21.0225	stöðuvatn	10
-Ystavatnshóll	65.2931	-20.9124	hóll	10
+Ystavatnshóll	65.2932	-20.9124	hóll	10
 Ystavegsbarð	65.5647	-20.9295	klettur	10
 Ystavegsflói	65.5674	-20.9203	mýri	10
 Ystavík	66.5031	-16.5107	vík	10
@@ -1418,7 +1418,7 @@ Ysthúsflötur	65.6913	-17.4254	tún	10
 Ysthúshóll	65.6993	-17.3657	hóll	10
 Ysthúshóll	65.8704	-17.4418	hóll	10
 Ysthúshóll	65.7700	-17.2799	hóll	10
-Ysthúshóll	64.9655	-15.1486	hóll	10
+Ysthúshóll	64.9656	-15.1492	hóll	10
 Ysthúshóll (Ysthúsflötur)	65.6913	-17.4254	tún	10
 Ysthúsmelur	64.9666	-15.1513	melur	10
 Ysthússlétta	65.9655	-17.5051	tún	10
@@ -1439,15 +1439,15 @@ Ysti-Hraungarður	65.2547	-14.4195	klettur	10
 Ysti-Hyrningur	66.1985	-16.3191	hóll	10
 Ysti-Kollumelur (Ytri-Kollumelur)	65.1103	-13.8379	melur	10
 Ysti-Krókur	66.0881	-17.3479	vík	10
-Ysti-Presthóll (Sandtögl)	63.8539	-20.5497	hóll	10
+Ysti-Presthóll (Sandtögl)	63.8535	-20.5512	hóll	10
 Ysti-Rjúkandi	65.3337	-15.0796	foss	10
 Ysti-Skógarhöfði (Skógarhöfðar)	65.7871	-17.5016	höfði	10
 Ysti-Stapi	65.0527	-22.6188	hólmi	10
-Ysti-Stigi	64.8629	-22.8783	hæð	10
+Ysti-Stigi	64.8638	-22.8755	hæð	10
 Ysti-Stóristeinn	65.6809	-23.2709	steinn	10
 Ysti-Strákur	65.3982	-22.6257	sker	10
 Ysti-Vallarteigur	65.4145	-23.9054	graslendi	10
-Ystiás	65.7022	-18.1248	ás	10
+Ystiás	65.7023	-18.1262	ás	10
 Ystibær	66.3890	-23.0459	eyðibýli	10
 Ystibakki	65.7836	-17.2734	bakki	10
 Ystibakki	65.7375	-17.2322	bakki	10
@@ -1481,19 +1481,19 @@ Ystihnaus	65.3931	-14.4691	klettur	10
 Ystihnjúkur	65.8875	-17.3989	hnjúkur	10
 Ystihnjúkur	65.9253	-18.4437	tindur	10
 Ystihnjúkur	65.7114	-19.0544	hnjúkur	10
-Ystihnúkur	65.4280	-13.8423	hnjúkur	10
+Ystihnúkur	65.4282	-13.8422	hnjúkur	10
 Ystihöfði	65.4840	-18.1437	tún	10
 Ystihöfði	65.6393	-17.1723	holt	10
 Ystihöfði	64.9660	-13.8431	höfði	10
 Ystihóll	65.5308	-22.7815	hóll	10
 Ystihóll	65.6763	-17.4349	hóll	10
-Ystihóll	65.6073	-22.6243	hóll	10
-Ystihóll	64.2880	-15.2157	hóll	10
-Ystihóll	65.6397	-17.8186	hóll	10
+Ystihóll	65.6070	-22.6251	hóll	10
+Ystihóll	64.2879	-15.2154	hóll	10
+Ystihóll	65.6396	-17.8170	hóll	10
 Ystihóll	65.7091	-17.7306	hóll	10
 Ystihóll	65.7012	-17.7008	hóll	10
-Ystihóll	65.6878	-17.6254	hóll	10
-Ystihóll	65.7623	-19.5481	hóll	10
+Ystihóll	65.6876	-17.6259	hóll	10
+Ystihóll	65.7624	-19.5479	hóll	10
 Ystihólmi	65.0367	-14.0190	hólmi	10
 Ystihólmi	65.5428	-18.1067	engjastykki	10
 Ystihólmi	65.0497	-22.6484	hólmi	10
@@ -1541,7 +1541,7 @@ Ystsastykki	65.4209	-22.7878	stykki	10
 Ystsund	65.6355	-17.3259	laut	10
 Ystu-Bakkar (Bakkar)	65.4589	-19.3386	bakki	10
 Ystu-Enni	65.6930	-17.8681	votlendi	10
-Ystu-Hólar	65.1236	-14.5020	hóll	10
+Ystu-Hólar	65.1239	-14.5015	hóll	10
 Ystu-Lönd	64.8294	-13.8287	mannvirkjaleifar - hús	10
 Ystu-Mógrafir	65.8326	-17.4733	mannvirkjaleifar - hús	10
 Ystubakkahraun	65.7368	-17.2305	hraun	10
@@ -1598,7 +1598,7 @@ Ytra-Breiðavíkurnef (Thórshústangi)	66.0499	-21.5430	tangi	10
 Ytra-Brúarhró	65.7517	-17.2578	hraun	10
 Ytra-Búðarholt	66.1629	-17.2682	holt	10
 Ytra-Búðarnef	65.9126	-19.4365	nes	10
-Ytra-Buganef	63.9037	-21.4432	múli	10
+Ytra-Buganef	63.9039	-21.4427	múli	10
 Ytra-Dagmálasker	65.4248	-22.7539	sker	10
 Ytra-Dalnef	65.4833	-23.5370	klettur	10
 Ytra-Djúpavatn	65.0972	-20.7997	stöðuvatn	10
@@ -1683,9 +1683,9 @@ Ytra-Húsatún	64.5475	-21.3452	tún	10
 Ytra-Húsnesgrunn	65.6194	-16.9238	lind	10
 Ytra-Hvammsholt	65.2158	-13.6651	holt	10
 Ytra-Hvarf	64.9412	-23.3969	klettur	10
-Ytra-Hvilftarhorn	66.0591	-23.4820	hryggur	10
+Ytra-Hvilftarhorn	66.0597	-23.4817	hryggur	10
 Ytra-Illumýrarholt	65.4414	-22.6483	holt	10
-Ytra-Ingólfsfjall	66.1668	-17.0546	fjall	10
+Ytra-Ingólfsfjall	66.1668	-17.0539	fjall	10
 Ytra-Jarðfall	65.4740	-18.1410	skriða	10
 Ytra-Kálfahjallaskarð	65.7451	-18.3515	skarð	10
 Ytra-Kambagarðsnef	65.6179	-16.9197	nes	10
@@ -1765,7 +1765,7 @@ Ytra-Sandhólanes	65.5760	-22.6091	nes	10
 Ytra-Sauðabæli	65.8725	-17.8095	flesja	10
 Ytra-Sel (Sel)	65.0868	-14.8882	sel	10
 Ytra-Selásgreni	65.5815	-14.5126	greni	10
-Ytra-Selfjall	65.7899	-17.9451	fell	10
+Ytra-Selfjall	65.7892	-17.9463	fell	10
 Ytra-Selgil	65.6715	-17.8358	gil	10
 Ytra-Selvíkurnef	66.0225	-18.4150	höfði	10
 Ytra-Sjónarhraun	65.3180	-14.5629	hraun	10
@@ -1778,7 +1778,7 @@ Ytra-Skjól	66.1435	-23.5527	klettur	10
 Ytra-Skógarholt	64.8523	-13.9978	holt	10
 Ytra-Skógarvað	65.0145	-14.9648	vað	10
 Ytra-Skógarvöð	65.8450	-17.3749	vað	10
-Ytra-Skollahvilftarbelti	66.0606	-23.5033	hryggur	10
+Ytra-Skollahvilftarbelti	66.0613	-23.5016	hryggur	10
 Ytra-Skollanef	66.1473	-23.5219	rani	10
 Ytra-Skot	65.6979	-15.0715	skora	10
 Ytra-Skothús	65.1704	-22.6539	grjótbyrgi	10
@@ -1821,20 +1821,20 @@ Ytra-Svartbakasker	65.4525	-22.4593	sker	10
 Ytra-Svartbakasker	65.5233	-22.8081	sker	10
 Ytra-Svartbakasker	65.4255	-22.2909	sker	10
 Ytra-Svartbakasker	65.0632	-22.5760	sker	10
-Ytra-Þrep (Ytri-Þrephryggur)	65.0941	-13.9054	hryggur	10
+Ytra-Þrep (Ytri-Þrephryggur)	65.0925	-13.9038	hryggur	10
 Ytra-Þverárvatn	65.0909	-20.6665	stöðuvatn	10
 Ytra-þverholt	65.2185	-20.7806	holt	10
 Ytra-Þverholt	64.7595	-23.7342	holt	10
 Ytra-Þverholt	65.3244	-20.9599	holt	10
 Ytra-Tindsker	65.4517	-22.3066	sker	10
-Ytra-Tinmýrarhraun	65.2361	-14.4569	hæð	10
+Ytra-Tinmýrarhraun	65.2360	-14.4564	hæð	10
 Ytra-Tjarnarstæði	65.6658	-17.5352	tún	10
 Ytra-Tjarnarstæði	65.4141	-20.2721	tún	10
 Ytra-Tjarnengi	64.1321	-21.7604	graslendi	10
 Ytra-Tófusker	65.4097	-22.7823	sker	10
 Ytra-Traðarstykki	65.9758	-17.4016	mýri	10
 Ytra-Tungukot (Guddukot)	65.4901	-19.3742	eyðibýli	10
-Ytra-Tvífjall	65.1763	-13.6589	fjall	10
+Ytra-Tvífjall	65.1754	-13.6599	fjall	10
 Ytra-Undirlendi	66.2487	-15.6955	bali	10
 Ytra-Vað	65.6904	-14.4068	vað	10
 Ytra-Vallarbarð	65.6482	-18.0174	tún	10
@@ -1899,7 +1899,7 @@ Ytrahorn	66.1897	-17.0537	skarð	10
 Ytrahorn	65.0998	-15.5136	oddi	10
 Ytrahraun	65.1877	-14.4910	hraun	10
 Ytrahró	66.0978	-16.8353	hólmi	10
-Ytrahúshóll	65.0235	-14.6092	hóll	10
+Ytrahúshóll	65.0235	-14.6095	hóll	10
 Ytrahvarf	65.5398	-14.4700	laut	10
 Ytrahvarf	65.3898	-19.2417	graslendi	10
 Ytrajarðfall	66.0127	-17.6735	jarðfall	10
@@ -1908,7 +1908,7 @@ Ytraklif	65.7580	-17.2622	gönguslóði	10
 Ytraklif	64.3789	-15.2923	skarð	10
 Ytrakot	65.8530	-23.3966	eyðibýli	10
 Ytraleiti	66.1367	-23.4989	graslendi	10
-Ytraleiti	64.3614	-21.5207	hæð	10
+Ytraleiti	64.3611	-21.5207	hæð	10
 Ytranes	65.9145	-17.3508	nes	10
 Ytranes	65.4433	-22.6470	nes	10
 Ytranes	65.5815	-17.9622	nes	10
@@ -1940,7 +1940,7 @@ Ytraskip	65.7928	-18.5727	brún	10
 Ytrasnið	64.9483	-15.2012	skarð	10
 Ytrasund	65.7715	-17.2795	votlendi	10
 Ytrasund	66.1240	-17.2635	sund	10
-Ytraþrep	65.4939	-14.2501	ás	10
+Ytraþrep	65.4962	-14.2522	ás	10
 Ytratún	66.0971	-23.3947	tún	10
 Ytratún	64.5651	-21.5486	tún	10
 Ytratún	64.2881	-15.1841	tún	10
@@ -1959,13 +1959,13 @@ Ytravað	65.7973	-19.3067	vað	10
 Ytravað	65.4198	-19.2913	vað	10
 Ytravatn	64.9839	-23.1935	stöðuvatn	10
 Ytri Kofamýri (Ytri-Kofamýri)	65.6388	-17.3199	mýri	10
-Ytri- Grafarhólar	65.9047	-17.4352	hóll	10
-Ytri- og Innri-Fornastekksborg (Fornastekksborg)	65.0920	-22.5035	hóll	10
+Ytri- Grafarhólar	65.9053	-17.4356	hóll	10
+Ytri- og Innri-Fornastekksborg (Fornastekksborg)	65.0918	-22.5034	hóll	10
 Ytri- og Syðrihólar	65.9591	-17.6080	mannvirkjaleifar - annað	10
 Ytri--Mýrar	66.2475	-15.7504	mýri	10
 Ytri-Áarhóll	65.1409	-20.8984	hóll	10
 Ytri-Ærhúshóll	66.0526	-22.8293	hóll	10
-Ytri-Agnhóll	65.1173	-20.6730	hóll	10
+Ytri-Agnhóll	65.1172	-20.6732	hóll	10
 Ytri-Akurey	65.4260	-22.7749	sker	10
 Ytri-Akureyjarflaga	65.4262	-22.7764	sker	10
 Ytri-Akureyjartangi (Ytri-Tangar)	65.4239	-22.7755	hólmi	10
@@ -1978,21 +1978,21 @@ Ytri-Ármót	64.8507	-13.8544	kvísl	10
 Ytri-Arnarhólslaut	65.1430	-20.6689	laut	10
 Ytri-Árnatættur	65.4037	-14.4893	mannvirkjaleifar - hús	10
 Ytri-Ás	66.1200	-23.4400	hryggur	10
-Ytri-Ás	65.5369	-20.9332	ás	10
+Ytri-Ás	65.5368	-20.9287	ás	10
 Ytri-Ásgrímsstaðatjörn	65.7125	-19.5281	tjörn	10
 Ytri-Atlavíkurklettur	65.0929	-14.7648	klettur	10
 Ytri-Auðunarhjalli	65.5704	-14.0559	hjalli	10
-Ytri-Aurbunga	65.1994	-14.3897	hæð	10
+Ytri-Aurbunga	65.1985	-14.3910	hæð	10
 Ytri-Axlarendi	65.5812	-14.2937	klettabelti	10
 Ytri-Bæjarásendi	65.6444	-17.1946	ás	10
 Ytri-Bæjardalur	64.7156	-21.2119	dalur	10
 Ytri-Bæjargilstunga	65.3718	-18.2819	tunga	10
-Ytri-Bæjarhóll	65.6323	-17.8108	hóll	10
+Ytri-Bæjarhóll	65.6323	-17.8107	hóll	10
 Ytri-Bæjarhóll	65.7508	-17.8394	hóll	10
-Ytri-Bæjarhóll (Bæjarhóll)	65.7672	-17.9197	hóll	10
+Ytri-Bæjarhóll (Bæjarhóll)	65.7673	-17.9195	hóll	10
 Ytri-Bæjarhóllinn	65.7365	-17.9192	hóll	10
 Ytri-Bæjarmelur	65.7708	-17.8728	melur	10
-Ytri-Bæjarrimi	65.3401	-18.2313	hryggur	10
+Ytri-Bæjarrimi	65.3399	-18.2254	hryggur	10
 Ytri-Bæjarskál	65.9503	-18.9746	skál	10
 Ytri-Bæjarskriða	65.3706	-18.2579	skriða	10
 Ytri-Bakkahvammur	65.4791	-14.5641	hvammur	10
@@ -2016,7 +2016,7 @@ Ytri-Bingir	65.1628	-21.5696	holt	10
 Ytri-Bjallkolla	65.3172	-15.4947	hóll	10
 Ytri-Bjargstangi	65.4514	-21.0567	tangi	10
 Ytri-Bláhóll	65.4163	-18.1502	hóll	10
-Ytri-Blámaður	65.8992	-17.7834	fjall	10
+Ytri-Blámaður	65.9002	-17.7822	fjall	10
 Ytri-Blautasundsmelur	65.0452	-14.6238	melur	10
 Ytri-Blettir	64.1292	-21.8111	graslendi	10
 Ytri-Blikkolluhamrar	65.4259	-13.6461	hamar	10
@@ -2033,7 +2033,7 @@ Ytri-Botn	65.2894	-15.4379	botn	10
 Ytri-Botnar	65.8537	-17.3834	mýri	10
 Ytri-Bræður	65.3906	-18.2478	steinn	10
 Ytri-Brandagilsflói	65.1585	-21.0021	mýri	10
-Ytri-Brandagilshóll	65.1586	-21.0082	hóll	10
+Ytri-Brandagilshóll	65.1588	-21.0083	hóll	10
 Ytri-Breiðagróf	65.2511	-15.1931	gróf	10
 Ytri-Breiðargjá	65.4335	-20.2428	gjá	10
 Ytri-Breiðavík	66.1820	-21.7952	vík	10
@@ -2060,7 +2060,7 @@ Ytri-Bunga	64.4793	-21.9441	holt	10
 Ytri-Bunkaklettsflögur	65.4659	-22.3755	sker	10
 Ytri-Bússa	65.7611	-17.3746	melur	10
 Ytri-Butraldamýri	64.8047	-14.2067	mýri	10
-Ytri-Byrgishæð	66.0295	-18.9431	hæð	10
+Ytri-Byrgishæð	66.0296	-18.9415	hæð	10
 Ytri-Byrgismelur	65.7378	-19.2481	melur	10
 Ytri-Dagmálavarða	65.8915	-17.2776	varða	10
 Ytri-Dagslátta	66.0925	-18.6439	tún	10
@@ -2073,7 +2073,7 @@ Ytri-Djúpadokk	66.4050	-16.4574	skál	10
 Ytri-Djúpusvif	65.6767	-17.1943	bakki	10
 Ytri-Drangadalur	64.9701	-14.9694	dalur	10
 Ytri-Drangalág	65.4486	-20.9751	laut	10
-Ytri-Dranghólar	65.5066	-22.0667	hóll	10
+Ytri-Dranghólar	65.5066	-22.0664	hóll	10
 Ytri-Drangur	64.9698	-14.9640	drangur	10
 Ytri-Draugalág	65.1847	-14.5381	lág	10
 Ytri-Draugamór	65.6714	-19.4992	mói	10
@@ -2118,7 +2118,7 @@ Ytri-Fjáreyja	65.6082	-19.4148	eyja	10
 Ytri-Fjárhús	65.4372	-19.2952	mannvirkjaleifar - hús	10
 Ytri-Fjárhúsgrund	65.0702	-14.8832	tún	10
 Ytri-Fjárhúslækjaraur (Ytri-Fjárhúsgrund)	65.0702	-14.8832	tún	10
-Ytri-Fjárstöðvabungur	64.9761	-21.6375	bunga	10
+Ytri-Fjárstöðvabungur	64.9755	-21.6385	bunga	10
 Ytri-Flæða	65.7657	-17.9128	tún	10
 Ytri-Flaga	65.2676	-22.4696	eyja	10
 Ytri-Flaghóll	65.4912	-18.1785	hóll	10
@@ -2129,7 +2129,7 @@ Ytri-Flatir	66.1182	-23.6269	graslendi	10
 Ytri-flatir	64.4102	-21.7632	mói	10
 Ytri-Flatir (Flatir)	65.5922	-24.3621	graslendi	10
 Ytri-Flatlágarhóll	65.5839	-17.5260	melur	10
-Ytri-Flekkur	66.2877	-22.2163	hryggur	10
+Ytri-Flekkur	66.2877	-22.2169	hryggur	10
 Ytri-Flesjur (Ytriflesjar)	64.4181	-22.0988	sker	10
 Ytri-Flúðir	65.3113	-18.2529	á	10
 Ytri-Folaldahólmi	65.3898	-22.1651	hólmi	10
@@ -2151,7 +2151,7 @@ Ytri-Garðsendapollur	65.6878	-17.2007	lygna	10
 Ytri-Garðshóll (Garðshólar)	65.8477	-17.4193	hóll	10
 Ytri-Garðslaug	65.7229	-17.3490	laug	10
 Ytri-Garðsvík	65.5962	-20.9045	vík	10
-Ytri-Garnahaus	65.9406	-18.4605	hóll	10
+Ytri-Garnahaus	65.9407	-18.4603	hóll	10
 Ytri-Geithellisey	65.8716	-17.3780	hólmi	10
 Ytri-Geldingageiri	65.6938	-19.0158	geiri	10
 Ytri-Geldingaskjól	65.5174	-22.1212	brekka	10
@@ -2169,32 +2169,32 @@ Ytri-Glufukambur	66.0047	-23.7932	kambur	10
 Ytri-Grænatóft	65.4536	-19.2863	mannvirkjaleifar - hús	10
 Ytri-Grænatótt	66.3904	-23.0385	mannvirkjaleifar - annað	10
 Ytri-Grænitangi	65.5282	-22.2571	tangi	10
-Ytri-Grænsás	63.9020	-20.7832	ás	10
+Ytri-Grænsás	63.9020	-20.7829	ás	10
 Ytri-Grænur	65.6413	-17.3041	brekka	10
 Ytri-Grænur	66.0073	-18.2495	graslendi	10
 Ytri-Grænur	65.7388	-17.3590	graslendi	10
 Ytri-Grænur	65.7523	-19.1058	graslendi	10
 Ytri-Grænur (Grænur)	66.0710	-18.2897	graslendi	10
-Ytri-Grafarhóll	65.1942	-21.0303	hóll	10
+Ytri-Grafarhóll	65.1940	-21.0289	hóll	10
 Ytri-Grafarholt	65.9905	-18.3801	holt	10
 Ytri-Grafir	65.5020	-13.7797	mógröf	10
 Ytri-Grafir	63.9791	-20.5909	mógröf	10
 Ytri-Grafir	64.0108	-20.5600	mógröf	10
-Ytri-Gráihóll	65.4903	-18.1208	hóll	10
-Ytri-Gránípa	65.5343	-13.7126	fell	10
-Ytri-Gránuhóll	65.1710	-20.7274	hóll	10
+Ytri-Gráihóll	65.4903	-18.1206	hóll	10
+Ytri-Gránípa	65.5347	-13.7126	fell	10
+Ytri-Gránuhóll	65.1710	-20.7278	hóll	10
 Ytri-Grasflaga (Litla-Flaga)	65.3693	-22.9083	sker	10
-Ytri-Grashóll	65.2399	-20.6502	hóll	10
+Ytri-Grashóll	65.2400	-20.6489	hóll	10
 Ytri-Grásteinn	65.7407	-17.6198	steinn	10
 Ytri-Grásteinn	65.7591	-15.0238	steinn	10
 Ytri-Grásteinsbotn	65.2753	-14.3261	botn	10
 Ytri-Grástraumur (Álar)	65.8668	-17.3991	strengur	10
-Ytri-Grenisáshöfði	65.2865	-14.5080	hæð	10
-Ytri-Grensás (Ytri-Grænsás)	63.9020	-20.7832	ás	10
+Ytri-Grenisáshöfði	65.2864	-14.5077	hæð	10
+Ytri-Grensás (Ytri-Grænsás)	63.9020	-20.7829	ás	10
 Ytri-Grenskál	65.7021	-19.0270	skál	10
 Ytri-Grjót	65.7959	-17.5020	rani	10
 Ytri-Grjót	63.8311	-21.7089	sker	10
-Ytri-Grjóthóll	65.8342	-17.8045	hóll	10
+Ytri-Grjóthóll	65.8340	-17.8041	hóll	10
 Ytri-Grjótskurðartorfur	65.7940	-16.0262	graslendi	10
 Ytri-Grjótupsir	66.1301	-23.4469	urð	10
 Ytri-Grófarmelar	65.7348	-19.3639	melur	10
@@ -2208,13 +2208,13 @@ Ytri-Grund (Grund)	65.8107	-19.6898	hlíð	10
 Ytri-Grund (Ytri-Fjárhúsgrund)	65.0702	-14.8832	tún	10
 Ytri-Grundarkrókur	65.5369	-16.9996	vik	10
 Ytri-Grundir	64.5521	-21.4367	graslendi	10
-Ytri-Grunnavatnshóll	65.2845	-20.7568	hóll	10
+Ytri-Grunnavatnshóll	65.2848	-20.7568	hóll	10
 Ytri-Grunnleiðarvarða	65.5982	-20.8982	varða	10
 Ytri-Gunnarslækur	65.7809	-17.5910	lækur	10
 Ytri-Gunnarslág	65.7807	-17.5931	lág	10
 Ytri-Háaleitishvammar	64.9969	-15.0341	hvammur	10
 Ytri-Háatorfa	63.7383	-18.2884	tunga	10
-Ytri-Hádegishóll	65.1297	-20.8721	hóll	10
+Ytri-Hádegishóll	65.1298	-20.8720	hóll	10
 Ytri-Hæð	65.3143	-18.2594	hæð	10
 Ytri-Hælskora	66.1476	-17.2572	skora	10
 Ytri-Háey	65.4369	-22.1404	sker	10
@@ -2268,18 +2268,18 @@ Ytri-Hnotasteinn (Hnotasteinn)	66.2521	-16.1685	steinn	10
 Ytri-Hnothamarsvík	65.6412	-24.0774	vík	10
 Ytri-Hnúða	66.1002	-16.4014	hóll	10
 Ytri-Hnúður	64.3171	-22.0017	klöpp	10
-Ytri-Hnúkur	65.0457	-14.6663	hnjúkur	10
+Ytri-Hnúkur	65.0459	-14.6673	hnjúkur	10
 Ytri-Höfðagilsbarmur	65.5823	-17.5162	barð	10
 Ytri-Höfðagonta	64.8889	-14.4848	lág	10
 Ytri-Höfðaklettar	65.0777	-22.7317	klettur	10
 Ytri-Höfðavík	65.6392	-16.9162	vík	10
-Ytri-Höfði	65.6380	-16.9158	höfði	10
+Ytri-Höfði	65.6377	-16.9152	höfði	10
 Ytri-Höfði	66.1050	-17.2779	graslendi	10
 Ytri-Hofendaklettur	64.0685	-20.5677	klettur	10
 Ytri-Hökulvíkurfjara	64.7946	-13.9224	fjara	10
 Ytri-Hökulvíkurnibba	64.7946	-13.9193	tangi	10
 Ytri-Hólahryggur	66.1148	-23.5765	hryggur	10
-Ytri-Hóll	65.4051	-18.1683	hóll	10
+Ytri-Hóll	65.4053	-18.1679	hóll	10
 Ytri-Hóll	65.0703	-14.8924	hóll	10
 Ytri-Hóll	66.0977	-17.2467	holt	10
 Ytri-Hóll	64.8762	-14.4380	hóll	10
@@ -2307,7 +2307,7 @@ Ytri-Hraunhali	65.0186	-14.6087	rani	10
 Ytri-Hreggnesi	65.4461	-23.6817	nes	10
 Ytri-Hringur	64.4150	-21.7529	mýri	10
 Ytri-Hrísakotslhvammur	65.9610	-17.3748	hvammur	10
-Ytri-Hríshóll	65.2287	-20.7786	hóll	10
+Ytri-Hríshóll	65.2285	-20.7785	hóll	10
 Ytri-Hrossamelur	65.5446	-13.7367	melur	10
 Ytri-Hrossamýrar	65.1826	-14.0626	mýri	10
 Ytri-Hrossaskjól	64.3317	-22.0371	holt	10
@@ -2317,14 +2317,14 @@ Ytri-Hrútatangabás	64.9878	-13.6894	vogur	10
 Ytri-Hrúthólmi	65.4558	-22.0740	eyja	10
 Ytri-Hrúthólmi	65.4959	-21.9944	hólmi	10
 Ytri-Hrúthólmi	65.4359	-22.3010	hólmi	10
-Ytri-Hryggur	65.0715	-22.4620	hryggur	10
+Ytri-Hryggur	65.0719	-22.4614	hryggur	10
 Ytri-Huldukonuhæð	65.7600	-19.2084	hóll	10
 Ytri-Hundavogsklöpp	65.3616	-13.7558	sker	10
 Ytri-Hundavogslág	64.6434	-14.3192	laut	10
 Ytri-Hús	66.2776	-22.2256	mannvirkjaleifar - hús	10
 Ytri-Húsabalar	65.3523	-17.4024	graslendi	10
 Ytri-Húsaholt	66.2804	-22.2348	holt	10
-Ytri-Húsalaski	65.3852	-20.2114	hryggur	10
+Ytri-Húsalaski	65.3858	-20.2054	hryggur	10
 Ytri-Húsalaut	65.1445	-20.7446	laut	10
 Ytri-Húsamýrar	66.2788	-22.2275	mýri	10
 Ytri-Húsatangi	66.2776	-22.2244	tangi	10
@@ -2340,17 +2340,17 @@ Ytri-Hvammur	64.8009	-13.8752	hvammur	10
 Ytri-Hvanney	65.2727	-22.8070	eyja	10
 Ytri-Hvarfshnjúkur	65.8632	-18.5428	hnjúkur	10
 Ytri-Hvíldarhnjúkur	64.9165	-15.2581	klettur	10
-Ytri-Hvíthóll	65.2846	-22.2599	hóll	10
+Ytri-Hvíthóll	65.2846	-22.2595	hóll	10
 Ytri-Hvíthóll	65.6025	-17.1649	hóll	10
 Ytri-Hvítingsey	65.4851	-22.7655	eyja	10
-Ytri-Ingiríður (Fálkaþúfa)	65.0708	-14.9433	hæð	10
+Ytri-Ingiríður (Fálkaþúfa)	65.0712	-14.9427	hæð	10
 Ytri-Ingunnarlág	66.2137	-16.4239	laut	10
 Ytri-Jafnabrekka	65.3801	-20.5921	brekka	10
 Ytri-Jökulþúfa (Vesturþúfa)	64.7990	-23.7891	tindur	10
 Ytri-Kambar	64.6607	-14.3731	klettur	10
 Ytri-Kastali (Kastali)	65.3973	-22.6417	hamar	10
-Ytri-Katlahryggur	65.8500	-18.0525	hryggur	10
-Ytri-Katrínarhóll	65.3312	-18.2780	hóll	10
+Ytri-Katlahryggur	65.8500	-18.0509	hryggur	10
+Ytri-Katrínarhóll	65.3313	-18.2783	hóll	10
 Ytri-Kelda	65.1332	-14.7550	kelda	10
 Ytri-kelduhvammur	65.5009	-18.2346	hvammur	10
 Ytri-Keldur	65.1747	-21.0153	kelda	10
@@ -2367,7 +2367,7 @@ Ytri-Kinn	64.9176	-15.2478	skógur	10
 Ytri-Kirkjuvík	65.7595	-21.3980	vík	10
 Ytri-Kjálki	64.6372	-14.2327	sker	10
 Ytri-Kjóahóll	65.4755	-21.9051	hóll	10
-Ytri-Klakkar	64.5890	-21.5247	hæð	10
+Ytri-Klakkar	64.5890	-21.5251	hæð	10
 Ytri-Klakkur	65.3969	-22.7788	sker	10
 Ytri-Klapparlækur	65.5798	-17.5084	lækur	10
 Ytri-Klauf	65.9127	-17.4170	laut	10
@@ -2377,7 +2377,7 @@ Ytri-Klauf	65.7143	-19.5189	dalur	10
 Ytri-Klaufarhaus	65.9592	-18.9376	klettur	10
 Ytri-Klaufir	65.2874	-14.3788	graslendi	10
 Ytri-Kleifabás	65.7491	-21.3734	vík	10
-Ytri-Kleifarhóll	65.5715	-17.0222	hóll	10
+Ytri-Kleifarhóll	65.5715	-17.0217	hóll	10
 Ytri-Klettar	65.5948	-20.9031	klettur	10
 Ytri-Klettar	66.1317	-23.4615	klettabelti	10
 Ytri-Klettar	65.1353	-14.5061	mói	10
@@ -2387,7 +2387,7 @@ Ytri-Kletttjörn	65.8419	-17.3722	tjörn	10
 Ytri-Klifabás	65.1436	-13.5586	vogur	10
 Ytri-Klifafjara	64.9519	-13.8006	fjara	10
 Ytri-Klifbás	65.5898	-20.9136	vogur	10
-Ytri-Kliflágarmelur	65.3575	-18.2519	hóll	10
+Ytri-Kliflágarmelur	65.3573	-18.2517	hóll	10
 Ytri-Klofasteinar	65.5365	-22.7922	steinn	10
 Ytri-Klofhólatjörn	65.1523	-14.5676	tjörn	10
 Ytri-Klofi	65.7339	-17.9306	drag	10
@@ -2399,14 +2399,14 @@ Ytri-Klungurvíkur	65.7440	-21.3375	vík	10
 Ytri-Kofahóll	65.6728	-17.8820	melur	10
 Ytri-Kofamýri	65.6388	-17.3199	mýri	10
 Ytri-Kolbeinsnesfjara	65.4129	-13.6563	fjara	10
-Ytri-Kolhóll	65.5763	-20.8255	hóll	10
+Ytri-Kolhóll	65.5764	-20.8251	hóll	10
 Ytri-Kollumelur	65.1103	-13.8379	melur	10
 Ytri-Kollumelur	65.2203	-14.4458	melur	10
 Ytri-Kollumelur	65.0664	-14.5494	melur	10
 Ytri-Kolsteinsmóar	65.2607	-20.7061	mói	10
 Ytri-Kópaflögur	65.4600	-22.3304	skerjaklasi	10
 Ytri-Kot	65.4443	-19.0145	mannvirkjaleifar - hús	10
-Ytri-Kotshryggur	65.4203	-18.2484	hryggur	10
+Ytri-Kotshryggur	65.4206	-18.2520	hryggur	10
 Ytri-Kotsspilda	65.4200	-18.2413	tún	10
 Ytri-Krappihvammur	65.0870	-20.5901	hvammur	10
 Ytri-Kríustapi	65.4148	-23.9548	sker	10
@@ -2415,21 +2415,21 @@ Ytri-Króarhólmi	64.2745	-15.2139	hólmi	10
 Ytri-Krókalág	65.5149	-20.9431	laut	10
 Ytri-Krókar	66.2853	-16.4054	drag	10
 Ytri-Krókatjörn	66.2851	-16.4059	tjörn	10
-Ytri-Krókhólar	65.7564	-19.3582	hóll	10
-Ytri-Krókhólar	66.0641	-16.8132	hóll	10
+Ytri-Krókhólar	65.7560	-19.3580	hóll	10
+Ytri-Krókhólar	66.0641	-16.8128	hóll	10
 Ytri-Krókur	65.7395	-17.2465	hraun	10
 Ytri-Krókur	65.2385	-21.7595	mói	10
 Ytri-Krókur	65.8363	-17.3547	rétt	10
 Ytri-Krókur	65.0189	-14.6076	krókur	10
 Ytri-Krökuvík	65.9989	-18.3992	vík	10
-Ytri-Krossás	65.2568	-14.3855	ás	10
+Ytri-Krossás	65.2566	-14.3854	ás	10
 Ytri-Krossatóttarvík	66.0260	-18.4187	vík	10
-Ytri-Krosshóll	65.6796	-17.8839	hóll	10
+Ytri-Krosshóll	65.6791	-17.8853	hóll	10
 Ytri-Krosslág	65.6800	-17.8852	lág	10
 Ytri-Krubbur	65.1398	-14.5325	gljúfur	10
 Ytri-Kúamelur	65.3148	-20.9113	melur	10
 Ytri-Kúla	65.5173	-24.4505	holt	10
-Ytri-Kvíahóll	65.8041	-17.5806	hóll	10
+Ytri-Kvíahóll	65.8042	-17.5806	hóll	10
 Ytri-Kvíahryggur	65.3921	-18.1651	hryggur	10
 Ytri-Kvíaklöpp (Ytri-Móklöpp)	65.6693	-19.4490	klöpp	10
 Ytri-Kvíarhyrna	66.4012	-23.0777	egg	10
@@ -2451,13 +2451,13 @@ Ytri-Lambeyrar	65.1201	-13.8574	eyri	10
 Ytri-Lambhagavík	65.9833	-18.3877	vík	10
 Ytri-Lambhagi	65.5963	-24.3683	brekka	10
 Ytri-Lambhagi	65.8896	-17.8468	hvammur	10
-Ytri-Landamerkjaás	65.1096	-21.0811	ás	10
+Ytri-Landamerkjaás	65.1097	-21.0757	ás	10
 Ytri-Landhólmar	65.5940	-17.1084	hólmi	10
 Ytri-Langabrekka	64.1856	-15.8032	engjastykki	10
 Ytri-Langadokk	64.9757	-14.6326	dý	10
 Ytri-Langaklettur	64.3498	-15.2536	klettur	10
 Ytri-Langamöl	65.4254	-13.6352	fjara	10
-Ytri-Langás	64.7891	-22.6157	ás	10
+Ytri-Langás	64.7895	-22.6134	ás	10
 Ytri-Langey	65.7962	-17.2781	hólmi	10
 Ytri-Langhólmi	65.5979	-17.1721	hólmi	10
 Ytri-Langhólmi	65.6144	-19.4157	hólmi	10
@@ -2467,7 +2467,7 @@ Ytri-Langihjalli	65.6236	-18.1079	hjalli	10
 Ytri-Laski	65.4101	-20.2704	tún	10
 Ytri-Látrakobbi	65.3608	-22.7543	boði	10
 Ytri-Latur	66.0766	-23.3690	hjalli	10
-Ytri-Latur	63.8521	-18.0771	hæð	10
+Ytri-Latur	63.8523	-18.0768	hæð	10
 Ytri-Laugahvammur	65.7961	-17.2798	hvammur	10
 Ytri-Laugar	65.7988	-17.2856	laug	10
 Ytri-Laugarhóll	65.5773	-17.7641	hóll	10
@@ -2507,29 +2507,29 @@ Ytri-Markhólmi	65.5364	-23.0372	hólmi	10
 Ytri-Mávey (Ytri-Máfey)	65.3671	-22.9238	eyja	10
 Ytri-Merarvík	66.0245	-18.4040	vík	10
 Ytri-Merarvíkurtöng	66.0247	-18.4028	klettur	10
-Ytri-Miðás	65.2265	-14.4605	ás	10
+Ytri-Miðás	65.2268	-14.4605	ás	10
 Ytri-Miðdegishóll	65.4600	-17.4322	hóll	10
 Ytri-Miðdegisvarða	65.1352	-20.8993	varða	10
 Ytri-Miðeyjarhvammur	65.4394	-22.6504	hvammur	10
 Ytri-Miðmorgundalur	65.1471	-20.8714	dalur	10
-Ytri-Miðmorgunshóll	65.1479	-20.8672	hóll	10
+Ytri-Miðmorgunshóll	65.1480	-20.8664	hóll	10
 Ytri-Mjalthúsvöllur	65.3764	-17.3890	tún	10
 Ytri-Mjóeyrarkrókur	64.9192	-13.9612	fjara	10
 Ytri-Mógilsskriða	65.4341	-17.7537	skriða	10
 Ytri-Mógrafir	65.4999	-13.8050	mógröf	10
 Ytri-Móhóll	65.7630	-19.3464	hóll	10
 Ytri-Móklöpp	65.6693	-19.4490	klöpp	10
-Ytri-Moldbrekkuhóll	65.2397	-20.9579	hóll	10
+Ytri-Moldbrekkuhóll	65.2399	-20.9582	hóll	10
 Ytri-Móruflaga	65.5157	-23.4055	sker	10
 Ytri-Mosar	64.2890	-21.6802	mói	10
-Ytri-Moshóll	65.7486	-19.0035	hóll	10
+Ytri-Moshóll	65.7486	-19.0027	hóll	10
 Ytri-Moshóll	65.6841	-18.9591	melur	10
 Ytri-Móvík	65.7333	-14.3801	vík	10
 Ytri-Múlakollur	65.7647	-14.3730	tindur	10
 Ytri-Múlamýri	65.1624	-22.6498	mýri	10
 Ytri-Mýrarhnúta	65.8030	-17.4986	graslendi	10
-Ytri-Mýrdalshóll	65.5050	-18.2166	hóll	10
-Ytri-Mýrdalshóll	65.3220	-18.2679	hóll	10
+Ytri-Mýrdalshóll	65.5046	-18.2167	hóll	10
+Ytri-Mýrdalshóll	65.3219	-18.2678	hóll	10
 Ytri-Mýri	65.3271	-18.2979	mýri	10
 Ytri-Mýri	65.7927	-21.7774	mýri	10
 Ytri-Nafir	65.3358	-18.2477	bakki	10
@@ -2546,22 +2546,22 @@ Ytri-Naustvík	65.9738	-21.4979	vík	10
 Ytri-Nautaklettar	65.6585	-17.9923	klettur	10
 Ytri-Nautárkverk	65.3212	-18.3339	krókur	10
 Ytri-Nautavaðshólmi	65.6467	-19.4265	hólmi	10
-Ytri-Nípukollur	65.1845	-13.6317	tindur	10
+Ytri-Nípukollur	65.1850	-13.6318	tindur	10
 Ytri-Nónborg (Nónborg)	65.0377	-22.5515	klettabelti	10
 Ytri-Nóngrófarflæða	65.6078	-17.3156	graslendi	10
-Ytri-Nónhóll	65.5966	-20.8283	hóll	10
+Ytri-Nónhóll	65.5964	-20.8287	hóll	10
 Ytri-Nónhóll	65.4427	-19.2689	hóll	10
 Ytri-Nóntindsmýri	65.1755	-14.0872	mýri	10
-Ytri-Nóntindur	65.1667	-14.0792	tindur	10
+Ytri-Nóntindur	65.1656	-14.0790	tindur	10
 Ytri-Norðurey	65.3822	-22.8023	eyja	10
 Ytri-Norðureyjarhólmi	65.4556	-22.6261	hólmi	10
 Ytri-Norðurhólmi	65.0936	-22.5045	hólmi	10
 Ytri-Nýrækt	65.5389	-19.3046	tún	10
 Ytri-Ófæribás (Ytri-Hrútatangabás)	64.9878	-13.6894	vogur	10
-Ytri-Ölduskarðshnúkur	65.4168	-23.9186	hnjúkur	10
+Ytri-Ölduskarðshnúkur	65.4169	-23.9174	hnjúkur	10
 Ytri-Olnbogi	65.9494	-18.4228	nes	10
 Ytri-Olnbogi	65.9070	-17.2251	tunga	10
-Ytri-Orri	65.9293	-18.1857	hnjúkur	10
+Ytri-Orri	65.9302	-18.1852	hnjúkur	10
 Ytri-Ós	65.8495	-17.4049	lækur	10
 Ytri-Ós	65.2607	-14.0051	mannvirkjaleifar - hús	10
 Ytri-Ós	65.8989	-19.4143	mannvirkjaleifar - hús	10
@@ -2571,7 +2571,7 @@ Ytri-Paradís	65.1686	-22.6466	brún	10
 Ytri-Partur	65.6292	-18.0704	engjastykki	10
 Ytri-Partur	66.3433	-23.0671	engjastykki	10
 Ytri-Pollaklöpp	65.6369	-18.0884	klöpp	10
-Ytri-Rafnshöfði	65.2074	-14.4351	hóll	10
+Ytri-Rafnshöfði	65.2072	-14.4344	hóll	10
 Ytri-Rauðalaut	65.8662	-17.3777	laut	10
 Ytri-Rauðhóll	65.6975	-14.8297	holt	10
 Ytri-Rauðhóll	65.3124	-18.2288	hóll	10
@@ -2582,19 +2582,19 @@ Ytri-Réttarlækur	65.6775	-17.3279	lækur	10
 Ytri-Reykeyjarflaga	65.4714	-23.0362	sker	10
 Ytri-Rifgirðingur	65.4331	-21.9814	hólmi	10
 Ytri-Rifshaus	65.4638	-23.6473	sandur	10
-Ytri-Rimar	64.2185	-20.4262	hóll	10
-Ytri-Rimi	65.3646	-18.1743	hryggur	10
+Ytri-Rimar	64.2184	-20.4262	hóll	10
+Ytri-Rimi	65.3649	-18.1771	hryggur	10
 Ytri-Rófuskarðshlíð	65.3250	-20.3671	hlíð	10
-Ytri-Rolluhóll	65.1842	-20.7659	hóll	10
+Ytri-Rolluhóll	65.1845	-20.7648	hóll	10
 Ytri-Rotbakki	64.8291	-14.2795	ræma	10
 Ytri-Samföstuflögur	65.4586	-22.6195	sker	10
 Ytri-Sandbás	64.9872	-13.7294	fjara	10
-Ytri-Sandbrekka	64.6559	-14.4532	ás	10
+Ytri-Sandbrekka	64.6568	-14.4515	ás	10
 Ytri-Sandhaugur	65.4004	-14.1503	hæð	10
-Ytri-Sandhóll	65.1906	-20.7956	hóll	10
-Ytri-Sandhóll	64.9985	-14.5771	hóll	10
+Ytri-Sandhóll	65.1905	-20.7962	hóll	10
+Ytri-Sandhóll	64.9983	-14.5757	hóll	10
 Ytri-Sandhólsmýri (Vestri-Sandhólsmýri)	64.5605	-21.6072	mýri	10
-Ytri-Sandhryggur	64.7132	-21.4180	hryggur	10
+Ytri-Sandhryggur	64.7130	-21.4179	hryggur	10
 Ytri-Sandoddi	66.0158	-21.4841	nes	10
 Ytri-Sandskarðsveita	63.8754	-16.6044	engjastykki	10
 Ytri-Sandspilda	65.3211	-18.2484	tún	10
@@ -2606,13 +2606,13 @@ Ytri-Sauðdalur	64.7433	-23.6810	dalur	10
 Ytri-Sauðhóll	66.0531	-16.8524	hóll	10
 Ytri-Saurdalur	64.7822	-21.4289	dalur	10
 Ytri-Selabryggjur	64.6469	-14.2831	holt	10
-Ytri-Selás	65.2544	-20.7875	ás	10
+Ytri-Selás	65.2545	-20.7867	ás	10
 Ytri-Selatangi	63.9769	-22.7493	sker	10
-Ytri-Selbrúnarhaus	65.3850	-21.2487	hóll	10
+Ytri-Selbrúnarhaus	65.3853	-21.2491	hóll	10
 Ytri-Seldalur	65.7897	-17.9478	dalur	10
 Ytri-Seleyri	65.0251	-14.9313	eyri	10
 Ytri-Selflatir	64.3333	-20.3322	graslendi	10
-Ytri-Selhólar	65.1346	-21.0131	hóll	10
+Ytri-Selhólar	65.1347	-21.0136	hóll	10
 Ytri-Selhólmi	65.6197	-19.4295	hólmi	10
 Ytri-Selhvammur	65.7062	-14.4093	hvammur	10
 Ytri-Selklettur	65.4243	-14.3207	klettur	10
@@ -2623,13 +2623,13 @@ Ytri-Seltjarnarhryggur	66.0945	-23.3817	skriða	10
 Ytri-Seltjörn	66.0938	-23.3842	eyri	10
 Ytri-Setagrænur	65.3505	-18.3038	geiri	10
 Ytri-Seti	65.3515	-18.3068	klettur	10
-Ytri-Sjónarás	65.4849	-14.3136	ás	10
+Ytri-Sjónarás	65.4859	-14.3135	ás	10
 Ytri-Sjónarhóll	65.5295	-17.4623	hóll	10
 Ytri-Sjónarhóll	66.1192	-16.4225	hóll	10
-Ytri-Sjónarhóll	65.2970	-21.0227	hóll	10
-Ytri-Sjónarhóll	65.2343	-20.7862	hóll	10
-Ytri-Sjónarhóll	65.1812	-20.7507	hóll	10
-Ytri-Sjónarhóll	65.1668	-21.9553	hóll	10
+Ytri-Sjónarhóll	65.2971	-21.0227	hóll	10
+Ytri-Sjónarhóll	65.2342	-20.7862	hóll	10
+Ytri-Sjónarhóll	65.1811	-20.7510	hóll	10
+Ytri-Sjónarhóll	65.1667	-21.9553	hóll	10
 Ytri-Sjónarhóll	65.3827	-14.9988	hóll	10
 Ytri-Skagi	65.4216	-14.2632	klettur	10
 Ytri-Skakkasniðsmelur	64.8623	-14.2104	melur	10
@@ -2639,7 +2639,7 @@ Ytri-Skál (Ytri-Hólsskál)	65.6212	-17.9695	skál	10
 Ytri-Skálarhóll	65.3507	-18.2165	hóll	10
 Ytri-Skálarmelur	65.3106	-18.2726	melur	10
 Ytri-Skarðshnjúkur	65.3052	-18.2949	hnjúkur	10
-Ytri-Skarðshóll	65.9004	-17.2509	hóll	10
+Ytri-Skarðshóll	65.9007	-17.2500	hóll	10
 Ytri-Skarðsöxl	65.5048	-17.7601	öxl	10
 Ytri-Skarfaskerjavík	66.1125	-18.6095	vík	10
 Ytri-Skeiðhólmi	66.0959	-19.0884	graslendi	10
@@ -2675,8 +2675,8 @@ Ytri-Smjörbítill	66.3984	-16.4180	hnjúkur	10
 Ytri-Smjörbítlaflöt	66.3966	-16.4068	graslendi	10
 Ytri-Snása	66.0525	-17.3636	oddi	10
 Ytri-Sneiðingur	65.8995	-19.4177	brekka	10
-Ytri-Snjóbotnshnjúkur	64.9560	-13.9623	hnjúkur	10
-Ytri-Sölvagilshryggur	65.6453	-17.9117	hryggur	10
+Ytri-Snjóbotnshnjúkur	64.9558	-13.9622	hnjúkur	10
+Ytri-Sölvagilshryggur	65.6438	-17.9137	hryggur	10
 Ytri-Spillir	65.6059	-22.6905	nes	10
 Ytri-Spillir	65.3113	-22.6422	sker	10
 Ytri-Spillir	65.2826	-22.3764	sker	10
@@ -2691,11 +2691,11 @@ Ytri-Stallur	65.3358	-18.2303	hjalli	10
 Ytri-Stapar	64.3598	-21.9605	holt	10
 Ytri-Stapavík	66.0534	-22.7679	vík	10
 Ytri-Stapavíkurflös	66.2044	-17.1482	sker	10
-Ytri-Stapi	65.4636	-19.3026	stapi	10
+Ytri-Stapi	65.4636	-19.3033	stapi	10
 Ytri-Starartjarnir	65.6010	-20.8918	tjörn	10
 Ytri-Starrastaðahóll (Ytrihóll)	65.7145	-18.3719	hóll	10
 Ytri-Steinaklettur	65.1146	-22.7351	hólmi	10
-Ytri-Steinás	65.7098	-19.4594	ás	10
+Ytri-Steinás	65.7082	-19.4594	ás	10
 Ytri-Steinhöfði	65.4977	-14.5648	hæð	10
 Ytri-Stekkjafjara	65.0983	-13.5419	fjara	10
 Ytri-Stekkjarbás	64.9884	-13.8850	lending	10
@@ -2711,7 +2711,7 @@ Ytri-Stekkjarhagi	65.6177	-16.9156	graslendi	10
 Ytri-Stekkjarhellir	65.7331	-17.2365	hellir	10
 Ytri-Stekkjarhóll	65.4625	-18.1652	hóll	10
 Ytri-Stekkjarhóll	65.3514	-20.8789	holt	10
-Ytri-Stekkjarhóll	65.4005	-19.2662	hóll	10
+Ytri-Stekkjarhóll	65.4010	-19.2665	hóll	10
 Ytri-Stekkjarhryggsflaga	65.5107	-22.4886	sker	10
 Ytri-Stekkjarkrókur	66.4104	-16.5223	vík	10
 Ytri-Stekkjarlág (Neðri-Stekkjarlág)	65.7323	-17.2346	laut	10
@@ -2733,7 +2733,7 @@ Ytri-Strákur	66.1063	-17.8671	klettur	10
 Ytri-Straumey	65.8056	-17.2912	eyja	10
 Ytri-Strípur	64.9860	-13.8870	stapi	10
 Ytri-Strönd	65.3823	-22.7553	hólmi	10
-Ytri-Strýtuhóll	65.5707	-20.2586	hóll	10
+Ytri-Strýtuhóll	65.5702	-20.2581	hóll	10
 Ytri-Stykkisey	65.4631	-22.9406	eyja	10
 Ytri-Suðureyjarflaga	65.0713	-22.4839	hólmi	10
 Ytri-Súla	65.6154	-20.6324	drangur	10
@@ -2760,7 +2760,7 @@ Ytri-Tangi	65.7043	-21.4092	nes	10
 Ytri-Tangi	65.5968	-17.1055	nes	10
 Ytri-Tangi	65.6509	-14.4494	nes	10
 Ytri-teigur	64.7120	-21.3259	graslendi	10
-Ytri-Þaraósshóll	66.4862	-15.9315	hóll	10
+Ytri-Þaraósshóll	66.4866	-15.9316	hóll	10
 Ytri-Þjófadalir	65.8181	-19.3766	dalur	10
 Ytri-Þorbrandsstaðaklauf	65.6196	-15.0804	lægð	10
 Ytri-Þórðarbrekka	64.7102	-21.2442	brekka	10
@@ -2771,7 +2771,7 @@ Ytri-Þorsteinsbakki	64.0722	-20.2492	bakki	10
 Ytri-Þorsteinsstaðir	65.0595	-21.7269	mannvirkjaleifar - hús	10
 Ytri-Þrætuáshaus	64.6849	-21.9763	hæð	10
 Ytri-Þrándarvík	66.0884	-20.4103	vík	10
-Ytri-Þrephryggur	65.0941	-13.9054	hryggur	10
+Ytri-Þrephryggur	65.0925	-13.9038	hryggur	10
 Ytri-Þríhyrningur	65.2604	-14.4100	tún	10
 Ytri-Þríhyrningur	65.3810	-19.2135	tún	10
 Ytri-Þröskuldur	65.3888	-20.2412	skarð	10
@@ -2779,21 +2779,21 @@ Ytri-Þúfa	65.4923	-24.4377	hóll	10
 Ytri-Þúfa	65.1830	-14.7305	öxl	10
 Ytri-Þúfneyjarflögur	65.4143	-22.7387	sker	10
 Ytri-Þurárforós	63.9448	-21.2396	á	10
-Ytri-Þurrkhóll	65.3597	-19.1485	hóll	10
-Ytri-Þverdalshæð	65.7303	-17.2808	hóll	10
+Ytri-Þurrkhóll	65.3596	-19.1490	hóll	10
+Ytri-Þverdalshæð	65.7296	-17.2813	hóll	10
 Ytri-Þverdalur	65.7291	-17.2785	dalur	10
 Ytri-Þverklettar	65.5079	-14.2018	klettabelti	10
 Ytri-Timburgatnatindur (Nóntindur)	64.8289	-14.0184	tindur	10
 Ytri-Tinnuhnúkur	65.7661	-14.4466	hnjúkur	10
 Ytri-Tjarnarstæði	65.8757	-17.4406	tjarnasvæði	10
 Ytri-Tjarnhólahnjúkur	65.8169	-18.6922	hnjúkur	10
-Ytri-Tjarnhóll	65.3129	-20.9610	hóll	10
+Ytri-Tjarnhóll	65.3126	-20.9609	hóll	10
 Ytri-Tjörn	65.2790	-14.5110	tjörn	10
 Ytri-Tóftir	65.7628	-19.4499	mannvirkjaleifar - hús	10
 Ytri-Torfdalur	65.2003	-20.9017	dalur	10
-Ytri-Torfgrafarhóll	65.2331	-20.9020	hóll	10
+Ytri-Torfgrafarhóll	65.2332	-20.9017	hóll	10
 Ytri-Torfhóll	63.8502	-20.5424	hóll	10
-Ytri-Torfhóll	65.6383	-18.0846	hóll	10
+Ytri-Torfhóll	65.6385	-18.0845	hóll	10
 Ytri-Torfhvammsmelur	65.3666	-13.7544	melur	10
 Ytri-Torflæksbakki	65.5469	-13.8207	bakki	10
 Ytri-Torfnesfjara	64.9655	-13.8352	fjara	10
@@ -2807,12 +2807,12 @@ Ytri-Tvísteinar	65.9159	-18.0738	steinn	10
 Ytri-Ufsakollur	66.0415	-14.7195	hryggur	10
 Ytri-Undirhagar	65.8148	-17.3055	graslendi	10
 Ytri-Undirvöllur	65.5638	-19.4754	völlur	10
-Ytri-Uppsalahnjúkur	65.5624	-18.0004	hnjúkur	10
+Ytri-Uppsalahnjúkur	65.5625	-18.0006	hnjúkur	10
 Ytri-Urðarhóll	65.4772	-23.5519	hóll	10
 Ytri-Vaðbrekka	64.7057	-21.3443	brekka	10
 Ytri-Vaðlatangi	65.0968	-22.4395	hólmi	10
 Ytri-Vaðshólaeyri	65.7025	-17.3534	holt	10
-Ytri-Vallarhóll	63.8892	-20.2980	hóll	10
+Ytri-Vallarhóll	63.8889	-20.2982	hóll	10
 Ytri-Vallmór	65.8190	-17.4355	mói	10
 Ytri-Varmadalsbrekka	65.1598	-21.5549	brekka	10
 Ytri-Vatnadalur	66.1128	-23.5257	mannvirkjaleifar - hús	10
@@ -2827,7 +2827,7 @@ Ytri-Veiðileysusker	65.2549	-22.5151	sker	10
 Ytri-Veitugrund	65.1786	-22.3946	tún	10
 Ytri-Veitur	66.1690	-17.1728	mói	10
 Ytri-Víðar	65.3348	-15.0594	hlíð	10
-Ytri-Víðidalshöfði	65.3918	-14.2632	ás	10
+Ytri-Víðidalshöfði	65.3920	-14.2628	ás	10
 Ytri-Víðigilsfoss (Víðigilsfoss)	64.4555	-21.8331	foss	10
 Ytri-Víðihamrar	64.9584	-13.8557	klettabelti	10
 Ytri-Vík	64.9457	-23.4078	mannvirkjaleifar - hús	10
@@ -2843,9 +2843,9 @@ Ytri-Vogatangi	65.6363	-22.5501	tangi	10
 Ytri-Vogatöng	66.0170	-18.3900	sker	10
 Ytri-Volgudý	64.4906	-21.1510	volgra	10
 Ytri-Vörðuhóll	65.8615	-17.4126	hóll	10
-Ytri-Vörðuhóll	65.1289	-21.0318	hóll	10
+Ytri-Vörðuhóll	65.1289	-21.0317	hóll	10
 Ytri-Vörðuhóll	66.0850	-16.8528	hóll	10
-Ytri-Vörðuhóll	66.0566	-15.1178	hóll	10
+Ytri-Vörðuhóll	66.0568	-15.1176	hóll	10
 Ytri-Vörðumelur	65.7547	-17.4078	melur	10
 Ytri-Vörðumelur	65.7332	-19.1602	hóll	10
 Ytri-Vörðumelur	64.8910	-14.4791	melur	10
@@ -2855,10 +2855,10 @@ Ytri-Vothamralág	64.3686	-15.2533	laut	10
 Ytri-Votihvammur	65.3809	-17.3769	hvammur	10
 Ytri-Votiklettur	65.9143	-18.3338	klettur	10
 Ytrialda	66.0479	-16.3518	bakki	10
-Ytriás	65.1910	-20.7570	ás	10
-Ytriás	65.2714	-20.9390	ás	10
-Ytriás	65.5888	-20.1400	ás	10
-Ytriás	65.5736	-14.1742	ás	10
+Ytriás	65.1905	-20.7575	ás	10
+Ytriás	65.2710	-20.9388	ás	10
+Ytriás	65.5888	-20.1396	ás	10
+Ytriás	65.5737	-14.1746	ás	10
 Ytribæjarflaga	65.4295	-22.6802	mannvirkjaleifar - hús	10
 Ytribæjarflaga	65.4442	-22.6764	eyja	10
 Ytribæjarmýri	65.4431	-22.6421	mýri	10
@@ -2959,7 +2959,7 @@ Ytrihagi	65.9712	-18.1906	engjastykki	10
 Ytriháls	65.1343	-13.9372	háls	10
 Ytrihamar	65.6005	-17.0495	hamar	10
 Ytrihaus	65.2920	-22.3615	höfði	10
-Ytrihaus	63.8590	-18.1293	tindur	10
+Ytrihaus	63.8594	-18.1294	tindur	10
 Ytrihjalli	65.3550	-21.8304	hjalli	10
 Ytrihlein	66.2178	-16.4680	hlein	10
 Ytrihlein	65.2189	-13.6445	klettur	10
@@ -2967,30 +2967,30 @@ Ytrihlein	65.4123	-23.9212	hlein	10
 Ytrihlein	65.4660	-13.6413	hlein	10
 Ytrihlein	66.1646	-17.2730	hlein	10
 Ytrihnaus	66.3677	-23.0048	hæð	10
-Ytrihnaus	65.0198	-14.5575	hóll	10
+Ytrihnaus	65.0196	-14.5577	hóll	10
 Ytrihnaus	65.4518	-13.6866	hryggur	10
 Ytrihnjúkur	65.9301	-18.6055	hnjúkur	10
 Ytrihnjúkur	65.9616	-18.6025	hnjúkur	10
-Ytrihnjúkur	65.2923	-14.3033	hæð	10
+Ytrihnjúkur	65.2922	-14.3026	hæð	10
 Ytrihöfði	65.0779	-22.7331	höfði	10
-Ytrihöfði	64.6990	-20.8893	höfði	10
-Ytrihöfði	65.9292	-17.4441	höfði	10
+Ytrihöfði	64.6990	-20.8896	höfði	10
+Ytrihöfði	65.9291	-17.4443	höfði	10
 Ytrihöfði	65.5533	-14.5836	klettur	10
 Ytrihöfði	65.7637	-17.8656	hóll	10
-Ytrihólar	63.6704	-18.2984	hæð	10
+Ytrihólar	63.6704	-18.2988	hæð	10
 Ytrihólar	65.4761	-23.5629	hlíð	10
 Ytrihólkollur	65.5563	-13.8221	hóll	10
 Ytrihóll	63.8826	-20.2081	hóll	10
 Ytrihóll	65.5428	-17.3698	hóll	10
 Ytrihóll	65.7145	-18.3719	hóll	10
 Ytrihóll	65.1475	-21.0521	hóll	10
-Ytrihóll	64.1669	-15.8404	hóll	10
-Ytrihóll	65.6030	-20.7545	hóll	10
-Ytrihóll	65.5555	-13.8223	hóll	10
+Ytrihóll	64.1671	-15.8406	hóll	10
+Ytrihóll	65.6031	-20.7540	hóll	10
+Ytrihóll	65.5554	-13.8228	hóll	10
 Ytrihóll	65.6883	-17.6997	hóll	10
 Ytrihóll	65.1906	-15.2881	hóll	10
-Ytrihóll	65.4212	-19.2926	hóll	10
-Ytrihóll	65.3652	-19.1247	hóll	10
+Ytrihóll	65.4215	-19.2927	hóll	10
+Ytrihóll	65.3655	-19.1253	hóll	10
 Ytrihóll (Ytri-Rauðhóll)	65.6975	-14.8297	holt	10
 Ytrihólmi	63.8923	-20.2615	hólmi	10
 Ytrihólmi	65.4871	-13.8366	hólmi	10
@@ -3075,7 +3075,7 @@ Ytrisneiðingur	65.8226	-17.5010	slóði	10
 Ytrisneiðingur	66.1593	-17.2752	slakki	10
 Ytrisnös (Kofasnös)	65.6446	-20.6790	höfði	10
 Ytristallur	65.6267	-14.9609	hjalli	10
-Ytristapi	65.1290	-20.6298	hóll	10
+Ytristapi	65.1290	-20.6293	hóll	10
 Ytristeingarður	65.9136	-23.5618	hryggur	10
 Ytristekkur	66.1582	-17.2745	stekkur	10
 Ytristekkur	65.5674	-14.0704	stekkur	10

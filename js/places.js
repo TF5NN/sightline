@@ -274,14 +274,15 @@ export function searchPlaces({ query, entries = [], stations = [], center = null
 
 /**
  * Lazy loader for first-letter shards under `baseUrl` (default `data/places/`).
- * @param {{ baseUrl?: string, fetchImpl?: typeof fetch }} [options]
+ * @param {{ baseUrl?: string, fetchImpl?: typeof fetch, version?: string }} [options]
  */
-export function createPlaceSearcher({ baseUrl = 'data/places/', fetchImpl = globalThis.fetch } = {}) {
+export function createPlaceSearcher({ baseUrl = 'data/places/', fetchImpl = globalThis.fetch, version = '2' } = {}) {
   const shards = new Map(); // key -> Promise<entries>
+  const suffix = version ? `?v=${version}` : '';
 
   function loadShard(key) {
     if (!shards.has(key)) {
-      const promise = fetchImpl(`${baseUrl}${key}.tsv`)
+      const promise = fetchImpl(`${baseUrl}${key}.tsv${suffix}`)
         .then((resp) => {
           if (resp.status === 404) return [];
           if (!resp.ok) throw new Error(`HTTP ${resp.status}`);

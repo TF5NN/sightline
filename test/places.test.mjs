@@ -48,7 +48,8 @@ test('real IS 50V shards find Hatta, Esja, Þverfellshorn and rank Búrfell by p
   const hatta = searchPlaces({ query: 'hatta', entries: hShard });
   assert.equal(hatta[0].name, 'Hatta');
   assert.equal(hatta[0].kind, 'fjall');
-  assert.ok(Math.abs(hatta[0].lat - 63.4406) < 0.01 && Math.abs(hatta[0].lon - -19.0099) < 0.01);
+  // Snapped to Hatta's surveyed summit (~500 m), not the base polygon centroid down the west slope.
+  assert.ok(Math.abs(hatta[0].lat - 63.4406) < 0.002 && Math.abs(hatta[0].lon - -19.0067) < 0.002);
 
   const tShard = parseShard(readFileSync(new URL('../data/places/t.tsv', import.meta.url), 'utf8'));
   const thver = searchPlaces({ query: 'thverfellshorn', entries: tShard });

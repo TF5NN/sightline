@@ -5,19 +5,19 @@ Reykjavík	64.1431	-21.8663	byggðarkjarni	2000
 Reyðarfjörður	65.0343	-14.2291	byggðarkjarni	1000
 Reykhólar	65.4480	-22.2009	byggðarkjarni	1000
 Rif	64.9230	-23.8181	byggðarkjarni	1000
-Randarfjall	66.2205	-21.9709	fjall	500
+Randarfjall	66.2145	-22.0004	fjall	500
 Randir	65.8028	-16.9786	brún	500
 Rangá	65.3338	-14.5744	á	500
-Rangárhnjúkur	65.3239	-14.5900	hnjúkur	500
+Rangárhnjúkur	65.3237	-14.5913	hnjúkur	500
 Rangárvellir	63.8372	-20.2535	sveit	500
 Rani	65.1012	-15.3891	rani	500
 Rauðá	64.7301	-17.8483	á	500
 Rauðabergsheiði	64.0023	-17.6289	heiði	500
-Rauðafell	64.3219	-20.5711	fjall	500
+Rauðafell	64.3244	-20.5774	fjall	500
 Rauðalækur	63.8657	-20.4416	byggðarkjarni	500
-Rauðamelsfjall	64.8965	-22.3995	fjall	500
+Rauðamelsfjall	64.9049	-22.4844	fjall	500
 Rauðamelsheiði	64.9580	-22.1092	heiði	500
-Rauðamýrarfjall	65.8985	-22.2660	fjall	500
+Rauðamýrarfjall	65.8959	-22.2362	fjall	500
 Rauðanes	66.2484	-15.7206	nes	500
 Rauðseyjar	65.3161	-22.5691	eyjaklasi	500
 Rauðufossafjöll	63.9829	-19.4151	fjallgarður	500
@@ -29,17 +29,17 @@ Reykhólasveit	65.4565	-22.2301	sveit	500
 Reykholt	64.6644	-21.2910	byggðarkjarni	500
 Reykholt	64.1775	-20.4464	byggðarkjarni	500
 Reykjadalsá	64.6570	-21.2812	á	500
-Reykjafell (Hafrafell)	65.6139	-19.0268	fell	500
-Reykjafjall (Reykjaselsfjall)	65.3741	-19.4421	fjall	500
-Reykjafjöll	63.9243	-19.1378	fjall	500
+Reykjafell (Hafrafell)	65.6208	-19.0358	fell	500
+Reykjafjall (Reykjaselsfjall)	65.3825	-19.4598	fjall	500
+Reykjafjöll	63.9287	-19.1388	fjall	500
 Reykjahlíð	65.6428	-16.9120	byggðarkjarni	500
 Reykjakvísl (Mýrarkvísl)	65.9503	-17.3538	kvísl	500
-Reykjanesfjall	65.5026	-22.2393	fjall	500
+Reykjanesfjall	65.5086	-22.1900	fjall	500
 Reykjanesskagi	63.9287	-22.1233	skagi	500
 Reykjanestá	63.8005	-22.7043	tangi	500
 Reykjarfjarðarháls	65.9052	-22.4733	háls	500
-Reykjaselsfjall	65.3741	-19.4421	fjall	500
-Reynisfjall	63.4257	-19.0307	fjall	500
+Reykjaselsfjall	65.3825	-19.4598	fjall	500
+Reynisfjall	63.4316	-19.0444	fjall	500
 Reynisnes (Gjögurtá)	66.1752	-18.2691	nes	500
 Rifshæðavötn	66.4327	-16.1246	stöðuvatn	500
 Rjúpnaheiði	64.1656	-20.0755	heiði	500
@@ -71,7 +71,7 @@ Rauðá	64.1539	-19.7066	á	100
 Rauðá	65.9610	-14.9848	á	100
 Rauðá	63.8493	-17.9430	á	100
 Rauðá	65.6883	-17.4948	á	100
-Rauðabergsfjall	64.3512	-15.4546	fjall	100
+Rauðabergsfjall	64.3610	-15.4537	fjall	100
 Rauðafellsheiði	63.5681	-19.5613	heiði	100
 Rauðalækur	63.8544	-20.4740	lækur	100
 Rauðanúpslækir	65.9544	-14.9600	lækur	100
@@ -81,7 +81,7 @@ Rauðasandsgrunn	65.4163	-24.1070	fiskimið	100
 Rauðfossakvísl	64.0247	-19.3285	á	100
 Rauðhólahraun	66.2015	-16.1220	hraun	100
 Rauðkollakvísl	64.5309	-19.2219	kvísl	100
-Rauðnefsstaðafjall	63.8203	-19.8030	fjall	100
+Rauðnefsstaðafjall	63.8147	-19.7508	fjall	100
 Rauðsgil	64.6264	-21.1644	gil	100
 Raufarhafnarheiði	66.4740	-16.1366	heiði	100
 Refsá	65.2527	-19.6267	á	100
@@ -91,7 +91,7 @@ Reifsdalur	64.4373	-15.1339	dalur	100
 Reiphólsfjöll	65.6735	-22.3422	fjallgarður	100
 Reipsdalur (Reifsdalur)	64.4373	-15.1339	dalur	100
 Reistará	65.8198	-18.2823	á	100
-Reitsfjall	65.9731	-19.1923	fjall	100
+Reitsfjall	65.9666	-19.1856	fjall	100
 Remba	65.0700	-14.6785	slóði	100
 Réttarmúli	64.7990	-21.7314	rani	100
 Reyðará	66.1627	-18.8022	á	100
@@ -104,8 +104,8 @@ Reykjadalsá	64.9564	-21.4636	á	100
 Reykjadalsá	65.7095	-17.3569	á	100
 Reykjadalsgötur (Ljótsstaðagata)	65.6998	-17.2613	slóði	100
 Reykjadalur	65.7427	-17.3930	dalur	100
-Reykjafjall	65.5597	-17.7966	fjall	100
-Reykjafjall	65.8855	-17.2771	fjall	100
+Reykjafjall	65.5538	-17.8036	fjall	100
+Reykjafjall	65.8732	-17.2726	fjall	100
 Reykjaháls	64.5090	-21.1469	háls	100
 Reykjahlíðarheiði	65.6751	-16.9237	heiði	100
 Reykjakvísl	65.8757	-17.3350	kvísl	100
@@ -117,18 +117,18 @@ Reykjaströnd	65.8232	-19.6869	sveit	100
 Reynisdjúp	63.2695	-18.7990	fiskimið	100
 Reynistaðafjöll (Staðarfjöll)	65.6374	-19.7288	heiði	100
 Reynistaðará	65.6645	-19.5694	á	100
-Reynivallafjall	64.1480	-16.0242	fjall	100
-Reynivallaháls	64.3506	-21.5442	fjall	100
+Reynivallafjall	64.1634	-16.0757	fjall	100
+Reynivallaháls	64.3499	-21.5231	fjall	100
 Rif (Þingeyrarif)	65.5464	-20.4968	rif	100
 Rifsbanki	67.0347	-15.8894	fiskimið	100
-Rimar	65.8755	-18.4920	fjall	100
+Rimar	65.8655	-18.4950	fjall	100
 Rjúkandi	65.4149	-15.0659	kvísl	100
 Rjúpnabrekkukvísl	64.7596	-17.5723	á	100
-Rjúpnafell	65.3764	-21.4878	fell	100
+Rjúpnafell	65.3740	-21.4853	fell	100
 Röst	65.1222	-22.4079	sund	100
 Röstin	65.4876	-24.6662	fiskimið	100
 Rottuhola	64.9188	-24.1570	fiskimið	100
-Rugludalsbunga	65.3079	-19.7191	hæð	100
+Rugludalsbunga	65.2945	-19.7094	hæð	100
 Rugludalskvísl	65.3223	-19.7076	á	100
 Rúnkaklettur (Klettur)	63.8048	-21.4381	mið	100
 Runukvísl	65.1548	-18.7177	á	100
@@ -154,17 +154,17 @@ Raftviðarhlíð	64.2874	-20.9770	hlíð	50
 Ragnarsgil (Rangárgil)	65.5791	-23.8349	gil	50
 Rákar	65.0472	-14.0526	klettabelti	50
 Rakkadalslaut	66.1841	-17.1868	laut	50
-Rakkanesfjall	66.3901	-15.7066	fjall	50
+Rakkanesfjall	66.3854	-15.6994	fjall	50
 Raknadalsá	65.5591	-23.8700	á	50
 Raknadalshlíð	65.5642	-23.9122	hlíð	50
-Ranafell	65.8327	-20.1076	fell	50
+Ranafell	65.8324	-20.1067	fell	50
 Ranaflói	65.3605	-15.4570	mýri	50
 Ranagil	65.0296	-14.4128	gil	50
 Ranagil	63.5192	-19.1185	gil	50
 Ranalækur	65.2850	-20.0459	lækur	50
 Ranalækur	65.3729	-15.4736	lækur	50
 Ranalækur	63.5021	-18.3549	lækur	50
-Ranar	64.6103	-14.7618	fjall	50
+Ranar	64.6019	-14.7588	fjall	50
 Ránargil	65.2625	-21.8364	gil	50
 Ranasporður	66.0236	-16.4285	rani	50
 Ranasporður	65.1515	-15.3213	háls	50
@@ -214,7 +214,7 @@ Rangmiga	65.2166	-13.6859	á	50
 Rani	65.2861	-20.0517	rani	50
 Rani	64.4198	-15.2560	rani	50
 Rani	65.5455	-18.8809	rani	50
-Rani	63.5465	-19.3514	fjall	50
+Rani	63.5475	-19.3502	fjall	50
 Rás	63.6075	-17.9837	lækur	50
 Rás	63.7949	-18.4788	kvísl	50
 Rás	63.8120	-18.0524	lækur	50
@@ -232,13 +232,13 @@ Rauðabergsá	64.9096	-14.7241	á	50
 Rauðabergsfjara	63.7591	-17.4746	fjara	50
 Rauðabergshraun	63.9409	-17.6254	hraun	50
 Rauðabergslækur	65.0917	-21.1726	lækur	50
-Rauðaborg	66.3634	-22.3173	fjall	50
+Rauðaborg	66.3678	-22.3118	fjall	50
 Rauðaborg	65.5131	-22.1535	klettabelti	50
-Rauðafell	65.4401	-17.3120	fell	50
-Rauðafell	63.5642	-19.5704	fell	50
-Rauðafell	64.6841	-19.7602	fell	50
-Rauðafell	65.6181	-22.1636	fell	50
-Rauðafell	65.0177	-18.7387	fell	50
+Rauðafell	65.4370	-17.3123	fell	50
+Rauðafell	63.5765	-19.5667	fell	50
+Rauðafell	64.6857	-19.7563	fell	50
+Rauðafell	65.6250	-22.1624	fell	50
+Rauðafell	65.0165	-18.7331	fell	50
 Rauðafellsborgir	65.7534	-16.8518	bjarg	50
 Rauðafellsdalur	65.5252	-21.8041	dalur	50
 Rauðafellsmýri	65.4420	-17.2967	mýri	50
@@ -252,11 +252,11 @@ Rauðagilshnjúkur	65.6678	-19.8731	hnjúkur	50
 Rauðagilshorn (Rauðagilshnjúkur)	65.6678	-19.8731	hnjúkur	50
 Rauðagilslækur	65.6628	-19.8655	lækur	50
 Rauðagilslækur	65.7438	-19.9212	lækur	50
-Rauðahnúkafjall	64.4932	-21.7996	fjall	50
+Rauðahnúkafjall	64.4854	-21.8115	fjall	50
 Rauðakúla	64.9085	-22.4868	hæð	50
-Rauðakúla	64.9164	-22.6738	hæð	50
-Rauðakúla	64.7156	-17.8514	tindur	50
-Rauðakúlur	64.8723	-23.2146	fjall	50
+Rauðakúla	64.9147	-22.6733	hæð	50
+Rauðakúla	64.7151	-17.8528	tindur	50
+Rauðakúlur	64.8746	-23.2172	fjall	50
 Rauðalækjarkelda	65.5731	-20.2874	kelda	50
 Rauðalækur	63.4393	-19.0979	lækur	50
 Rauðalækur	64.6801	-14.3563	lækur	50
@@ -276,15 +276,15 @@ Rauðasíki	65.3641	-21.8280	lækur	50
 Rauðaskriða	65.1011	-14.5114	skriða	50
 Rauðáslækur	64.9312	-15.0423	lækur	50
 Rauðáslækur (Áslækur)	64.1336	-20.2793	lækur	50
-Rauðavíkurfjall	66.0318	-17.7316	fjall	50
+Rauðavíkurfjall	66.0247	-17.7608	fjall	50
 Rauðfossar	63.7460	-19.6666	brún	50
 Rauðgil	63.9083	-22.2975	gil	50
 Rauðhálsahraun	64.8436	-22.2627	hraun	50
 Rauðhálsar	65.8721	-17.1912	háls	50
 Rauðhálsar	64.7748	-21.9932	háls	50
-Rauðhellrar	64.0823	-16.9908	fjall	50
+Rauðhellrar	64.0888	-16.9962	fjall	50
 Rauðhólaá	65.6948	-14.8238	á	50
-Rauðhólafjall	65.6775	-14.7846	fjall	50
+Rauðhólafjall	65.6695	-14.7577	fjall	50
 Rauðhólagata	65.6925	-17.6096	slóði	50
 Rauðhólahraun	64.0345	-20.9101	hraun	50
 Rauðhólalág	65.8640	-17.4379	engjastykki	50
@@ -293,23 +293,23 @@ Rauðhólamýri	65.5621	-17.3857	mýri	50
 Rauðhólanes	65.7022	-14.8452	graslendi	50
 Rauðhólar	64.9515	-21.0648	hóll	50
 Rauðhólar	64.8806	-22.8921	hóll	50
-Rauðhólar	65.0441	-18.7477	hóll	50
-Rauðhólar	64.0602	-17.9278	hóll	50
+Rauðhólar	65.0397	-18.7480	hóll	50
+Rauðhólar	64.0667	-17.9098	hóll	50
 Rauðhólar	66.1967	-16.1158	eldstöð	50
 Rauðhólar	64.0950	-21.7575	gígaröð	50
 Rauðhólsbotnar	63.9665	-18.0738	botn	50
 Rauðhólsbotnar	63.8053	-18.3289	botn	50
-Rauðhólsbotnasker	63.8059	-18.3032	hæð	50
+Rauðhólsbotnasker	63.8019	-18.2966	hæð	50
 Rauðhólsbruni	65.8968	-17.4529	hraun	50
 Rauðhólsgata	65.8942	-17.4722	gönguslóði	50
 Rauðhólsgil	64.2119	-21.5436	gil	50
 Rauðholtsblá	65.4865	-14.2749	votlendi	50
 Rauðholtsdalur	65.4921	-14.2592	drag	50
-Rauðhryggur	64.8353	-23.6282	hryggur	50
+Rauðhryggur	64.8377	-23.6338	hryggur	50
 Rauðhúfugil	64.2717	-21.4476	gil	50
 Rauðibotn	63.6717	-18.2855	lækur	50
 Rauðihjalli	66.0583	-22.3756	hjalli	50
-Rauðihnúkur	64.0494	-18.4272	hnjúkur	50
+Rauðihnúkur	64.0502	-18.4233	hnjúkur	50
 Rauðilækur	63.9559	-20.8628	lækur	50
 Rauðilækur	64.2394	-20.2018	lækur	50
 Rauðilækur	63.9511	-20.9007	lækur	50
@@ -337,26 +337,26 @@ Rauðilækur	64.0683	-20.4015	lækur	50
 Rauðilækur	65.7312	-19.3932	lækur	50
 Rauðilækur (Rauðalækur)	64.5754	-21.5924	lækur	50
 Rauðilækur (Rauðslækur)	65.5598	-17.3751	lækur	50
-Rauðinúpur	66.5038	-16.5375	höfði	50
-Rauðinúpur	65.4763	-16.0184	fjall	50
-Rauðinúpur	65.9881	-22.0617	hnjúkur	50
+Rauðinúpur	66.5058	-16.5331	höfði	50
+Rauðinúpur	65.4743	-16.0130	fjall	50
+Rauðinúpur	65.9870	-22.0663	hnjúkur	50
 Rauðiskurður	63.9623	-20.8089	skurður	50
 Rauðitindur	65.0751	-13.8121	tindur	50
-Rauðkembingar	64.0165	-19.5668	fjall	50
+Rauðkembingar	64.0088	-19.5765	fjall	50
 Rauðkollabrún	64.5537	-19.2502	brún	50
-Rauðkollur	66.0163	-23.1227	fjall	50
+Rauðkollur	66.0226	-23.1254	fjall	50
 Rauðkugil	64.7523	-20.8914	gil	50
 Rauðkuskurður	65.0912	-21.0250	lækur	50
 Rauðnefsstaðaskarð	63.7510	-19.8685	skarð	50
 Rauðölduhnúkur	63.9719	-19.7922	holt	50
 Rauðsá	65.4969	-23.2698	á	50
 Rauðsdalsá	65.4939	-23.2562	á	50
-Rauðsdalsfjall	65.5013	-23.2889	fjall	50
+Rauðsdalsfjall	65.5076	-23.2891	fjall	50
 Rauðsdalsskörð	65.4936	-23.2722	skarð	50
 Rauðsdalur	64.8035	-21.9898	dalur	50
 Rauðsdalur	65.4990	-23.2638	dalur	50
 Rauðseyjar	65.3167	-22.5788	eyjaklasi	50
-Rauðsfjall	64.3785	-15.0217	fjall	50
+Rauðsfjall	64.3823	-15.0292	fjall	50
 Rauðsgil	65.2783	-21.8316	gil	50
 Rauðsgil	65.6589	-19.1054	gil	50
 Rauðsgil	64.3780	-14.9976	gil	50
@@ -374,7 +374,7 @@ Rauðslækur	65.7528	-17.2819	lækur	50
 Rauðslækur	65.5598	-17.3751	lækur	50
 Rauðslækur	65.6441	-17.3819	lækur	50
 Rauðsopnuskurður	63.9136	-21.1863	skurður	50
-Rauðsstaðafjall	65.7929	-23.2154	fjall	50
+Rauðsstaðafjall	65.7995	-23.2172	fjall	50
 Rauðsteinagil	64.8856	-21.5082	gil	50
 Rauðsteinalækur	64.9148	-22.8766	lækur	50
 Rauðubjallar	63.9248	-19.8217	gígur	50
@@ -383,7 +383,7 @@ Rauðuborgir	65.5920	-16.4762	klöpp	50
 Rauðuflög	64.1145	-21.2679	graslendi	50
 Rauðufossalækir	63.7842	-18.2528	lækur	50
 Rauðugljúfur	65.0763	-21.6292	gljúfur	50
-Rauðuhnúkar	64.0175	-21.6248	hnjúkur	50
+Rauðuhnúkar	64.0203	-21.6185	hnjúkur	50
 Rauðukambar	64.1688	-19.8037	hryggur	50
 Rauðumelar	64.5505	-15.2902	melur	50
 Rauðunúpadalur	65.4833	-15.9997	dalur	50
@@ -393,12 +393,12 @@ Rauðuskriðukinnar	65.4671	-18.6047	hlíð	50
 Rauðuskriður	65.5388	-14.6280	skriða	50
 Rauðutindar	64.6982	-16.5254	tindur	50
 Rauðuvörðulækur	64.7429	-20.9197	lækur	50
-Raufarfell	63.5629	-19.5965	fell	50
+Raufarfell	63.5595	-19.5892	fell	50
 Raufarfellstungur (Lambatunga)	63.5811	-19.6023	rani	50
 Raufargil	63.5446	-18.9547	gil	50
 Raufarhafnarvötn	66.4515	-16.0943	vatnasvæði	50
 Refasveit	65.6933	-20.2664	sveit	50
-Refkelshöfði	65.1983	-19.8983	höfði	50
+Refkelshöfði	65.1978	-19.8916	höfði	50
 Refkelslækur	65.2139	-19.9153	lækur	50
 Refkelsvatn	65.2011	-19.9196	stöðuvatn	50
 Refsá	66.0480	-18.2644	á	50
@@ -408,20 +408,20 @@ Refsárskarð	66.0501	-18.2192	skarð	50
 Refshali	65.8754	-20.1378	rani	50
 Refshöfðalækur	65.3650	-14.7775	lækur	50
 Refslækur	65.4792	-14.6651	lækur	50
-Refsstaðarfjall	65.6451	-14.8139	fjall	50
+Refsstaðarfjall	65.6340	-14.7870	fjall	50
 Refsveina	64.8784	-20.5503	á	50
 Refsvina (Refsveina)	64.8784	-20.5503	á	50
-Reftjarnabunga	65.2244	-19.6500	hæð	50
+Reftjarnabunga	65.2245	-19.6535	hæð	50
 Reiðaraxlaflói	65.9984	-15.2844	flói	50
 Reiðaraxlir	65.9943	-15.3052	öxl	50
 Reiðaröxl	65.8525	-14.9073	öxl	50
 Reiðgil	65.4670	-18.8217	gil	50
 Reiðgil	65.9416	-16.0194	gil	50
-Reiðgilshnjúkur	65.4801	-18.8314	hnjúkur	50
+Reiðgilshnjúkur	65.4848	-18.8245	hnjúkur	50
 Reiðgilskvísl	65.9484	-15.9544	kvísl	50
 Reiðgilslækur	65.4721	-18.8171	lækur	50
 Reiðgötuás	64.6396	-22.1155	hæð	50
-Reiðgötuhryggur	65.2267	-21.1905	ás	50
+Reiðgötuhryggur	65.2258	-21.1875	ás	50
 Reiðgötur	65.7588	-18.2115	slóði	50
 Reiðgötur	65.8556	-17.8822	slóði	50
 Reiðgötur	65.8966	-17.8423	slóði	50
@@ -433,7 +433,7 @@ Reiðhólskvísl	65.6146	-14.4416	árfarvegur	50
 Reiðlág	65.7619	-23.4524	lág	50
 Reiðskarð	65.7813	-19.8921	skarð	50
 Reiðskarð	63.9648	-22.4033	laut	50
-Reiður	65.8837	-16.2552	fjall	50
+Reiður	65.8785	-16.2548	fjall	50
 Reiðvegur	65.3801	-19.2097	slóði	50
 Reifsgljúfur	64.4315	-15.1087	gljúfur	50
 Reifsnes	64.4370	-15.1179	rani	50
@@ -441,25 +441,25 @@ Reifstindsgil	64.4284	-15.2338	gil	50
 Reindalsheiði	64.9066	-14.2117	heiði	50
 Reipstindsgil (Reifstindsgil)	64.4284	-15.2338	gil	50
 Reisnigil (Reistingsgil)	63.8965	-18.5357	gil	50
-Reistarárfjall	65.8369	-18.3062	fjall	50
+Reistarárfjall	65.8271	-18.3015	fjall	50
 Reistarárskarð	65.8209	-18.3094	skarð	50
 Reistingsgil	63.8965	-18.5357	gil	50
 Reitar	65.4125	-18.9216	botn	50
-Reithólar	65.6591	-18.2384	hóll	50
-Reitsfjall	65.5392	-17.9605	fjall	50
+Reithólar	65.6579	-18.2497	hóll	50
+Reitsfjall	65.5182	-17.9709	fjall	50
 Reitsgil	65.2816	-18.2696	gil	50
 Reitsgil (Merkjagil)	65.7247	-19.1448	gil	50
-Reitshnjúkur (Dagmálahnjúkur)	65.5999	-17.9418	hnjúkur	50
+Reitshnjúkur (Dagmálahnjúkur)	65.5994	-17.9254	hnjúkur	50
 Reitur	65.5278	-17.6121	hlíð	50
 Reitur	65.1972	-18.9252	hlíð	50
-Reitur (Reitsfjall)	65.5392	-17.9605	fjall	50
+Reitur (Reitsfjall)	65.5182	-17.9709	fjall	50
 Reiturinn	65.5960	-17.9722	engjastykki	50
 Reiturinn	65.7279	-18.3329	graslendi	50
 Reká	66.1140	-17.2365	á	50
 Rekavatn	66.0839	-20.3629	stöðuvatn	50
 Rekavíkurá	66.4260	-22.5324	lækur	50
 Rekavíkurdalur	66.4275	-22.5273	dalur	50
-Rekavíkurfjall	66.4348	-22.5436	fjall	50
+Rekavíkurfjall	66.4378	-22.5450	fjall	50
 Rekavíkurvatn	66.4184	-23.0398	stöðuvatn	50
 Reki	66.1297	-16.7917	rif	50
 Rekstrargötur	64.0367	-20.4993	slóði	50
@@ -467,7 +467,7 @@ Rekstrargötur (Kvöldrekstrargötur)	64.1806	-20.5508	slóði	50
 Rekstrarhjalli	65.1762	-13.7186	hjalli	50
 Rekstrarhryggur	65.7395	-19.1101	hryggur	50
 Rekstrarmelur	66.4972	-16.1651	melur	50
-Rembingur	66.0187	-23.2789	fjall	50
+Rembingur	66.0188	-23.2751	fjall	50
 Remundargil	63.5322	-18.8670	gil	50
 Renna	65.5404	-17.0249	árfarvegur	50
 Rennsli	64.4828	-22.1321	stöðuvatn	50
@@ -479,8 +479,8 @@ Réttaneshraun	63.9693	-20.0634	hraun	50
 Réttarás	64.5865	-21.8999	ás	50
 Réttarbrekkur	64.1365	-20.8090	brekka	50
 Réttardalur	65.4622	-14.5483	skora	50
-Réttarfell	63.8008	-18.5925	fell	50
-Réttarfell	65.8391	-19.9744	fell	50
+Réttarfell	63.8004	-18.5944	fell	50
+Réttarfell	65.8384	-19.9731	fell	50
 Réttargil	65.0574	-21.2925	gil	50
 Réttargil	65.1653	-20.6802	gil	50
 Réttargil	65.7078	-23.7146	gil	50
@@ -529,14 +529,14 @@ Reyðarárbotnamelur	66.0124	-17.1853	melur	50
 Reyðarárdalur	64.4370	-14.7655	dalur	50
 Reyðarárflötur	66.0510	-17.2602	mói	50
 Reyðarárgil	66.0765	-17.3090	gil	50
-Reyðarbarmur	64.2250	-20.8853	fjall	50
+Reyðarbarmur	64.2341	-20.8824	fjall	50
 Reyðardalsá	66.3874	-22.9587	á	50
-Reyðardalsmúli	66.3775	-22.9564	fjall	50
+Reyðardalsmúli	66.3742	-22.9607	fjall	50
 Reyðardalur	66.3809	-22.9288	dalur	50
-Reyðarfell	65.9842	-21.4662	fell	50
-Reyðarfell	64.5641	-21.2787	fell	50
-Reyðarfell	65.1324	-18.5693	fell	50
-Reyðarfjall	64.9215	-13.7229	fjall	50
+Reyðarfell	65.9851	-21.4725	fell	50
+Reyðarfell	64.5626	-21.2803	fell	50
+Reyðarfell	65.1304	-18.5663	fell	50
+Reyðarfjall	64.9208	-13.7174	fjall	50
 Reyðarlækur	65.6029	-23.7711	lækur	50
 Reyðarlækur	64.7360	-22.2254	lækur	50
 Reyðarlækur	65.8454	-14.8945	lækur	50
@@ -550,7 +550,7 @@ Reyká	64.8857	-20.3269	á	50
 Reyká	65.5777	-18.1240	á	50
 Reykárbotnar	65.5826	-18.1894	botn	50
 Reykhálsgil	64.4014	-14.9561	gil	50
-Reykholt	64.1532	-19.8303	fell	50
+Reykholt	64.1521	-19.8303	fell	50
 Reykholtsdalur	64.6493	-21.2821	dalur	50
 Reykholtssel	64.7628	-21.1704	sel	50
 Reykholtsselslækur	64.5971	-21.2844	lækur	50
@@ -560,7 +560,7 @@ Reykjaá	65.5784	-17.7990	á	50
 Reykjaá	64.1488	-21.6323	á	50
 Reykjaá	66.0748	-19.0505	á	50
 Reykjaaurar	65.1593	-13.8078	hjalli	50
-Reykjaborg	64.4957	-21.1466	hæð	50
+Reykjaborg	64.4970	-21.1506	hæð	50
 Reykjabót	65.5509	-20.2024	graslendi	50
 Reykjadalir	63.9702	-19.2590	dalur	50
 Reykjadalsá	64.0360	-21.2213	á	50
@@ -571,9 +571,9 @@ Reykjadalur	65.1642	-13.8266	dalur	50
 Reykjadalur	65.8612	-19.7698	dalur	50
 Reykjadalur	64.0351	-21.2241	dalur	50
 Reykjadalur	65.9400	-18.7641	dalur	50
-Reykjafell	64.1584	-21.6307	fell	50
-Reykjafjall	64.0064	-21.1605	fjall	50
-Reykjafjall (Reykjafell)	64.1584	-21.6307	fell	50
+Reykjafell	64.1587	-21.6342	fell	50
+Reykjafjall	64.0210	-21.1626	fjall	50
+Reykjafjall (Reykjafell)	64.1587	-21.6342	fell	50
 Reykjagata	65.9074	-17.3768	gönguslóði	50
 Reykjagil	65.9547	-22.6900	gil	50
 Reykjagil	65.6664	-19.0546	gil	50
@@ -583,44 +583,44 @@ Reykjagötur	64.1907	-20.5195	slóði	50
 Reykjaheiði	65.9686	-18.7043	heiði	50
 Reykjaheiði	64.0354	-20.4359	graslendi	50
 Reykjahlíðarnámur (Hlíðarnámur)	65.6325	-16.8083	hverasvæði	50
-Reykjahnjúkur	65.6468	-19.1170	fjall	50
+Reykjahnjúkur	65.6396	-19.1237	fjall	50
 Reykjalækur	65.5898	-17.7759	lækur	50
 Reykjamelar	65.1935	-13.8397	melur	50
 Reykjanes	65.4582	-22.2179	nes	50
 Reykjanes	65.9989	-21.3435	nes	50
-Reykjaneshyrna	66.0232	-21.4011	fjall	50
+Reykjaneshyrna	66.0239	-21.3996	fjall	50
 Reykjanesmýri	64.1106	-20.5937	mýri	50
 Reykjanesströnd	66.0125	-21.3629	strönd	50
 Reykjarfjarðará	65.6098	-23.4600	á	50
 Reykjarfjarðardalur	65.9633	-21.6281	dalur	50
 Reykjarfjarðardalur	65.8890	-22.4650	dalur	50
 Reykjarfjarðardalur	65.6111	-23.4623	dalur	50
-Reykjarfjarðarfjall	65.9761	-21.5649	fjall	50
+Reykjarfjarðarfjall	65.9779	-21.5672	fjall	50
 Reykjarfjarðarháls	66.2333	-22.1420	háls	50
 Reykjarfjarðarskarð	65.5829	-23.4552	skarð	50
 Reykjarfjörður	65.6358	-23.4828	fjörður	50
 Reykjarfjörður	65.9115	-22.4417	fjörður	50
 Reykjarhóll	65.8604	-19.3637	hóll	50
-Reykjarhóll	65.5556	-19.4589	hóll	50
+Reykjarhóll	65.5558	-19.4574	hóll	50
 Reykjarnes (Reykjanes)	65.9989	-21.3435	nes	50
-Reykjarneshyrna (Reykjaneshyrna)	66.0232	-21.4011	fjall	50
+Reykjarneshyrna (Reykjaneshyrna)	66.0239	-21.3996	fjall	50
 Reykjarönd	65.5899	-17.7727	bakki	50
 Reykjarvíkurá	65.7136	-21.5617	á	50
-Reykjarvíkurfjall	65.7927	-21.4154	fjall	50
+Reykjarvíkurfjall	65.7932	-21.4213	fjall	50
 Reykjasandur	64.0461	-20.4603	sandur	50
 Reykjaselskvísl	64.4372	-21.1211	lækur	50
 Reykjaskarð	65.5571	-19.5937	skarð	50
 Reykjaskarð	65.5761	-17.8064	skarð	50
 Reykjaskógur	65.5373	-17.7640	skógur	50
 Reykjaskógur	64.2533	-20.5026	kjarr	50
-Reykjasúla	65.1776	-13.8578	fjall	50
-Reykjatunga	65.4852	-19.3544	hæð	50
+Reykjasúla	65.1715	-13.8507	fjall	50
+Reykjatunga	65.4851	-19.3475	hæð	50
 Reykjavallahall	66.1917	-17.0002	brekka	50
 Reynhólagötur	65.3086	-20.9037	gönguslóði	50
-Reynifellsalda	63.7969	-19.9945	fell	50
+Reynifellsalda	63.7989	-19.9922	fell	50
 Reynihlíð	65.7665	-23.3090	hlíð	50
 Reynishverfi	63.4264	-19.0846	sveit	50
-Reynisvatnsás	64.1258	-21.7119	ás	50
+Reynisvatnsás	64.1258	-21.7140	ás	50
 Reynisvatnsheiði	64.1132	-21.7144	heiði	50
 Riðavíkurbunga	65.3118	-19.8664	hæð	50
 Riðulækur	64.9315	-22.5005	lækur	50
@@ -629,26 +629,26 @@ Rif	65.5533	-24.3715	strönd	50
 Rifáll	63.7735	-18.4500	kvísl	50
 Rifgarðslækur	65.1564	-21.6442	lækur	50
 Rifgirðingar	65.0988	-22.4848	eyja	50
-Rifnihnjúkur	64.9334	-16.3611	hnjúkur	50
+Rifnihnjúkur	64.9314	-16.3642	hnjúkur	50
 Rifslækur	66.5002	-16.1878	lækur	50
 Rifslækur	66.5183	-16.1572	lækur	50
 Rifsmalir	66.5166	-16.2032	bakki	50
 Rifsnes	66.0826	-20.4113	nes	50
 Riftúnslækur	63.9563	-21.2673	lækur	50
-Rílutungnafjall	64.4559	-14.7621	fjall	50
+Rílutungnafjall	64.4666	-14.7669	fjall	50
 Rílutungnahamrar	64.4429	-14.7687	hamar	50
 Rimadalur	65.2202	-13.7454	dalur	50
 Rimahryggur	65.2124	-13.7487	hryggur	50
 Rimahryggur	65.7133	-24.0682	hryggur	50
 Rimaklofningar	64.2048	-20.5433	mýri	50
 Rimalækur	65.2072	-13.7513	lækur	50
-Rimamúli	65.6513	-23.8778	fjall	50
+Rimamúli	65.6506	-23.8706	fjall	50
 Rimar (Hálfnaðarhúsmýri)	63.8901	-21.1818	mýri	50
 Rimateigur	64.2198	-20.6028	graslendi	50
 Rimhúsaáll	63.5531	-19.8486	lækur	50
 Rimhúskelda	64.0619	-20.6189	kelda	50
 Rimi	65.5594	-14.1634	hryggur	50
-Rimi	65.6575	-18.7548	fjall	50
+Rimi	65.6539	-18.7484	fjall	50
 Rindar	65.7899	-17.3984	melur	50
 Rípa	66.0734	-16.4180	árfarvegur	50
 Rípureyja	65.6558	-19.4182	eyja	50
@@ -672,19 +672,19 @@ Rjúkandi	65.8642	-22.8567	á	50
 Rjúkandisá	66.1191	-22.5303	á	50
 Rjúkandisdalur	66.1232	-22.5221	dalur	50
 Rjúkindalækur	65.1813	-13.7990	lækur	50
-Rjúpnaás	65.4446	-20.3830	ás	50
+Rjúpnaás	65.4367	-20.3778	ás	50
 Rjúpnaborg	64.6823	-21.2791	klettabelti	50
 Rjúpnaborgir	64.8774	-23.7463	klettur	50
 Rjúpnabotnar	64.7811	-14.3002	brekka	50
 Rjúpnabrekka	64.7340	-17.5240	hlíð	50
 Rjúpnabrekkujökull	64.7019	-17.5312	jökull	50
 Rjúpnabringur	64.5123	-21.0479	hlíð	50
-Rjúpnadalahólar	64.0467	-21.6262	hóll	50
+Rjúpnadalahólar	64.0452	-21.6255	hóll	50
 Rjúpnadalahraun (Vífilsfellshraun)	64.0472	-21.6026	hraun	50
 Rjúpnadalir	63.8498	-18.1651	dalur	50
 Rjúpnadalir	64.0442	-21.6344	dalur	50
 Rjúpnadalir	65.7368	-19.2931	dalur	50
-Rjúpnadalsfjall	64.4676	-14.6505	fjall	50
+Rjúpnadalsfjall	64.4653	-14.6588	fjall	50
 Rjúpnadalslækur	63.8454	-18.1549	lækur	50
 Rjúpnadalur	65.5074	-21.6154	dalur	50
 Rjúpnadalur	65.6586	-20.0645	dalur	50
@@ -692,13 +692,13 @@ Rjúpnadalur	65.7830	-22.7868	dalur	50
 Rjúpnadalur	65.5534	-19.7884	dalur	50
 Rjúpnadalur	64.4744	-14.6431	dalur	50
 Rjúpnadalur	65.6557	-23.7776	dalur	50
-Rjúpnafell	65.6772	-15.1507	fell	50
-Rjúpnafell	65.0993	-21.3322	fell	50
-Rjúpnafell	64.8437	-19.4652	fell	50
-Rjúpnafell	63.6278	-18.6690	fell	50
-Rjúpnafell	65.5078	-22.1890	fell	50
-Rjúpnafell	65.1928	-22.3796	fell	50
-Rjúpnafell	65.3523	-20.0850	fell	50
+Rjúpnafell	65.6745	-15.1493	fell	50
+Rjúpnafell	65.0997	-21.3313	fell	50
+Rjúpnafell	64.8430	-19.4612	fell	50
+Rjúpnafell	63.6344	-18.6691	fell	50
+Rjúpnafell	65.5086	-22.1900	fell	50
+Rjúpnafell	65.1939	-22.3708	fell	50
+Rjúpnafell	65.3512	-20.0866	fell	50
 Rjúpnafellsgil	63.7030	-19.4144	gil	50
 Rjúpnafellsgjá	65.3322	-21.4992	gjá	50
 Rjúpnafellsmýrar	65.6652	-15.1286	votlendi	50
@@ -717,7 +717,7 @@ Rjúpnholt	64.8164	-22.5347	holt	50
 Rjúpuá	63.7429	-18.6213	á	50
 Röð	65.1869	-13.6441	klettabelti	50
 Róðhólsgil	65.9906	-19.3644	gil	50
-Róðhólshnjúkur	65.9862	-19.3684	fjall	50
+Róðhólshnjúkur	65.9785	-19.3481	fjall	50
 Röðull	65.5521	-18.2337	hryggur	50
 Röðull	65.6341	-19.0576	brún	50
 Rof	63.5128	-18.4395	rofabarð	50
@@ -727,7 +727,7 @@ Rófur	65.8215	-17.3598	graslendi	50
 Rófuskarð	65.3107	-20.3653	skarð	50
 Rófuskarðsá	65.3208	-20.3430	á	50
 Rögná	64.8874	-22.0931	á	50
-Rögnamúli	64.8875	-22.0598	múli	50
+Rögnamúli	64.8888	-22.0486	múli	50
 Rollugil	64.6975	-21.0506	gil	50
 Rollugil	65.6258	-23.5887	lækur	50
 Rollulækur	65.1752	-20.9660	lækur	50
@@ -735,8 +735,8 @@ Rönd	65.3308	-17.2310	rofabarð	50
 Rönd (Húsabakkrönd)	65.8677	-17.5047	bakki	50
 Rönd (Hvalbeinsrönd)	65.6326	-14.2385	bakki	50
 Rönd (Laufrönd)	65.4298	-17.1121	ræma	50
-Röndólfur	64.7910	-14.3709	tindur	50
-Röndólfur (Hvítserkur)	65.4338	-13.7498	fjall	50
+Röndólfur	64.7906	-14.3689	tindur	50
+Röndólfur (Hvítserkur)	65.4351	-13.7512	fjall	50
 Rönkugilslækur	63.8300	-18.1863	lækur	50
 Rosaflóð	63.5664	-18.3312	á	50
 Röstin (Glettingsnesröst)	65.5064	-13.5791	fiskimið	50
@@ -747,9 +747,9 @@ Rótalind	65.6244	-15.2837	lækur	50
 Rótamannagil	64.4420	-20.0066	gil	50
 Rótarbakkalækur	64.9575	-14.2116	lækur	50
 Rótarbotnslækur	64.9567	-14.2162	lækur	50
-Rótarfjall	63.9861	-16.5018	fjall	50
-Rótarfjall	64.3426	-15.8357	fjall	50
-Rótarfjall	63.9480	-16.7317	fjall	50
+Rótarfjall	63.9877	-16.5243	fjall	50
+Rótarfjall	64.3572	-15.8840	fjall	50
+Rótarfjall	63.9499	-16.7233	fjall	50
 Rótarfjallsá	63.9818	-16.4936	lækur	50
 Rótarfjallsgljúfur	63.9833	-16.5012	gil	50
 Rótarfjallsjökull	63.9556	-16.6995	jökull	50
@@ -765,7 +765,7 @@ Rótólfsstaðahæðir	64.2046	-20.9898	hæð	50
 Rótólfstaðahæð (Rótólfsstaðahæðir)	64.2046	-20.9898	hæð	50
 Ruddakrókur	63.9082	-20.7932	mýri	50
 Rúfeyjaröst	65.2923	-22.6319	haf	50
-Ruglandaborg	65.6390	-22.1833	hæð	50
+Ruglandaborg	65.6412	-22.1848	hæð	50
 Rugludalur	65.3286	-19.7288	dalur	50
 Runa	65.1570	-18.1899	dalur	50
 Runa	65.2716	-19.1666	rani	50
@@ -777,14 +777,14 @@ Runkugil	66.0057	-21.7224	gil	50
 Runná	64.7199	-14.3282	á	50
 Runólfshamrar	64.8545	-21.5481	hamar	50
 Runsugil	63.5359	-19.4797	gil	50
-Runufjall	65.2639	-19.1366	fjall	50
+Runufjall	65.2680	-19.1352	fjall	50
 Runukambur	65.9064	-17.5174	hraun	50
 Runukvísl	65.2334	-19.1293	kvísl	50
 Rústakvísl	65.1036	-18.5754	kvísl	50
 Rústarlækur	65.3003	-20.6211	lækur	50
 Rústarlækur (Nýjabæjarlækur)	64.9341	-14.0108	lækur	50
 Rytaskörð	66.3399	-23.1643	skarð	50
-Rytur	66.3512	-23.1856	fjall	50
+Rytur	66.3555	-23.1878	fjall	50
 Ráðherrabraut	63.9540	-17.9235	gönguslóði	25
 Raðir	64.3545	-21.6564	hryggur	25
 Raðir	64.2883	-21.6104	hlíð	25
@@ -804,7 +804,7 @@ Ræsið	64.9890	-13.7446	lækur	25
 Rafholtsbjalli	63.9363	-20.4733	hæð	25
 Raflækur	65.9142	-17.9510	lækur	25
 Raflækur	65.9207	-17.5791	lækur	25
-Rafnshöfðar	65.2068	-14.4346	höfði	25
+Rafnshöfðar	65.2055	-14.4339	höfði	25
 Raforkuskurður	64.5874	-21.7108	skurður	25
 Rafskurður	65.7220	-17.5538	mannvirkjaleifar - annað	25
 Rafstöðvarlækur	66.0561	-16.3857	skurður	25
@@ -824,7 +824,7 @@ Raftagil	64.8527	-21.3275	gil	25
 Raftagil	63.7437	-20.1174	gil	25
 Raftagiljaflói	64.8626	-21.3151	dý	25
 Raftás	64.6851	-22.0999	holt	25
-Rafthólar	64.2916	-15.1512	hóll	25
+Rafthólar	64.2915	-15.1500	hóll	25
 Raftviðargata	65.6305	-22.6849	gönguslóði	25
 Raggabeygja	63.9192	-21.0854	vegur	25
 Raggahvolf	66.3429	-23.1260	hvammur	25
@@ -846,8 +846,8 @@ Rákar (Hesteyrarflug)	65.2151	-13.8873	klettabelti	25
 Raki	63.9022	-16.5878	tún	25
 Rákir	65.1457	-14.7607	holt	25
 Rakkanes (Melrakkanes)	66.3953	-15.7078	nes	25
-Raknadalsmúli	65.5488	-23.8795	múli	25
-Raknadalstagl	65.5576	-23.8872	fjall	25
+Raknadalsmúli	65.5501	-23.8748	múli	25
+Raknadalstagl	65.5590	-23.8848	fjall	25
 Raknadalur	65.5553	-23.8773	dalur	25
 Ranabraut	64.0380	-20.3564	slóði	25
 Ranabrekkur	64.0624	-20.1861	graslendi	25
@@ -880,7 +880,7 @@ Randamelur	65.3998	-17.3335	melur	25
 Randarsíki	65.7772	-17.9059	síki	25
 Randarskarð	65.5141	-17.0390	kvísl	25
 Randarteigur	65.4729	-23.5953	hlíð	25
-Randíðarás	65.8343	-14.9200	ás	25
+Randíðarás	65.8355	-14.9239	ás	25
 Randir	65.6419	-16.7020	graslendi	25
 Randir	65.5417	-17.6517	melur	25
 Randir	65.6356	-17.8412	brún	25
@@ -893,11 +893,11 @@ Rangali	66.3322	-22.5135	graslendi	25
 Rangali	65.5890	-19.2757	drög	25
 Rangali (Gjafagil)	64.9259	-23.0577	gil	25
 Rangárás	65.3425	-14.4271	ás	25
-Rangarás (Flatás)	65.3290	-14.4306	ás	25
+Rangarás (Flatás)	65.3316	-14.4283	ás	25
 Rangárbakki	63.8319	-20.4193	hylur	25
 Rangárdrög	65.6494	-15.0535	drag	25
 Rangárflúðir	63.8298	-20.4218	flúðir	25
-Rangárhæð	65.6494	-15.0496	bunga	25
+Rangárhæð	65.6498	-15.0497	bunga	25
 Rangármýrar	65.1823	-13.6733	mýri	25
 Rangárnes	65.3644	-14.4100	votlendi	25
 Rangársveif	65.1843	-13.6853	hlíð	25
@@ -908,7 +908,7 @@ Ranghali	64.8369	-22.7473	lækur	25
 Ranghali	65.9888	-23.7060	botn	25
 Ranghali	65.7241	-19.2932	drag	25
 Ranhólakelda	65.3560	-20.6537	mýri	25
-Ranhólar	65.3526	-20.6551	hóll	25
+Ranhólar	65.3534	-20.6541	hóll	25
 Ranhúsabakki	65.6960	-17.3463	bakki	25
 Rani	65.6256	-17.3172	mói	25
 Rani	66.0143	-20.3889	rani	25
@@ -927,9 +927,9 @@ Rani	64.2264	-20.8598	rani	25
 Rani	65.2672	-14.4487	klettabelti	25
 Rani	65.4026	-20.7260	rani	25
 Rani	64.1218	-20.4727	graslendi	25
-Rani	65.1581	-18.1845	hryggur	25
+Rani	65.1556	-18.1842	hryggur	25
 Rani	65.5353	-20.8928	rani	25
-Rani	65.2873	-20.0644	hryggur	25
+Rani	65.2875	-20.0556	hryggur	25
 Rani	63.7647	-20.3323	graslendi	25
 Rani	64.3625	-14.9324	klettabelti	25
 Rani	63.5315	-18.8001	rani	25
@@ -939,14 +939,14 @@ Rani	65.3070	-22.2656	tún	25
 Rani	63.6791	-19.4095	rani	25
 Rani	65.0611	-14.8448	rani	25
 Rani	65.3026	-19.0646	nes	25
-Rani	63.7524	-20.1454	hæð	25
+Rani	63.7538	-20.1514	hæð	25
 Rani	65.4881	-18.7386	rani	25
 Rani	63.5171	-19.1257	rani	25
 Rani	63.7326	-19.9289	torfa	25
 Rani	63.5757	-19.7156	rani	25
 Rani	65.3342	-17.1950	hraun	25
 Rani	64.1071	-21.9640	tangi	25
-Rani	65.2681	-14.3785	hæð	25
+Rani	65.2682	-14.3777	hæð	25
 Rani	65.5275	-13.8234	bakki	25
 Rani (Kleifarani)	65.4788	-18.9517	rani	25
 Rani (Múlatungnarani)	63.6711	-19.4084	rani	25
@@ -963,27 +963,27 @@ Rásin	64.0708	-21.9141	kelda	25
 Rásin	64.1627	-20.4419	graslendi	25
 Rásin	63.9221	-20.2780	laut	25
 Rásir	64.3707	-14.8976	tjarnasvæði	25
-Rasshólar	63.9507	-16.8555	hóll	25
-Rati	64.2916	-18.2461	fjall	25
-Rauða-Graftarsker	63.8190	-18.2169	hæð	25
+Rasshólar	63.9522	-16.8511	hóll	25
+Rati	64.2914	-18.2476	fjall	25
+Rauða-Graftarsker	63.8186	-18.2180	hæð	25
 Rauðaberg	64.0208	-20.6742	klettabelti	25
 Rauðabergshlaup	64.3908	-15.4926	skógur	25
 Rauðabergshylir	64.8105	-20.9751	hylur	25
-Rauðabergsmúli	63.9508	-17.6309	múli	25
+Rauðabergsmúli	63.9524	-17.6289	múli	25
 Rauðabergsmýri	64.0477	-20.2706	mýri	25
 Rauðabergsós	63.7749	-17.3295	árós	25
 Rauðabergstún	64.0496	-20.2649	tún	25
 Rauðabergsvatn	64.8069	-21.3255	stöðuvatn	25
 Rauðaborg	63.7816	-19.6731	hraunborg	25
 Rauðaborg	65.7027	-22.5841	klettabelti	25
-Rauðafell	64.9855	-13.9395	fell	25
-Rauðafell	65.5349	-16.0097	fell	25
-Rauðafell	65.8976	-14.6896	fell	25
-Rauðafell	64.8560	-14.4893	fell	25
-Rauðafell	64.8088	-14.5021	fell	25
-Rauðafell	65.5268	-21.9296	fell	25
+Rauðafell	64.9823	-13.9383	fell	25
+Rauðafell	65.5346	-16.0092	fell	25
+Rauðafell	65.8960	-14.6880	fell	25
+Rauðafell	64.8560	-14.4923	fell	25
+Rauðafell	64.8107	-14.5024	fell	25
+Rauðafell	65.5281	-21.9288	fell	25
 Rauðafellsflár	65.4414	-17.3081	mói	25
-Rauðafellsröðull	64.8611	-14.4950	hryggur	25
+Rauðafellsröðull	64.8588	-14.4953	hryggur	25
 Rauðafossabrekkur	64.6204	-21.2795	brekka	25
 Rauðagata	65.5594	-22.9777	gönguslóði	25
 Rauðagil	64.2098	-20.7904	gil	25
@@ -1001,15 +1001,15 @@ Rauðahraun	63.6471	-19.8431	gígur	25
 Rauðakelda	64.6040	-21.3649	mýri	25
 Rauðakúla	64.8935	-22.4138	gígur	25
 Rauðakúla	64.9533	-22.8690	holt	25
-Rauðakúla	64.8450	-22.0141	hæð	25
-Rauðakúla	64.9343	-22.7083	hæð	25
-Rauðakúla	64.7151	-20.8866	fjall	25
+Rauðakúla	64.8448	-22.0153	hæð	25
+Rauðakúla	64.9338	-22.7105	hæð	25
+Rauðakúla	64.7148	-20.8875	fjall	25
 Rauðakúla	64.7520	-21.8687	gígur	25
 Rauðalækjarblá	65.2429	-14.5339	mýri	25
 Rauðalækjargil	63.9270	-17.7776	gil	25
 Rauðalækjargil	65.7311	-19.3925	gil	25
 Rauðalækjarhöll	65.1044	-15.5604	brekka	25
-Rauðalækjarhryggur	63.9310	-17.7826	hryggur	25
+Rauðalækjarhryggur	63.9295	-17.7859	hryggur	25
 Rauðalækjarslakki	65.1082	-15.5699	skora	25
 Rauðalækjarsund	66.0350	-15.1848	mýri	25
 Rauðalækur	65.3629	-13.7497	lækur	25
@@ -1022,16 +1022,16 @@ Rauðanes	64.5219	-22.0200	nes	25
 Rauðanespartur	64.4260	-14.6696	mýri	25
 Rauðanúpsholt	65.4591	-20.5103	holt	25
 Rauðanúpskelda	65.4629	-20.5109	mýri	25
-Rauðanúpur	65.9565	-14.9746	fjall	25
+Rauðanúpur	65.9569	-14.9747	fjall	25
 Rauðarák	63.9249	-17.7359	brún	25
 Rauðarárvík	64.1472	-21.9150	vík	25
-Rauðárás	65.6788	-17.4709	ás	25
+Rauðárás	65.6792	-17.4693	ás	25
 Rauðárbakkar	63.7858	-18.0886	bakki	25
 Rauðárbotn	64.1826	-16.0007	botn	25
 Rauðárdalur	63.8494	-17.9440	dalur	25
 Rauðárflóli	65.6785	-17.4882	mýri	25
 Rauðárleirur	64.4350	-19.5408	mýri	25
-Rauðás	64.1315	-20.2659	ás	25
+Rauðás	64.1298	-20.2694	ás	25
 Rauðasandsskriður	65.0159	-14.6552	bali	25
 Rauðaskál	65.9985	-18.2149	skál	25
 Rauðaskarð	65.5564	-20.6815	skarð	25
@@ -1059,10 +1059,10 @@ Rauðfossagil	64.0160	-19.3405	gil	25
 Rauðfossar	63.7687	-19.9019	mói	25
 Rauðgil	64.0052	-20.1530	gil	25
 Rauðgil	65.3901	-21.2460	gil	25
-Rauðgilsás	65.3929	-21.2475	ás	25
+Rauðgilsás	65.3943	-21.2479	ás	25
 Rauðgilsklofar	64.8748	-22.4410	gil	25
 Rauðhafnarhöfði	65.0344	-22.7017	klettur	25
-Rauðháls	64.8493	-22.2268	hæð	25
+Rauðháls	64.8502	-22.2285	hæð	25
 Rauðhálsar	64.7465	-21.8889	háls	25
 Rauðhamar	64.3162	-21.9660	klettabelti	25
 Rauðhamrar	64.2883	-21.8079	hamar	25
@@ -1070,24 +1070,24 @@ Rauðhamrar	65.5321	-20.8175	hamar	25
 Rauðhamraskarð	65.5298	-20.8210	skarð	25
 Rauðhólar	65.5643	-17.3892	hóll	25
 Rauðhólar	65.9510	-16.5253	gígaröð	25
-Rauðhólar	64.8656	-23.8832	hóll	25
-Rauðhólar	65.5698	-17.0625	hóll	25
+Rauðhólar	64.8642	-23.8859	hóll	25
+Rauðhólar	65.5698	-17.0615	hóll	25
 Rauðhólar	65.9807	-16.3044	gígaröð	25
-Rauðhólar	65.7726	-17.2677	hóll	25
-Rauðhólar	63.9696	-22.1404	hóll	25
-Rauðhólar	63.8261	-22.6786	hóll	25
+Rauðhólar	65.7725	-17.2672	hóll	25
+Rauðhólar	63.9678	-22.1438	hóll	25
+Rauðhólar	63.8258	-22.6784	hóll	25
 Rauðhólar	65.8759	-16.3689	gígur	25
-Rauðhólar	65.6921	-17.6062	hóll	25
+Rauðhólar	65.6927	-17.6107	hóll	25
 Rauðhólastykki	65.8631	-17.4402	engjastykki	25
 Rauðhólaundirlendi	65.9585	-16.5192	bakki	25
 Rauðhóll	65.5609	-16.4791	hóll	25
 Rauðhóll	63.5533	-18.5110	hóll	25
 Rauðhóll	65.9556	-16.9656	hóll	25
 Rauðhóll	64.8424	-21.7681	hóll	25
-Rauðhóll	63.8065	-18.3172	fjall	25
-Rauðhóll	63.9857	-18.0840	fjall	25
-Rauðhóll	63.8835	-16.6440	hóll	25
-Rauðhóll	64.0806	-20.8409	hóll	25
+Rauðhóll	63.8064	-18.3157	fjall	25
+Rauðhóll	63.9864	-18.0832	fjall	25
+Rauðhóll	63.8843	-16.6433	hóll	25
+Rauðhóll	64.0806	-20.8413	hóll	25
 Rauðhóll (Rauðhólar)	65.8759	-16.3689	gígur	25
 Rauðhóll (Rauðshóll)	64.2586	-21.0058	hóll	25
 Rauðhólsbotnar	63.9810	-18.0845	botn	25
@@ -1102,11 +1102,11 @@ Rauðhólsþýfi	64.0708	-20.4363	mói	25
 Rauðhólsurð	64.2239	-21.6914	urð	25
 Rauðhólsurðir (Rauðhólsurð)	64.2239	-21.6914	urð	25
 Rauðholt	65.7110	-22.4449	holt	25
-Rauðholtsaxlir	65.4700	-14.2660	ás	25
+Rauðholtsaxlir	65.4692	-14.2661	ás	25
 Rauðholtsengjar	63.9232	-20.9828	engi	25
 Rauðhúfugil	63.7143	-18.4376	gil	25
-Rauðhyrna	65.9744	-18.7032	fjall	25
-Rauði	63.5865	-19.3245	fjall	25
+Rauðhyrna	65.9732	-18.7048	fjall	25
+Rauði	63.5867	-19.3228	fjall	25
 Rauðibotn	63.8405	-18.8374	gígur	25
 Rauðiflói	65.3218	-20.6826	mýri	25
 Rauðiflói (Ranhólakelda)	65.3560	-20.6537	mýri	25
@@ -1115,11 +1115,11 @@ Rauðigarður	65.9004	-22.4234	garður	25
 Rauðigígur	64.0223	-19.3508	gígur	25
 Rauðigröftur	63.8225	-18.2262	mýri	25
 Rauðihjalli (Geldingahjalli)	65.6407	-17.9791	hjalli	25
-Rauðihnúkur	64.4584	-21.7809	hnjúkur	25
+Rauðihnúkur	64.4583	-21.7808	hnjúkur	25
 Rauðihryggur	65.9510	-17.5375	hryggur	25
 Rauðihryggur	64.8773	-14.5669	hryggur	25
 Rauðihryggur	64.9695	-14.9872	hryggur	25
-Rauðihryggur	64.7909	-21.5193	hryggur	25
+Rauðihryggur	64.7919	-21.5238	hryggur	25
 Rauðiklettur	65.3978	-20.9141	klettur	25
 Rauðilækur	63.9270	-17.7779	lækur	25
 Rauðilækur	65.3236	-20.8751	lækur	25
@@ -1153,23 +1153,23 @@ Rauðimelur	64.6013	-14.4197	melur	25
 Rauðimelur	66.0420	-17.3055	melur	25
 Rauðimelur	64.0325	-22.0595	melur	25
 Rauðimelur	65.4870	-13.8893	melur	25
-Rauðimúli	65.4447	-16.0098	múli	25
+Rauðimúli	65.4441	-16.0084	múli	25
 Rauðisandur	65.0140	-14.6629	bakki	25
 Rauðitangi	65.1385	-22.5413	tangi	25
 Rauðka	64.5962	-14.1704	lækur	25
 Rauðkollshvilft	66.0220	-23.1382	skál	25
 Rauðkollsmýri	63.7208	-19.8449	mýri	25
-Rauðkollsnýpa	66.0184	-23.1386	tindur	25
+Rauðkollsnýpa	66.0179	-23.1365	tindur	25
 Rauðkollubástangi (Hraunártangi)	65.3637	-13.8180	tangi	25
 Rauðkolluhlíðar	66.4613	-16.2043	hlíð	25
 Rauðkolluhraun	64.4051	-14.8007	hraun	25
 Rauðkollulækir	63.8586	-17.9750	lækur	25
 Rauðkollur	63.8811	-19.8759	holt	25
-Rauðkollur	64.8190	-19.7282	fjall	25
+Rauðkollur	64.8189	-19.7270	fjall	25
 Rauðkollur	63.7197	-19.8420	hamar	25
-Rauðkollur	65.7420	-16.7970	hóll	25
-Rauðkollutindur	65.4469	-13.9057	tindur	25
-Rauðkuhóll	64.1677	-21.4197	hóll	25
+Rauðkollur	65.7433	-16.7957	hóll	25
+Rauðkollutindur	65.4468	-13.9064	tindur	25
+Rauðkuhóll	64.1669	-21.4206	hóll	25
 Rauðkulækur	65.8832	-16.4486	lækur	25
 Rauðkulaut	65.7354	-19.1790	laut	25
 Rauðmagaklettar (Rauðmagalónsklettar)	63.8455	-21.1184	klettur	25
@@ -1177,7 +1177,7 @@ Rauðmagalónsklettar	63.8455	-21.1184	klettur	25
 Rauðmelskrókur	65.5492	-17.7648	gil	25
 Rauðólfsmýri	64.2496	-20.5125	mýri	25
 Rauðopnuós (Einarshafnarós)	63.9074	-21.2028	kíll	25
-Rauðsás	64.3659	-21.8012	ás	25
+Rauðsás	64.3655	-21.8028	ás	25
 Rauðsdalslækur	65.5544	-22.1283	lækur	25
 Rauðsdalur	64.0740	-17.0997	dalur	25
 Rauðsdalur	65.5503	-22.1294	dalur	25
@@ -1200,7 +1200,7 @@ Rauðskelda	63.9095	-21.1704	mýri	25
 Rauðskjöldugróf	65.3972	-17.3912	lækur	25
 Rauðskógsmýri	64.2619	-20.4736	mýri	25
 Rauðskörð	66.1127	-18.7402	skarð	25
-Rauðskriðufjall	65.5528	-13.8583	fjall	25
+Rauðskriðufjall	65.5518	-13.8630	fjall	25
 Rauðslækjarbotn	65.5883	-17.4551	drag	25
 Rauðslækur	65.8149	-17.4659	lækur	25
 Rauðslækur	65.6305	-17.8223	læna	25
@@ -1216,7 +1216,7 @@ Rauðuflúðir	64.4583	-21.3480	flúðir	25
 Rauðugrafningar	65.5839	-14.5746	skora	25
 Rauðuhlíðarhólmar	65.5180	-17.7600	hólmi	25
 Rauðuhnúkagil	64.4925	-21.8117	gil	25
-Rauðukúlur	64.8566	-21.9283	fjall	25
+Rauðukúlur	64.8552	-21.9265	fjall	25
 Rauðukúluskógur	64.7143	-20.8970	skógur	25
 Rauðukusunes	64.2364	-21.1451	nes	25
 Rauðumýrar	65.4638	-13.7078	mýri	25
@@ -1235,19 +1235,19 @@ Rauðyrpuflatir	63.7308	-19.7275	bali	25
 Rauf	63.4035	-20.2909	skál	25
 Raufar	65.7121	-17.5116	skarð	25
 Raufar (Raufir)	65.9216	-16.5343	graslendi	25
-Raufarhafnarhöfði	66.4573	-15.9319	höfði	25
+Raufarhafnarhöfði	66.4550	-15.9324	höfði	25
 Raufarhamar	63.4030	-20.2900	hamar	25
-Raufarhorn	66.0285	-23.3216	fjall	25
+Raufarhorn	66.0284	-23.3229	fjall	25
 Raufir	65.9216	-16.5343	graslendi	25
 Raufir	65.9415	-16.5228	brekka	25
 Raumaríki	65.7750	-24.0366	slakki	25
-Rauphóll (Reiphóll)	65.6415	-22.3537	hóll	25
+Rauphóll (Reiphóll)	65.6418	-22.3569	hóll	25
 Refamýri (Refurmýri)	65.5353	-22.1370	votlendi	25
 Refilflói	65.6591	-20.6629	mýri	25
 Refilstígar	65.7787	-17.5863	gönguslóði	25
 Reflaflói (Refilflói)	65.6591	-20.6629	mýri	25
 Refsárgil	66.0473	-18.2722	gil	25
-Refshöfði	65.3667	-14.7670	hæð	25
+Refshöfði	65.3663	-14.7657	hæð	25
 Reftjarnir	65.2287	-19.6250	tjarnasvæði	25
 Refurgil	65.5322	-22.1410	gil	25
 Refurmýri	65.5353	-22.1370	votlendi	25
@@ -1256,14 +1256,14 @@ Reiðaraxlavatn	65.9979	-15.3208	stöðuvatn	25
 Reiðarháls	65.8645	-14.9059	háls	25
 Reiðarvatn (Langavatn)	65.4109	-14.8831	stöðuvatn	25
 Reiðaxlarhorn	65.9879	-15.3116	öxl	25
-Reiðborg	65.2121	-21.5562	hæð	25
+Reiðborg	65.2129	-21.5552	hæð	25
 Reiðborgarflói	65.2123	-21.5701	mýri	25
 Reiðdalslækur	66.1395	-17.2358	lækur	25
 Reiðdrag	64.8382	-21.1358	drag	25
 Reiðgilsskarð	65.4862	-18.8058	skarð	25
-Reiðgötuás	64.7383	-22.1179	ás	25
+Reiðgötuás	64.7396	-22.1141	ás	25
 Reiðgötuflói	65.2269	-21.1689	mýri	25
-Reiðgötuhryggur	65.2014	-20.9823	hryggur	25
+Reiðgötuhryggur	65.2016	-20.9786	hryggur	25
 Reiðgötur	65.8566	-17.8832	slóði	25
 Reiðgötuvatn	65.7698	-21.6267	stöðuvatn	25
 Reiðgötuvatn	65.2489	-21.3760	stöðuvatn	25
@@ -1280,7 +1280,7 @@ Reiðholt	64.7030	-21.3981	alda	25
 Reiðholt	64.7241	-21.6033	holt	25
 Reiðholt	65.8147	-17.9013	holt	25
 Reiðholt	63.9713	-20.4544	holt	25
-Reiðholt	64.1499	-20.5801	hæð	25
+Reiðholt	64.1494	-20.5842	hæð	25
 Reiðholt	64.8715	-22.8451	holt	25
 Reiðholtslækur	65.9327	-18.5715	lækur	25
 Reiðhylur	65.1023	-20.8814	hylur	25
@@ -1309,7 +1309,7 @@ Reiðtjarnarhóll	65.2349	-21.0011	tjörn	25
 Reiðvegur	65.6913	-19.4837	slóði	25
 Reimaráll	63.8736	-16.6930	lækur	25
 Reinarnes	65.6480	-19.4518	engjastykki	25
-Reiphóll	65.6415	-22.3537	hóll	25
+Reiphóll	65.6418	-22.3569	hóll	25
 Reistingsgiljabotn	63.8980	-18.5103	brún	25
 Reitabrún	65.4775	-18.1210	hjalli	25
 Reitarbarð	65.2651	-20.8011	brún	25
@@ -1333,19 +1333,19 @@ Reitur	65.7254	-19.3638	graslendi	25
 Reitur	65.7473	-19.3030	graslendi	25
 Rekapartur	65.9403	-21.3189	strönd	25
 Rekapartur	65.9524	-21.3757	fjara	25
-Rekárhæðir	66.1108	-17.2208	hæð	25
+Rekárhæðir	66.1077	-17.2140	hæð	25
 Rekármýri	66.1059	-17.2031	mýri	25
 Rekavík	66.4359	-22.5122	vík	25
 Reksboði	66.1279	-19.2131	boði	25
 Rekstarklauf	64.2268	-20.1688	skarð	25
 Rekstarklif	64.1278	-19.8171	gil	25
 Rekstraalda	65.9748	-17.4930	alda	25
-Rekstrarás	65.4356	-14.2886	ás	25
+Rekstrarás	65.4330	-14.2872	ás	25
 Rekstrarhjalli	65.9629	-23.1174	hjalli	25
 Rekstrarholt	64.2703	-20.3607	holt	25
 Rekstrarholt	64.2759	-20.3477	holt	25
 Rekstrarhvammar	65.5552	-14.6266	hvammur	25
-Remundargilshöfuð	63.5295	-18.8541	fjall	25
+Remundargilshöfuð	63.5298	-18.8552	fjall	25
 Rendur	65.3042	-15.1510	bakki	25
 Rennibrekkur	65.1679	-15.3100	brekka	25
 Rennsli	63.5537	-18.1915	lækur	25
@@ -1353,9 +1353,9 @@ Rennur	65.7247	-17.3552	graslendi	25
 Rennur	64.2894	-15.4798	tún	25
 Rennur	64.6179	-21.3008	hlíð	25
 Rennur	64.6286	-21.3851	slakki	25
-Réttahóll (Rétthóll)	63.7719	-19.9820	hóll	25
+Réttahóll (Rétthóll)	63.7716	-19.9812	hóll	25
 Réttamýri	64.1576	-20.2821	tún	25
-Réttarás	65.2513	-14.5290	ás	25
+Réttarás	65.2522	-14.5282	ás	25
 Réttarbakki	65.3664	-20.6153	bakki	25
 Réttarbakki	65.8804	-17.9724	bakki	25
 Réttarbali	65.0080	-14.3528	bali	25
@@ -1365,8 +1365,8 @@ Réttarbrekkur	63.5109	-18.7685	hlíð	25
 Réttarbugur	63.8709	-20.0564	hvammur	25
 Réttardælur	64.3941	-20.0348	laut	25
 Réttareyri	64.6558	-21.2195	eyri	25
-Réttarfell	65.4745	-18.9915	fell	25
-Réttarfell	63.6759	-19.5002	fell	25
+Réttarfell	65.4744	-18.9962	fell	25
+Réttarfell	63.6753	-19.4963	fell	25
 Réttarflatir	63.8682	-20.0732	graslendi	25
 Réttarfljót	65.3655	-20.6155	hylur	25
 Réttarflói (Réttarfossflói)	65.0799	-21.0722	mýri	25
@@ -1391,11 +1391,11 @@ Réttarhagi	65.2225	-13.6376	graslendi	25
 Réttarhjallahvolf	65.5378	-22.6312	hvammur	25
 Réttarhjallar	65.5360	-22.6300	hjalli	25
 Réttarhlíð	65.6027	-22.6261	hlíð	25
-Réttarhnúkur	63.9766	-18.8292	hnjúkur	25
+Réttarhnúkur	63.9765	-18.8308	hnjúkur	25
 Réttarhöfði	66.0133	-14.8443	höfði	25
 Réttarhólagil	65.2617	-14.0187	gil	25
-Réttarhólar	65.4371	-18.3853	hóll	25
-Réttarhólar	65.4981	-17.7596	hóll	25
+Réttarhólar	65.4389	-18.3828	hóll	25
+Réttarhólar	65.4968	-17.7640	hóll	25
 Réttarhólmi	65.2485	-20.8303	hólmi	25
 Réttarhólsgil	65.7297	-19.3315	gil	25
 Réttarhólsmýri	64.2594	-15.4392	tún	25
@@ -1423,7 +1423,7 @@ Réttarmór	65.5686	-17.7277	mói	25
 Réttarmýri	63.8017	-18.5525	mýri	25
 Réttarnes	63.9615	-20.0705	nes	25
 Réttarskarð	65.0336	-22.2471	skarð	25
-Réttarsker	63.4535	-18.5884	hæð	25
+Réttarsker	63.4542	-18.5885	hæð	25
 Réttarskriða	65.2819	-18.2499	skriða	25
 Réttarskriðuhólmur	65.2814	-18.2442	graslendi	25
 Réttarstígur	63.9564	-21.2763	gönguslóði	25
@@ -1439,15 +1439,15 @@ Réttatangi	64.0938	-21.9390	tangi	25
 Réttatunga	63.7688	-19.9898	tunga	25
 Réttavatn	65.6731	-20.2401	stöðuvatn	25
 Réttavegur	64.0350	-20.4518	vegur	25
-Rétthóll	63.7719	-19.9820	hóll	25
+Rétthóll	63.7716	-19.9812	hóll	25
 Reyðarárbotnar	66.0151	-17.1820	graslendi	25
-Reyðarárhnjúkur	66.0050	-17.1722	hnjúkur	25
+Reyðarárhnjúkur	66.0055	-17.1755	hnjúkur	25
 Reyðarárkarlsteigur	64.4090	-14.7190	mýri	25
-Reyðarártindur	64.4341	-14.7257	tindur	25
-Reyðarás	64.7473	-22.2380	ás	25
+Reyðarártindur	64.4360	-14.7244	tindur	25
+Reyðarás	64.7466	-22.2423	ás	25
 Reyðarbunga	66.1612	-22.2054	sker	25
 Reyðardalsvötn	66.3808	-22.9151	vatnasvæði	25
-Reyðarfell	64.6822	-20.9121	fell	25
+Reyðarfell	64.6815	-20.9052	fell	25
 Reyðarfellsflói	64.6823	-20.9290	mýri	25
 Reyðarfellshali	64.6813	-20.9243	brekka	25
 Reyðarfellskinn	64.6851	-20.9015	graslendi	25
@@ -1471,7 +1471,7 @@ Reykhálsfláar	64.4041	-14.9656	háls	25
 Reykir	65.4454	-22.1678	rif	25
 Reykjaálnir (Reykjapartur)	65.3340	-20.8011	mói	25
 Reykjabakkar	65.1867	-13.8036	bakki	25
-Reykjaborg	64.1421	-21.6331	hnjúkur	25
+Reykjaborg	64.1427	-21.6325	hnjúkur	25
 Reykjabraut	64.4932	-21.1698	vegur	25
 Reykjabrekkur	65.2454	-21.0793	brekka	25
 Reykjabunga	65.3313	-20.8468	holt	25
@@ -1482,7 +1482,7 @@ Reykjadalur	65.6097	-23.4379	dalur	25
 Reykjadiskur	65.8831	-19.7396	tangi	25
 Reykjaengi	65.1884	-13.8350	graslendi	25
 Reykjaeyrar	64.4893	-21.1623	eyri	25
-Reykjafell	64.0281	-21.3934	fell	25
+Reykjafell	64.0277	-21.3903	fell	25
 Reykjafláandi	65.6696	-19.0412	brún	25
 Reykjaflói	65.9071	-17.3301	flói	25
 Reykjaflöt	64.5039	-21.1987	graslendi	25
@@ -1494,7 +1494,7 @@ Reykjahlíð	65.6040	-23.4486	hlíð	25
 Reykjahvoll	64.1531	-21.6675	mannvirkjaleifar - hús	25
 Reykjaklauf	65.4828	-19.3417	drag	25
 Reykjaklif	65.5731	-17.7652	klif	25
-Reykjakollur	63.9808	-19.0413	fjall	25
+Reykjakollur	63.9799	-19.0380	fjall	25
 Reykjalág	65.8575	-17.3540	gil	25
 Reykjamannhagi (Austurhagi)	65.8622	-17.3742	graslendi	25
 Reykjamýrar	65.2551	-21.0976	mýri	25
@@ -1506,7 +1506,7 @@ Reykjanes (Ytra-Reykjanes)	64.6620	-21.3860	nes	25
 Reykjanesbjörg	66.0061	-21.3474	bjarg	25
 Reykjanesflóð	64.1141	-20.5798	tjarnasvæði	25
 Reykjanesgil	66.0127	-21.3761	gil	25
-Reykjanibba	65.5234	-20.1991	fjall	25
+Reykjanibba	65.5225	-20.1968	fjall	25
 Reykjapartur	65.3340	-20.8011	mói	25
 Reykjarfjarðarhlíð	65.9680	-21.5739	hlíð	25
 Reykjarfjarðarjökull	66.1942	-22.1794	jökull	25
@@ -1521,7 +1521,7 @@ Reykjaskriða	65.6628	-19.0684	skriða	25
 Reykjatjarnir (Miðtjörn)	64.5007	-21.1359	tjörn	25
 Reykjavatn	64.8763	-20.3175	stöðuvatn	25
 Reykjavíkurhöfn	64.1523	-21.9397	höfn	25
-Reynhólagötur	65.2959	-20.9208	hóll	25
+Reynhólagötur	65.2957	-20.9217	hóll	25
 Reynir	64.4727	-14.8029	graslendi	25
 Reynir	64.3891	-15.0016	rani	25
 Reynisásar	64.3202	-21.9943	hryggur	25
@@ -1544,7 +1544,7 @@ Rif	64.0871	-20.1644	melur	25
 Rif	66.1919	-17.1752	sker	25
 Rif	64.4910	-21.9693	eyri	25
 Rif	63.7738	-18.4487	hólmi	25
-Rif	63.9538	-20.3374	hæð	25
+Rif	63.9542	-20.3381	hæð	25
 Rif	65.1825	-15.5478	lækur	25
 Rif	65.2839	-22.3481	rif	25
 Rif	65.5032	-23.3833	rif	25
@@ -1557,7 +1557,7 @@ Rifgil	66.1710	-23.3036	gil	25
 Rifhjallar	65.5613	-22.6880	hjalli	25
 Rifið	65.6036	-17.0888	rif	25
 Rifið	63.8622	-21.7241	rif	25
-Rifjaborg	65.0731	-22.4795	hóll	25
+Rifjaborg	65.0744	-22.4761	hóll	25
 Rifjahólmar	65.1790	-22.4875	hólmi	25
 Rifjahólmi	65.1337	-22.5560	eyja	25
 Rifjavogur	65.1581	-22.4387	vogur	25
@@ -1594,7 +1594,7 @@ Rimar	64.9924	-14.5728	graslendi	25
 Rimar	64.0660	-20.6198	mói	25
 Rimar	64.2760	-20.2906	graslendi	25
 Rimar	64.3448	-15.2654	mýri	25
-Rimar	63.8591	-20.3934	hæð	25
+Rimar	63.8591	-20.3932	hæð	25
 Rimar	63.9913	-20.4271	tún	25
 Rimar	65.1214	-14.4815	hlíð	25
 Rimar	65.4156	-21.8936	graslendi	25
@@ -1623,8 +1623,8 @@ Rimi	66.1180	-16.8259	strönd	25
 Rimi	63.8687	-17.7220	engjastykki	25
 Rimi	64.7034	-21.2772	tún	25
 Rimi	64.9702	-23.2169	bakki	25
-Rimi	65.6276	-14.2977	hryggur	25
-Rimi	65.5498	-14.3735	hryggur	25
+Rimi	65.6281	-14.2971	hryggur	25
+Rimi	65.5500	-14.3772	hryggur	25
 Rimi	63.5616	-18.1747	graslendi	25
 Rimi (Suðurhólsrimi)	64.3157	-15.2509	engjastykki	25
 Riminn	65.4578	-18.1495	tún	25
@@ -1642,14 +1642,14 @@ Rípa	63.9020	-16.5911	mýri	25
 Rípar	65.4904	-21.9111	klettabelti	25
 Rípill	66.0421	-18.5222	hryggur	25
 Rípill	65.9918	-18.5411	gjá	25
-Ríplar	65.9219	-18.4664	hryggur	25
+Ríplar	65.9234	-18.4553	hryggur	25
 Ripplar	66.1244	-18.3128	hryggur	25
 Rípulækur	63.9018	-16.5914	lækur	25
 Rípur	64.2122	-21.5242	klettur	25
 Rípur	63.9033	-16.7572	rani	25
 Rípureyjarbakkar (Austurbakki)	65.6578	-19.4093	bakki	25
-Rípurinn	65.6695	-19.4451	hryggur	25
-Ris	65.7553	-19.3141	hæð	25
+Rípurinn	65.6697	-19.4450	hryggur	25
+Ris	65.7530	-19.3090	hæð	25
 Rituberg (Rytuberg)	63.4195	-18.7649	hamar	25
 Rjóðragil	66.0798	-23.3381	gil	25
 Rjóðrarhlíð	65.8383	-21.7902	hlíð	25
@@ -1669,14 +1669,14 @@ Rjómatindsbrík	65.3831	-13.8067	klettabelti	25
 Rjúkandagjá	65.8110	-21.8427	gjá	25
 Rjúkandahvammur	65.3297	-15.0656	hvammur	25
 Rjúkandahvörf	65.2585	-20.0191	brekka	25
-Rjúphólar	64.8778	-23.9838	hóll	25
-Rjúpnaás	64.1086	-21.6266	ás	25
+Rjúphólar	64.8759	-23.9873	hóll	25
+Rjúpnaás	64.1099	-21.6255	ás	25
 Rjúpnaásflói	65.4587	-20.3884	flói	25
 Rjúpnabláalækur (Rjúpnabláarlækur)	63.5280	-18.3445	lækur	25
 Rjúpnabláarlækur	63.5280	-18.3445	lækur	25
 Rjúpnablár	63.5262	-18.3543	votlendi	25
 Rjúpnaborgir	65.7016	-22.6546	klettur	25
-Rjúpnaborgir	64.8664	-23.4616	hæð	25
+Rjúpnaborgir	64.8665	-23.4621	hæð	25
 Rjúpnabotn	64.3500	-14.9535	botn	25
 Rjúpnabrekka	65.6930	-22.7063	brekka	25
 Rjúpnabrekkur	65.4196	-20.8344	brekka	25
@@ -1685,7 +1685,7 @@ Rjúpnabrekkur	65.4182	-20.8428	brekka	25
 Rjúpnabrekkur	64.9273	-21.6094	brekka	25
 Rjúpnabrekkuskurður	64.9297	-21.6135	lækur	25
 Rjúpnadalahraun	64.0152	-22.1496	hraun	25
-Rjúpnadalasker	63.8267	-18.1663	hæð	25
+Rjúpnadalasker	63.8278	-18.1695	hæð	25
 Rjúpnadalir	64.0149	-22.1543	bolli	25
 Rjúpnadalshlíð (Rjúpnahlíð)	64.0870	-21.8368	hlíð	25
 Rjúpnadalshraun (Rjúpnadalahraun)	64.0152	-22.1496	hraun	25
@@ -1695,13 +1695,13 @@ Rjúpnadalur	64.0830	-21.8469	dalur	25
 Rjúpnadalur	66.0597	-20.0438	dalur	25
 Rjúpnadalur	65.6645	-23.6736	dalur	25
 Rjúpnadalur (Innri-Sveif)	65.3305	-13.7904	skál	25
-Rjúpnafell	65.5423	-19.2747	hæð	25
-Rjúpnafell	65.5497	-14.0409	fell	25
-Rjúpnafell	63.6981	-19.4087	fell	25
-Rjúpnafell	63.5663	-18.9159	fell	25
-Rjúpnafell	63.6678	-19.5507	fell	25
-Rjúpnafell	64.3643	-20.4461	fell	25
-Rjúpnafell	65.1910	-22.1961	fell	25
+Rjúpnafell	65.5387	-19.2691	hæð	25
+Rjúpnafell	65.5452	-14.0398	fell	25
+Rjúpnafell	63.6973	-19.4086	fell	25
+Rjúpnafell	63.5663	-18.9177	fell	25
+Rjúpnafell	63.6673	-19.5499	fell	25
+Rjúpnafell	64.3662	-20.4442	fell	25
+Rjúpnafell	65.1896	-22.1984	fell	25
 Rjúpnafellsdalur (Innri-Sveif)	65.3305	-13.7904	skál	25
 Rjúpnafellshali	65.6869	-15.1203	tunga	25
 Rjúpnagil	64.0618	-20.2821	gil	25
@@ -1711,7 +1711,7 @@ Rjúpnagil	63.5412	-18.8547	gil	25
 Rjúpnagil	64.3464	-14.9517	gil	25
 Rjúpnagil	64.0647	-20.3534	gil	25
 Rjúpnagilsbotn	64.2427	-21.4159	botn	25
-Rjúpnahæð	64.0839	-21.8395	hæð	25
+Rjúpnahæð	64.0848	-21.8374	hæð	25
 Rjúpnahjallahlíð	66.4070	-23.0300	hlíð	25
 Rjúpnahjallar	66.4069	-23.0277	hjalli	25
 Rjúpnahjalli	65.4951	-21.9293	hjalli	25
@@ -1730,7 +1730,7 @@ Rjúpnahvilft	65.7862	-24.1028	hvilft	25
 Rjúpnahvilft	65.8351	-23.5963	skál	25
 Rjúpnahvilft	65.8176	-23.5541	skál	25
 Rjúpnaklettur	65.2530	-20.7190	klettur	25
-Rjúpnalækjarbunga	65.7872	-20.1236	hæð	25
+Rjúpnalækjarbunga	65.7891	-20.1260	hæð	25
 Rjúpnalág	64.6471	-21.4399	laut	25
 Rjúpnalág	65.8885	-17.8514	lág	25
 Rjúpnalaut	64.4852	-21.1162	laut	25
@@ -1741,7 +1741,7 @@ Rjúpnaskál	65.8818	-19.2883	skál	25
 Rjúpnatjörn	64.6499	-22.3087	tjörn	25
 Rjúpudalur	65.8886	-22.6291	skora	25
 Rjúpugil	65.6271	-14.4861	gil	25
-Rjúpuhólar (Rjúphólar)	64.8778	-23.9838	hóll	25
+Rjúpuhólar (Rjúphólar)	64.8759	-23.9873	hóll	25
 Rjúpuskurðskvörn	65.1204	-20.6441	hylur	25
 Rjúpuskurður	65.1188	-20.6414	skurður	25
 Röð	65.2160	-13.7884	klettabelti	25
@@ -1749,21 +1749,21 @@ Röð	65.2715	-13.5843	rani	25
 Röð	64.9786	-13.9719	egg	25
 Röð	65.5641	-13.8686	hryggur	25
 Röð	65.2771	-14.0259	hlíð	25
-Roðafell	64.8198	-16.4966	fell	25
-Röðlar	65.0226	-14.6287	hryggur	25
+Roðafell	64.8192	-16.4961	fell	25
+Röðlar	65.0236	-14.6315	hryggur	25
 Róðrarsund	65.3603	-13.7170	sund	25
 Róðrarsund	65.5219	-13.7971	sund	25
 Röðull	65.3373	-18.3086	brún	25
 Röðull	65.6709	-14.7856	klettabelti	25
-Röðull	64.6161	-19.3388	fjall	25
+Röðull	64.6172	-19.3377	fjall	25
 Röðull	64.5222	-15.2260	brekka	25
-Röðull	63.8476	-19.1653	fjall	25
+Röðull	63.8481	-19.1658	fjall	25
 Röðull	65.7326	-17.8634	kambur	25
-Röðull	65.6908	-17.7070	múli	25
+Röðull	65.6860	-17.7080	múli	25
 Röðull	65.3333	-18.2375	rimi	25
 Röðull (Öxl)	65.7421	-18.3630	öxl	25
 Röðull (Öxl)	65.9432	-18.4509	öxl	25
-Röðull (Röðlar)	65.0226	-14.6287	hryggur	25
+Röðull (Röðlar)	65.0236	-14.6315	hryggur	25
 Röðulsjökull	65.5555	-18.2396	jökull	25
 Róðuteigur	65.7434	-17.3887	tún	25
 Rof	63.9382	-20.1724	graslendi	25
@@ -1789,7 +1789,7 @@ Rófubót	63.6855	-18.0980	melur	25
 Rófudælur	63.9581	-20.7398	engjastykki	25
 Rófur	65.1012	-20.6345	mói	25
 Rófur	65.3298	-20.9688	mýri	25
-Rófur	65.5715	-17.0329	hóll	25
+Rófur	65.5712	-17.0221	hóll	25
 Rófur	65.1823	-14.6494	drag	25
 Rófur	65.5585	-17.6841	graslendi	25
 Rófur	65.9080	-17.8399	hlíð	25
@@ -1806,7 +1806,7 @@ Rollubleyta	65.7518	-18.2253	mýri	25
 Rolluhraun	63.5705	-19.7766	hraun	25
 Rollulækur	63.9656	-21.2561	lækur	25
 Rolluskarð	64.9459	-13.8833	skarð	25
-Rollutjarnarmelar	65.2990	-14.4986	ás	25
+Rollutjarnarmelar	65.2986	-14.4974	ás	25
 Rómadalur	64.1656	-20.2168	dalur	25
 Rönd	65.6942	-17.1949	mói	25
 Rönd	66.2985	-16.4414	bakki	25
@@ -1846,10 +1846,10 @@ Rotamýri	63.7531	-18.6164	mýri	25
 Rótarbásagil	64.1871	-15.8982	gil	25
 Rótarbrekkur	63.9320	-19.0698	brekka	25
 Rótardalur	64.1115	-21.5925	dalur	25
-Rótarfjallshnúkur	63.9882	-16.5205	fjall	25
-Rótarfjallshnúkur	63.9756	-16.6635	hnjúkur	25
-Rótarfjallskambur	63.9525	-16.7172	fjall	25
-Rótarfjallstindur (Rótarfjallshnúkur)	63.9882	-16.5205	fjall	25
+Rótarfjallshnúkur	63.9877	-16.5243	fjall	25
+Rótarfjallshnúkur	63.9767	-16.6614	hnjúkur	25
+Rótarfjallskambur	63.9541	-16.7109	fjall	25
+Rótarfjallstindur (Rótarfjallshnúkur)	63.9877	-16.5243	fjall	25
 Rótargil	64.1392	-15.9972	gil	25
 Rótargljúfraflói	64.8448	-21.4141	flói	25
 Rótarhólmar	63.9090	-18.5904	hólmi	25
@@ -1863,8 +1863,8 @@ Rotur	64.1721	-20.4087	mýri	25
 Rotur	63.9611	-20.2683	graslendi	25
 Róuborgarmýrarlækur	64.2871	-21.7361	lækur	25
 Ruddadalur	65.1614	-20.8416	dalur	25
-Ruddi	64.6410	-21.4454	hæð	25
-Ruðningshóll	63.9683	-20.6334	ás	25
+Ruddi	64.6394	-21.4454	hæð	25
+Ruðningshóll	63.9689	-20.6311	ás	25
 Runa	65.4530	-18.0564	hlíð	25
 Runa	65.1706	-18.7966	klettur	25
 Runa	65.6716	-17.5391	sandur	25
@@ -1880,10 +1880,10 @@ Runuklettar	65.9031	-17.5150	klettur	25
 Runur	65.9009	-17.5230	hraun	25
 Rústabrúnir	65.3157	-19.2550	brún	25
 Rústalækur	65.0969	-20.6784	lækur	25
-Rústarás	65.5028	-20.4113	ás	25
+Rústarás	65.5022	-20.4123	ás	25
 Rústarengi	64.5463	-21.7417	engjastykki	25
 Rústir	65.0956	-20.6833	mýri	25
-Rústir	65.3033	-18.8399	fjall	25
+Rústir	65.3027	-18.8348	fjall	25
 Rútsstaðaklauf	65.4575	-19.9844	laut	25
 Rytuberg	63.4195	-18.7649	hamar	25
 Rabarbarabrekka	65.8814	-17.9750	tún	10
@@ -1903,7 +1903,7 @@ Ráðleysa	63.9212	-20.9857	mannvirkjaleifar - hús	10
 Ráðleysa	63.9498	-20.8567	mannvirkjaleifar - hús	10
 Ráðleysutún	63.9205	-20.9875	tún	10
 Ráðskonubás	64.1620	-21.8565	laut	10
-Ráðskonuhóll	64.2076	-21.4879	hóll	10
+Ráðskonuhóll	64.2076	-21.4880	hóll	10
 Ráðsmannsrófa	65.9273	-18.5748	tún	10
 Ræðunes (Tjaldtangi)	65.7731	-17.4019	nes	10
 Ræðurjóður	65.0890	-14.7696	rjóður	10
@@ -2033,7 +2033,7 @@ Raknadalur	65.5525	-23.8906	mannvirkjaleifar - hús	10
 Rakstrardæla	63.9990	-20.2367	kelda	10
 Rallýspilda	65.8152	-17.4330	tún	10
 Rammöxl	64.9880	-14.0390	öxl	10
-Ranaás	65.3571	-14.3348	ás	10
+Ranaás	65.3570	-14.3353	ás	10
 Ranaásblá	65.3584	-14.3325	mýri	10
 Ranabakki	65.5694	-14.4655	nes	10
 Ranabarð	65.3565	-21.8041	barð	10
@@ -2079,7 +2079,7 @@ Ranamýri	64.2865	-15.2335	mýri	10
 Ranamýri	65.3764	-22.8138	mýri	10
 Ranar	65.3633	-17.3795	hóll	10
 Ranar	64.1410	-20.0250	rani	10
-Ránargilsbunga	65.2558	-21.8505	bunga	10
+Ránargilsbunga	65.2555	-21.8514	bunga	10
 Ranarif	65.4346	-23.0235	eiði	10
 Ranasker	65.4293	-22.7637	sker	10
 Ranasporður	65.2735	-14.5976	rani	10
@@ -2120,7 +2120,7 @@ Randíðarsel	65.8402	-14.9099	sel	10
 Randíðarsteinn	65.6039	-17.1649	steinn	10
 Randir	66.1163	-16.7925	rimi	10
 Ránef	64.3031	-21.6222	klettur	10
-Rangáarhóll	64.2757	-15.3947	hóll	10
+Rangáarhóll	64.2756	-15.3946	hóll	10
 Rangáarhólmi	64.2781	-15.4040	hólmi	10
 Rangáarsvæða	64.2738	-15.3913	mýri	10
 Rangáarþýfi	64.2741	-15.3927	mói	10
@@ -2131,7 +2131,7 @@ Rangali	63.6044	-20.1321	tjörn	10
 Rangali	66.4565	-22.8703	botn	10
 Rangali	66.4224	-22.9569	lægð	10
 Rangalón	65.2940	-15.5211	mannvirkjaleifar - hús	10
-Rangárásendi	65.3452	-14.4275	ás	10
+Rangárásendi	65.3453	-14.4275	ás	10
 Rangarásklettur	65.3430	-14.4273	klettur	10
 Rangárfoss	65.0605	-13.9367	foss	10
 Rangargjögur	63.8454	-22.3047	tangi	10
@@ -2157,7 +2157,7 @@ Ranglát	64.0457	-22.6099	varða	10
 Rangur	64.6177	-21.5008	hylur	10
 Rangur staður (Efri-Tunga)	65.5832	-24.1380	mannvirkjaleifar - hús	10
 Ranhólakot	65.5003	-20.3960	mannvirkjaleifar - hús	10
-Ranhólar	65.3210	-20.6819	hóll	10
+Ranhólar	65.3210	-20.6817	hóll	10
 Ranhólar (Ranhólakot)	65.5003	-20.3960	mannvirkjaleifar - hús	10
 Ranhóll	64.1366	-16.0831	rani	10
 Ranhús	65.5328	-22.3293	mannvirkjaleifar - annað	10
@@ -2174,7 +2174,7 @@ Rani	65.6094	-24.3484	rani	10
 Rani	65.6340	-20.8045	holt	10
 Rani	66.0279	-16.4741	rani	10
 Rani	65.6309	-14.2867	tún	10
-Rani	64.7398	-21.5920	ás	10
+Rani	64.7403	-21.5915	ás	10
 Rani	64.1624	-20.3826	hóll	10
 Rani	64.1203	-20.1786	holt	10
 Rani	65.2799	-21.0916	rani	10
@@ -2189,7 +2189,7 @@ Rani	63.8246	-18.0165	graslendi	10
 Rani	64.1919	-20.4116	rani	10
 Rani	65.4286	-22.7635	graslendi	10
 Rani	65.4640	-20.7334	rani	10
-Rani	64.0198	-16.9842	hæð	10
+Rani	64.0200	-16.9844	hæð	10
 Rani	64.0484	-20.3531	rani	10
 Rani	64.0738	-20.1101	tún	10
 Rani	64.0400	-20.4128	hæð	10
@@ -2220,7 +2220,7 @@ Rani	65.5425	-13.8225	tún	10
 Rani	65.2918	-22.2190	tún	10
 Rani	63.5734	-19.7447	rani	10
 Rani	65.3293	-21.8569	graslendi	10
-Rani	65.9215	-17.2697	hryggur	10
+Rani	65.9212	-17.2675	hryggur	10
 Rani	63.7349	-20.1001	rani	10
 Rani	65.5421	-14.3302	tún	10
 Rani	65.2800	-22.3286	tún	10
@@ -2235,15 +2235,15 @@ Rani	64.1871	-20.1586	tún	10
 Rani	64.2051	-20.1548	graslendi	10
 Rani	63.9106	-20.3995	brekka	10
 Rani	64.0733	-20.4491	graslendi	10
-Rani	64.0053	-20.5520	hryggur	10
+Rani	64.0052	-20.5522	hryggur	10
 Rani	64.0124	-20.5527	tún	10
 Rani	63.8544	-20.4800	hóll	10
 Rani	65.2652	-14.3767	rani	10
-Rani	65.4735	-23.5854	hóll	10
-Rani	65.6516	-19.4714	hryggur	10
+Rani	65.4738	-23.5855	hóll	10
+Rani	65.6504	-19.4722	hryggur	10
 Rani	65.7224	-19.5249	tún	10
 Rani	63.5056	-18.3682	rani	10
-Rani (Austurrani)	63.8797	-20.2999	hóll	10
+Rani (Austurrani)	63.8799	-20.2997	hóll	10
 Rani (Geitaskorarrani)	65.4899	-24.4474	brún	10
 Rani (Langabarð)	63.9427	-17.6971	bakki	10
 Rani (Rimi)	66.0503	-21.7062	tún	10
@@ -2272,7 +2272,7 @@ Rásarbotnar	63.9414	-20.1664	botn	10
 Rásarflöt (Miklaflöt)	64.4929	-21.1709	tún	10
 Rásarhóll	63.9267	-21.3165	hóll	10
 Rásarholtshaus	64.5639	-21.6727	hamar	10
-Rásarholtshaus (Hábunga)	64.5689	-21.6695	bunga	10
+Rásarholtshaus (Hábunga)	64.5690	-21.6693	bunga	10
 Rásarholtstunga	64.5584	-21.6844	mói	10
 Rásarsker	63.8593	-21.3726	byggðarkjarni	10
 Rásarstykki	63.9251	-20.2927	mýri	10
@@ -2300,12 +2300,12 @@ Rassfar	65.1848	-14.0495	bakki	10
 Rassgat	65.2105	-13.6904	skúti	10
 Rassgatshólf	65.0442	-14.9387	graslendi	10
 Rassgil	63.8710	-18.4128	gil	10
-Rasshólar	65.4391	-18.1883	hóll	10
+Rasshólar	65.4393	-18.1884	hóll	10
 Rasshóll	65.4394	-18.1887	hóll	10
 Rassskora	65.4379	-18.1967	laut	10
 Rassvað	63.9474	-21.2344	vað	10
 Rastarhryggskelda	65.4919	-21.9520	kelda	10
-Rastarhryggur	65.4964	-21.9448	hryggur	10
+Rastarhryggur	65.4997	-21.9403	hryggur	10
 Rastarós	64.4753	-22.2255	sund	10
 Rastarsker	65.3105	-22.5719	sker	10
 Rastarsker	65.3946	-22.1868	sker	10
@@ -2313,12 +2313,12 @@ Rastarsker	65.0750	-22.3856	sker	10
 Rastartangi	64.1187	-21.9884	tangi	10
 Rastbarð	63.8907	-20.3577	barð	10
 Rauðabæli	63.3966	-20.3713	sylla	10
-Rauðabásás	64.1566	-21.7828	ás	10
+Rauðabásás	64.1567	-21.7826	ás	10
 Rauðaberg	65.6295	-21.3984	bjarg	10
 Rauðaberg	64.6009	-21.3960	holt	10
 Rauðaberg	64.6476	-21.4499	klettabelti	10
 Rauðaberg	64.0933	-20.5319	hlíð	10
-Rauðaberg	64.0450	-20.2659	hóll	10
+Rauðaberg	64.0453	-20.2664	hóll	10
 Rauðaberg	64.9572	-21.5602	klettur	10
 Rauðabergsdæld	64.3196	-15.3829	laut	10
 Rauðabergsdalur	63.5856	-19.7649	dalur	10
@@ -2331,13 +2331,13 @@ Rauðabeygja	65.4849	-23.9631	vegur	10
 Rauðabjörg	65.0673	-22.7161	bjarg	10
 Rauðabollagil	65.4961	-20.7192	gil	10
 Rauðaborg	65.5352	-21.7978	alda	10
-Rauðaborg	65.6214	-16.8489	hóll	10
-Rauðaborg	65.5662	-17.0361	hóll	10
-Rauðaborg	65.9043	-22.4777	hóll	10
+Rauðaborg	65.6215	-16.8489	hóll	10
+Rauðaborg	65.5663	-17.0361	hóll	10
+Rauðaborg	65.9042	-22.4781	hóll	10
 Rauðadý	65.7324	-17.3556	kelda	10
 Rauðadý	64.2356	-20.4054	mýri	10
 Rauðadý	65.3930	-19.1825	dý	10
-Rauðafell	65.8537	-19.7538	fell	10
+Rauðafell	65.8536	-19.7541	fell	10
 Rauðafellshnjúkur	64.8659	-14.4947	hnjúkur	10
 Rauðafellshorn	64.8059	-14.5060	klettur	10
 Rauðafellshvammur	65.4278	-17.3048	hvammur	10
@@ -2367,7 +2367,7 @@ Rauðaklifskambur	65.5208	-17.7657	kambur	10
 Rauðaklöpp	65.6764	-19.4918	klöpp	10
 Rauðaklöpp	65.7366	-17.2206	klöpp	10
 Rauðaklöpp	65.7901	-19.2508	klöpp	10
-Rauðakúla	64.6922	-20.9286	hæð	10
+Rauðakúla	64.6922	-20.9284	hæð	10
 Rauðalækjafjara	64.6829	-14.3453	fjara	10
 Rauðalækjarbakkar	65.2363	-14.5357	graslendi	10
 Rauðalækjarbreiða	64.5929	-21.3816	lygna	10
@@ -2375,7 +2375,7 @@ Rauðalækjarfit	65.7278	-17.5954	votlendi	10
 Rauðalækjarflói	65.3745	-14.6734	flói	10
 Rauðalækjarfoss	65.7319	-19.3895	foss	10
 Rauðalækjargrund	65.7304	-19.3974	grund	10
-Rauðalækjarhæð	65.7293	-19.3837	hæð	10
+Rauðalækjarhæð	65.7293	-19.3834	hæð	10
 Rauðalækjarholt	65.1478	-21.9840	holt	10
 Rauðalækjarholt	65.7331	-19.3870	holt	10
 Rauðalækjarhorn	65.8381	-23.4444	hyrna	10
@@ -2426,7 +2426,7 @@ Rauðaskál	65.8562	-17.3745	skál	10
 Rauðaskarð	63.8777	-16.6090	skarð	10
 Rauðaskeið	65.6805	-19.4867	gönguslóði	10
 Rauðasker	65.0916	-22.3994	sker	10
-Rauðasker	63.6096	-18.2139	hóll	10
+Rauðasker	63.6097	-18.2138	hóll	10
 Rauðaskora	65.3524	-21.9161	stallur	10
 Rauðaskriða	66.1457	-23.5601	skriða	10
 Rauðaskriða	66.1064	-23.4870	skriða	10
@@ -2467,7 +2467,7 @@ Rauðfoss	64.0197	-19.3403	foss	10
 Rauðfossar	64.6194	-21.2939	foss	10
 Rauðfossar (Fossar)	63.5518	-19.7378	foss	10
 Rauðfossar (Rauðfoss)	64.0197	-19.3403	foss	10
-Rauðgilshólar (Rauðsgilshólar)	64.1281	-19.9549	hóll	10
+Rauðgilshólar (Rauðsgilshólar)	64.1285	-19.9551	hóll	10
 Rauðgilsskriða	65.2769	-21.8330	skriða	10
 Rauðgilstjörn	65.3934	-21.2582	tjörn	10
 Rauðhamar	64.2312	-21.6995	hamar	10
@@ -2480,9 +2480,9 @@ Rauðhamarstorfa	64.3333	-15.2613	graslendi	10
 Rauðhamrabrún	65.5308	-20.8154	brún	10
 Rauðhamragreni	65.5269	-20.8182	greni	10
 Rauðhattur	65.5830	-19.4581	steinn	10
-Rauðhaus	64.9724	-14.6214	hóll	10
+Rauðhaus	64.9724	-14.6212	hóll	10
 Rauðhaus	65.7044	-19.0693	steinn	10
-Rauðhaus	63.7098	-18.9399	hryggur	10
+Rauðhaus	63.7101	-18.9400	hryggur	10
 Rauðhaus (Rauðkollur)	64.5775	-18.3606	fell	10
 Rauðhausagerði (Rauðagerði)	63.9220	-20.8760	graslendi	10
 Rauðhellir	64.0874	-16.9760	hellir	10
@@ -2490,7 +2490,7 @@ Rauðhilla (Sléttanefshilla)	65.4906	-24.4530	bjarg	10
 Rauðhólaey	65.7756	-17.2686	eyja	10
 Rauðhólaeyjarkvísl	65.7751	-17.2672	kvísl	10
 Rauðhólafoss	65.7737	-17.2710	foss	10
-Rauðhólahæð	64.0294	-20.9131	hæð	10
+Rauðhólahæð	64.0291	-20.9124	hæð	10
 Rauðhólahlíð	65.8491	-17.4224	mannvirkjaleifar - hús	10
 Rauðhólakambur	65.7285	-17.2329	klettur	10
 Rauðhólaklif	65.7279	-17.2327	mannvirkjaleifar - hús	10
@@ -2500,11 +2500,11 @@ Rauðhólanibba	65.9750	-16.3075	hóll	10
 Rauðhólar	65.8656	-17.4426	hóll	10
 Rauðhólar	65.7286	-17.2349	hraun	10
 Rauðhólar	65.8487	-17.4197	hóll	10
-Rauðhólar	64.0297	-20.9062	hóll	10
-Rauðhólar	65.8633	-17.4132	hóll	10
+Rauðhólar	64.0294	-20.9060	hóll	10
+Rauðhólar	65.8640	-17.4122	hóll	10
 Rauðhólar	65.7488	-17.2549	hóll	10
 Rauðhólar	63.8546	-19.9842	gígaröð	10
-Rauðhólar	64.7039	-21.5608	hóll	10
+Rauðhólar	64.7041	-21.5618	hóll	10
 Rauðhólasel	65.9627	-16.5279	sel	10
 Rauðhólasund	64.7030	-21.5635	mýri	10
 Rauðhólatún	64.0358	-20.4144	tún	10
@@ -2527,35 +2527,35 @@ Rauðhóll	64.7939	-22.3114	hóll	10
 Rauðhóll	64.5249	-22.1222	hóll	10
 Rauðhóll	65.1889	-21.5571	hóll	10
 Rauðhóll	65.2911	-18.2578	hóll	10
-Rauðhóll	65.7494	-18.2346	hóll	10
-Rauðhóll	64.1085	-20.2384	hóll	10
-Rauðhóll	65.3874	-20.7464	hóll	10
-Rauðhóll	65.7098	-16.7761	hóll	10
-Rauðhóll	63.9838	-20.2638	hóll	10
-Rauðhóll	65.3599	-20.7025	hóll	10
-Rauðhóll	63.9710	-20.1627	hóll	10
-Rauðhóll	65.2226	-20.8251	hóll	10
-Rauðhóll	65.6037	-20.7671	hóll	10
-Rauðhóll	65.2752	-20.9507	hóll	10
-Rauðhóll	65.2746	-20.9440	hóll	10
-Rauðhóll	65.3229	-20.6593	hóll	10
-Rauðhóll	63.9701	-21.5209	hóll	10
-Rauðhóll	64.4493	-15.3059	hóll	10
-Rauðhóll	63.8430	-22.6912	hóll	10
-Rauðhóll	64.8247	-21.0969	hóll	10
+Rauðhóll	65.7494	-18.2348	hóll	10
+Rauðhóll	64.1076	-20.2397	hóll	10
+Rauðhóll	65.3872	-20.7474	hóll	10
+Rauðhóll	65.7096	-16.7761	hóll	10
+Rauðhóll	63.9840	-20.2638	hóll	10
+Rauðhóll	65.3598	-20.7028	hóll	10
+Rauðhóll	63.9709	-20.1630	hóll	10
+Rauðhóll	65.2227	-20.8253	hóll	10
+Rauðhóll	65.6036	-20.7674	hóll	10
+Rauðhóll	65.2752	-20.9509	hóll	10
+Rauðhóll	65.2747	-20.9441	hóll	10
+Rauðhóll	65.3229	-20.6592	hóll	10
+Rauðhóll	63.9699	-21.5211	hóll	10
+Rauðhóll	64.4489	-15.3061	hóll	10
+Rauðhóll	63.8434	-22.6896	hóll	10
+Rauðhóll	64.8249	-21.0971	hóll	10
 Rauðhóll	64.8053	-21.4627	hóll	10
-Rauðhóll	64.7901	-21.4959	hóll	10
+Rauðhóll	64.7905	-21.4955	hóll	10
 Rauðhóll	64.7548	-22.1478	hóll	10
-Rauðhóll	65.8889	-17.4130	hóll	10
+Rauðhóll	65.8888	-17.4127	hóll	10
 Rauðhóll	64.3786	-18.5729	hóll	10
 Rauðhóll	65.7651	-23.4060	klettur	10
-Rauðhóll	64.0063	-20.1539	hóll	10
+Rauðhóll	64.0062	-20.1540	hóll	10
 Rauðhóll	63.8763	-22.0700	hóll	10
 Rauðhóll	64.2278	-21.6971	hóll	10
-Rauðhóll	64.0799	-20.3044	hóll	10
-Rauðhóll	64.1008	-21.1492	hóll	10
-Rauðhóll	64.0702	-20.4387	hóll	10
-Rauðhóll	64.2130	-21.5428	hóll	10
+Rauðhóll	64.0796	-20.3045	hóll	10
+Rauðhóll	64.1009	-21.1487	hóll	10
+Rauðhóll	64.0702	-20.4388	hóll	10
+Rauðhóll	64.2128	-21.5436	hóll	10
 Rauðhólsbrekka	64.8615	-22.4044	brekka	10
 Rauðhólsflaga	65.8565	-17.4213	mýri	10
 Rauðhólskelda	65.3181	-20.6583	kelda	10
@@ -2573,7 +2573,7 @@ Rauðholtsmelur	65.2536	-14.4969	melur	10
 Rauðhúfudæl	63.8481	-21.0761	graslendi	10
 Rauðhús	65.4756	-18.1885	mannvirkjaleifar - hús	10
 Rauðhúsasláttur	65.4462	-18.2098	tún	10
-Rauðhylshóll	65.8952	-18.0486	hóll	10
+Rauðhylshóll	65.8952	-18.0490	hóll	10
 Rauðhylur	65.8956	-18.0482	hylur	10
 Rauðibarði	65.1701	-21.9110	holt	10
 Rauðibás	64.1566	-21.7833	vík	10
@@ -2587,7 +2587,7 @@ Rauðifoss	64.0762	-20.1176	foss	10
 Rauðifoss	64.1120	-20.1344	foss	10
 Rauðihellir	65.1121	-14.7826	hellir	10
 Rauðihnaus	64.4653	-15.4535	rani	10
-Rauðihnúkur	65.6012	-24.2957	hæð	10
+Rauðihnúkur	65.6012	-24.2955	hæð	10
 Rauðihvammur	65.6165	-17.3070	hvammur	10
 Rauðikambur	63.9802	-16.7847	hryggur	10
 Rauðikambur	64.4674	-21.2658	brún	10
@@ -2646,8 +2646,8 @@ Rauðisteinn	65.3082	-13.9349	steinn	10
 Rauðisteinn	65.3925	-19.2476	steinn	10
 Rauðistígur	63.7180	-19.8626	klif	10
 Rauðistígur	64.2153	-21.7572	brekka	10
-Rauðitindur	65.4152	-13.6670	tindur	10
-Rauðitindur	64.8906	-14.4550	tindur	10
+Rauðitindur	65.4160	-13.6665	tindur	10
+Rauðitindur	64.8903	-14.4545	tindur	10
 Rauðivöllur	66.1453	-23.5990	melur	10
 Rauðka	65.1993	-21.6683	hylur	10
 Rauðka	65.0962	-22.4153	hólmi	10
@@ -2696,7 +2696,7 @@ Rauðmagatangi	65.3833	-21.9873	sker	10
 Rauðmelsflöt	64.1021	-20.2700	melur	10
 Rauðnefsstaðafoss	63.8194	-19.9093	foss	10
 Rauðnefsstaðir	63.8112	-19.8799	mannvirkjaleifar - hús	10
-Rauðnefur	66.0440	-22.6886	hæð	10
+Rauðnefur	66.0441	-22.6887	hæð	10
 Rauðnefur	65.5269	-22.1320	klettur	10
 Rauðöldur	63.9781	-19.8089	hæð	10
 Rauðólfar	64.0656	-20.9781	mýri	10
@@ -2710,14 +2710,14 @@ Rauðsbrekkur	64.1248	-20.1356	brekka	10
 Rauðsdalsskörð (Reiðskörð)	65.4888	-23.2798	klettur	10
 Rauðsgil	65.8588	-17.4365	gil	10
 Rauðsgilshlíð	64.8720	-22.4479	hlíð	10
-Rauðsgilshólar	64.1281	-19.9549	hóll	10
+Rauðsgilshólar	64.1285	-19.9551	hóll	10
 Rauðsgilsrétt	64.6549	-21.2200	rétt	10
 Rauðsgjá	64.7296	-20.9241	gjá	10
 Rauðsgjá	66.1880	-16.9926	gjá	10
 Rauðshaugsvatn	65.2119	-14.3835	stöðuvatn	10
-Rauðshaugur	65.2128	-14.3854	hóll	10
-Rauðshólar	65.2171	-21.4180	hóll	10
-Rauðshóll	65.2207	-21.3745	hóll	10
+Rauðshaugur	65.2127	-14.3856	hóll	10
+Rauðshólar	65.2179	-21.4189	hóll	10
+Rauðshóll	65.2206	-21.3748	hóll	10
 Rauðshóll	63.9171	-20.4034	hóll	10
 Rauðsholt	64.9850	-15.0654	holt	10
 Rauðshylur	65.7288	-17.3713	hylur	10
@@ -2727,7 +2727,7 @@ Rauðsker	65.1197	-22.4465	sker	10
 Rauðskjöldurimi	64.0009	-20.3756	graslendi	10
 Rauðskjónaflötur	65.3486	-18.2797	bali	10
 Rauðskriðuflóð	63.7887	-18.1103	mýri	10
-Rauðskriðuhóll	63.7921	-18.1092	hæð	10
+Rauðskriðuhóll	63.7920	-18.1096	hæð	10
 Rauðslækjarmýri	65.6293	-17.8251	mýri	10
 Rauðslækjarskot	65.6423	-17.3704	lækur	10
 Rauðslækjarvíðrar	65.6434	-17.3747	graslendi	10
@@ -2790,12 +2790,12 @@ Rauðustandar	65.3610	-22.8377	sker	10
 Rauðusteinar	65.0970	-22.4919	stapi	10
 Rauðusteinar	64.9030	-23.7640	steinn	10
 Rauf (Klauf)	65.6232	-17.3096	laut	10
-Rauf (Raufin)	63.4502	-20.2590	hryggur	10
+Rauf (Raufin)	63.4501	-20.2601	hryggur	10
 Raufar (Hádegisbrekkur)	64.7323	-21.5894	brekka	10
 Raufarbarmur (Klaufarbarmur)	65.6236	-17.3101	rani	10
 Raufarberg	65.2127	-13.6719	klettur	10
 Raufarberg	65.3910	-19.1868	klettur	10
-Raufarberg (Markhöfði)	65.3991	-19.1563	höfði	10
+Raufarberg (Markhöfði)	65.3988	-19.1562	höfði	10
 Raufarhellir	65.9236	-16.5412	hellir	10
 Raufarhellir	65.6395	-16.9058	hellir	10
 Raufarhöfn	65.3355	-20.6698	hylur	10
@@ -2804,7 +2804,7 @@ Raufarhóll	63.9378	-21.3984	hóll	10
 Raufartjörn	65.9193	-16.5321	tjörn	10
 Raufatjarnir (Raufartjörn)	65.9193	-16.5321	tjörn	10
 Raufatjörn (Raufartjörn)	65.9193	-16.5321	tjörn	10
-Raufin	63.4502	-20.2590	hryggur	10
+Raufin	63.4501	-20.2601	hryggur	10
 Raunabalar	65.6837	-23.4582	bali	10
 Raunaland	64.5749	-21.5217	tún	10
 Rávík	64.8008	-23.3885	vík	10
@@ -2821,7 +2821,7 @@ Refagildra	66.0834	-16.3601	mannvirkjaleifar - hús	10
 Refagildra	66.1992	-17.0805	mannvirkjaleifar - annað	10
 Refagildra	66.1646	-16.9843	mannvirkjaleifar - annað	10
 Refahólar (Refurhólar)	65.5340	-22.1394	holt	10
-Refahóll	65.4986	-20.6839	hóll	10
+Refahóll	65.4984	-20.6836	hóll	10
 Refaholt	64.8424	-21.3388	holt	10
 Refar	63.9729	-22.7496	tún	10
 Refasteinn	64.1351	-15.9898	steinn	10
@@ -2832,10 +2832,10 @@ Refsborg	65.6922	-20.2046	klettur	10
 Refshali	65.0362	-13.6049	kambur	10
 Refshólmur	65.5092	-23.4297	hólmi	10
 Refsmýrarblá	65.2409	-14.5846	mýri	10
-Refsmýrarhnjúkur	65.2529	-14.5488	hnjúkur	10
+Refsmýrarhnjúkur	65.2528	-14.5491	hnjúkur	10
 Refsmýri	65.2417	-14.5871	mýri	10
 Refsnes	65.7422	-21.6900	nes	10
-Refsneshólar	65.7419	-21.6930	hóll	10
+Refsneshólar	65.7408	-21.6924	hóll	10
 Refsskarð	65.5536	-23.0625	skál	10
 Refsstaðahnjúkur	65.6382	-19.9167	hnjúkur	10
 Refsstaðahólmi	64.7044	-21.1171	hólmi	10
@@ -2885,13 +2885,13 @@ Reiðhnjúkur	65.8599	-17.3585	melur	10
 Reiðhöfðasel	65.3721	-14.5380	sel	10
 Reiðhöfði	65.3727	-14.5379	klettur	10
 Reiðhóll	64.9278	-23.3111	hóll	10
-Reiðhóll	65.1356	-20.6800	hóll	10
-Reiðhóll	66.1817	-15.4694	hóll	10
-Reiðhóll	65.3747	-17.3709	hryggur	10
-Reiðhóll	65.5660	-14.4196	hóll	10
-Reiðhóll	65.5749	-17.7557	hóll	10
+Reiðhóll	65.1348	-20.6820	hóll	10
+Reiðhóll	66.1813	-15.4713	hóll	10
+Reiðhóll	65.3746	-17.3714	hryggur	10
+Reiðhóll	65.5661	-14.4196	hóll	10
+Reiðhóll	65.5745	-17.7557	hóll	10
 Reiðhóll	65.6174	-14.4441	hóll	10
-Reiðhóll	65.5476	-17.6173	hóll	10
+Reiðhóll	65.5474	-17.6177	hóll	10
 Reiðhóll	65.1298	-18.6240	hóll	10
 Reiðhóll	65.7225	-19.3587	hóll	10
 Reiðhólmi	65.4731	-23.6379	hólmi	10
@@ -2932,7 +2932,7 @@ Reiðhvammsbarð	65.2131	-21.7199	barð	10
 Reiðhvammsdokk	66.0036	-17.6772	dæld	10
 Reiðhvammsflói	65.3168	-22.1818	flói	10
 Reiðhvammsgata	66.0036	-17.6775	gönguslóði	10
-Reiðhvammshóll	65.3172	-22.1886	hóll	10
+Reiðhvammshóll	65.3170	-22.1893	hóll	10
 Reiðhvammsker	65.3631	-22.0664	sker	10
 Reiðhvammsmelur	65.3593	-22.0625	melur	10
 Reiðhvammssker	65.3211	-22.1840	sker	10
@@ -2954,7 +2954,7 @@ Reiðingalág	65.6994	-14.8341	laut	10
 Reiðingalág	65.9206	-17.3082	dæld	10
 Reiðingavað	65.7141	-17.5606	vað	10
 Reiðingavatn	65.1480	-14.5532	stöðuvatn	10
-Reiðingsás	64.1780	-20.3480	ás	10
+Reiðingsás	64.1781	-20.3479	ás	10
 Reiðingsból	63.5605	-19.7772	hellir	10
 Reiðingsdæla	63.8515	-21.0775	mýri	10
 Reiðingsdælur (Reiðingstjarnir)	63.5392	-18.1942	tún	10
@@ -2963,7 +2963,7 @@ Reiðingsflóð	64.1918	-20.3380	mýri	10
 Reiðingsflóð	63.9119	-21.0892	tjörn	10
 Reiðingsgolt	65.3718	-21.9261	holt	10
 Reiðingshóll	63.9618	-20.5109	hóll	10
-Reiðingshóll	64.3232	-15.2185	hóll	10
+Reiðingshóll	64.3231	-15.2185	hóll	10
 Reiðingshóll	64.1196	-20.4783	hóll	10
 Reiðingshólmi	65.1371	-22.4086	sker	10
 Reiðingsholt	65.5393	-22.8108	holt	10
@@ -3010,7 +3010,7 @@ Reiðmelur	65.7678	-19.1110	melur	10
 Reiðmelur	65.9048	-18.3213	melur	10
 Reiðmúlaengi	65.5253	-22.0447	engi	10
 Reiðmúlaengisbörð	65.5252	-22.0465	barð	10
-Reiðmúli	65.5234	-22.0397	múli	10
+Reiðmúli	65.5235	-22.0399	múli	10
 Reiðnes	65.3752	-21.8759	nes	10
 Reiðskarð	64.7815	-21.6263	skarð	10
 Reiðskarð	64.3741	-21.9233	skarð	10
@@ -3055,20 +3055,20 @@ Reiðvarða	64.3919	-21.8812	varða	10
 Reiðvarða (Reiðgötuholt)	64.6045	-21.4391	holt	10
 Reiðveraholt	64.1108	-20.5152	holt	10
 Reiðvík	64.0320	-20.9638	vík	10
-Reiðvíkurhóll	64.0328	-20.9589	hóll	10
-Reifstindur	64.4388	-15.2146	tindur	10
+Reiðvíkurhóll	64.0333	-20.9573	hóll	10
+Reifstindur	64.4386	-15.2147	tindur	10
 Reim	63.8990	-16.7320	graslendi	10
 Reim	63.8748	-16.6928	hagi	10
 Reim	63.7328	-20.0032	tún	10
 Reim	63.7352	-19.9901	tún	10
 Reimin	63.9307	-20.1930	graslendi	10
 Rein	65.5847	-14.2404	tjörn	10
-Reinarborg	65.6458	-19.4563	hæð	10
+Reinarborg	65.6461	-19.4563	hæð	10
 Reinarborg (Reinarklöpp)	65.6467	-19.4579	klöpp	10
-Reinarbrot	65.5892	-14.2448	hryggur	10
+Reinarbrot	65.5893	-14.2445	hryggur	10
 Reinarklöpp	65.6467	-19.4579	klöpp	10
-Reinarklöpp (Reinarborg)	65.6458	-19.4563	hæð	10
-Reinarstekkjarborg (Stekkjarborg)	65.6511	-19.4623	hæð	10
+Reinarklöpp (Reinarborg)	65.6461	-19.4563	hæð	10
+Reinarstekkjarborg (Stekkjarborg)	65.6509	-19.4611	hæð	10
 Reinarstekkur	65.6498	-19.4606	stekkur	10
 Reinartjarnir (Reinartjörn)	65.6437	-19.4582	tjörn	10
 Reinartjörn	65.6437	-19.4582	tjörn	10
@@ -3079,8 +3079,8 @@ Reipasteinn	63.5899	-19.9407	steinn	10
 Reipholt	65.8482	-17.4219	holt	10
 Reipibrekkur	65.1782	-21.8535	brekka	10
 Reipólfur	65.8481	-17.4226	klettur	10
-Reipstindur (Reifstindur)	64.4388	-15.2146	tindur	10
-Reirhóll (Reyrhóll)	64.0848	-20.3058	hóll	10
+Reipstindur (Reifstindur)	64.4386	-15.2147	tindur	10
+Reirhóll (Reyrhóll)	64.0845	-20.3056	hóll	10
 Reistarárrétt	65.8206	-18.2410	rétt	10
 Reitartún	64.0597	-20.1922	tún	10
 Reitbarð	65.2679	-20.8038	brekka	10
@@ -3151,14 +3151,14 @@ Rekstrarnef	65.6964	-17.7706	klettur	10
 Rekstrarrimi	64.0764	-20.4831	graslendi	10
 Rekstrarskarð	64.1761	-20.4344	skarð	10
 Rekstrarvarða	63.8626	-20.8443	varða	10
-Rella	63.9233	-21.3987	hæð	10
+Rella	63.9236	-21.3997	hæð	10
 Relluklakkur	65.4395	-21.9728	eyja	10
 Remba	64.1808	-15.7780	mýri	10
 Remba	65.7676	-17.2808	brekka	10
 Remba	65.2079	-14.6208	engi	10
 Rembihnútur	64.4226	-21.9489	hóll	10
 Rembilátur	63.9585	-17.5835	klettur	10
-Rembingur	63.9759	-20.1610	hóll	10
+Rembingur	63.9760	-20.1612	hóll	10
 Rembingur	64.4447	-15.3122	hjalli	10
 Rembingur	65.4031	-23.6776	boði	10
 Remmgresisrimi	64.2705	-15.4047	graslendi	10
@@ -3249,18 +3249,18 @@ Rétt (Stekkur)	65.7715	-17.2734	stekkur	10
 Rétt (Syðrihús)	65.3774	-19.1262	mannvirkjaleifar - hús	10
 Rétt (Vallarétt)	65.5658	-19.3718	rétt	10
 Réttahúsavör (Háteigsvör)	64.3129	-22.0880	lending	10
-Réttarás	64.3201	-21.9915	ás	10
-Réttarás	64.1098	-20.5123	ás	10
-Réttarás	64.5334	-21.6914	ás	10
-Réttarás	64.0162	-20.7333	ás	10
-Réttarás (Stöðulás)	64.1816	-20.4563	ás	10
+Réttarás	64.3216	-21.9890	ás	10
+Réttarás	64.1097	-20.5125	ás	10
+Réttarás	64.5337	-21.6914	ás	10
+Réttarás	64.0162	-20.7334	ás	10
+Réttarás (Stöðulás)	64.1818	-20.4557	ás	10
 Réttarbakki	65.7500	-19.1698	bakki	10
 Réttarbalar	65.0341	-14.3222	graslendi	10
 Réttarbali	64.1798	-15.8977	laut	10
 Réttarbali	65.0215	-14.5926	bali	10
 Réttarbali	63.9560	-21.2739	bali	10
 Réttarbali	63.9951	-21.1256	bali	10
-Réttarbarð	65.5659	-20.9329	ás	10
+Réttarbarð	65.5658	-20.9329	ás	10
 Réttarbarð	65.1385	-13.7611	brekka	10
 Réttarbarð	64.7703	-22.2971	votlendi	10
 Réttarbás	65.5954	-20.9052	vogur	10
@@ -3279,7 +3279,7 @@ Réttarbotn	64.7161	-14.3976	tún	10
 Réttarbotn	64.8830	-14.4397	botn	10
 Réttarbotn	65.0206	-13.8200	botn	10
 Réttarbotnar	65.0199	-14.6138	botn	10
-Réttarbotnshæð	65.0204	-14.6130	hæð	10
+Réttarbotnshæð	65.0207	-14.6133	hæð	10
 Réttarbrekka	64.7888	-21.2908	brekka	10
 Réttarbrekka	65.6774	-17.3269	brekka	10
 Réttarbrekka	64.4970	-21.1675	brekka	10
@@ -3349,7 +3349,7 @@ Réttarhjalli	65.0007	-14.9821	hjalli	10
 Réttarhjalli	65.5564	-22.9831	hjalli	10
 Réttarhjalli	65.0543	-14.8803	tún	10
 Réttarhlíð	65.2711	-22.3174	hlíð	10
-Réttarhöfði	65.0402	-22.1222	höfði	10
+Réttarhöfði	65.0402	-22.1198	höfði	10
 Réttarhöfði	65.3392	-14.3128	hæð	10
 Réttarhólahlíðahorn	66.0432	-16.8739	hóll	10
 Réttarhólahorn (Réttarhólahlíðahorn)	66.0432	-16.8739	hóll	10
@@ -3357,8 +3357,8 @@ Réttarhólar	65.7638	-17.4527	hóll	10
 Réttarhólar	65.3769	-18.1480	hóll	10
 Réttarhólar	65.3772	-18.1455	hóll	10
 Réttarhólar	65.2614	-14.0172	hóll	10
-Réttarhólar	64.0260	-20.1530	hóll	10
-Réttarhólar	63.6584	-18.2688	hóll	10
+Réttarhólar	64.0257	-20.1528	hóll	10
+Réttarhólar	63.6582	-18.2692	hóll	10
 Réttarhólar	65.6387	-15.2232	hóll	10
 Réttarhólf	65.4493	-17.4060	tún	10
 Réttarhóll	65.2169	-19.8264	mannvirkjaleifar - hús	10
@@ -3373,30 +3373,30 @@ Réttarhóll	63.9038	-20.4799	hóll	10
 Réttarhóll	64.2625	-21.0712	hóll	10
 Réttarhóll	64.2741	-21.1553	hóll	10
 Réttarhóll	64.2320	-21.0301	hóll	10
-Réttarhóll	64.2806	-20.2238	hóll	10
-Réttarhóll	65.2333	-20.8922	hóll	10
-Réttarhóll	65.1620	-20.7785	hóll	10
-Réttarhóll	65.1281	-20.6468	hóll	10
-Réttarhóll	65.1781	-20.7580	hóll	10
+Réttarhóll	64.2805	-20.2236	hóll	10
+Réttarhóll	65.2333	-20.8923	hóll	10
+Réttarhóll	65.1620	-20.7788	hóll	10
+Réttarhóll	65.1281	-20.6469	hóll	10
+Réttarhóll	65.1780	-20.7570	hóll	10
 Réttarhóll	64.0098	-20.9287	hóll	10
-Réttarhóll	64.2406	-20.3270	hóll	10
-Réttarhóll	65.5993	-17.9975	hóll	10
-Réttarhóll	66.0750	-17.3273	hóll	10
-Réttarhóll	65.5324	-18.1597	hóll	10
+Réttarhóll	64.2405	-20.3274	hóll	10
+Réttarhóll	65.5992	-17.9976	hóll	10
+Réttarhóll	66.0751	-17.3273	hóll	10
+Réttarhóll	65.5329	-18.1593	hóll	10
 Réttarhóll	65.1621	-14.5344	tún	10
-Réttarhóll	64.2949	-21.4919	hóll	10
-Réttarhóll	65.6843	-17.8944	hóll	10
+Réttarhóll	64.2946	-21.4918	hóll	10
+Réttarhóll	65.6840	-17.8956	hóll	10
 Réttarhóll	63.8511	-21.0642	hóll	10
 Réttarhóll	65.8675	-17.8857	melur	10
-Réttarhóll	65.2335	-21.8005	hóll	10
+Réttarhóll	65.2334	-21.8007	hóll	10
 Réttarhóll	63.9165	-21.0455	hóll	10
-Réttarhóll	64.8379	-13.8843	hóll	10
+Réttarhóll	64.8380	-13.8843	hóll	10
 Réttarhóll	64.1577	-20.1899	hóll	10
-Réttarhóll	63.8546	-20.5462	hóll	10
-Réttarhóll	65.3696	-18.2609	hóll	10
-Réttarhóll	63.9607	-20.3603	hóll	10
-Réttarhóll	65.0851	-22.4669	hóll	10
-Réttarhóll	65.0316	-22.5499	hóll	10
+Réttarhóll	63.8546	-20.5456	hóll	10
+Réttarhóll	65.3694	-18.2607	hóll	10
+Réttarhóll	63.9606	-20.3604	hóll	10
+Réttarhóll	65.0850	-22.4666	hóll	10
+Réttarhóll	65.0316	-22.5497	hóll	10
 Réttarhóll	65.7651	-19.3161	hóll	10
 Réttarhólmi	65.6705	-17.3289	hólmi	10
 Réttarhólmi	65.3317	-22.1473	hólmi	10
@@ -3428,7 +3428,7 @@ Réttarholt	64.0463	-20.2698	holt	10
 Réttarholt	64.4738	-21.3211	holt	10
 Réttarholt	66.0431	-23.1670	holt	10
 Réttarholt	64.5981	-21.4480	holt	10
-Réttarholt	64.3916	-21.7068	hnjúkur	10
+Réttarholt	64.3922	-21.7074	hnjúkur	10
 Réttarholt	64.3955	-21.6858	holt	10
 Réttarholt	65.6771	-17.3296	holt	10
 Réttarholt	65.4308	-14.2809	holt	10
@@ -3502,7 +3502,7 @@ Réttarhylur	64.0372	-20.3045	hylur	10
 Réttarhylur	65.5437	-19.4226	hylur	10
 Réttarkaluf (Víðiklauf)	65.9277	-17.2786	hvilft	10
 Réttarkampur	63.9731	-22.7534	hryggur	10
-Réttarkast	64.5220	-21.6348	hóll	10
+Réttarkast	64.5216	-21.6349	hóll	10
 Réttarker	65.6227	-14.3364	graslendi	10
 Réttarkinn	65.4781	-14.5911	graslendi	10
 Réttarklauf	65.9325	-17.2849	skora	10
@@ -3516,7 +3516,7 @@ Réttarklettar	65.6247	-22.6200	klettur	10
 Réttarklettar	64.7301	-21.5397	klettabelti	10
 Réttarklettar	64.2764	-15.1456	hraun	10
 Réttarklettar	64.3984	-15.3919	hamar	10
-Réttarklettar	64.7874	-21.2916	hryggur	10
+Réttarklettar	64.7879	-21.2899	hryggur	10
 Réttarklettar	66.3885	-23.0545	klöpp	10
 Réttarklettar	64.8199	-13.8970	klettur	10
 Réttarklettar	65.1967	-14.4723	klettur	10
@@ -3603,8 +3603,8 @@ Réttarnef	63.5123	-18.7674	klettur	10
 Réttarnef	64.1100	-20.5118	nes	10
 Réttarnef	64.0365	-20.3032	graslendi	10
 Réttarnef	63.6802	-19.5382	klettur	10
-Réttarnef	63.6714	-19.8942	hæð	10
-Réttarnef	63.6768	-19.6070	hryggur	10
+Réttarnef	63.6713	-19.8943	hæð	10
+Réttarnef	63.6763	-19.6068	hryggur	10
 Réttarnef	63.5423	-18.3989	graslendi	10
 Réttarnef	63.9412	-19.9432	rani	10
 Réttarnes	63.8733	-21.7320	nes	10
@@ -3631,7 +3631,7 @@ Réttarskarð	65.5664	-22.9064	skarð	10
 Réttarskarð	64.2629	-15.5203	skarð	10
 Réttarskarð	65.6381	-22.6738	skarð	10
 Réttarsker	65.5478	-22.5376	sker	10
-Réttarsker	63.8409	-18.0625	hæð	10
+Réttarsker	63.8408	-18.0624	hæð	10
 Réttarskriða	65.0819	-21.0742	brekka	10
 Réttarskriðuholt	65.2832	-18.2523	holt	10
 Réttarskriðurétt (Úlfárrétt)	65.2814	-18.2514	rétt	10
@@ -3698,7 +3698,7 @@ Réttarurðarhamar (Réttarhamar)	63.4646	-20.1711	hamar	10
 Réttarvað	65.0806	-21.0770	vað	10
 Réttarvað	64.2393	-20.3258	vað	10
 Réttarvað	64.6710	-22.3008	vað	10
-Réttarvaðshóll	63.7759	-17.9979	hóll	10
+Réttarvaðshóll	63.7759	-17.9981	hóll	10
 Réttarvangi	64.2670	-20.4691	hlíð	10
 Réttarvík	65.4113	-21.0861	vík	10
 Réttarvík	65.1877	-22.5753	vík	10
@@ -3745,9 +3745,9 @@ Reyðar	65.3079	-22.5954	sker	10
 Reyðar	65.3064	-22.6373	sker	10
 Reyðarárfoss	66.0775	-17.3160	foss	10
 Reyðarárgil neðra (Neðra-Reyðarárgil)	66.0756	-17.3040	gil	10
-Reyðarárhóll	66.0220	-17.2019	hóll	10
+Reyðarárhóll	66.0215	-17.2018	hóll	10
 Reyðáreyrar	66.4163	-22.8455	graslendi	10
-Reyðarfell	64.6947	-20.8988	fell	10
+Reyðarfell	64.6946	-20.8988	fell	10
 Reyðarfellstún	64.6945	-20.8974	tún	10
 Reyðargjárholt	65.5679	-17.0568	holt	10
 Reyðarhlein	66.1905	-21.8708	klöpp	10
@@ -3764,7 +3764,7 @@ Reyðársteinn	66.4166	-22.8476	steinn	10
 Reyðartjörn (Urðarbakstjörn)	65.3878	-20.6946	tjörn	10
 Reyðarvað	63.8541	-20.1556	vað	10
 Reyðarvatn	63.8540	-20.1578	mannvirkjaleifar - hús	10
-Reyðarvatnshæð	65.2630	-21.3463	hæð	10
+Reyðarvatnshæð	65.2633	-21.3469	hæð	10
 Reyðarvatnshöfði	65.2676	-14.4967	háls	10
 Reyðarvatnsréttir	63.8367	-20.1420	rétt	10
 Reyðarvatnsréttir	63.8475	-20.1690	rétt	10
@@ -3784,7 +3784,7 @@ Reykey	65.4703	-23.0416	eyja	10
 Reykeyjarflögur	65.4715	-23.0370	sker	10
 Reykháls	64.4057	-14.9568	háls	10
 Reykhólahöfn	65.4244	-22.2070	höfn	10
-Reykhóll	65.7293	-23.3952	hæð	10
+Reykhóll	65.7293	-23.3954	hæð	10
 Reykhólmaeyrar	64.1734	-20.5827	eyri	10
 Reykhólmi	64.1714	-20.5818	hólmi	10
 Reykhólmi (Reykjahólmi)	64.0644	-20.4360	hylur	10
@@ -3792,7 +3792,7 @@ Reykholsgrafir	64.6604	-21.3029	mógröf	10
 Reykholt	64.1616	-19.8117	mannvirkjaleifar - hús	10
 Reykholt	64.1748	-20.4389	holt	10
 Reykholt	65.2192	-14.4289	mannvirkjaleifar - hús	10
-Reykholt	63.8539	-20.9776	hóll	10
+Reykholt	63.8538	-20.9775	hóll	10
 Reykholt	63.9945	-20.5610	holt	10
 Reykholtshver	64.1748	-20.4419	hver	10
 Reykholtssel	64.5979	-21.2820	mannvirkjaleifar - hús	10
@@ -3834,9 +3834,9 @@ Reykjahjáleiga	64.0011	-21.1727	eyðibýli	10
 Reykjahnjúkur	65.9722	-19.0926	hnjúkur	10
 Reykjahnjúkur (Hnjúkur)	65.6480	-19.1143	hnjúkur	10
 Reykjahola	65.1780	-13.8191	gil	10
-Reykjahóll	64.0462	-20.4470	hóll	10
+Reykjahóll	64.0456	-20.4469	hóll	10
 Reykjahólmi	64.0644	-20.4360	hylur	10
-Reykjaholt (Reykjahóll)	64.0462	-20.4470	hóll	10
+Reykjaholt (Reykjahóll)	64.0456	-20.4469	hóll	10
 Reykjahver	64.4955	-21.1744	hver	10
 Reykjahver	65.2582	-21.1006	hver	10
 Reykjakirkja	65.4721	-19.3582	mannvirkjaleifar - hús	10
@@ -3865,7 +3865,7 @@ Reykjaréttir	64.0388	-20.4558	rétt	10
 Reykjarfjarðarkrókur (Krókur)	65.9547	-21.6056	vík	10
 Reykjarfjarðarsel	65.8780	-22.4805	mannvirkjaleifar - hús	10
 Reykjarfoss	63.9432	-17.6991	foss	10
-Reykjarhóll	66.0209	-18.9986	hóll	10
+Reykjarhóll	66.0209	-18.9985	hóll	10
 Reykjarhylur	63.9431	-17.6990	hylur	10
 Reykjarif	65.2547	-21.1109	rif	10
 Reykjarvað	65.3270	-20.8979	vað	10
@@ -3874,7 +3874,7 @@ Reykjasel	65.5581	-17.7635	eyðibýli	10
 Reykjasel	65.4087	-19.4147	mannvirkjaleifar - hús	10
 Reykjasel	65.9538	-22.6915	mannvirkjaleifar - hús	10
 Reykjasel	65.3355	-20.8395	sel	10
-Reykjaselshólar	64.4523	-21.1207	hóll	10
+Reykjaselshólar	64.4512	-21.1248	hóll	10
 Reykjastapi	65.2634	-21.0888	klettur	10
 Reykjastekkatún	64.0116	-21.1806	stekkur	10
 Reykjastekkur	65.8904	-17.3562	stekkur	10
@@ -3911,7 +3911,7 @@ Reynilundur	64.3662	-21.8453	hvammur	10
 Reynisbrík	64.3177	-21.9770	klettabelti	10
 Reynisdalur	63.4197	-19.0442	mannvirkjaleifar - hús	10
 Reynishólar	63.4168	-19.0555	mannvirkjaleifar - hús	10
-Reynishólar	64.7059	-20.8275	hóll	10
+Reynishólar	64.7060	-20.8273	hóll	10
 Reynisholt (Reiðingsholt)	65.2973	-14.3347	holt	10
 Reynisklif	64.3217	-21.9924	klif	10
 Reynisrétt	64.3182	-21.9944	rétt	10
@@ -3924,7 +3924,7 @@ Reyniviðarhólmi	65.8151	-17.3068	hólmi	10
 Reyrbrekka	65.8841	-20.2791	brekka	10
 Reyrgeir	65.4835	-20.7228	holt	10
 Reyrgeirsgil	65.4827	-20.7257	gil	10
-Reyrhóll	64.0848	-20.3058	hóll	10
+Reyrhóll	64.0845	-20.3056	hóll	10
 Reyrhólmi	63.8230	-20.4211	hólmi	10
 Reyrmói	64.6318	-21.4874	mói	10
 Ribba	65.3079	-13.7692	nes	10
@@ -3942,7 +3942,7 @@ Riðavík	65.6976	-17.6822	vík	10
 Riðavíkurhóll	64.8135	-20.8820	hóll	10
 Riðavörður	64.5005	-21.0627	varða	10
 Riddari	64.0130	-21.8494	drangur	10
-Riðhólar	65.2338	-15.4976	hóll	10
+Riðhólar	65.2336	-15.4976	hóll	10
 Riðpollsbrekka	66.0291	-17.2535	kjarr	10
 Riðpollur	66.0293	-17.2593	vogur	10
 Riðsvík	65.3378	-20.7655	vík	10
@@ -3955,7 +3955,7 @@ Rif	63.9819	-20.9525	rani	10
 Rif	65.7971	-17.4354	rif	10
 Rif	65.9675	-17.5234	vað	10
 Rif	66.0697	-21.5237	landgrunn	10
-Rif	63.9539	-20.2784	hóll	10
+Rif	63.9538	-20.2787	hóll	10
 Rif	65.4081	-22.6071	sker	10
 Rif	65.4601	-23.0282	hólmi	10
 Rif	65.4343	-23.0123	rif	10
@@ -3975,7 +3975,7 @@ Rif	63.8906	-21.0453	mói	10
 Rif	64.6877	-22.3422	rif	10
 Rif	63.8559	-21.1496	sker	10
 Rif	65.2646	-22.8827	rif	10
-Rif	63.8973	-20.4996	hæð	10
+Rif	63.8975	-20.4996	hæð	10
 Rif	64.0626	-20.4749	graslendi	10
 Rif	65.4589	-23.1579	eyja	10
 Rif	65.4717	-23.5720	melur	10
@@ -3985,7 +3985,7 @@ Rif (Flæða)	65.6535	-17.2339	graslendi	10
 Rifa	63.3290	-20.3975	gjóta	10
 Rifa (Ólafsrifa)	65.4904	-24.4465	gjá	10
 Rifflahnúfur	66.1268	-18.3163	kjarr	10
-Rifflahryggir (Ripplahryggir)	66.1250	-18.3162	hryggur	10
+Rifflahryggir (Ripplahryggir)	66.1250	-18.3140	hryggur	10
 Rifflamýrar	66.1211	-18.3174	mýri	10
 Rifflanef	66.1218	-18.3240	nes	10
 Rifflavík (Ripplavík)	66.1232	-18.3222	vík	10
@@ -4027,14 +4027,14 @@ Rifsbali	65.4238	-13.6366	bali	10
 Rifsbára	65.6071	-17.0906	graslendi	10
 Rifsbjarg	66.0862	-20.4178	bjarg	10
 Rifsborg	66.5173	-16.1976	stekkur	10
-Rifsborgir	65.6044	-17.0918	hóll	10
+Rifsborgir	65.6044	-17.0916	hóll	10
 Rifshaus	65.4562	-23.9903	sker	10
 Rifshaus	63.8568	-21.1487	sker	10
 Rifshaus (Bæjarrifshaus)	65.4598	-24.0031	nes	10
-Rifshöfði	65.6020	-17.0817	höfði	10
+Rifshöfði	65.6015	-17.0819	höfði	10
 Rifshólaklappir	66.5340	-16.1535	melur	10
-Rifshólar	66.5328	-16.1522	hóll	10
-Rifshólar	65.4233	-13.6401	hóll	10
+Rifshólar	66.5328	-16.1519	hóll	10
+Rifshólar	65.4237	-13.6432	hóll	10
 Rifshólmi	65.7970	-17.4274	hólmi	10
 Rifshólmi	65.4402	-22.6370	hólmi	10
 Rifshólmi	65.0520	-22.6757	hólmi	10
@@ -4093,7 +4093,7 @@ Rimar	65.5382	-22.5490	rif	10
 Rimar	64.3067	-20.3036	graslendi	10
 Rimar	65.4033	-22.7579	sker	10
 Rimar	63.9758	-20.7706	graslendi	10
-Rimar	63.9524	-20.2716	hóll	10
+Rimar	63.9518	-20.2711	hóll	10
 Rimar	64.5499	-21.7079	graslendi	10
 Rimar	64.0628	-20.1745	tún	10
 Rimar	64.0390	-20.4090	tún	10
@@ -4115,7 +4115,7 @@ Rimaselstjörn	65.6242	-14.3067	tjörn	10
 Rimaskáli	65.2033	-13.7658	mannvirkjaleifar - hús	10
 Rimastekkur	65.2039	-13.7636	mannvirkjaleifar - hús	10
 Rimatagl	63.9162	-20.3274	holt	10
-Rimatindur	65.2217	-13.7700	tindur	10
+Rimatindur	65.2214	-13.7704	tindur	10
 Rimatjörn	65.6288	-14.2949	tjörn	10
 Rimatjörn	65.4463	-22.6710	tjörn	10
 Rimatún	64.0373	-20.4089	tún	10
@@ -4140,13 +4140,13 @@ Rimi	64.1661	-20.4815	graslendi	10
 Rimi	64.6930	-21.2209	hóll	10
 Rimi	65.5309	-22.7849	graslendi	10
 Rimi	64.4116	-21.8147	graslendi	10
-Rimi	64.0088	-20.9065	hryggur	10
+Rimi	64.0091	-20.9065	hryggur	10
 Rimi	63.9434	-20.3097	holt	10
 Rimi	64.5712	-21.7685	engjastykki	10
 Rimi	64.4694	-21.5095	bakki	10
 Rimi	64.7039	-21.2897	graslendi	10
 Rimi	63.9437	-20.9725	mýri	10
-Rimi	65.0045	-23.2044	hryggur	10
+Rimi	65.0031	-23.2036	hryggur	10
 Rimi	66.3905	-22.9750	ræma	10
 Rimi	65.8559	-23.4160	tún	10
 Rimi	66.0503	-21.7062	tún	10
@@ -4196,14 +4196,14 @@ Ríparbrekkur	65.4892	-21.9131	brekka	10
 Riplaskál	65.9220	-18.4398	skál	10
 Ríplatjörn	65.9263	-18.4590	tjörn	10
 Ripplahnúfur (Rifflahnúfur)	66.1268	-18.3163	kjarr	10
-Ripplahryggir	66.1250	-18.3162	hryggur	10
+Ripplahryggir	66.1250	-18.3140	hryggur	10
 Ripplanef (Rifflanef)	66.1218	-18.3240	nes	10
 Ripplavík	66.1232	-18.3222	vík	10
 Rípsbrekkur	64.2121	-21.5205	brekka	10
 Rípur	63.8787	-16.6312	klöpp	10
 Rípur	63.8456	-16.6809	melur	10
 Rípureyjartá	65.6600	-19.4108	oddi	10
-Rípurhöfði	65.6670	-19.4449	höfði	10
+Rípurhöfði	65.6673	-19.4449	höfði	10
 Rípurklappir (Kvíaklöpp)	65.6718	-19.4443	klöpp	10
 Rípurstekkjarborg (Stekkjarholt)	65.6778	-19.4494	holt	10
 Rípurstsekkur (Stekkur)	65.6761	-19.4495	stekkur	10
@@ -4246,7 +4246,7 @@ Rjóðurháls	65.3578	-20.0218	háls	10
 Rjóðurhjalli	65.6219	-22.6045	hjalli	10
 Rjóðurklettar	65.2378	-14.5089	klettabelti	10
 Rjóðurrani	65.2369	-14.5096	hæð	10
-Rjóðurshryggur	65.5415	-22.1050	hryggur	10
+Rjóðurshryggur	65.5414	-22.1049	hryggur	10
 Rjóðursmöl	64.6592	-14.2853	fjara	10
 Rjóðurstún	65.5378	-22.1018	tún	10
 Rjómabú (Fossvallarjómabú)	64.0666	-20.8953	mannvirkjaleifar - hús	10
@@ -4290,22 +4290,22 @@ Rjúkandisvatn	66.1336	-22.5142	stöðuvatn	10
 Rjúkindafoss	65.1858	-13.7960	foss	10
 Rjúkindi	65.1843	-13.7944	mannvirkjaleifar - hús	10
 Rjúpa	63.5273	-18.3512	tún	10
-Rjúpás	64.8584	-22.8001	ás	10
-Rjúphólar	64.9731	-21.6429	hóll	10
-Rjúphólar	65.0336	-22.5484	hóll	10
+Rjúpás	64.8586	-22.8017	ás	10
+Rjúphólar	64.9724	-21.6426	hóll	10
+Rjúphólar	65.0337	-22.5486	hóll	10
 Rjúphóll	64.2638	-21.0633	hóll	10
 Rjúphóll	65.7161	-18.3884	hóll	10
-Rjúphóll	65.0909	-20.8254	hóll	10
-Rjúphóll	64.7913	-21.3451	hóll	10
-Rjúphóll	65.4185	-20.6141	hóll	10
+Rjúphóll	65.0908	-20.8254	hóll	10
+Rjúphóll	64.7913	-21.3450	hóll	10
+Rjúphóll	65.4186	-20.6139	hóll	10
 Rjúphóll	65.3828	-20.6019	hóll	10
-Rjúphóll	65.4576	-19.3345	hóll	10
-Rjúphóll (Rjúpnahóll)	65.3441	-20.6772	hóll	10
+Rjúphóll	65.4576	-19.3339	hóll	10
+Rjúphóll (Rjúpnahóll)	65.3441	-20.6771	hóll	10
 Rjúphólsbrekka	64.7920	-21.3431	brekka	10
 Rjúphólseyri	65.4563	-19.3358	eyri	10
 Rjúpkeraholt	65.0860	-14.5627	holt	10
-Rjúpnaás	64.7286	-21.5868	ás	10
-Rjúpnaás	64.7418	-21.6181	ás	10
+Rjúpnaás	64.7274	-21.5884	ás	10
+Rjúpnaás	64.7408	-21.6189	ás	10
 Rjúpnaássund (Rjúpnasund)	64.7294	-21.5870	mýri	10
 Rjúpnabarð	65.1350	-14.4882	holt	10
 Rjúpnabekkur	65.4924	-20.9559	holt	10
@@ -4316,7 +4316,7 @@ Rjúpnaborg	64.6824	-21.3185	klettur	10
 Rjúpnabotn	64.4444	-14.6393	botn	10
 Rjúpnabotnahnausar	65.0498	-14.0835	hlíð	10
 Rjúpnabotnar	65.0504	-14.0832	brekka	10
-Rjúpnabotnar	64.8358	-13.8408	hryggur	10
+Rjúpnabotnar	64.8360	-13.8398	hryggur	10
 Rjúpnabrekka	64.1620	-20.1816	brekka	10
 Rjúpnabrekka	65.8703	-17.8449	brekka	10
 Rjúpnabrekkuklettur	64.9283	-21.6077	klettur	10
@@ -4352,15 +4352,15 @@ Rjúpnagróf	65.8486	-17.4293	bakki	10
 Rjúpnahæð	65.0670	-14.6453	melur	10
 Rjúpnahellir	64.8370	-20.4828	hellir	10
 Rjúpnahjalli	64.9882	-13.9592	hjalli	10
-Rjúpnahólar	65.6038	-20.8065	hóll	10
-Rjúpnahóll	64.2343	-20.3088	hóll	10
-Rjúpnahóll	65.0976	-21.0816	hóll	10
-Rjúpnahóll	65.3441	-20.6772	hóll	10
-Rjúpnahóll	64.8886	-21.3007	hóll	10
+Rjúpnahólar	65.6039	-20.8065	hóll	10
+Rjúpnahóll	64.2338	-20.3096	hóll	10
+Rjúpnahóll	65.0976	-21.0811	hóll	10
+Rjúpnahóll	65.3441	-20.6771	hóll	10
+Rjúpnahóll	64.8885	-21.3009	hóll	10
 Rjúpnahóll	65.7733	-19.2032	hóll	10
-Rjúpnahóll	65.7618	-17.9431	hóll	10
+Rjúpnahóll	65.7620	-17.9434	hóll	10
 Rjúpnahóll	65.8803	-17.8508	hóll	10
-Rjúpnahóll (Rjúphóll)	64.7913	-21.3451	hóll	10
+Rjúpnahóll (Rjúphóll)	64.7913	-21.3450	hóll	10
 Rjúpnahólsflesjur	64.2342	-20.3061	graslendi	10
 Rjúpnaholt	64.8205	-22.5485	holt	10
 Rjúpnaholt	65.7127	-21.4328	holt	10
@@ -4368,7 +4368,7 @@ Rjúpnaholt	64.3222	-20.2441	holt	10
 Rjúpnaholt	64.4283	-21.8386	holt	10
 Rjúpnaholt (Grásteinsholt)	65.9511	-17.3281	holt	10
 Rjúpnahryggir	64.5887	-21.4445	holt	10
-Rjúpnahryggir	64.2314	-16.1144	hryggur	10
+Rjúpnahryggir	64.2324	-16.1137	hryggur	10
 Rjúpnahvammur (Grænihvammur)	64.7252	-20.8486	hvammur	10
 Rjúpnahvilftarhorn	66.0163	-23.7349	hyrna	10
 Rjúpnahvilftarhorn	65.9382	-23.4579	hyrna	10
@@ -4401,19 +4401,19 @@ Rjúpnasteinar	65.2137	-13.6724	steinn	10
 Rjúpnasteinn	65.8654	-17.8764	steinn	10
 Rjúpnasund	64.7294	-21.5870	mýri	10
 Rjúpnavarða	63.9237	-21.4077	varða	10
-Rjúpnhóll	64.6494	-22.2905	hóll	10
+Rjúpnhóll	64.6495	-22.2909	hóll	10
 Rjúpnhóll	65.9652	-18.5933	hóll	10
 Rjúpsker (Djúpsker)	65.3264	-22.1880	sker	10
 Rjúpugrjót	63.9092	-16.7047	brekka	10
 Rjúpugrund	65.4133	-21.2129	grund	10
-Rjúpuhólar	65.7704	-19.3563	hóll	10
+Rjúpuhólar	65.7701	-19.3539	hóll	10
 Rjúpuhólar (Miðaftanshólar)	65.7219	-18.2205	melur	10
-Rjúpuhóll	65.3620	-20.5808	hóll	10
-Rjúpuhóll	65.1481	-20.9021	hóll	10
-Rjúpuhóll	65.2277	-20.6147	hóll	10
+Rjúpuhóll	65.3619	-20.5807	hóll	10
+Rjúpuhóll	65.1480	-20.9031	hóll	10
+Rjúpuhóll	65.2278	-20.6150	hóll	10
 Rjúpuhóll	65.1215	-21.0740	hóll	10
-Rjúpuhóll	65.2265	-20.8228	hóll	10
-Rjúpuhóll	65.2766	-20.9784	hóll	10
+Rjúpuhóll	65.2265	-20.8231	hóll	10
+Rjúpuhóll	65.2765	-20.9782	hóll	10
 Rjúpukinn	65.8515	-17.4265	tún	10
 Rjúpuklettur	65.5364	-14.5386	klettur	10
 Rjúpuskot	65.3037	-14.5059	skora	10
@@ -4428,8 +4428,8 @@ Röð	64.9008	-13.6225	brekka	10
 Röð	64.9014	-13.6278	brún	10
 Roðasteinn	65.0193	-14.6262	steinn	10
 Roðhattur	64.5878	-21.6660	klettur	10
-Roðhóll	65.1785	-20.9155	hóll	10
-Róðhóll	65.3734	-19.2141	hóll	10
+Roðhóll	65.1787	-20.9164	hóll	10
+Róðhóll	65.3736	-19.2137	hóll	10
 Roðhólsflói	65.1779	-20.9131	mýri	10
 Róðrarsker	65.5527	-22.8545	skerjaklasi	10
 Róðrarsker	65.3601	-13.7167	sker	10
@@ -4441,7 +4441,7 @@ Röðull	65.4143	-20.2479	klettabelti	10
 Röðull	66.2713	-16.3700	rani	10
 Röðull	65.9152	-18.0511	stallur	10
 Röðull	65.3073	-22.2287	mannvirkjaleifar - hús	10
-Röðull	65.0324	-14.6266	hryggur	10
+Röðull	65.0314	-14.6284	hryggur	10
 Röðull	66.0185	-17.6800	brún	10
 Röðullág	65.6931	-17.7121	lág	10
 Röðulskál	65.6911	-17.7130	bolli	10
@@ -4449,7 +4449,7 @@ Ródýsmelar	66.0244	-16.3239	melur	10
 Rof	63.4596	-19.0430	mannvirkjaleifar - hús	10
 Rof	64.2437	-15.6890	tún	10
 Rof	63.8283	-18.0409	graslendi	10
-Rof	64.3473	-15.2577	hóll	10
+Rof	64.3474	-15.2575	hóll	10
 Rof	64.4353	-14.6653	mýri	10
 Rof	63.9591	-18.2997	rofabarð	10
 Rof	63.5348	-18.1882	rimi	10
@@ -4462,18 +4462,18 @@ Rófa	66.4762	-16.5041	graslendi	10
 Rófa	63.4341	-19.1345	engjastykki	10
 Rófa	65.4274	-22.7018	nes	10
 Rófa	64.3056	-20.3043	graslendi	10
-Rófa	64.2000	-20.3758	hóll	10
+Rófa	64.1997	-20.3767	hóll	10
 Rófa	65.2340	-20.7924	hæð	10
 Rófa	65.4267	-22.7043	sker	10
 Rófa	65.5427	-18.1313	tún	10
 Rófa	65.9482	-17.4124	engjastykki	10
 Rófa	65.4622	-18.1854	graslendi	10
 Rófa	63.5439	-19.6124	tún	10
-Rófa	63.5081	-18.4205	hóll	10
+Rófa	63.5081	-18.4207	hóll	10
 Rófa	65.8730	-17.8569	bali	10
 Rófa	65.0146	-14.9593	tún	10
 Rófa	64.1080	-20.3821	graslendi	10
-Rófa	63.5363	-18.4049	hryggur	10
+Rófa	63.5365	-18.4056	hryggur	10
 Rófa (Hólmatagl)	65.0155	-14.9574	graslendi	10
 Rofabær	63.5375	-18.1965	mannvirkjaleifar - hús	10
 Rofabakki	64.3930	-15.3383	bakki	10
@@ -4483,22 +4483,22 @@ Rófan	65.6305	-18.0894	tún	10
 Rófan	63.9300	-20.9556	tún	10
 Rofaslétta	63.4967	-18.3480	tún	10
 Rofasvæða	64.3238	-15.3894	mýri	10
-Rofatagl	63.7815	-17.9604	hóll	10
+Rofatagl	63.7813	-17.9608	hóll	10
 Rofatjörn	64.2956	-15.3197	tjörn	10
 Rofatorfa	64.2773	-20.2242	graslendi	10
 Rofhóll	63.8941	-20.2190	hóll	10
 Rofhóll	63.9292	-17.6207	hóll	10
 Rofhóll	63.9270	-17.6161	hóll	10
 Rofhóll	64.3194	-15.2150	hóll	10
-Rofhóll	64.2923	-15.2141	hóll	10
+Rofhóll	64.2925	-15.2141	hóll	10
 Rofhóll	64.3309	-15.2614	hóll	10
-Rofhóll	64.3235	-15.2548	hóll	10
+Rofhóll	64.3235	-15.2544	hóll	10
 Rofhóll	64.0631	-20.4868	hóll	10
 Rofhóll	63.6598	-18.2454	hóll	10
 Rofhólmi	64.2404	-15.4627	rif	10
 Rofin	63.9645	-20.0385	melur	10
 Rofin	63.8071	-18.5716	sandur	10
-Rofnahöfði	65.4647	-23.0573	höfði	10
+Rofnahöfði	65.4649	-23.0573	höfði	10
 Rofþúfur	63.8746	-16.6811	hagi	10
 Rófuboði	63.4746	-20.0906	sker	10
 Rófuborg	64.8915	-22.7112	klettabelti	10
@@ -4509,7 +4509,7 @@ Rófuflóð	63.9444	-21.2547	engjastykki	10
 Rófuflóð	64.0879	-20.4676	mýri	10
 Rófugarður	65.6230	-18.0806	graslendi	10
 Rófugarður	65.9818	-17.3827	tún	10
-Rófugerðishóll	65.5705	-17.0318	hóll	10
+Rófugerðishóll	65.5706	-17.0325	hóll	10
 Rófuhóll	64.5951	-21.4072	hóll	10
 Rófur	65.1422	-20.7282	holt	10
 Rófur	65.8354	-17.3857	engjastykki	10
@@ -4529,7 +4529,7 @@ Rófutangi	64.5845	-22.3486	nes	10
 Rófutjörn	63.5078	-18.4206	tjörn	10
 Rögnvaldarfjara	65.0778	-22.7247	fjara	10
 Rögnvaldarflói	64.7076	-21.3586	graslendi	10
-Rögnvaldarhóll	65.0775	-22.7219	hóll	10
+Rögnvaldarhóll	65.0775	-22.7218	hóll	10
 Rögnvaldarhvammsholt	65.6373	-17.3093	holt	10
 Rögnvaldarhvammspollur	65.6366	-17.3094	hylur	10
 Rögnvaldarhvammur	65.6366	-17.3096	hvammur	10
@@ -4539,7 +4539,7 @@ Rögnvaldsflói (Rögnvaldarflói)	64.7076	-21.3586	graslendi	10
 Rögnvaldur	63.9195	-20.4174	klettur	10
 Rokflöt	65.1810	-22.4176	tún	10
 Rokhóll	63.9016	-21.1742	hóll	10
-Rokholt	64.6378	-21.4507	hæð	10
+Rokholt	64.6382	-21.4493	hæð	10
 Róklappir	63.9674	-22.7442	klöpp	10
 Roklaut	64.2856	-20.2196	laut	10
 Rokmelslaut	64.7014	-21.0950	hvammur	10
@@ -4547,7 +4547,7 @@ Rokmelur	64.7005	-21.0880	melur	10
 Rokstykki	65.2945	-13.9208	stykki	10
 Rolla	63.8797	-20.3131	tjörn	10
 Rolla	64.5870	-22.3572	hólmi	10
-Rollhóll	65.7543	-18.2223	hóll	10
+Rollhóll	65.7540	-18.2224	hóll	10
 Rollholt	64.0671	-20.7239	holt	10
 Rollubakki	64.2841	-20.2279	bakki	10
 Rollubani	65.5622	-14.5018	tjörn	10
@@ -4581,7 +4581,7 @@ Rönd	65.6879	-17.3559	tún	10
 Rönd	65.5727	-17.1389	engjastykki	10
 Rönd	65.3985	-14.4026	hjalli	10
 Rönd	65.5374	-18.1246	tún	10
-Rönd	66.2362	-21.9306	hryggur	10
+Rönd	66.2353	-21.9321	hryggur	10
 Rönd	65.7900	-21.7673	tún	10
 Rönd	65.3654	-14.8442	tún	10
 Rönd	65.6639	-17.8731	tún	10
@@ -4706,7 +4706,7 @@ Rotauga	65.8092	-17.5432	pyttur	10
 Rotaugadæl	63.9522	-20.7433	tjörn	10
 Rotaugu	64.3048	-20.3063	tjörn	10
 Róthamar	64.8077	-22.6985	hamar	10
-Rothólar	64.3017	-15.4245	hóll	10
+Rothólar	64.3017	-15.4248	hóll	10
 Rothús	64.0870	-20.2499	mannvirkjaleifar - hús	10
 Rótólfsgren	64.2033	-21.0138	skúti	10
 Rotsdælar	64.0366	-20.5056	laut	10
@@ -4778,7 +4778,7 @@ Runnalágarlækur	65.7780	-17.5952	lækur	10
 Runnalágarstykki	65.7780	-17.5886	tún	10
 Runnárhólmi	64.7134	-14.3395	hólmi	10
 Runnastykki	64.2578	-20.4655	tún	10
-Runni	66.1150	-16.8122	hóll	10
+Runni	66.1151	-16.8128	hóll	10
 Runufoss	65.1724	-18.8119	foss	10
 Runulág (Runa)	65.3690	-17.2920	laut	10
 Runur	65.5431	-17.0402	engjastykki	10
