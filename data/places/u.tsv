@@ -1,8 +1,8 @@
-Úlfarsdalssker	64.0383	-18.3817	hæð	500
+Úlfarsdalssker	64.0392	-18.4054	hæð	500
 Unadalur	65.8814	-19.1038	dalur	500
 Upsir	65.3763	-14.1292	heiði	500
 Upsir	65.8004	-15.0778	hjalli	500
-Urðarfjall	65.6333	-15.1895	fjall	500
+Urðarfjall	65.6343	-15.1960	fjall	500
 Urðarháls	64.8312	-17.1341	háls	500
 Urðir	65.7391	-20.0752	urð	500
 Urðir	65.7042	-15.4419	urð	500
@@ -11,7 +11,7 @@ Urðir	65.9484	-14.7330	urð	500
 Urriðavötn	65.7395	-21.5219	vatnasvæði	500
 Urthvalafjörður (Kolgrafafjörður)	64.9601	-23.1213	fjörður	500
 Úthlíðarhraun	64.3114	-20.5007	hraun	500
-Útigönguhöfði	63.8577	-19.1383	höfði	500
+Útigönguhöfði	63.8568	-19.1370	höfði	500
 Uxahryggir	64.4401	-21.0368	hryggur	500
 Undir Eyjafjöllum	63.5240	-19.6549	sveit	250
 Urð og grjót	62.7774	-24.6132	fiskimið	250
@@ -32,18 +32,18 @@ Uppsalaá	64.2086	-15.7322	á	100
 Uppsalavegurinn	62.6649	-24.4833	fiskimið	100
 Upptyppingar	65.0431	-16.2434	fjallgarður	100
 Urð	64.0124	-18.1796	urð	100
-Urðafjall	65.8723	-18.7285	fjall	100
+Urðafjall	65.8804	-18.7085	fjall	100
 Urðarbrún	65.9533	-15.1114	brún	100
 Urðarfjall	65.7258	-23.2408	gil	100
-Urðarvatnaás	65.2060	-18.3907	ás	100
-Urðir	65.2276	-15.2641	fjall	100
+Urðarvatnaás	65.2210	-18.3919	ás	100
+Urðir	65.2225	-15.2911	fjall	100
 Urðir	65.8260	-15.0950	urð	100
 Urriðaá	65.2851	-20.7970	á	100
 Urriðaá (Svertingsstaðaá)	65.3039	-20.9559	á	100
 Urriðalækur	64.1653	-20.7681	lækur	100
 Út-Kinn	65.9380	-17.5958	sveit	100
 Útfjöll	66.1217	-17.0284	fjallgarður	100
-Útigönguhöfði	64.2734	-18.7965	höfði	100
+Útigönguhöfði	64.2858	-18.8054	höfði	100
 Útkinn (Út-Kinn)	65.9380	-17.5958	sveit	100
 Útkvísl	64.1591	-18.9847	kvísl	100
 Útnorðursár	65.6590	-23.1020	á	100
@@ -52,22 +52,22 @@ Ufsabrún	65.4761	-23.8928	brún	50
 Ufsagil	65.5597	-22.0977	gil	50
 Ufsarlón	64.8184	-15.4042	lón	50
 Ufsir	65.1224	-14.9119	alda	50
-Ufsir	65.4023	-13.7879	hæð	50
+Ufsir	65.4021	-13.8058	hæð	50
 Ufsir	64.6192	-14.5375	botn	50
 Úlfá	65.2927	-18.2719	á	50
 Úlfaldavellir	66.0898	-16.3599	mói	50
-Úlfárfjall	65.2710	-18.2912	fjall	50
+Úlfárfjall	65.2865	-18.3039	fjall	50
 Úlfárgil	65.2930	-18.2668	gil	50
 Úlfárheiði	65.2774	-18.2697	hlíð	50
-Úlfarsfell	64.9813	-22.6172	fell	50
-Úlfarsfell	64.1475	-21.7137	fell	50
+Úlfarsfell	64.9806	-22.6162	fell	50
+Úlfarsfell	64.1470	-21.7102	fell	50
 Úlfarsfellsá	64.9650	-22.6109	á	50
 Úlfarsfellsárgljúfur	64.9616	-22.6142	gljúfur	50
-Úlfkelshæð	65.3048	-19.9695	hæð	50
+Úlfkelshæð	65.3078	-19.9711	hæð	50
 Úlfkelshöfði	65.3201	-19.9617	höfði	50
 Úlfkelsvatn	65.3138	-19.9446	stöðuvatn	50
 Úlfljótsvatn	64.1111	-21.0355	stöðuvatn	50
-Úlfljótsvatnsfjall	64.0941	-21.0671	fjall	50
+Úlfljótsvatnsfjall	64.0954	-21.0625	fjall	50
 Úlfsbæjarvegur	65.6640	-17.4971	gönguslóði	50
 Úlfsdalur	66.1515	-18.9819	dalur	50
 Úlfsgil	64.0583	-20.5398	gil	50
@@ -82,7 +82,7 @@ Ufsir	64.6192	-14.5375	botn	50
 Úlfsstaðapartur	65.3480	-13.9220	hlíð	50
 Úlfsstaðapartur	65.4454	-18.9680	hlíð	50
 Úlfstaðagróf	65.4753	-19.2342	lækur	50
-Úlfsteinshæð	64.0767	-20.7430	hæð	50
+Úlfsteinshæð	64.0767	-20.7388	hæð	50
 Úlfsvatn	64.8962	-20.5748	stöðuvatn	50
 Úlfsvatnsá	64.8797	-20.6421	á	50
 Ullarbunga	65.1881	-19.6426	hæð	50
@@ -94,12 +94,12 @@ Ullarlækur	64.9841	-22.9051	lækur	50
 Ullarlækur	65.5847	-20.1403	lækur	50
 Ullarlækur	65.5154	-19.3367	lækur	50
 Ullarvötn	65.3596	-18.8470	stöðuvatn	50
-Úllmannsfell (Úlfarsfell)	64.1475	-21.7137	fell	50
+Úllmannsfell (Úlfarsfell)	64.1470	-21.7102	fell	50
 Unaðsdalur	66.1123	-22.5089	dalur	50
 Unalækur	65.2111	-14.4691	lækur	50
 Undapollur	64.1202	-20.5253	síki	50
 Undireggjar	64.8917	-21.9901	hlíð	50
-Undirfell	65.3780	-20.2967	fell	50
+Undirfell	65.3802	-20.2991	fell	50
 Undirhagar	65.9558	-22.7761	hlíð	50
 Undirhlíðar	64.0120	-21.8745	hlíð	50
 Undirlendi	65.0779	-14.9031	hlíð	50
@@ -125,9 +125,9 @@ Uppmýri	64.0464	-20.5108	mýri	50
 Uppsalaá	65.3036	-14.2907	á	50
 Uppsalaá	65.5669	-23.1292	á	50
 Uppsalaá	65.2821	-14.3704	á	50
-Uppsalafjall	64.2024	-15.7502	fjall	50
-Uppsalafjall	65.7757	-24.0625	fjall	50
-Uppsalafjall	66.2190	-15.7950	fjall	50
+Uppsalafjall	64.1972	-15.7559	fjall	50
+Uppsalafjall	65.7724	-24.0586	fjall	50
+Uppsalafjall	66.2182	-15.7941	fjall	50
 Uppsalaheiði	65.4656	-19.1620	hlíð	50
 Uppsalahnúkur	65.5726	-23.1304	holt	50
 Uppsalalækur	65.2765	-14.3285	lækur	50
@@ -149,15 +149,15 @@ Upsir	65.4553	-13.9990	hlíð	50
 Upsir	65.4968	-14.0525	hlíð	50
 Upsir	63.9487	-18.0046	brekka	50
 Upsir	65.3811	-13.7180	stallur	50
-Upsir (Ufsir)	65.4023	-13.7879	hæð	50
+Upsir (Ufsir)	65.4021	-13.8058	hæð	50
 Upsirnar	65.3787	-13.7149	stallur	50
 Urð	65.3843	-18.1235	urð	50
 Urð	63.8793	-21.7143	brekka	50
 Urð	66.1816	-16.4772	skriða	50
-Urð	63.9068	-18.2390	hæð	50
+Urð	63.9122	-18.2376	hæð	50
 Urð	65.4880	-20.8434	urð	50
 Urð	65.7817	-14.7756	urð	50
-Urð (Eyrarurð)	66.0927	-17.8754	fjall	50
+Urð (Eyrarurð)	66.0921	-17.8705	fjall	50
 Urðadalur	64.9011	-22.3170	dalur	50
 Urðafellskvísl	64.6734	-20.9130	kvísl	50
 Urðarásar	64.1471	-20.1679	hryggur	50
@@ -177,8 +177,8 @@ Urðardalur	65.5120	-13.9916	dalur	50
 Urðardalur	65.5376	-13.9341	dalur	50
 Urðardalur	66.0943	-17.8643	dalur	50
 Urðarfætur	66.3572	-23.0203	botn	50
-Urðarfell	64.8718	-22.5885	fell	50
-Urðarfell	63.8915	-21.6431	fell	50
+Urðarfell	64.8765	-22.5811	fell	50
+Urðarfell	63.8934	-21.6341	fell	50
 Urðarflói	65.2241	-15.2668	flói	50
 Urðarflötur	65.1321	-14.1596	heiði	50
 Urðargil	64.9125	-21.7984	gil	50
@@ -186,7 +186,7 @@ Urðargil	65.9949	-23.3407	gil	50
 Urðargil	64.8265	-19.1978	gljúfur	50
 Urðargil	65.5492	-23.7788	gil	50
 Urðargilslækur	66.0819	-17.8682	lækur	50
-Urðargnípur	64.7154	-19.0977	tindur	50
+Urðargnípur	64.7119	-19.0850	tindur	50
 Urðarhjalii	65.7579	-14.3592	urð	50
 Urðarhjalli	65.6106	-22.6002	hjalli	50
 Urðarhjalli	65.5833	-22.7507	hjalli	50
@@ -207,14 +207,14 @@ Urðarlækur	66.0543	-20.0656	lækur	50
 Urðarlækur (Kerlingarlækur)	66.0308	-23.4103	lækur	50
 Urðarlækur (Stekkjarlækur)	66.0599	-20.0581	lækur	50
 Urðarlágarlækur	64.1053	-21.5913	á	50
-Urðarmúli	64.9465	-21.3235	fjall	50
+Urðarmúli	64.9451	-21.3214	fjall	50
 Urðarmúli	64.8835	-22.8605	rani	50
 Urðarrák	65.3760	-13.6804	sylla	50
 Urðarrák	65.3261	-13.7465	gönguslóði	50
 Urðarskál	65.4869	-17.9921	skál	50
 Urðarskriðulækur	64.4123	-15.3046	lækur	50
 Urðarstallar	65.5676	-20.7415	hjalli	50
-Urðarteigsfjall	65.0339	-15.5217	fjall	50
+Urðarteigsfjall	65.0361	-15.5261	fjall	50
 Urðarteigur	65.0365	-15.5382	hlíð	50
 Urðartorfulækur	64.9897	-14.5904	lækur	50
 Urðarvatnsgil	64.9386	-21.3809	gil	50
@@ -262,7 +262,7 @@ Utastakvísl	64.0197	-20.2214	kvísl	50
 Úteyja	65.6133	-19.4277	eyja	50
 Útfall	64.2108	-18.1585	á	50
 Útfell	64.8092	-14.1060	alda	50
-Útfjall	64.6884	-20.9087	fjall	50
+Útfjall	64.6802	-20.8679	fjall	50
 Útgil	63.9129	-20.4868	lækur	50
 Útgil (Ölversholtsgil)	63.8793	-20.3980	lækur	50
 Úthagar	64.2921	-20.2685	mói	50
@@ -276,8 +276,8 @@ Utastakvísl	64.0197	-20.2214	kvísl	50
 Útibliksstaðamelur	65.4005	-21.0220	melur	50
 Útigönguhjalli	65.6243	-23.0984	hjalli	50
 Útigönguhnaus	65.2671	-15.3636	alda	50
-Útigönguhöfðar	63.7960	-19.3153	höfði	50
-Útigönguhöfði	64.2429	-18.3517	fjall	50
+Útigönguhöfðar	63.7929	-19.3197	höfði	50
+Útigönguhöfði	64.2415	-18.3524	fjall	50
 Útigönguveggur	65.4412	-16.2830	klettabelti	50
 Útkotslækur	64.2932	-21.8042	lækur	50
 Útkvíslarbotnar	64.1592	-18.9761	drag	50
@@ -306,19 +306,19 @@ Uxalæri	65.0954	-14.5177	öxl	50
 Uxaskarð	66.1355	-18.2821	skarð	50
 Uxaskarð	66.0702	-18.9072	skarð	50
 Uxatindagljúfur	64.0347	-18.4825	gljúfur	50
-Uxatindar	64.0330	-18.4746	tindur	50
+Uxatindar	64.0314	-18.4779	tindur	50
 Uxavogslækjargil	65.1578	-13.6653	gil	50
 Ufs	66.0524	-14.7316	hjalli	25
 Ufs	65.7278	-14.5224	tindur	25
 Ufsabergshraun	63.4560	-20.3003	fiskimið	25
 Ufsarhlíð	65.5133	-13.8808	hlíð	25
-Ufsarkollur	65.5198	-13.8861	hæð	25
+Ufsarkollur	65.5194	-13.8845	hæð	25
 Ufsir	66.1803	-23.4287	hæð	25
 Ufsir	65.7848	-23.2476	hæð	25
 Úfsteinsvik	64.0682	-20.7422	mýri	25
 Uglumói	65.5912	-20.1519	mói	25
 Uglur	65.1231	-22.5582	eyjaklasi	25
-Úlfaldi	64.9430	-19.9321	hæð	25
+Úlfaldi	64.9414	-19.9351	hæð	25
 Úlfárjökull	65.2891	-18.3034	jökull	25
 Úlfármýrin	65.2924	-18.2486	mýri	25
 Úlfáröxl	65.7560	-18.4109	öxl	25
@@ -326,14 +326,14 @@ Uglur	65.1231	-22.5582	eyjaklasi	25
 Úlfarsfellsháls	64.9704	-22.6161	háls	25
 Úlfarsfellshlíð	64.9828	-22.6112	hlíð	25
 Úlfárskál	65.2906	-18.2993	skál	25
-Úlfljótsvatns-Selfjall	64.0767	-21.0963	fjall	25
+Úlfljótsvatns-Selfjall	64.0766	-21.0986	fjall	25
 Úlfljótsvatnsbotnar	64.0633	-21.1264	laut	25
 Úlfsey	64.6420	-14.2517	eyja	25
 Úlfshaugur	66.1671	-18.9814	steinn	25
 Úlfslækur	65.6640	-17.5226	lækur	25
 Úlfsskál	65.8092	-19.2418	skál	25
 Úlfsstaðabrekkur	65.3513	-13.9486	brekka	25
-Úlfsstaðahálskollur (Hálskollur)	65.3589	-13.9491	hnjúkur	25
+Úlfsstaðahálskollur (Hálskollur)	65.3584	-13.9520	hnjúkur	25
 Úlfsstaðamóar	65.3587	-13.9265	mói	25
 Úlfsstaðamýrar	65.3489	-13.9453	mýri	25
 Úlfsstaðanes	65.3543	-13.9293	engjastykki	25
@@ -412,7 +412,7 @@ Undirtúnslækur	66.1141	-23.5588	lækur	25
 Undirvöllur	65.7163	-18.3385	hjalli	25
 Undirvöllur	65.7412	-17.3988	tún	25
 Ungmennafélagsblettur	65.7457	-19.1554	tún	25
-Ungviðisásar	64.7349	-22.2408	ás	25
+Ungviðisásar	64.7344	-22.2426	ás	25
 Unubót	63.6113	-18.2060	graslendi	25
 Unugil	65.6455	-14.4729	gil	25
 Unuleiði	65.3535	-14.0835	alda	25
@@ -442,7 +442,7 @@ Uppgöngugil	64.2381	-19.3539	gil	25
 Uppgöngugil	63.6768	-19.3694	gil	25
 Uppgöngugjá	65.5600	-22.8238	gil	25
 Uppgöngugjá	66.1407	-18.7967	gil	25
-Uppgönguhryggur	63.9434	-19.0360	hryggur	25
+Uppgönguhryggur	63.9469	-19.0348	hryggur	25
 Uppgöngur	64.0578	-20.5214	gönguslóði	25
 Uppgöngur	65.4315	-13.9226	klif	25
 Uppgræðslumelar	65.9644	-17.3942	melur	25
@@ -457,12 +457,12 @@ Uppmýri	63.9262	-20.2962	mýri	25
 Uppsalabotnar	65.4655	-19.1373	botn	25
 Uppsaladalur	65.2789	-14.3497	dalur	25
 Uppsaladalur	65.5732	-23.1199	dalur	25
-Uppsalafjall	65.5581	-17.9991	fjall	25
+Uppsalafjall	65.5567	-18.0011	fjall	25
 Uppsalagil	64.2142	-15.7148	gil	25
 Uppsalagjót	64.2367	-15.7167	gil	25
 Uppsalaháls	64.2127	-15.7138	háls	25
-Uppsalahnjúkur	65.5598	-17.9988	hnjúkur	25
-Uppsalahólar	65.9191	-18.5167	hóll	25
+Uppsalahnjúkur	65.5581	-18.0003	hnjúkur	25
+Uppsalahólar	65.9161	-18.5107	hóll	25
 Uppsalaklettar	65.5574	-18.0089	klettabelti	25
 Uppsalalón	64.2003	-15.7079	lón	25
 Uppsalapartur	64.7709	-21.4996	tún	25
@@ -483,16 +483,16 @@ Upptún (Uppstykki)	64.6648	-21.3407	tún	25
 Upptúnið	65.4892	-13.8457	tún	25
 Uppvöllur	65.6938	-17.6443	tún	25
 Ups	65.3821	-14.5649	klettabelti	25
-Ups	65.4955	-13.7140	hæð	25
-Ups	65.5113	-13.6814	hryggur	25
+Ups	65.4922	-13.7080	hæð	25
+Ups	65.5107	-13.6780	hryggur	25
 Ups	64.9623	-14.2181	hjalli	25
 Upsabrekkur	64.9649	-14.2187	brekka	25
 Upsaendi	65.8339	-15.0287	rani	25
-Upsahorn	65.4653	-13.9888	fjall	25
-Upsahorn (Upsarhorn)	65.4327	-13.7983	hryggur	25
-Upsarhorn	65.4327	-13.7983	hryggur	25
-Upsarhorn (Upsahorn)	65.4653	-13.9888	fjall	25
-Upsarkollur (Ufsarkollur)	65.5198	-13.8861	hæð	25
+Upsahorn	65.4657	-13.9950	fjall	25
+Upsahorn (Upsarhorn)	65.4321	-13.7965	hryggur	25
+Upsarhorn	65.4321	-13.7965	hryggur	25
+Upsarhorn (Upsahorn)	65.4657	-13.9950	fjall	25
+Upsarkollur (Ufsarkollur)	65.5194	-13.8845	hæð	25
 Upsir	66.1232	-23.5317	hjalli	25
 Upsir	65.8903	-23.3885	klettabelti	25
 Upsir (Galtarupsir)	66.1492	-23.5812	hlíð	25
@@ -503,29 +503,29 @@ Urð	64.4324	-14.5525	urð	25
 Urð	65.4220	-17.4203	urð	25
 Urð	65.2592	-13.5962	skriða	25
 Urð	63.9664	-22.7496	hraun	25
-Urð	65.0214	-14.9174	hryggur	25
+Urð	65.0197	-14.9139	hryggur	25
 Urð	66.0288	-23.4181	hlíð	25
 Urð	65.4740	-13.7877	urð	25
 Urð	63.8186	-20.9656	tangi	25
 Urð	65.3871	-13.7648	urð	25
 Urð (Hraun)	65.5243	-20.1664	urð	25
 Urð (Landamerkjaurð)	65.6268	-23.5073	urð	25
-Urðafell	64.6684	-20.9080	hæð	25
+Urðafell	64.6686	-20.9043	hæð	25
 Urðafell	64.4743	-21.7636	urð	25
 Urðafellsflói	64.6711	-20.9065	mýri	25
 Urðahaus	64.8959	-22.2986	holt	25
 Urðahryggur	65.5868	-24.3667	hlíð	25
-Urðahryggur	64.9055	-21.6583	hryggur	25
+Urðahryggur	64.9033	-21.6658	hryggur	25
 Urðarásar	65.4185	-20.8239	ás	25
-Urðarásar	64.1305	-20.1691	ás	25
-Urðarásar	64.0725	-20.0587	ás	25
+Urðarásar	64.1342	-20.1664	ás	25
+Urðarásar	64.0733	-20.0573	ás	25
 Urðarásgil (Djúpagil)	65.1744	-21.8818	gil	25
 Urðarbak	65.8242	-17.3699	graslendi	25
 Urðarbaksteigur	65.4273	-20.6926	graslendi	25
 Urðarbalaegg	64.8545	-13.8233	egg	25
 Urðarbalar	64.8539	-13.8285	bali	25
 Urðarboði	64.4165	-22.3004	boði	25
-Urðarböltur	66.3309	-23.1124	hæð	25
+Urðarböltur	66.3305	-23.1111	hæð	25
 Urðarbotn	65.0463	-13.6393	botn	25
 Urðarbotnar	65.0931	-13.8369	botn	25
 Urðarbotnar	65.0577	-13.9322	botn	25
@@ -536,22 +536,22 @@ Urðardalsvarp (Grjótdalsskarð)	65.5281	-13.9124	skarð	25
 Urðardalur	65.9077	-16.5703	dalur	25
 Urðardalur	65.6811	-14.7870	hvammur	25
 Urðardalur	64.8875	-22.8771	dalur	25
-Urðaregg	65.5403	-18.6744	hryggur	25
+Urðaregg	65.5358	-18.6836	hryggur	25
 Urðarfætur	66.2232	-22.6071	brún	25
-Urðarfell	66.0453	-16.3676	fjall	25
-Urðarfell	65.4300	-20.5056	fell	25
-Urðarfell	63.8678	-22.1093	fell	25
+Urðarfell	66.0423	-16.3655	fjall	25
+Urðarfell	65.4290	-20.5039	fell	25
+Urðarfell	63.8691	-22.1069	fell	25
 Urðarfellsflói	65.4351	-20.5250	mýri	25
-Urðarfjall	65.6972	-14.7026	fjall	25
-Urðarfjall	66.0397	-21.5596	fjall	25
-Urðarfjall (Urðarfell)	66.0453	-16.3676	fjall	25
+Urðarfjall	65.6955	-14.7060	fjall	25
+Urðarfjall	66.0385	-21.5606	fjall	25
+Urðarfjall (Urðarfell)	66.0423	-16.3655	fjall	25
 Urðarfótur	65.4702	-17.3945	melur	25
 Urðargil	66.0827	-17.8679	gil	25
 Urðargil	64.3593	-15.2322	gil	25
 Urðargilskambur	63.9742	-16.4780	hryggur	25
-Urðargrenisás	65.4649	-14.6428	ás	25
+Urðargrenisás	65.4607	-14.6461	ás	25
 Urðarhausalækir	64.9568	-21.6160	lækur	25
-Urðarhausar	64.8956	-22.8678	hæð	25
+Urðarhausar	64.8962	-22.8606	hæð	25
 Urðarhjalli	64.6583	-14.4860	hjalli	25
 Urðarhjalli	65.0188	-15.5861	hjalli	25
 Urðarhjalli	65.1397	-14.7769	hjalli	25
@@ -567,9 +567,9 @@ Urðarhjalli	65.0658	-13.6685	hjalli	25
 Urðarhjalli (Háihjalli)	65.4761	-13.9397	hjalli	25
 Urðarhlíð	65.9330	-15.0217	hlíð	25
 Urðarhlíð	64.7796	-21.2925	hlíð	25
-Urðarhlíð	65.2479	-15.5438	hæð	25
+Urðarhlíð	65.2479	-15.5441	hæð	25
 Urðarhólamýri	65.4543	-13.8158	mýri	25
-Urðarhóll	64.8436	-21.4533	hóll	25
+Urðarhóll	64.8443	-21.4522	hóll	25
 Urðarhólshlíð	64.8437	-21.4578	hlíð	25
 Urðarhólsklif	66.0782	-17.8728	klif	25
 Urðarhólslautir	63.9543	-21.3439	laut	25
@@ -579,8 +579,8 @@ Urðarhorn	66.1452	-16.2951	brún	25
 Urðarhraun	65.0273	-14.6215	urð	25
 Urðarhraunshlíð	65.0014	-14.8953	hlíð	25
 Urðarhryggur	64.8883	-22.7074	hryggur	25
-Urðarhryggur	64.8904	-23.1888	hryggur	25
-Urðarhryggur	65.6328	-15.2887	hryggur	25
+Urðarhryggur	64.8897	-23.1862	hryggur	25
+Urðarhryggur	65.6329	-15.2882	hryggur	25
 Urðarhvammur	64.6758	-20.9357	hvammur	25
 Urðarhvammur	65.7120	-23.8360	hvammur	25
 Urðarhvolf (Urðarhvammur)	65.7120	-23.8360	hvammur	25
@@ -590,9 +590,9 @@ Urðarkambur	65.8389	-15.0996	kambur	25
 Urðarkelda	66.1851	-16.4728	kelda	25
 Urðarlækjarfossar	66.0572	-20.0621	foss	25
 Urðarlágarlækur	64.7131	-21.2967	lækur	25
-Urðarmúlahorn	64.8977	-22.8564	fjall	25
+Urðarmúlahorn	64.8965	-22.8558	fjall	25
 Urðarmúlalækur	65.5289	-22.3120	lækur	25
-Urðarmúli	64.9144	-21.7884	fjall	25
+Urðarmúli	64.9100	-21.7928	fjall	25
 Urðarnes	66.0360	-21.5416	nes	25
 Urðarneshyrna	65.8803	-23.8389	hyrna	25
 Urðarselshall	65.0218	-14.9231	brekka	25
@@ -608,7 +608,7 @@ Urðarskarð	64.9237	-13.7418	skarð	25
 Urðarskarðsflatir	64.1931	-20.1216	graslendi	25
 Urðarskriða	64.4148	-15.3061	skriða	25
 Urðarskriðugil	64.4158	-15.3139	gil	25
-Urðarstallar	65.4792	-20.9352	hryggur	25
+Urðarstallar	65.4789	-20.9379	hryggur	25
 Urðarstekkshjalli	66.0361	-22.3284	hjalli	25
 Urðarstekkur	66.0359	-22.3261	hjalli	25
 Urðarteigsmýrar	65.0324	-15.5503	votlendi	25
@@ -625,7 +625,7 @@ Urðarvötn	65.4513	-14.9810	vatnasvæði	25
 Urðavalladalur	65.5998	-24.1470	lægð	25
 Urðhæðarflói	64.9099	-20.6895	mýri	25
 Urðhólalækur	65.4073	-21.8653	lækur	25
-Urðhólar	65.4072	-21.8592	hóll	25
+Urðhólar	65.4057	-21.8558	hóll	25
 Urðhólmavatn	64.8766	-20.3813	stöðuvatn	25
 Urðir	65.9712	-18.2245	skriða	25
 Urðir	65.5456	-18.6964	urð	25
@@ -650,9 +650,8 @@ Urðir	63.9761	-20.6080	hraun	25
 Urgumýrarskott	65.4834	-18.1769	mýri	25
 Úrhleypuskurður	65.0504	-14.9184	skurður	25
 Urriðaárnes	65.3361	-20.9199	nes	25
-Urriðabarð	65.4418	-21.2756	hryggur	25
-Urriðaberg (Lýsukotshæðir)	65.6944	-19.4986	hæð	25
-Urriðaborg	65.7474	-21.4872	hæð	25
+Urriðabarð	65.4421	-21.2752	hryggur	25
+Urriðaborg	65.7473	-21.4888	hæð	25
 Urriðafossvirki (Virki)	63.9225	-20.6914	holt	25
 Urriðahvammur	65.7504	-21.4591	hvammur	25
 Urriðakotsháls	64.0656	-21.8988	háls	25
@@ -671,7 +670,7 @@ Urriðavatn	65.2412	-20.9697	stöðuvatn	25
 Urriðavatn	65.2850	-20.7152	stöðuvatn	25
 Urriðavatn	65.6876	-19.4812	stöðuvatn	25
 Urriðavatn (Urriðakotsvatn)	64.0679	-21.9144	stöðuvatn	25
-Urriðavatnsbunga	65.2427	-20.9738	hæð	25
+Urriðavatnsbunga	65.2426	-20.9747	hæð	25
 Urriðavatnsholt (Urriðakotsholt)	64.0693	-21.9000	holt	25
 Urriðavatnslækur	65.6831	-19.4798	lækur	25
 Urtusteinsbót	66.1563	-22.8651	vík	25
@@ -688,7 +687,7 @@ Utastastykki	64.1490	-20.3440	graslendi	25
 Utastasund (Ytrasund)	64.7321	-20.8178	síki	25
 Utastatagl	63.8662	-17.7243	engjastykki	25
 Utasti hvammur	64.1384	-20.3391	hvammur	25
-Utastiás	64.0665	-20.1044	ás	25
+Utastiás	64.0684	-20.1015	ás	25
 Utastilækur	64.7383	-20.9020	lækur	25
 Útbalar	65.2420	-15.1996	bali	25
 Útbrekkur	65.5311	-13.6923	brekka	25
@@ -699,7 +698,7 @@ Utastilækur	64.7383	-20.9020	lækur	25
 Útburðarhraun	65.9163	-18.6326	hraun	25
 Útburðarskál	65.7870	-19.1632	skál	25
 Útburðarskál	66.0879	-18.7425	skál	25
-Útburðarskálarhnjúkur	66.0130	-18.1777	hnjúkur	25
+Útburðarskálarhnjúkur	66.0132	-18.1804	hnjúkur	25
 Útburðarskálarjökull	66.0215	-18.1915	jökull	25
 Útburðarskarð	65.5485	-22.8328	skarð	25
 Útburðarskarð	65.5275	-22.4680	skarð	25
@@ -713,10 +712,10 @@ Utastilækur	64.7383	-20.9020	lækur	25
 Útey	64.7816	-22.5292	eyja	25
 Útey	65.9489	-19.6869	graslendi	25
 Úteyja	65.6484	-19.4188	eyja	25
-Útfell	64.6820	-21.3742	fell	25
+Útfell	64.6833	-21.3738	fell	25
 Útfit	65.7351	-17.2434	graslendi	25
 Útfitjar	63.8675	-16.5964	hagi	25
-Útfjallið (Stakkavíkurfjall)	63.8795	-21.7753	fjall	25
+Útfjallið (Stakkavíkurfjall)	63.8808	-21.7788	fjall	25
 Útflói	64.6635	-21.3814	tún	25
 Útflói	65.1482	-22.2520	mýri	25
 Útflói	64.7323	-21.1992	mýri	25
@@ -740,13 +739,13 @@ Utastilækur	64.7383	-20.9020	lækur	25
 Útigönguháls	64.1406	-16.2268	háls	25
 Útigönguháls	64.3040	-15.8273	háls	25
 Útigönguhjalli	65.6353	-22.7808	hjalli	25
-Útigönguhnaus	64.7507	-15.8187	hæð	25
-Útileguásar	65.4379	-14.3441	ás	25
+Útigönguhnaus	64.7454	-15.8172	hæð	25
+Útileguásar	65.4400	-14.3423	ás	25
 Útkotsflatir	64.2904	-21.7963	graslendi	25
 Útkotsgil	64.2919	-21.8020	gil	25
 Útkotsgil (Einarsgil)	64.2833	-21.8083	gil	25
 Útkrókar	65.1382	-21.9709	mýri	25
-Útmelar	64.0747	-19.9904	hryggur	25
+Útmelar	64.0751	-19.9899	hryggur	25
 Útmóar	65.8806	-17.8646	mói	25
 Útmýrar	65.1040	-14.5915	tún	25
 Útmýrar	63.5404	-19.6124	tún	25
@@ -789,7 +788,7 @@ Uxafall	65.5510	-13.7165	hlíð	25
 Uxagerðismýri	65.3801	-14.3680	mýri	25
 Uxagerðissund	65.3791	-14.3648	drag	25
 Uxagil	66.0127	-17.8545	gil	25
-Uxahöfði	65.5198	-14.2206	höfði	25
+Uxahöfði	65.5207	-14.2200	höfði	25
 Uxahryggir	64.2479	-20.5379	hæð	25
 Uxalækur	64.1404	-21.6632	lækur	25
 Uxamýri	64.1451	-21.6629	mýri	25
@@ -814,7 +813,7 @@ Ufsir	66.1656	-23.2580	hlíð	10
 Ugluábætir	65.1202	-22.5673	sker	10
 Ugludý	65.3341	-21.0512	kelda	10
 Ugluflöt	65.7457	-17.3948	tún	10
-Ugluhóll	65.3344	-21.0453	hóll	10
+Ugluhóll	65.3353	-21.0431	hóll	10
 Ugluhóll	63.8827	-20.4411	hóll	10
 Ugluholt	65.2838	-21.0759	holt	10
 Ugluklettur	64.6995	-20.8722	klettur	10
@@ -823,8 +822,8 @@ Uglur	63.6838	-19.4552	klettur	10
 Uglur (Búr)	63.4639	-20.1728	klettabelti	10
 Úlfá	65.2917	-18.2561	mannvirkjaleifar - hús	10
 Úlfagil	65.6939	-20.0744	mannvirkjaleifar - hús	10
-Úlfaldahryggur	65.2085	-21.3473	hryggur	10
-Úlfaldi	64.8621	-22.8036	hæð	10
+Úlfaldahryggur	65.2081	-21.3466	hryggur	10
+Úlfaldi	64.8622	-22.8028	hæð	10
 Úlfárbreiða	65.2908	-18.2486	vað	10
 Úlfárgrund	65.2946	-18.2547	graslendi	10
 Úlfárhólmar	65.2878	-18.2486	graslendi	10
@@ -887,18 +886,18 @@ Ullarhóll	65.7594	-17.3870	hóll	10
 Ullarhóll	64.7359	-21.5942	hóll	10
 Ullarhóll	65.2619	-21.8039	hóll	10
 Ullarhóll	65.7320	-17.2468	hóll	10
-Ullarhóll	64.1770	-20.5001	hóll	10
-Ullarhóll	64.2335	-20.4125	hóll	10
-Ullarhóll	65.3012	-21.0204	hóll	10
+Ullarhóll	64.1770	-20.4997	hóll	10
+Ullarhóll	64.2334	-20.4122	hóll	10
+Ullarhóll	65.3013	-21.0202	hóll	10
 Ullarhóll	64.5525	-21.7464	hóll	10
-Ullarhóll	64.2175	-20.4760	hóll	10
+Ullarhóll	64.2175	-20.4759	hóll	10
 Ullarhóll	64.3142	-21.9856	hóll	10
 Ullarhóll	64.8580	-14.2351	hóll	10
 Ullarhóll	65.5297	-22.1278	hóll	10
 Ullarhóll	65.5693	-17.7034	hóll	10
 Ullarhóll	65.4169	-19.1530	hæð	10
-Ullarhóll	64.0362	-20.5977	hóll	10
-Ullarhóll	64.0982	-21.1143	hóll	10
+Ullarhóll	64.0363	-20.5975	hóll	10
+Ullarhóll	64.0981	-21.1146	hóll	10
 Ullarhóll	63.9688	-20.5759	hóll	10
 Ullarhóll	63.9650	-20.5700	hóll	10
 Ullarhóll	65.6620	-19.4790	hóll	10
@@ -1173,15 +1172,15 @@ Uppganga	66.1249	-18.6181	skora	10
 Uppganga	66.1219	-18.6112	skora	10
 Uppgangan	66.5523	-18.0215	klif	10
 Uppgangur (Melendagjá)	66.0062	-18.3780	gjá	10
-Uppgjöf	64.0204	-19.9294	hóll	10
+Uppgjöf	64.0205	-19.9296	hóll	10
 Uppgönguauga	65.9664	-17.5012	tjörn	10
 Uppgöngugil	66.0282	-23.8127	gil	10
 Uppgönguhryggur	65.9965	-17.6657	hryggur	10
 Uppgöngujaðar	65.5098	-13.6155	brekka	10
 Uppgöngumýri	65.8532	-17.4184	mýri	10
-Uppgöngur	65.2674	-14.0280	hryggur	10
+Uppgöngur	65.2669	-14.0303	hryggur	10
 Uppgöngurani	65.7379	-17.7611	rani	10
-Uppgöngurimi	65.3651	-18.2240	hryggur	10
+Uppgöngurimi	65.3651	-18.2195	hryggur	10
 Uppgöngurimi	65.3990	-18.3420	rimi	10
 Uppgöngusnið	64.0632	-20.5150	brekka	10
 Uppgöngusteinn	65.4590	-14.4368	steinn	10
@@ -1192,7 +1191,7 @@ Upphúsahóll	64.3005	-15.4055	hóll	10
 Upphyrna	65.7144	-17.5244	tún	10
 Uppi á hjöllum	64.5543	-21.5051	mýri	10
 Uppi á Hlaupi	65.1911	-14.0251	tún	10
-Uppi á hól	65.7425	-19.1340	hóll	10
+Uppi á hól	65.7425	-19.1333	hóll	10
 Uppibær	66.1609	-17.8488	eyðibýli	10
 Uppistaða	63.8660	-20.4623	flói	10
 Uppistungnahaus	63.5765	-19.5905	hæð	10
@@ -1207,7 +1206,7 @@ Uppranakot (Ranakot)	63.8384	-21.0156	mannvirkjaleifar - hús	10
 Upprimadælar	63.8361	-20.9336	laut	10
 Upprimar	63.8359	-20.9327	graslendi	10
 Upprisuklöpp	63.8605	-21.1566	sker	10
-Uppsalaás	65.2796	-14.3522	ás	10
+Uppsalaás	65.2810	-14.3517	ás	10
 Uppsalablá	65.2810	-14.3682	tún	10
 Uppsalabringur	64.2101	-15.7173	graslendi	10
 Uppsalagil	65.5540	-18.0155	gil	10
@@ -1243,7 +1242,7 @@ Uppspretta Þórðar	64.7131	-21.4441	lind	10
 Uppsprettan	66.5559	-18.0115	lind	10
 Uppsprettudrög	65.0895	-14.5642	drag	10
 Uppsprettugil	66.0369	-17.3074	gil	10
-Uppsprettuhæðir	66.2026	-16.3688	ás	10
+Uppsprettuhæðir	66.2019	-16.3705	ás	10
 Uppsprettuholt	66.1951	-16.4677	holt	10
 Uppsprettuklettur	64.7681	-22.3852	klettur	10
 Uppsprettumýri	65.7621	-23.4853	mýri	10
@@ -1302,7 +1301,7 @@ Uppvöllur	65.7070	-17.7257	graslendi	10
 Uppvöllur	65.5568	-17.6709	tún	10
 Uppvöllur	65.7838	-17.5768	tún	10
 Ups (Ufs)	65.1383	-13.9123	melur	10
-Upsahryggur	64.9645	-14.2313	hryggur	10
+Upsahryggur	64.9660	-14.2290	hryggur	10
 Upsatangi	63.9526	-17.9690	nes	10
 Upsir	66.1101	-23.4888	egg	10
 Úranía (Einsdæmi)	65.2614	-13.9992	mannvirkjaleifar - hús	10
@@ -1352,12 +1351,12 @@ Urðaholt	64.6147	-21.4604	holt	10
 Urðaland	63.6047	-19.9741	hlíð	10
 Urðarás	65.0944	-20.3308	ás	10
 Urðarás	65.1760	-21.8892	klettabelti	10
-Urðarás	64.0060	-22.0680	ás	10
+Urðarás	64.0056	-22.0684	ás	10
 Urðarásborg	65.1759	-21.8806	klettur	10
 Urðarásholt	65.1765	-21.8798	holt	10
 Urðarbakkar	66.0295	-23.4237	bakki	10
 Urðarbakki	65.0234	-14.2504	tún	10
-Urðarbakshóll	65.6788	-17.8757	hóll	10
+Urðarbakshóll	65.6787	-17.8761	hóll	10
 Urðarbaksmór	65.6784	-17.8783	mói	10
 Urðarbakstjörn	65.3878	-20.6946	tjörn	10
 Urðarbás	66.3626	-16.5102	sker	10
@@ -1388,7 +1387,7 @@ Urðarfoss	65.5870	-17.0759	foss	10
 Urðargeiri	64.2665	-21.8234	rimi	10
 Urðargil	63.9742	-16.4831	gil	10
 Urðargil	66.0323	-23.4071	gil	10
-Urðargilshóll	66.0805	-17.8714	hóll	10
+Urðargilshóll	66.0807	-17.8712	hóll	10
 Urðarhall	65.0226	-14.9126	hlíð	10
 Urðarhaus	65.7196	-18.3150	urð	10
 Urðarhaus	64.9713	-23.1679	múli	10
@@ -1416,7 +1415,7 @@ Urðarhnaus	64.4678	-15.4277	klettur	10
 Urðarhögg	65.2141	-20.2259	hagi	10
 Urðarhögg	65.2249	-20.2025	holt	10
 Urðarhólar	64.6136	-21.3793	hóll	10
-Urðarhólar	65.5110	-18.0031	hóll	10
+Urðarhólar	65.5117	-18.0019	hóll	10
 Urðarhólaskarð	65.0603	-13.7309	skarð	10
 Urðarhólavatn	65.4537	-13.7940	stöðuvatn	10
 Urðarhóll	63.9234	-22.5722	hóll	10
@@ -1426,15 +1425,15 @@ Urðarhóll	64.7907	-20.7321	hóll	10
 Urðarhóll	64.7659	-20.7881	hóll	10
 Urðarhóll	64.4426	-22.0118	hóll	10
 Urðarhóll	66.0941	-18.3006	hóll	10
-Urðarhóll	65.1620	-20.9073	hóll	10
-Urðarhóll	65.6068	-17.0946	hóll	10
-Urðarhóll	63.9263	-22.5356	hóll	10
-Urðarhóll	65.4129	-13.6829	hóll	10
+Urðarhóll	65.1621	-20.9083	hóll	10
+Urðarhóll	65.6067	-17.0946	hóll	10
+Urðarhóll	63.9259	-22.5375	hóll	10
+Urðarhóll	65.4132	-13.6834	hóll	10
 Urðarhóll	65.1757	-21.9160	hóll	10
-Urðarhóll	63.9620	-21.3325	hóll	10
-Urðarhóll	65.5882	-13.9697	hóll	10
-Urðarhóll	65.6226	-18.8270	hóll	10
-Urðarhóll (Grjóthóll)	65.3862	-20.9150	hóll	10
+Urðarhóll	63.9622	-21.3334	hóll	10
+Urðarhóll	65.5878	-13.9690	hóll	10
+Urðarhóll	65.6226	-18.8287	hóll	10
+Urðarhóll (Grjóthóll)	65.3864	-20.9145	hóll	10
 Urðarhólmi	65.1424	-22.3227	hólmi	10
 Urðarhólmi	65.1021	-22.6290	hólmi	10
 Urðarhólsdrög	65.8498	-17.3780	kjarr	10
@@ -1448,8 +1447,8 @@ Urðarhraun	65.0064	-14.8879	klettur	10
 Urðarhraunsbali	65.0303	-14.6222	drag	10
 Urðarhraunshali	65.0292	-14.6208	tunga	10
 Urðarhró	65.5869	-17.0766	nes	10
-Urðarhryggur	66.1106	-19.0674	hryggur	10
-Urðarhryggur	65.5799	-17.7233	hryggur	10
+Urðarhryggur	66.1099	-19.0623	hryggur	10
+Urðarhryggur	65.5796	-17.7235	hryggur	10
 Urðarhvammsfoss	64.6746	-20.9325	foss	10
 Urðarhvammur	64.9109	-23.2113	hvammur	10
 Urðarhvammur	65.0431	-14.0180	urð	10
@@ -1475,7 +1474,7 @@ Urðarlón	63.9651	-22.7527	sjávarlón	10
 Urðarlón	65.5436	-13.8157	sjávarlón	10
 Urðarmúlaurð	65.5303	-22.3107	urð	10
 Urðarmúli	64.7298	-23.8130	klettur	10
-Urðarmúli	65.5307	-22.3084	múli	10
+Urðarmúli	65.5309	-22.3068	múli	10
 Urðarmýri	64.1962	-21.7095	mýri	10
 Urðarnátthagi	65.7114	-21.4012	graslendi	10
 Urðarnef	63.8786	-21.7139	nes	10
@@ -1500,7 +1499,7 @@ Urðarsker	65.5198	-13.6338	sker	10
 Urðarsker	65.5443	-13.8148	sker	10
 Urðarstallagreni	65.4784	-20.9312	klettur	10
 Urðarstapi	64.8377	-21.1781	klettur	10
-Urðarstapi	64.7558	-21.4988	stapi	10
+Urðarstapi	64.7558	-21.4993	stapi	10
 Urðarstekkur	65.0284	-14.6192	stekkur	10
 Urðarstykki	64.7010	-22.2823	tún	10
 Urðarsund	65.5443	-13.8155	sund	10
@@ -1508,7 +1507,7 @@ Urðarteigsgreni	65.0472	-15.5300	ás	10
 Urðarteigur	63.8746	-16.6686	tún	10
 Urðarteigur	63.9787	-16.8583	tún	10
 Urðarteigur	65.0978	-14.7372	teigur	10
-Urðartindur	66.0372	-21.5645	tindur	10
+Urðartindur	66.0366	-21.5654	tindur	10
 Urðartorfur	65.6188	-16.0363	melur	10
 Urðarvallaskarð (Kleifarvallaskarð)	63.8797	-21.7237	skarð	10
 Urðarvarða	65.3374	-20.5448	varða	10
@@ -1573,7 +1572,7 @@ Urðir	65.3082	-22.2098	urð	10
 Urðir (Brunnagrjót)	65.5112	-24.5085	urð	10
 Urðir (Urð)	65.5716	-13.8711	fjara	10
 Urðirnar	64.6152	-21.4544	urð	10
-Urgumýrarhóll	65.4824	-18.1790	hóll	10
+Urgumýrarhóll	65.4822	-18.1800	hóll	10
 Urgumýri	65.4836	-18.1797	mýri	10
 Urgur	64.8973	-15.5806	hæð	10
 Úrholt	65.9800	-17.3571	holt	10
@@ -1629,7 +1628,7 @@ Urtusker	65.1451	-22.6336	hólmi	10
 Urtusker	65.1224	-22.5228	sker	10
 Urtusker	65.7491	-23.2270	sker	10
 Urtusteinn	66.0837	-23.1214	steinn	10
-Úrverkstindur	64.8637	-13.9473	tindur	10
+Úrverkstindur	64.8635	-13.9469	tindur	10
 Út á Brúnum	63.7766	-18.0898	brún	10
 Út á Brúnum	63.7751	-18.0989	brún	10
 Út á milli gilja	65.5692	-13.8623	graslendi	10
@@ -1656,13 +1655,13 @@ Utasta-Fagrabrekka	63.9249	-20.4716	brekka	10
 Utastagerði	64.1221	-21.1288	gerði	10
 Utastalág	64.6040	-21.3761	laut	10
 Utastalág	64.7060	-21.2222	laut	10
-Utastaleiti	63.9550	-17.5973	hæð	10
+Utastaleiti	63.9555	-17.5973	hæð	10
 Utastanef	63.9340	-20.2215	holt	10
 Utastaöxl	64.5294	-21.3718	klöpp	10
 Utastaskák	63.8660	-16.6933	bakki	10
 Utastaskák	63.5155	-18.3772	tún	10
 Utasti tangi	63.6480	-18.2420	krókur	10
-Utasti-Presthóll (Sandtögl)	63.8539	-20.5497	hóll	10
+Utasti-Presthóll (Sandtögl)	63.8535	-20.5512	hóll	10
 Utastibás	64.7585	-21.5249	bás	10
 Utastibolli	64.7142	-21.2613	laut	10
 Utastihóll	64.7118	-21.0617	hóll	10
@@ -1681,15 +1680,15 @@ Utastiklettur	64.0493	-20.5519	klettur	10
 Útbrekkur	63.7239	-19.9386	brekka	10
 Útbrúnir	64.0393	-20.2344	brún	10
 Útbrúnir	64.6615	-14.3176	brún	10
-Útbugshóll	63.8149	-20.1022	hóll	10
+Útbugshóll	63.8149	-20.1023	hóll	10
 Útbugsvað	63.8150	-20.1095	vað	10
-Útburðarfell	65.9161	-17.9500	fell	10
+Útburðarfell	65.9156	-17.9507	fell	10
 Útburðarflóð	64.2379	-20.5204	mýri	10
 Útburðarflói	65.2333	-21.0494	mýri	10
 Útburðargjá	65.4289	-22.7678	gjá	10
 Útburðarhellir	64.1081	-20.9266	hellir	10
 Útburðarhólar	63.4731	-18.3336	hóll	10
-Útburðarhóll	65.2349	-21.0513	hóll	10
+Útburðarhóll	65.2348	-21.0511	hóll	10
 Útburðarholt	64.1258	-20.2582	holt	10
 Útburðarholt	63.8129	-20.6640	holt	10
 Útburðarholtstjörn	63.8105	-20.6652	tjörn	10
@@ -1722,7 +1721,7 @@ Utastiklettur	64.0493	-20.5519	klettur	10
 Útgarðskelda	63.8337	-20.9671	kelda	10
 Útgarður	64.2647	-20.3223	holt	10
 Útgarður	63.8340	-20.9657	hóll	10
-Útgarður	63.8192	-20.6411	hóll	10
+Útgarður	63.8190	-20.6408	hóll	10
 Útgarður	63.5186	-18.3477	tún	10
 Útgarður	65.5772	-19.4554	sumarbústaðahverfi	10
 Útgræðsla	64.4159	-21.8600	graslendi	10
@@ -1741,7 +1740,7 @@ Utastiklettur	64.0493	-20.5519	klettur	10
 Úthlíðarvað	64.2667	-20.4378	vað	10
 Úthólar	65.3016	-18.2484	hóll	10
 Úthóll	65.0513	-13.9351	hóll	10
-Úthóll	65.2567	-14.4994	hóll	10
+Úthóll	65.2569	-14.4993	hóll	10
 Úthólmarani (Ljósártangi)	63.7110	-19.4905	oddi	10
 Úthólmur	63.9139	-21.2087	engi	10
 Útholtatagl	64.2526	-20.3747	holt	10
@@ -1896,16 +1895,16 @@ Utustuskákarhólmi	63.8622	-16.6932	graslendi	10
 Uxadý	65.6047	-24.3404	kelda	10
 Uxadýsáll	65.6047	-24.3405	mýri	10
 Uxafallsfjara	65.5532	-13.7161	fjara	10
-Uxagerðishraun	65.3803	-14.3647	hryggur	10
+Uxagerðishraun	65.3797	-14.3641	hryggur	10
 Uxagerðistjörn	65.3780	-14.3651	tjörn	10
 Uxahöfuð	65.2055	-13.8570	steinn	10
-Uxahöfuð	64.2918	-20.1344	hæð	10
+Uxahöfuð	64.2920	-20.1346	hæð	10
 Uxahóll	64.7088	-21.3631	tún	10
 Uxahóll	64.7105	-21.2109	hóll	10
 Uxahóll	66.0139	-17.8454	hóll	10
 Uxahryggslág	64.2930	-20.1291	laut	10
-Uxahryggur	64.2924	-20.1283	hryggur	10
-Uxahvammshóll	65.0844	-20.5807	hóll	10
+Uxahryggur	64.2941	-20.1254	hryggur	10
+Uxahvammshóll	65.0845	-20.5808	hóll	10
 Uxahvammur	65.0838	-20.5809	hvammur	10
 Uxahver	65.8855	-17.3101	hver	10
 Uxahverslækur	65.8854	-17.3150	lækur	10

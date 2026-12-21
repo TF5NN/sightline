@@ -4,13 +4,13 @@
 Ódáðahraun	65.2312	-16.5354	hraun	500
 Ódáðavötn	64.8378	-14.7458	vatnasvæði	500
 Oddastaðavatn	64.9042	-22.2352	stöðuvatn	500
-Öfuguggavatnshæðir	65.2394	-19.5237	hæð	500
+Öfuguggavatnshæðir	65.2503	-19.5227	hæð	500
 Ögurnes	66.0556	-22.7571	nes	500
-Ok	64.6044	-20.8822	fjall	500
-Okhryggir	64.5798	-20.9988	hryggur	500
+Ok	64.5990	-20.8800	fjall	500
+Okhryggir	64.5994	-20.9755	hryggur	500
 Ólafseyjar	65.3751	-22.4841	eyjaklasi	500
-Ólafsfell	64.6634	-18.8169	fell	500
-Ólafsfjarðarmúli	66.0877	-18.5718	fjall	500
+Ólafsfell	64.6814	-18.8339	fell	500
+Ólafsfjarðarmúli	66.0813	-18.5709	fjall	500
 Ólafsfjörður	66.0912	-18.6166	fjörður	500
 Ólafsvík	64.8945	-23.7084	byggðarkjarni	500
 Öldufellsjökull	63.7398	-18.8824	jökull	500
@@ -25,10 +25,10 @@ Ormsá	65.0767	-21.2020	á	500
 Ósafjörður	65.5330	-23.8043	fjörður	500
 Öskjufjallgarður	65.1432	-15.8919	fjallgarður	500
 Öskjuvatn	65.0310	-16.7466	stöðuvatn	500
-Öskubakur	66.1722	-23.5188	fjall	500
+Öskubakur	66.1742	-23.5233	fjall	500
 Öxarfjarðarheiði	66.1320	-16.2436	heiði	500
 Öxarfjörður	66.3026	-16.6729	fjörður	500
-Öxl	64.9307	-21.4898	fjall	500
+Öxl	64.9317	-21.4934	fjall	500
 Öxnadalur	65.5685	-18.5565	dalur	500
 Ófærufoss	63.9642	-18.6174	foss	250
 Ölæðið (Ölæðisbanki)	64.0014	-12.8027	fiskimið	250
@@ -49,8 +49,8 @@ Oddstaðatunga	64.5405	-21.1288	tunga	100
 Ófeigsfjörður	66.0802	-21.7029	fjörður	100
 Ögmundarhraun	63.8442	-22.1838	hraun	100
 Ögurbúðadalsá	65.8713	-22.8979	á	100
-Okásar	64.6415	-20.8952	hryggur	100
-Okhryggir (Okásar)	64.6415	-20.8952	hryggur	100
+Okásar	64.6290	-20.8988	hryggur	100
+Okhryggir (Okásar)	64.6290	-20.8988	hryggur	100
 Okvegur	64.6478	-21.0390	slóði	100
 Ólafsfjarðará	66.0095	-18.7751	á	100
 Ólafsfjörður	66.0115	-18.7787	sveit	100
@@ -63,38 +63,38 @@ Okvegur	64.6478	-21.0390	slóði	100
 Ölfusá	63.9360	-21.1018	á	100
 Ölfusvatnsá	64.1039	-21.1633	á	100
 Ölfusvatnsvík	64.1357	-21.0665	vík	100
-Öræfabrún	64.3066	-19.4277	hæð	100
+Öræfabrún	64.3185	-19.4283	hæð	100
 Öræfakvísl	64.3942	-19.3568	á	100
 Öræfataglakvísl	64.2720	-19.4953	kvísl	100
 Öræfi	63.8724	-16.6127	sveit	100
 Ormarsstaðaá	65.2262	-14.6280	á	100
 Ormavallakvísl	64.4003	-20.9758	kvísl	100
 Örnólfsdalsá	64.7513	-21.3454	á	100
-Örnólfsdalssandur	64.7728	-21.2154	fjall	100
+Örnólfsdalssandur	64.7749	-21.1958	fjall	100
 Örnudalsá (Örnólfsdalsá)	64.7513	-21.3454	á	100
 Ósá	65.5443	-23.7094	á	100
 Ósá	65.7067	-21.8194	á	100
 Ósdalsá (Ósá)	65.7067	-21.8194	á	100
-Ósfjall	65.5895	-13.9750	fjall	100
-Ósfjall	64.7449	-14.0629	fjall	100
-Óslandshlíðarfjöll	65.8302	-19.2996	fjall	100
+Ósfjall	65.5945	-13.9164	fjall	100
+Ósfjall	64.7395	-14.0741	fjall	100
+Óslandshlíðarfjöll	65.8152	-19.2534	fjall	100
 Össurá	64.4441	-14.6838	á	100
-Otradalsfjall	65.6615	-23.5994	fjall	100
+Otradalsfjall	65.6472	-23.6414	fjall	100
 Ótræðislækur	66.0645	-15.1141	lækur	100
 Otrardalsá	65.6477	-23.6021	á	100
 Öxará	64.2879	-21.1582	á	100
 Öxará	65.6451	-17.5826	á	100
 Öxarfjarðardjúp	66.4916	-16.9627	fiskimið	100
 Öxarheiði (Öxi)	64.8418	-14.6563	heiði	100
-Oxi	65.3774	-19.6248	hryggur	100
+Oxi	65.3920	-19.6460	hryggur	100
 Öxi	64.8418	-14.6563	heiði	100
 Öxná	65.2437	-20.4524	á	100
 Öxnadalsá	65.0117	-17.5073	á	100
 Öxnadalsheiði	65.4712	-18.6823	heiði	100
-Óbrennishólar	63.8285	-22.5247	hóll	50
+Óbrennishólar	63.8289	-22.5286	hóll	50
 Óbrinnishólahraun	64.0127	-21.9055	hraun	50
 Óbrinnishólmabruni	63.9859	-21.9323	hraun	50
-Oddafell	63.9414	-22.1249	fell	50
+Oddafell	63.9304	-22.1312	fell	50
 Oddafellsstígur (Höskuldarvallastígur)	63.9476	-22.1449	slóði	50
 Oddafjara (Austur-Flateyjarfjara)	64.2257	-15.5237	fjara	50
 Oddafjara (Syðri-Flateyjarfjara)	64.2149	-15.6214	fjara	50
@@ -106,21 +106,21 @@ Oddalækur	65.6030	-21.6414	lækur	50
 Oddaland	64.2448	-15.5436	mýri	50
 Oddamelur	65.4751	-21.9282	melur	50
 Oddaræsi	63.4840	-18.3296	árfarvegur	50
-Oddastaðafjall	64.9240	-22.1592	fjall	50
+Oddastaðafjall	64.9209	-22.1551	fjall	50
 Oddeyrar	63.7731	-20.4681	hólmi	50
 Oddi	64.7673	-23.8418	mói	50
 Oddi	63.4823	-18.3555	graslendi	50
 Oddkelsalda	64.5790	-18.7221	alda	50
 Oddmarslækur (Hesteyrarlækur)	65.3686	-14.3826	lækur	50
 Oddnýargil	66.3095	-15.7142	gil	50
-Oddnýjarhnjúkar	65.9134	-17.1939	hnjúkur	50
+Oddnýjarhnjúkar	65.9128	-17.1874	hnjúkur	50
 Oddnýjarlág	65.3844	-17.3188	laut	50
 Oddsárgil	65.5841	-19.8727	gil	50
 Oddsdalsá (Hengifossá)	65.0906	-13.8524	á	50
 Oddsdalur	65.0858	-13.8337	dalur	50
 Oddsgil	65.6568	-15.0754	gil	50
 Oddsgilslækur	65.1365	-13.7701	á	50
-Oddshnúkur (Hádegishnúkur)	64.6493	-21.0571	hnjúkur	50
+Oddshnúkur (Hádegishnúkur)	64.6495	-21.0564	hnjúkur	50
 Oddsholt	64.0575	-20.7667	holt	50
 Oddsskarð	65.3974	-14.0198	skarð	50
 Oddsstaðaá	65.6749	-18.4817	á	50
@@ -133,7 +133,7 @@ Oddstaðaholt	66.4917	-16.3850	holt	50
 Ódrjúgsháls	65.5498	-22.3600	háls	50
 Ódrykkjulækur	66.0740	-18.2925	lækur	50
 Öðulbrúarárbotnar	63.9683	-18.0970	botn	50
-Ófæra	63.8413	-19.1969	fjall	50
+Ófæra	63.8467	-19.1903	fjall	50
 Ófæragil	64.8987	-23.1787	gil	50
 Ófærahyrna	65.8604	-19.1557	hyrna	50
 Ófæruá	64.8849	-15.0881	á	50
@@ -144,7 +144,7 @@ Oddstaðaholt	66.4917	-16.3850	holt	50
 Ófærudalur	65.0575	-14.5091	dalur	50
 Ófærudalur	63.8992	-18.8662	dalur	50
 Ófærudalur	64.8380	-14.5125	dalur	50
-Ófærufell	64.4937	-14.7116	fell	50
+Ófærufell	64.4877	-14.7308	fell	50
 Ófærugil	64.8203	-21.5136	gil	50
 Ófærugil	65.4705	-21.6599	gil	50
 Ófærugil	64.0608	-19.7515	gil	50
@@ -154,29 +154,29 @@ Oddstaðaholt	66.4917	-16.3850	holt	50
 Ófærugil	65.2299	-21.8347	gil	50
 Ófærugil	64.8020	-13.9458	gil	50
 Ófærugil	64.9190	-22.7569	gil	50
-Ófærugilsdrög	64.8242	-21.5529	hæð	50
+Ófærugilsdrög	64.8244	-21.5646	hæð	50
 Ófærugjá	66.0902	-18.5728	gjá	50
 Ófæruhjalli	64.8048	-13.9607	hjalli	50
 Ófæruhlíð	66.0246	-23.5140	hlíð	50
-Ófæruhöfði	63.8561	-19.1669	fjall	50
+Ófæruhöfði	63.8605	-19.1629	fjall	50
 Ófærukinn	65.6133	-22.4600	hlíð	50
 Ófærukinnargil	65.6104	-22.4624	gil	50
 Ófærukrókur	64.5331	-19.5773	krókur	50
-Ófærumúli	64.3569	-15.7065	fjall	50
+Ófærumúli	64.3637	-15.7295	fjall	50
 Ófæruselslækur	64.9209	-15.2413	lækur	50
 Ófæruskeið	65.4778	-18.1047	hjalli	50
 Ofanleitishamar	63.4226	-20.3009	hamar	50
 Ófeigsá	66.0065	-17.8674	á	50
 Ófeigsdalur	65.0962	-14.0004	dalur	50
-Ófeigsfjall	65.0919	-13.9970	fjall	50
-Ófeigsfjall	65.2157	-13.9930	fjall	50
+Ófeigsfjall	65.0932	-13.9878	fjall	50
+Ófeigsfjall	65.2200	-14.0042	fjall	50
 Ófeigsfjarðarsker	66.1250	-21.6562	skerjaklasi	50
 Ófeigsstaðafótur	65.8440	-17.5233	votlendi	50
 Ófeigsstaðakíll	65.8428	-17.5320	kíll	50
 Ófeigsstaðaselsgróf	65.8600	-17.6038	gróf	50
 Öfugagil	63.6935	-18.4379	lækur	50
-Ögmundur	64.6268	-19.3562	hnjúkur	50
-Ógöngufjall	65.9696	-17.6313	fjall	50
+Ögmundur	64.6256	-19.3555	hnjúkur	50
+Ógöngufjall	65.9608	-17.6335	fjall	50
 Ógöngugil	65.8433	-20.2262	gil	50
 Ógöngur	64.6501	-17.9959	rani	50
 Ögurá	65.9922	-22.7349	á	50
@@ -185,14 +185,14 @@ Ofanleitishamar	63.4226	-20.3009	hamar	50
 Ögurdalur	66.0263	-22.7159	dalur	50
 Ögurháls	66.0425	-22.7556	háls	50
 Ögurvík	66.0467	-22.7312	vík	50
-Ok	64.5023	-21.6486	hnjúkur	50
+Ok	64.4966	-21.6591	hnjúkur	50
 Okmelar	64.6321	-20.9556	melur	50
 Oköxl	64.6073	-20.9469	öxl	50
 Ólafardalur	65.5656	-14.9152	dalur	50
 Ólafsborgarhæðir	66.0311	-16.7891	heiði	50
 Ólafsdalsá	65.4115	-21.7436	lækur	50
 Ólafsdalsá	66.4071	-22.6475	á	50
-Ólafsdalsfjall	65.4221	-21.7037	fjall	50
+Ólafsdalsfjall	65.4167	-21.6793	fjall	50
 Ólafsdalur	66.3959	-22.6609	dalur	50
 Ólafsdalur	65.4098	-21.7358	dalur	50
 Ólafsey	65.0634	-22.5034	eyja	50
@@ -200,7 +200,7 @@ Oköxl	64.6073	-20.9469	öxl	50
 Ólafsfelssjökull (Nauthagajökull)	64.6649	-18.7710	jökull	50
 Ólafsfjarðardalsá	66.0404	-18.9420	á	50
 Ólafsfjarðardalur	66.0416	-18.8942	dalur	50
-Ólafsfjarðarfjall	65.9700	-18.8894	fjall	50
+Ólafsfjarðarfjall	65.9733	-18.8843	fjall	50
 Ólafsfjarðarskarð	66.0332	-18.8597	skarð	50
 Ólafsgerðisrandir	66.1072	-16.8078	rimi	50
 Ólafsgjá	63.9538	-22.3155	gjá	50
@@ -212,12 +212,12 @@ Oköxl	64.6073	-20.9469	öxl	50
 Ólafsvallavegur	64.0012	-20.5749	vegur	50
 Ólafsvatn	66.4479	-16.0592	stöðuvatn	50
 Ólafsvatnslækur	64.9257	-20.4805	lækur	50
-Ólafsvíkurenni (Enni)	64.8941	-23.7382	fjall	50
+Ólafsvíkurenni (Enni)	64.8932	-23.7434	fjall	50
 Ólánsstandur	63.4145	-20.4267	fiskimið	50
 Ölduá	66.3790	-15.9625	á	50
 Öldudalur	66.2271	-15.0860	dalur	50
 Öldudalur	63.7496	-18.8438	dalur	50
-Öldufell	63.7572	-18.8601	fell	50
+Öldufell	63.7573	-18.8623	fell	50
 Öldufellslækur	63.7525	-18.8442	lækur	50
 Öldugil	65.5390	-23.4450	gil	50
 Öldugilsá	66.1982	-22.4939	á	50
@@ -225,7 +225,7 @@ Oköxl	64.6073	-20.9469	öxl	50
 Öldugilsskarð	66.1827	-22.5101	skarð	50
 Öldugötur	63.7604	-20.3012	slóði	50
 Ölduhnúkshjallar	65.6066	-22.2294	hjalli	50
-Ölduhryggur	65.5602	-18.5934	hryggur	50
+Ölduhryggur	65.5503	-18.6006	hryggur	50
 Öldukrókar	63.7124	-19.9949	bugða	50
 Öldukvísl	63.9955	-16.8994	kvísl	50
 Öldulækur	65.5911	-18.1182	lækur	50
@@ -244,12 +244,12 @@ Oköxl	64.6073	-20.9469	öxl	50
 Öldur	64.3270	-20.0529	alda	50
 Öldur	64.3273	-15.5106	alda	50
 Öldur	63.9159	-16.7439	alda	50
-Öldur	63.9613	-16.4391	hæð	50
+Öldur	63.9584	-16.4586	hæð	50
 Öldur	65.1118	-14.8655	alda	50
 Öldur	64.2418	-15.7956	alda	50
 Öldur	64.2233	-19.0951	alda	50
 Öldur	64.1030	-20.7204	alda	50
-Öldusker	63.9416	-18.3046	hæð	50
+Öldusker	63.9441	-18.3047	hæð	50
 Öldusteinstún	64.1306	-20.6139	graslendi	50
 Öldutangi	64.4204	-15.4391	nes	50
 Öldutjarnarflói	66.3755	-15.9781	mýri	50
@@ -260,21 +260,21 @@ Oköxl	64.6073	-20.9469	öxl	50
 Ölfusvatnsheiði	64.1184	-21.1106	heiði	50
 Ölfusvatnsskyggnir	64.0914	-21.2607	hæð	50
 Ölkelduháls	64.0570	-21.2141	háls	50
-Olnbogaás	65.5736	-17.0922	ás	50
+Olnbogaás	65.5734	-17.0907	ás	50
 Olnbogabunga	65.2267	-19.7806	hæð	50
 Olnbogaflá	65.2163	-19.7491	mýri	50
 Olnbogahnjúksjökull	65.5017	-19.1180	jökull	50
 Olnbogalækur	65.7890	-17.8798	lækur	50
 Ólöfardalur	65.3161	-14.3098	drag	50
-Ölver	64.4597	-21.9065	fjall	50
+Ölver	64.4600	-21.8978	fjall	50
 Ölversgil	64.4549	-21.8841	gil	50
 Ölversholtsgil	63.8793	-20.3980	lækur	50
 Ölversholtsskurður	63.9449	-20.7993	skurður	50
-Ölvir (Ölver)	64.4597	-21.9065	fjall	50
+Ölvir (Ölver)	64.4600	-21.8978	fjall	50
 Ömrur	64.9599	-19.8350	sandur	50
 Öndólfsstaðaflói	65.7502	-17.3459	flói	50
 Öndólfsstaðagötur	65.7547	-17.3630	gönguslóði	50
-Öndverðarneshólar (Neshólar)	64.8535	-23.9975	hóll	50
+Öndverðarneshólar (Neshólar)	64.8579	-23.9991	hóll	50
 Ónefnulækur	64.5925	-21.1969	lækur	50
 Öngulgil	65.4874	-21.9116	lækur	50
 Öngulsá (Á)	65.2218	-14.4367	á	50
@@ -288,10 +288,10 @@ Op	65.0714	-13.8374	skarð	50
 Öræfahnúkur	64.3838	-19.2804	hryggur	50
 Öræfaklauf	64.3302	-19.3316	graslendi	50
 Öræfakvísl	64.5197	-19.4163	á	50
-Öræfaskyggnir	64.5124	-19.3134	fjall	50
+Öræfaskyggnir	64.5132	-19.3160	fjall	50
 Öræfaslakki	64.3717	-19.3302	brekka	50
 Öræfatunga	64.5133	-19.4165	rani	50
-Örkin	65.9924	-21.4173	hnjúkur	50
+Örkin	65.9922	-21.4298	hnjúkur	50
 Örlygshöfn	65.5756	-24.1354	sveit	50
 Örlygsstaðaá	64.9543	-22.5847	á	50
 Örlygsstaðahellir	64.9622	-22.5992	hellir	50
@@ -301,12 +301,12 @@ Ormarsstaðagil	64.9261	-21.2681	gil	50
 Ormavallagil	64.3381	-21.0402	gil	50
 Ormavellir	64.3710	-20.9970	graslendi	50
 Ormsgil	65.4250	-18.3384	gil	50
-Ormsstaðafjall	65.1950	-22.4012	fjall	50
-Ormstaðamúli	64.9327	-21.2782	múli	50
+Ormsstaðafjall	65.1970	-22.3860	fjall	50
+Ormstaðamúli	64.9400	-21.2612	múli	50
 Ormur	66.1018	-16.4048	melur	50
 Ormur	65.5192	-24.4475	graslendi	50
-Örnólfsfjall	64.9476	-13.9225	fjall	50
-Örnólfsfjall	65.7129	-23.3223	fjall	50
+Örnólfsfjall	64.9486	-13.9221	fjall	50
+Örnólfsfjall	65.7134	-23.3007	fjall	50
 Örnólfslækur	64.9667	-13.9042	lækur	50
 Orrahólsgil	65.1585	-22.2287	gil	50
 Orrahólsvegur	65.1584	-22.2926	slóði	50
@@ -327,7 +327,7 @@ Orustuhryggir	65.3465	-21.5588	hryggur	50
 Ós (Gudduós)	64.0930	-21.6549	lækur	50
 Ósabotnar	63.9688	-20.9522	árós	50
 Ósabotnaskurður	63.9616	-20.9454	skurður	50
-Ósafell	65.5871	-20.6796	fell	50
+Ósafell	65.5886	-20.6799	fell	50
 Ósar	63.7499	-20.3639	vað	50
 Ósar	65.5863	-14.0154	árós	50
 Ósar	63.9442	-22.6631	vík	50
@@ -338,17 +338,17 @@ Orustuhryggir	65.3465	-21.5588	hryggur	50
 Ósastígur	65.8512	-17.4165	vegur	50
 Ósasvæði	63.6934	-20.5517	árós	50
 Ósbakkar	65.5802	-14.0485	bakki	50
-Ósbrekkufjall	66.0774	-18.7096	fjall	50
+Ósbrekkufjall	66.0755	-18.7246	fjall	50
 Ósdalsgil	64.4531	-15.1765	gil	50
 Ósdalur	65.7174	-21.7392	dalur	50
 Ósdalur	64.4512	-15.1852	dalur	50
-Ósfell	65.7343	-21.6909	fell	50
+Ósfell	65.7389	-21.6947	fell	50
 Ósgarður	65.6509	-18.0367	garður	50
 Ósgatan	64.1912	-20.6153	slóði	50
 Ósgrafargata	64.0124	-19.9553	gönguslóði	50
 Óshlíð	66.1361	-23.1531	hlíð	50
 Óshólsgata	65.6936	-17.6332	slóði	50
-Óshyrna	66.1446	-23.1980	tindur	50
+Óshyrna	66.1417	-23.1976	tindur	50
 Ósinn	63.8499	-21.7174	árós	50
 Ósinn (Furufjarðarós)	66.2628	-22.2581	á	50
 Ósinn (Klapparós)	66.2775	-16.3931	á	50
@@ -356,7 +356,7 @@ Orustuhryggir	65.3465	-21.5588	hryggur	50
 Óskiptuskurður	63.9194	-21.1736	skurður	50
 Öskjudalsá	65.5615	-23.0772	á	50
 Öskjudalur	65.5646	-23.0785	dalur	50
-Öskjuhnjúkur	65.1082	-14.1995	hnjúkur	50
+Öskjuhnjúkur	65.1088	-14.2026	hnjúkur	50
 Öskjuop	65.0673	-16.6785	skarð	50
 Óskotsheiði	64.1237	-21.6799	heiði	50
 Öskufjallgarður	65.6706	-15.6868	fjallgarður	50
@@ -381,15 +381,15 @@ Otradalur	65.6496	-23.6033	dalur	50
 Öxaráreyja (Öxarárey)	65.6697	-17.5492	eyja	50
 Öxarárkvísl	65.6861	-17.5634	á	50
 Öxarárskógur	65.6543	-17.5635	skógur	50
-Öxarnúpur	66.1755	-16.4787	fjall	50
+Öxarnúpur	66.1751	-16.4773	fjall	50
 Öxl	65.5867	-22.7658	öxl	50
 Öxl	65.4286	-18.4073	öxl	50
-Öxl	65.8126	-21.6584	fjall	50
+Öxl	65.8124	-21.6556	fjall	50
 Öxl	64.7990	-17.9175	öxl	50
 Öxl	63.6466	-19.8672	stallur	50
 Öxl	64.6614	-15.4471	öxl	50
 Öxl	64.8103	-13.9184	egg	50
-Öxl (Hraunsnefsöxl)	64.7943	-21.5295	fjall	50
+Öxl (Hraunsnefsöxl)	64.7968	-21.5251	fjall	50
 Öxl (Stallur)	66.0534	-17.1621	stallur	50
 Öxlin	65.5309	-18.2138	melur	50
 Öxlin	65.4612	-18.2931	öxl	50
@@ -400,8 +400,8 @@ Otradalur	65.6496	-23.6033	dalur	50
 Öxnafellsgil	65.4786	-18.1092	gil	50
 Öxney	65.0888	-22.4986	eyja	50
 Óberja	64.0627	-20.9828	mýri	25
-Óbrennishólmi	63.8432	-22.1854	hóll	25
-Óbrinnishólar	64.0053	-21.9056	hóll	25
+Óbrennishólmi	63.8450	-22.1825	hóll	25
+Óbrinnishólar	64.0059	-21.9038	hóll	25
 Oddafjara	63.6908	-20.5606	fjara	25
 Oddageirsnes (Oddagerðisnes)	64.0937	-21.7754	nes	25
 Oddagerðisnes	64.0937	-21.7754	nes	25
@@ -431,14 +431,14 @@ Oddleifsey	65.4654	-23.0552	eyja	25
 Oddleifsmýri	63.7617	-18.6221	mýri	25
 Oddleifsmýri	65.5379	-23.2555	mýri	25
 Oddleifssker	65.3624	-23.0732	sker	25
-Oddnýjarás	65.3802	-17.3229	ás	25
+Oddnýjarás	65.3802	-17.3205	ás	25
 Oddnýjargil	64.4471	-14.7003	gil	25
 Oddnýjargil	64.8611	-19.6809	gil	25
-Oddnýjarhæð	65.0365	-14.2108	hæð	25
+Oddnýjarhæð	65.0366	-14.2063	hæð	25
 Oddnýjarheiði	65.0332	-14.2074	hæð	25
 Oddnýjarhjalli	64.4430	-14.7007	hjalli	25
 Oddnýjarhnaus	64.4484	-14.7016	rani	25
-Oddnýjarhnúkur	64.8592	-19.7154	hnjúkur	25
+Oddnýjarhnúkur	64.8595	-19.7151	hnjúkur	25
 Oddnýjarklöpp	64.1382	-16.0826	slóði	25
 Oddnýjartjörn	63.4445	-19.1671	tjörn	25
 Oddrúnarbrekkur	65.2521	-22.3367	brekka	25
@@ -462,7 +462,7 @@ Oddssund	64.9103	-13.6774	sund	25
 Oddstorfa (Oddstorfutangi)	63.7488	-19.9224	tunga	25
 Oddstorfutangi	63.7488	-19.9224	tunga	25
 Oddvitatjörn	64.8678	-20.5246	tjörn	25
-Ódeila	65.9295	-17.8627	fjall	25
+Ódeila	65.9318	-17.8662	fjall	25
 Öðuvíkur	64.3106	-22.0964	vík	25
 Óendanlegastykki	63.5198	-18.4088	votlendi	25
 Ófæra	66.1352	-23.1465	skriða	25
@@ -471,7 +471,7 @@ Oddvitatjörn	64.8678	-20.5246	tjörn	25
 Ófæra	65.9033	-21.8538	klettabelti	25
 Ófæra	64.9192	-15.2424	stallur	25
 Ófæra	65.5408	-14.1761	mýri	25
-Ófærafjall	65.2696	-13.6103	fjall	25
+Ófærafjall	65.2675	-13.6159	fjall	25
 Ófæragil	64.9058	-14.4203	gil	25
 Ófæran	65.5307	-14.2723	mýri	25
 Ófærastykki	66.1606	-18.7800	klettabelti	25
@@ -480,7 +480,7 @@ Oddvitatjörn	64.8678	-20.5246	tjörn	25
 Ófærubotn	64.4205	-14.5756	botn	25
 Ófærubotn	65.1283	-14.0404	botn	25
 Ófærubotnsegg	64.4222	-14.5703	hamar	25
-Ófærubotnshnjúkar	64.2313	-15.9836	hnjúkur	25
+Ófærubotnshnjúkar	64.2326	-15.9860	hnjúkur	25
 Ófærubotnstorfur	64.2177	-15.9962	graslendi	25
 Ófærudalsnafir	64.8362	-14.5186	brún	25
 Ófæruflóð	63.9767	-20.6284	mýri	25
@@ -513,12 +513,12 @@ Oddvitatjörn	64.8678	-20.5246	tjörn	25
 Ófærutorfur	66.1657	-18.2827	klettabelti	25
 Ofan við Efri-Karlbotnsbrún	65.5593	-13.8480	botn	25
 Ofanferðarháls	63.5704	-19.5863	háls	25
-Ofanleiti	64.0163	-16.5018	hryggur	25
+Ofanleiti	64.0176	-16.5091	hryggur	25
 Ofanleitishraun	63.4290	-20.2941	hraun	25
 Ófeigsármýrar	66.0039	-17.8861	mýri	25
 Ófeigsgarður	64.0590	-20.5817	garður	25
 Ófeigsstaðahjalli	65.8433	-17.5709	brún	25
-Ófeigsstaðahnjúkur	65.8509	-17.5872	hnjúkur	25
+Ófeigsstaðahnjúkur	65.8510	-17.5860	hnjúkur	25
 Ófeigsstaðamýrar	65.8468	-17.5751	votlendi	25
 Ófeigsstaðamýri	65.8453	-17.5377	mýri	25
 Öffursey	65.0511	-22.6680	eyja	25
@@ -542,7 +542,7 @@ Okshyrna	64.9173	-21.9512	hyrna	25
 Okurð	64.6167	-20.9581	urð	25
 Ólafarflögusker	65.1818	-22.5517	skerjaklasi	25
 Ólafargil	65.8097	-17.5875	gil	25
-Ólafarhraun	65.2415	-14.5460	hæð	25
+Ólafarhraun	65.2421	-14.5474	hæð	25
 Ólafarlækur	65.8091	-17.5824	lækur	25
 Ólafsborgir	63.7261	-20.4563	hóll	25
 Ólafsdalseyrar	65.4240	-21.7575	eyri	25
@@ -557,11 +557,11 @@ Okurð	64.6167	-20.9581	urð	25
 Ólafsgerðisbakki	66.1067	-16.8143	strönd	25
 Ólafsgerðisrönd	66.1079	-16.8417	strönd	25
 Ólafsgígar	65.0371	-16.7876	gígaröð	25
-Ólafshaus	63.6920	-18.8857	fjall	25
+Ólafshaus	63.6922	-18.8863	fjall	25
 Ólafshjallagil	64.4364	-15.3094	gil	25
 Ólafshjallar	64.4320	-15.3084	hjalli	25
 Ólafshjalli	65.5313	-24.4503	hjalli	25
-Ólafshöfði	65.2853	-14.3350	ás	25
+Ólafshöfði	65.2853	-14.3340	ás	25
 Ólafskinn	65.7426	-17.4082	tún	25
 Ólafskofalækur	65.3753	-17.3904	lækur	25
 Ólafsmelur	66.0380	-18.9827	melur	25
@@ -569,7 +569,7 @@ Okurð	64.6167	-20.9581	urð	25
 Ólafsrimamýri	63.9635	-20.2742	mýri	25
 Ólafssandur	65.6398	-14.1925	sandur	25
 Ólafsskarð	64.0248	-21.5387	skarð	25
-Ólafsskarðshnúkur	64.0221	-21.5452	hnjúkur	25
+Ólafsskarðshnúkur	64.0199	-21.5466	hnjúkur	25
 Ólafsskurður	63.8022	-18.5735	skurður	25
 Ólafsteigur	64.0890	-20.3161	tún	25
 Ólafsvatn	66.5312	-16.1303	stöðuvatn	25
@@ -618,9 +618,9 @@ Okurð	64.6167	-20.9581	urð	25
 Öldur	65.4681	-13.8469	alda	25
 Öldur	64.8535	-14.2489	alda	25
 Öldur	63.8303	-20.1153	alda	25
-Öldur	63.4666	-18.5758	hæð	25
+Öldur	63.4651	-18.5739	hæð	25
 Ölduskarð	65.4153	-23.9160	skarð	25
-Öldusker	63.9377	-17.8241	hæð	25
+Öldusker	63.9390	-17.8260	hæð	25
 Öldutangagil	64.4179	-15.4331	gil	25
 Öldutangi	64.4822	-15.3172	rani	25
 Öldutún (Alda)	63.9697	-16.4395	sandur	25
@@ -630,13 +630,13 @@ Okurð	64.6167	-20.9581	urð	25
 Ölfustjörn	64.8255	-22.7617	tjörn	25
 Ölkeldubotnar	64.8563	-23.5995	lind	25
 Ölkeldugil	64.5456	-15.1408	gil	25
-Ölkelduhnúkur	64.0528	-21.2286	hnjúkur	25
+Ölkelduhnúkur	64.0561	-21.2271	hnjúkur	25
 Ölmóðsey	64.0359	-20.1762	eyja	25
 Olnbogaás	65.7207	-17.3050	ás	25
 Olnbogagil	65.3813	-18.8131	gil	25
-Olnbogahnjúkur	65.4976	-19.1125	hnjúkur	25
+Olnbogahnjúkur	65.4984	-19.1090	hnjúkur	25
 Olnbogaholt	65.3057	-20.8212	holt	25
-Olnbogahyrna (Kerlingahnjúkur)	65.9168	-18.8446	hnjúkur	25
+Olnbogahyrna (Kerlingahnjúkur)	65.9164	-18.8447	hnjúkur	25
 Olnbogakelda (Albogakelda)	64.1461	-20.5112	kelda	25
 Olnbogalág	65.7207	-17.3033	laut	25
 Olnbogatjörn	65.9577	-20.0999	tjörn	25
@@ -646,7 +646,7 @@ Olnbogi	64.8527	-21.8602	krókur	25
 Olnbogi	63.8548	-21.8222	nes	25
 Olnbogi	65.9279	-18.8373	graslendi	25
 Olnbogi	66.4570	-16.5143	mói	25
-Olnbogi	64.6416	-22.0354	ás	25
+Olnbogi	64.6405	-22.0378	ás	25
 Olnbogi	64.8656	-21.3872	hlíð	25
 Olnbogi	64.9519	-21.6134	hlíð	25
 Olnbogi	65.7657	-17.8482	gil	25
@@ -654,7 +654,7 @@ Olnbogi	66.3450	-23.1016	bakki	25
 Olnbogi	66.1031	-19.0882	nes	25
 Olnbogi (Albogi)	64.1538	-20.5036	holt	25
 Ólukka	64.8519	-13.7970	klettur	25
-Ölvaldahlíð	65.5102	-14.4114	ás	25
+Ölvaldahlíð	65.5099	-14.4127	ás	25
 Ölvesey	65.9578	-20.0742	eyja	25
 Ölveslækur	64.5243	-22.2118	lækur	25
 Ölvishamrar	65.1645	-14.4722	hamar	25
@@ -666,7 +666,7 @@ Olnbogi (Albogi)	64.1538	-20.5036	holt	25
 Ónefna	64.5968	-21.1850	tjörn	25
 Ónefnt Selgil	65.5737	-17.9451	gil	25
 Ónefnuflói	64.5966	-21.1821	mýri	25
-Öngulsstaðahólar	65.5967	-17.9968	hóll	25
+Öngulsstaðahólar	65.5946	-17.9966	hóll	25
 Öngulsstaðanes	65.6005	-18.0691	engjastykki	25
 Öngulsstaðaskálar	65.5854	-17.9935	skál	25
 Önnubrekka	65.4590	-20.7692	brekka	25
@@ -676,7 +676,7 @@ Olnbogi (Albogi)	64.1538	-20.5036	holt	25
 Ónshúsgljúfur	65.9129	-23.2231	gljúfur	25
 Önundarfitjar	65.0399	-20.7727	bakki	25
 Önundarholt	63.9006	-20.8188	holt	25
-Önundur	65.9577	-23.2889	fjall	25
+Önundur	65.9569	-23.2927	fjall	25
 Ónýtafell	64.0895	-18.8327	alda	25
 Óp	66.0711	-21.7515	á	25
 Opnahraun	64.8968	-22.2261	hraun	25
@@ -694,9 +694,9 @@ Orfbrotssund	66.0611	-20.1200	votlendi	25
 Örlygsstaðahnúkar	64.9549	-22.6016	hnjúkur	25
 Ormahjalli	65.7478	-21.4412	hjalli	25
 Ormar	65.5944	-24.3499	holt	25
-Ormarslónshöfði	66.4209	-15.8904	höfði	25
+Ormarslónshöfði	66.4215	-15.8891	höfði	25
 Ormarsstaðaeyri	65.2113	-14.5866	eyri	25
-Ormarsstaðafell	65.2377	-14.6050	fell	25
+Ormarsstaðafell	65.2379	-14.6057	fell	25
 Ormarsstaðamelar	65.2173	-14.5880	melur	25
 Ormarsstaðaskagi (Skagi)	65.2679	-14.6195	hólmi	25
 Ormsdalur	65.4592	-20.7663	dalur	25
@@ -706,9 +706,9 @@ Ormsstaðablá	65.3626	-14.3038	mýri	25
 Ormsstaðadalur	65.3588	-14.3087	dalur	25
 Ormsstaðaflóð	64.0575	-20.6561	mýri	25
 Ormsstaðaflói	65.1367	-13.7445	flói	25
-Ormsstaðaháls	65.3628	-14.2959	hæð	25
+Ormsstaðaháls	65.3606	-14.2937	hæð	25
 Ormsstaðanes	65.1854	-22.4454	nes	25
-Ormsstaðatindur	65.1599	-13.7366	tindur	25
+Ormsstaðatindur	65.1597	-13.7391	tindur	25
 Ormur	65.7879	-14.3324	sund	25
 Ormur	65.4710	-23.6700	dý	25
 Örndalshögg	65.4674	-20.7686	brún	25
@@ -716,14 +716,14 @@ Ormur	65.4710	-23.6700	dý	25
 Örninn	65.9297	-16.5340	klettur	25
 Örnólfsfletir	64.9535	-13.9078	bali	25
 Örnólfsskarð	64.9458	-13.8888	skarð	25
-Örnólfsskarðshólar	64.9485	-13.9019	hóll	25
+Örnólfsskarðshólar	64.9464	-13.8912	hóll	25
 Orralág	65.9241	-18.1739	lág	25
-Orralágarás	65.9258	-18.1695	ás	25
+Orralágarás	65.9282	-18.1720	ás	25
 Orravatn	65.0842	-18.5327	stöðuvatn	25
-Orri (Syðri-Orri)	65.9255	-18.1814	hnjúkur	25
+Orri (Syðri-Orri)	65.9275	-18.1817	hnjúkur	25
 Orrustudalur	63.9075	-20.8083	dalur	25
 Orrustuhólmar	65.4988	-22.7970	hólmi	25
-Orrustuhryggur	65.2378	-22.3383	hryggur	25
+Orrustuhryggur	65.2357	-22.3429	hryggur	25
 Orrustumói	64.4058	-20.9950	mói	25
 Orrustunes	65.0255	-22.7260	nes	25
 Orrustuoddi (Grettisoddi)	64.7419	-22.1685	tunga	25
@@ -734,8 +734,8 @@ Orustudalur	63.9923	-20.7083	dalur	25
 Orustuflói	65.4149	-21.7362	flói	25
 Orustuhlíð	65.4151	-21.7288	hlíð	25
 Orustuhólar	63.8677	-20.9675	mói	25
-Orustuhóll	65.7951	-17.9132	hóll	25
-Orustukambur	65.4058	-13.8583	hryggur	25
+Orustuhóll	65.7950	-17.9140	hóll	25
+Orustukambur	65.4086	-13.8596	hryggur	25
 Orustumýri	65.1378	-14.6545	mýri	25
 Orustumýri	65.1163	-15.4879	votlendi	25
 Orustustaðalækur	63.8316	-17.7314	lækur	25
@@ -777,13 +777,13 @@ Orustutangi	65.6413	-21.5855	nes	25
 Óseyrarnes	63.8799	-21.2023	nes	25
 Óseyrartangi	63.8779	-21.2190	tangi	25
 Ósflug	65.6069	-13.9523	bjarg	25
-Ósgrafartorfa	64.0647	-19.9572	hæð	25
+Ósgrafartorfa	64.0648	-19.9566	hæð	25
 Ósgrundir	65.9065	-22.3600	mói	25
 Óshellur	63.8713	-21.1915	sker	25
 Óshöfði	64.3990	-21.1968	höfði	25
 Óshöfði	66.2217	-15.6955	höfði	25
 Óshólar	66.1479	-23.2113	hóll	25
-Óshólar	65.6960	-17.6322	hóll	25
+Óshólar	65.6962	-17.6305	hóll	25
 Óshóll	64.3125	-21.7749	hóll	25
 Óshólmi	65.3410	-20.9087	hólmi	25
 Ósholt	64.1895	-20.6929	holt	25
@@ -809,12 +809,12 @@ Orustutangi	65.6413	-21.5855	nes	25
 Óskiptastykki	65.5216	-13.8500	engi	25
 Óskiptuhólmi	63.5352	-19.6258	tún	25
 Óskiptukrókur	63.9145	-21.1770	graslendi	25
-Öskjufell (Exnesfell)	65.4752	-14.1793	fell	25
-Öskjuhlíð	64.1285	-21.9185	hæð	25
+Öskjufell (Exnesfell)	65.4744	-14.1756	fell	25
+Öskjuhlíð	64.1290	-21.9191	hæð	25
 Öskjuvatn	65.6835	-23.0893	stöðuvatn	25
 Öskugilsgarður	64.8312	-14.3997	melur	25
 Öskuhlíð	66.3133	-22.8080	hlíð	25
-Öskuhnúta	63.9947	-16.8148	fjall	25
+Öskuhnúta	63.9946	-16.8112	fjall	25
 Öskuhús	64.3680	-21.8344	hæð	25
 Öskumelur	65.7023	-14.9914	melur	25
 Öskur	63.9923	-16.8193	brekka	25
@@ -849,12 +849,12 @@ Ostgil	64.1840	-15.8767	gil	25
 Ósvað	65.3466	-20.9073	vað	25
 Ósvað (Hestvað)	64.1975	-20.6064	vað	25
 Ósvík (Laxárvík)	65.7240	-20.2720	vík	25
-Óþægðarbunga	64.0659	-18.4010	hóll	25
-Óþoli	65.9648	-23.6852	fjall	25
-Óþveginsás	65.5912	-17.2710	ás	25
+Óþægðarbunga	64.0669	-18.4007	hóll	25
+Óþoli	65.9658	-23.6889	fjall	25
+Óþveginsás	65.5906	-17.2716	ás	25
 Otradalshlíð	65.6720	-23.5742	hlíð	25
 Otrardalur	64.9859	-23.0189	dalur	25
-Oxakúla	65.3991	-19.6554	hnjúkur	25
+Oxakúla	65.3993	-19.6572	hnjúkur	25
 Öxarárgata	65.6783	-17.5986	slóði	25
 Öxl	64.4644	-21.6324	rani	25
 Öxl	65.6473	-17.5119	melur	25
@@ -877,7 +877,7 @@ Oxakúla	65.3991	-19.6554	hnjúkur	25
 Öxl	64.4980	-21.5537	öxl	25
 Öxl	63.8562	-18.2089	öxl	25
 Öxl	63.8613	-17.9927	öxl	25
-Öxl	64.7296	-21.5062	hæð	25
+Öxl	64.7318	-21.5134	hæð	25
 Öxl	65.7816	-19.7152	öxl	25
 Öxl	64.4001	-21.7097	öxl	25
 Öxl	65.7884	-21.3955	öxl	25
@@ -886,7 +886,7 @@ Oxakúla	65.3991	-19.6554	hnjúkur	25
 Öxl	63.8421	-18.1251	öxl	25
 Öxl	63.7768	-18.1820	öxl	25
 Öxl	65.9432	-18.4509	öxl	25
-Öxl	65.4205	-17.6821	fjall	25
+Öxl	65.4212	-17.6895	fjall	25
 Öxl	65.7310	-19.2334	öxl	25
 Öxl	65.7298	-19.1990	öxl	25
 Öxl	64.9934	-15.0199	stallur	25
@@ -907,7 +907,7 @@ Oxakúla	65.3991	-19.6554	hnjúkur	25
 Öxneyjar	65.3832	-22.7777	eyjaklasi	25
 Öxnhólsbotnar	65.6861	-18.4991	botn	25
 Öxnholt	64.3090	-21.9683	holt	25
-Óyndishöfði	65.0754	-22.4363	höfði	25
+Óyndishöfði	65.0757	-22.4377	höfði	25
 Ó-steinninn	64.6513	-21.4150	steinn	10
 Óartarkriki	64.2742	-20.4161	mýri	10
 Óberja	65.1828	-14.6370	tún	10
@@ -953,7 +953,7 @@ Oddar	64.9101	-23.7963	eyri	10
 Oddar	63.9698	-16.8311	kjarr	10
 Oddarif	64.9652	-23.0915	rif	10
 Oddasker	65.2981	-22.3247	sker	10
-Oddaskyggnir	64.0942	-21.7771	hóll	10
+Oddaskyggnir	64.0943	-21.7782	hóll	10
 Oddasporður	65.3892	-21.9343	nes	10
 Oddastaðamalir	66.5165	-16.4442	melur	10
 Oddastaðir	65.4756	-17.0742	eyðibýli	10
@@ -1037,7 +1037,7 @@ Oddnýjargreni	63.9372	-17.7491	hraun	10
 Oddnýjarheiðarvík	65.0316	-14.2114	vík	10
 Oddnýjarhólar	65.7741	-17.4630	hóll	10
 Oddnýjarhóll	63.9737	-20.7773	hóll	10
-Oddnýjarhóll	65.3489	-21.0487	hóll	10
+Oddnýjarhóll	65.3491	-21.0488	hóll	10
 Oddnýjarhóll	65.7554	-14.8571	hóll	10
 Oddnýjarholt	65.0852	-22.5054	holt	10
 Oddnýjarholt (Neðra-Oddnýjarmelur)	65.1401	-14.5192	holt	10
@@ -1065,13 +1065,13 @@ Oddsgil	65.1320	-13.7643	gil	10
 Oddsgilsmelur	65.1327	-13.7630	melur	10
 Oddshellir	63.9293	-22.3202	hellir	10
 Oddshlein	65.4198	-23.9641	hlein	10
-Oddshóll	65.2330	-20.8965	hóll	10
+Oddshóll	65.2329	-20.8964	hóll	10
 Oddshóll	65.3876	-21.1908	hóll	10
 Oddshólsvík	65.3874	-21.1901	vík	10
 Oddskálafossar	65.5852	-20.8835	foss	10
 Oddskálagil	65.5866	-20.8859	gil	10
 Oddskálar	65.5856	-20.8831	skál	10
-Oddskofahóll	65.9232	-17.2837	hóll	10
+Oddskofahóll	65.9231	-17.2837	hóll	10
 Oddsmelur	65.3822	-20.6059	melur	10
 Oddsmelur	65.3837	-20.6042	melur	10
 Oddsmýrarbörð	64.4055	-21.6038	bakki	10
@@ -1126,7 +1126,7 @@ Oddvitastykki	63.9170	-21.2099	stykki	10
 Ófæra	65.9031	-21.8677	klettabelti	10
 Ófæra	65.7795	-14.4505	vogur	10
 Ófæra	64.1310	-21.0149	graslendi	10
-Ófæra	66.0733	-17.7518	hæð	10
+Ófæra	66.0732	-17.7532	hæð	10
 Ófæra (Kálfhamar)	66.2608	-22.7836	forvaði	10
 Ófæratjörn	64.9732	-14.6335	tjörn	10
 Ófæratorfa	65.7482	-14.3662	bjarg	10
@@ -1193,7 +1193,7 @@ Ofangjafarnef (Útnorðursnef)	63.4499	-20.1945	tangi	10
 Ófeigsfoss	64.9598	-22.6192	foss	10
 Ófeigshausar	63.4661	-20.1794	klettur	10
 Ófeigshellir	66.0645	-17.7248	hellir	10
-Ófeigshöfði	64.1174	-19.9645	höfði	10
+Ófeigshöfði	64.1178	-19.9638	höfði	10
 Ófeigshóll	65.9580	-17.3251	hóll	10
 Ófeigskompur	63.9746	-20.5639	dæld	10
 Ófeigssker	64.2644	-15.2164	sker	10
@@ -1243,7 +1243,7 @@ Ofgóð	64.0070	-20.1536	vatnsbrunnur	10
 Óhemja	64.2431	-21.1202	vík	10
 Óhljóðaklettur (Óhljóðastandur)	66.0839	-22.9973	klettur	10
 Óhljóðastandur	66.0839	-22.9973	klettur	10
-Okháls	64.4972	-21.6601	hryggur	10
+Okháls	64.4971	-21.6595	hryggur	10
 Ókindabás (Kindabás)	63.3980	-20.3630	tangi	10
 Ókindarlág	64.0910	-20.2617	laut	10
 Ökuhvammur	65.4936	-19.3357	hvammur	10
@@ -1296,7 +1296,7 @@ Okháls	64.4972	-21.6601	hryggur	10
 Ólafsgerðishorn	66.0825	-16.8308	hóll	10
 Ólafsgerðishró	66.0942	-16.8337	hólmi	10
 Ólafsgil	65.4571	-17.5542	gil	10
-Ólafshæð	65.1542	-18.0854	hæð	10
+Ólafshæð	65.1540	-18.0856	hæð	10
 Ólafshausból	63.6908	-18.8875	skúti	10
 Ólafshella	66.1261	-18.3201	forvaði	10
 Ólafshella	63.8272	-21.6868	klöpp	10
@@ -1305,7 +1305,7 @@ Okháls	64.4972	-21.6601	hryggur	10
 Ólafshöfðasel	65.2821	-14.3327	sel	10
 Ólafshola	63.3872	-20.3191	brún	10
 Ólafshóll	63.9171	-20.4624	hóll	10
-Ólafshóll (Hesthúshóll)	65.3899	-21.3482	hóll	10
+Ólafshóll (Hesthúshóll)	65.3899	-21.3479	hóll	10
 Ólafsholt	65.8629	-17.8187	holt	10
 Ólafshús	64.1578	-21.8330	mannvirkjaleifar - hús	10
 Ólafshús	65.0829	-14.6122	mannvirkjaleifar - hús	10
@@ -1344,7 +1344,7 @@ Okháls	64.4972	-21.6601	hryggur	10
 Ólafssker	65.2804	-22.3819	sker	10
 Ólafsskjól	63.9223	-21.1816	ræma	10
 Ólafsstekkur	65.2108	-21.7310	mannvirkjaleifar - hús	10
-Ólafsstekkur	63.9420	-21.1614	hóll	10
+Ólafsstekkur	63.9420	-21.1616	hóll	10
 Ólafssund	65.5256	-17.0325	tjörn	10
 Ólafstættur	63.7409	-20.1607	mannvirkjaleifar - hús	10
 Ólafstangi	64.3721	-15.2969	nes	10
@@ -1394,7 +1394,7 @@ Okháls	64.4972	-21.6601	hryggur	10
 Ólatún	65.8384	-18.1970	spilda	10
 Ólavarða	65.6959	-19.5096	varða	10
 Öldhólar	65.8573	-20.1801	mannvirkjaleifar - hús	10
-Öldhóll	65.6143	-14.9973	bunga	10
+Öldhóll	65.6145	-14.9973	bunga	10
 Öldhólsmelur	65.6142	-14.9970	melur	10
 Öldhólsmór	65.6165	-14.9955	tún	10
 Öldhólsmýri	65.6159	-14.9976	tún	10
@@ -1410,7 +1410,7 @@ Okháls	64.4972	-21.6601	hryggur	10
 Ölduhamar	65.5302	-13.7658	bjarg	10
 Ölduhellir	63.9321	-18.3150	hellir	10
 Ölduhóll	65.5447	-18.1920	hóll	10
-Ölduhólmi	63.9322	-18.3158	hóll	10
+Ölduhólmi	63.9322	-18.3156	hóll	10
 Ölduhorn	65.7761	-17.9113	oddi	10
 Ölduhorn	64.0520	-21.5604	rani	10
 Ölduhraun	64.4150	-14.8445	hraun	10
@@ -1425,13 +1425,13 @@ Okháls	64.4972	-21.6601	hryggur	10
 Öldukrókur	63.8911	-16.7080	kelda	10
 Öldumelatagl	64.0714	-19.9736	botn	10
 Öldumóðuflá	65.1613	-19.9513	mýri	10
-Öldungahóll	64.8538	-24.0217	hóll	10
+Öldungahóll	64.8536	-24.0216	hóll	10
 Öldur	64.4299	-14.7629	holt	10
 Ölduskershvammur	63.9390	-17.8291	hvammur	10
 Ölduslakki	65.7774	-17.9176	bakki	10
 Öldusteinn	63.6905	-19.6071	steinn	10
 Öldusund	66.1031	-17.2450	lægð	10
-Öldutagl	64.2419	-20.5207	hæð	10
+Öldutagl	64.2429	-20.5203	hæð	10
 Öldutangi	64.3136	-15.0069	nes	10
 Öldutjarnarás	66.3700	-15.9773	ás	10
 Öldutjörn	66.3662	-15.9695	tjörn	10
@@ -1455,7 +1455,7 @@ Olíutankur	66.1585	-17.8544	mannvirkjaleifar - hús	10
 Ölkelda	64.2497	-15.4664	kelda	10
 Ölkelda	65.7340	-19.1501	læna	10
 Ölkelduflötur (Flötur)	64.3693	-15.2610	kelda	10
-Ölkelduhóll	64.2543	-15.4520	hóll	10
+Ölkelduhóll	64.2543	-15.4522	hóll	10
 Ölkelduhraun	64.3422	-15.2441	hraun	10
 Ölkeldur	65.7300	-17.4150	lind	10
 Ölkeldurétt	64.8384	-23.0030	rétt	10
@@ -1489,21 +1489,21 @@ Olnbogi	64.6291	-21.5029	á	10
 Olnbogi	63.8660	-21.1875	sker	10
 Olnbogi	64.2661	-21.2203	krókur	10
 Olnbogi	63.4306	-20.2820	bugða	10
-Olnbogi	65.0949	-21.0197	höfði	10
+Olnbogi	65.0950	-21.0198	höfði	10
 Olnbogi	64.2244	-20.3761	hlíð	10
 Olnbogi	64.6893	-20.9976	bugða	10
 Olnbogi	65.1032	-20.7247	nes	10
 Olnbogi	63.9844	-20.7849	tún	10
-Olnbogi	64.1846	-20.4627	ás	10
+Olnbogi	64.1847	-20.4624	ás	10
 Olnbogi	63.8113	-22.5318	vík	10
 Olnbogi	64.7226	-20.9656	tún	10
 Olnbogi	65.6511	-17.9044	klettur	10
-Olnbogi	65.8342	-17.9008	hæð	10
+Olnbogi	65.8341	-17.9010	hæð	10
 Olnbogi	65.8479	-17.8659	krókur	10
 Olnbogi	65.8871	-18.0113	bakki	10
 Olnbogi	64.9694	-13.9523	kvos	10
 Olnbogi	65.5802	-17.7066	rani	10
-Olnbogi	65.3491	-14.2526	hæð	10
+Olnbogi	65.3480	-14.2527	hæð	10
 Olnbogi	65.4546	-22.2974	hólmi	10
 Olnbogi	64.2443	-21.1087	sker	10
 Olnbogi	65.6579	-19.1365	geiri	10
@@ -1516,7 +1516,7 @@ Olnboginn (Olnbogi)	63.4306	-20.2820	bugða	10
 Öltunnusker	65.0568	-22.9651	sker	10
 Ólukka	63.9614	-20.8319	tún	10
 Ólukkuhóll	65.8286	-17.8743	hóll	10
-Ólukkutindur	64.8531	-13.7911	tindur	10
+Ólukkutindur	64.8529	-13.7935	tindur	10
 Ólukkutjörn	64.8505	-13.7956	tjörn	10
 Ólundarhöfðaflaga	65.0741	-22.4389	sker	10
 Ólundarkrókur	63.9522	-21.3911	hvammur	10
@@ -1555,9 +1555,9 @@ Ommið (Hornmóar)	65.6695	-19.4994	mói	10
 Ömmusteinn	64.6967	-21.2605	steinn	10
 Ömpustekkir	63.4194	-20.2814	stekkur	10
 Ómskál	65.7878	-17.8665	skál	10
-Ónáðarhóll	65.8119	-18.5651	hóll	10
+Ónáðarhóll	65.8122	-18.5652	hóll	10
 Ónar	65.9824	-21.4307	klettur	10
-Öndhólar	65.7546	-17.3670	hóll	10
+Öndhólar	65.7535	-17.3643	hóll	10
 Öndólfsstaðasel	65.7540	-17.3372	sel	10
 Öndurhóll	65.7717	-21.7570	hóll	10
 Öndurhólsflöt	65.7717	-21.7565	graslendi	10
@@ -1604,11 +1604,11 @@ Opnur	64.8967	-22.2293	vík	10
 Opnutún	63.9153	-21.0745	tún	10
 Óra	63.9993	-20.9174	flúðir	10
 Órækja	65.1363	-22.7421	sker	10
-Órækt	64.1809	-20.4818	hóll	10
+Órækt	64.1809	-20.4823	hóll	10
 Órækt	63.9652	-20.8322	tún	10
 Óræktarþúfur	65.6282	-17.3183	graslendi	10
 Óræktin	63.9795	-20.9146	graslendi	10
-Órahöfði	63.9996	-20.9141	höfði	10
+Órahöfði	63.9995	-20.9145	höfði	10
 Óranef	64.0003	-20.9166	krókur	10
 Örbirgð	64.0144	-20.1458	urð	10
 Orfabrjótstún	65.5373	-19.3199	tún	10
@@ -1657,7 +1657,7 @@ Ormsbæli	64.6356	-14.2856	sker	10
 Ormsbæli	64.5969	-14.1623	klettur	10
 Ormsdæl	64.0257	-20.5014	laut	10
 Ormsflögur	65.4248	-22.6817	sker	10
-Ormshaugur	65.3228	-20.9038	hóll	10
+Ormshaugur	65.3229	-20.9038	hóll	10
 Ormshaugur	65.3150	-20.9070	hóll	10
 Ormshóll	63.8453	-21.0803	hóll	10
 Ormshólmar	65.4256	-22.6801	hólmi	10
@@ -1700,8 +1700,8 @@ Ormur	65.4318	-23.6965	mýri	10
 Örn	63.4513	-20.2859	eyja	10
 Örn	63.7217	-19.9066	klettur	10
 Örnefnalýsing Margeir Jónsson skráði (Kirkja)	65.4004	-18.2027	klettur	10
-Örnhóll	64.0793	-20.3074	hóll	10
-Örnhóll	64.1604	-20.2169	hóll	10
+Örnhóll	64.0791	-20.3077	hóll	10
+Örnhóll	64.1602	-20.2168	hóll	10
 Örnhólstangi	64.5473	-22.2340	nes	10
 Örnólfsey	65.1502	-22.5717	eyja	10
 Örnólfsgil	65.9905	-23.7607	gil	10
@@ -1709,14 +1709,14 @@ Ormur	65.4318	-23.6965	mýri	10
 Örnólfstangi	65.3270	-13.7240	tangi	10
 Örnólfur	64.7586	-21.2897	hylur	10
 Örnólfur	64.9452	-13.9037	drangur	10
-Örnþúfa	66.5266	-16.0931	hóll	10
-Örnubúð	65.7647	-14.4825	hnjúkur	10
+Örnþúfa	66.5263	-16.0928	hóll	10
+Örnubúð	65.7646	-14.4829	hnjúkur	10
 Orrahaugur	65.0906	-18.5352	hóll	10
 Orrahóll	65.3071	-20.8393	hóll	10
 Orrahólshluti	65.1684	-22.3150	tún	10
 Orrahríð	64.6832	-21.6364	brekka	10
-Örrekshóll	65.4530	-18.9601	hóll	10
-Orri	65.1613	-22.2265	hóll	10
+Örrekshóll	65.4529	-18.9600	hóll	10
+Orri	65.1619	-22.2279	hóll	10
 Orri	65.8177	-14.8717	hylur	10
 Orrustudalur	64.1500	-20.7042	dalur	10
 Orrustuhóll	64.3052	-21.1399	hæð	10
@@ -1733,8 +1733,8 @@ Ortjörn	65.2934	-14.3860	tjörn	10
 Orusta	64.1803	-15.7685	engjastykki	10
 Orustuhlein	65.4541	-23.1546	hlein	10
 Orustuhóll	64.6237	-21.5488	hóll	10
-Orustuhóll	64.2922	-21.6707	hóll	10
-Orustuhóll	63.9926	-20.7022	hóll	10
+Orustuhóll	64.2919	-21.6710	hóll	10
+Orustuhóll	63.9930	-20.7019	hóll	10
 Orustuhóll (Orrustuhóll)	63.8593	-17.8115	hóll	10
 Orustuhólmi	65.3949	-21.9380	hólmi	10
 Orustuhólsmýri (Þýfi)	64.3042	-21.1480	mýri	10
@@ -1784,7 +1784,7 @@ Orustuvöllur	64.1306	-16.0142	tún	10
 Ós (Dalsárós)	66.1136	-17.8839	alda	10
 Ós (Lækjarós)	64.6083	-21.4300	árós	10
 Ósabæjarhálsadrangur	63.4812	-18.3294	drangur	10
-Ósabæjarhálsar	63.4812	-18.3371	hryggur	10
+Ósabæjarhálsar	63.4811	-18.3369	hryggur	10
 Ósabotnar	63.9401	-22.6358	botn	10
 Ósabotnar	64.0232	-20.5977	graslendi	10
 Ósabrekkubarð	64.6481	-21.4964	brekka	10
@@ -1826,7 +1826,7 @@ Orustuvöllur	64.1306	-16.0142	tún	10
 Ósbotn	63.9929	-20.2261	hvammur	10
 Ósbotn	64.1478	-20.3341	mýri	10
 Ósbotnastykki	64.1493	-20.3333	engjastykki	10
-Ósbotnshóll	63.9927	-20.2248	hóll	10
+Ósbotnshóll	63.9927	-20.2247	hóll	10
 Ósbrekka	66.0732	-18.6841	mannvirkjaleifar - hús	10
 Ósbrekkurétt	66.0713	-18.6717	rétt	10
 Ósdalsegg	64.4391	-15.2013	hamar	10
@@ -1856,11 +1856,11 @@ Orustuvöllur	64.1306	-16.0142	tún	10
 Ósgrafarbotnar	64.0663	-19.9499	botn	10
 Ósgröf	64.0624	-19.9825	mannvirkjaleifar - hús	10
 Óshildarbrekka	64.0715	-20.1081	brekka	10
-Óshöfði	65.7314	-21.6805	höfði	10
+Óshöfði	65.7312	-21.6818	höfði	10
 Óshöfði	64.3726	-14.7637	höfði	10
-Óshólar	65.6008	-17.0953	hóll	10
+Óshólar	65.6007	-17.0945	hóll	10
 Óshóll	64.5406	-21.6184	hóll	10
-Óshóll	66.2657	-22.2418	hóll	10
+Óshóll	66.2658	-22.2417	hóll	10
 Óshólmar	64.5073	-21.0969	hólmi	10
 Óshólmar	64.0406	-20.4223	mýri	10
 Óshólmastrengur	65.3396	-20.9048	strengur	10
@@ -1899,7 +1899,7 @@ Orustuvöllur	64.1306	-16.0142	tún	10
 Öskjugrasey	64.7554	-22.3962	eyja	10
 Öskjuholt	64.2316	-20.3283	holt	10
 Öskjuholt	65.5133	-20.7068	holt	10
-Öskjuholt	64.0104	-22.1315	hryggur	10
+Öskjuholt	64.0105	-22.1315	hryggur	10
 Öskjuhraun	66.0773	-22.1922	urð	10
 Öskjuhvammur	65.5280	-22.1795	hvammur	10
 Öskjunes	64.0970	-20.5450	nes	10
@@ -1929,12 +1929,12 @@ Orustuvöllur	64.1306	-16.0142	tún	10
 Öskuhaugur	65.7337	-19.4956	mannvirkjaleifar - annað	10
 Öskuhluti	65.3880	-21.9585	tún	10
 Öskuhluti	65.7619	-21.4085	tún	10
-Öskuhólar	64.1641	-21.8571	hóll	10
+Öskuhólar	64.1641	-21.8568	hóll	10
 Öskuhóll	65.8568	-17.4028	hóll	10
-Öskuhóll	65.7466	-17.2709	hóll	10
+Öskuhóll	65.7466	-17.2712	hóll	10
 Öskuhóll	65.0270	-22.7679	hóll	10
 Öskuhóll	64.1238	-21.7722	hóll	10
-Öskuhóll	65.7609	-23.4844	hóll	10
+Öskuhóll	65.7608	-23.4843	hóll	10
 Öskuhóll	65.5170	-19.3353	hóll	10
 Öskuhóll	65.3728	-19.1961	hóll	10
 Öskuhóll	65.7194	-19.5187	hóll	10
@@ -2050,7 +2050,7 @@ Otti	63.9009	-20.0288	varða	10
 Öxarárfoss	64.2658	-21.1179	foss	10
 Öxarárfoss	65.6601	-17.5899	foss	10
 Öxarárhólmi	64.2594	-21.1199	hólmi	10
-Öxarás	64.0659	-20.7407	ás	10
+Öxarás	64.0657	-20.7404	ás	10
 Öxarey (Axarey)	65.1412	-22.4668	eyja	10
 Öxi	66.4056	-22.3677	sker	10
 Öxi	66.0626	-21.7257	tangi	10
@@ -2069,7 +2069,7 @@ Otti	63.9009	-20.0288	varða	10
 Öxl	64.5101	-21.6647	brún	10
 Öxl	64.4997	-21.1703	brekka	10
 Öxl	64.3861	-15.2445	rani	10
-Öxl	64.4282	-14.7913	hæð	10
+Öxl	64.4280	-14.7916	hæð	10
 Öxl	63.9288	-17.9299	öxl	10
 Öxl	63.9190	-17.8524	öxl	10
 Öxl	63.9196	-17.8298	hjalli	10

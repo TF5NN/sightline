@@ -4,23 +4,23 @@ Eiðar	65.3733	-14.3510	byggðarkjarni	1000
 Eldeyjarbanki	63.6924	-23.9671	fiskimið	1000
 Eyjafjallajökull	63.6199	-19.5983	jökull	1000
 Efri-Langey	65.1902	-22.5743	eyja	500
-Efrisléttur	65.4231	-13.6928	fjall	500
-Efstadalsfjall	64.2560	-20.5916	fjall	500
-Efstafell	64.4482	-15.4129	fell	500
-Eggert	65.2512	-16.4763	fjall	500
+Efrisléttur	65.4228	-13.6960	fjall	500
+Efstadalsfjall	64.2572	-20.5958	fjall	500
+Efstafell	64.4621	-15.3826	fell	500
+Eggert	65.2504	-16.4622	fjall	500
 Eggjar	65.1600	-14.0267	brún	500
 Eggjar	65.4080	-19.2198	háls	500
-Eggjar	64.1222	-17.3769	fjall	500
+Eggjar	64.1409	-17.3779	fjall	500
 Eiðisvík	66.2609	-14.9284	vík	500
-Eilífur	65.8045	-16.6227	fjall	500
-Einbúi	66.3197	-22.4560	fjall	500
-Einstakafjall	65.9750	-18.6879	fjall	500
-Eiríksfell (Brattháls)	64.0149	-17.9333	fjall	500
-Eiríksstaðahneflar	65.1494	-15.4747	fjall	500
+Eilífur	65.8020	-16.6198	fjall	500
+Einbúi	66.3261	-22.4419	fjall	500
+Einstakafjall	65.9751	-18.6887	fjall	500
+Eiríksfell (Brattháls)	64.0397	-17.9198	fjall	500
+Eiríksstaðahneflar	65.1435	-15.4694	fjall	500
 Eldborg	64.7964	-22.3213	gígur	500
 Eldborgarhraun	64.8071	-22.3856	hraun	500
 Eldey	63.7410	-22.9579	eyja	500
-Eldfell	63.4333	-20.2488	fell	500
+Eldfell	63.4321	-20.2486	fell	500
 Eldhraun	63.8952	-17.7925	hraun	500
 Eldóradó	63.7026	-25.4664	fiskimið	500
 Eldvatn	63.8792	-17.7196	á	500
@@ -30,11 +30,11 @@ Eldvörp	63.8598	-22.5296	gígaröð	500
 Elliðavatn	64.0860	-21.7846	stöðuvatn	500
 Emstrur	63.7847	-19.3173	afréttur	500
 Engey	65.5231	-23.1336	eyja	500
-Ennisfjall (Viðvíkurfjall)	65.7305	-19.2849	fjall	500
-Ennishnjúkur	65.8686	-19.1567	hnjúkur	500
+Ennisfjall (Viðvíkurfjall)	65.7198	-19.2782	fjall	500
+Ennishnjúkur	65.8578	-19.0604	hnjúkur	500
 Ernir	66.2875	-22.2495	hamar	500
-Ernir	66.1381	-23.2797	fjall	500
-Esja	64.2600	-21.6515	fjall	500
+Ernir	66.1392	-23.2811	fjall	500
+Esja	64.2448	-21.6561	fjall	500
 Eskifjörður	65.0726	-14.0141	byggðarkjarni	500
 Eskihlíðarvatn	64.0685	-19.1270	stöðuvatn	500
 Eyjabakkajökull	64.6779	-15.5799	jökull	500
@@ -44,14 +44,14 @@ Eyjafjarðardalur	65.2708	-18.2416	dalur	500
 Eyjafjörður	65.9210	-18.2508	fjörður	500
 Eyjavatn	65.2625	-19.8804	stöðuvatn	500
 Eyrarbakki	63.8628	-21.1465	byggðarkjarni	500
-Eyrarfjall	64.3196	-21.7032	fjall	500
-Eyrarfjall	64.9952	-23.1705	fjall	500
-Eyrarfjall	64.9909	-22.5623	fjall	500
-Eyrarfjall	66.0667	-23.5033	fjall	500
-Eyrarfjall	65.4461	-21.5271	fjall	500
-Eyrarfjall	66.0890	-23.1593	fjall	500
+Eyrarfjall	64.3206	-21.7055	fjall	500
+Eyrarfjall	64.9990	-23.1758	fjall	500
+Eyrarfjall	64.9777	-22.5605	fjall	500
+Eyrarfjall	66.0680	-23.4787	fjall	500
+Eyrarfjall	65.4332	-21.5309	fjall	500
+Eyrarfjall	66.0804	-23.1691	fjall	500
 Eyrarsveit	64.9558	-23.2225	sveit	500
-Eystrafjall	64.0627	-17.4191	fjall	500
+Eystrafjall	64.0711	-17.3997	fjall	500
 Eystri-Almenningar	66.3780	-22.3674	sveit	500
 Eystri-Hagafellsjökull	64.5233	-20.2291	jökull	500
 Eystri-Héraðsvötn (Austari-Héraðsvötn)	65.6822	-19.4134	á	500
@@ -67,27 +67,27 @@ Eystri-Rangá	63.8196	-19.9175	á	250
 Efrabólsá	65.7767	-22.3505	á	100
 Efraskarðsá (Skarðsá)	64.4355	-21.7499	á	100
 Efri-Arnarfellsmúlar	64.6509	-18.6590	urð	100
-Efri-Hágöng	65.7506	-16.6728	fjall	100
+Efri-Hágöng	65.7480	-16.6543	fjall	100
 Efri-Hrísar	64.6216	-23.2361	fiskimið	100
 Efri-Hvítárgötur	64.0387	-20.6202	slóði	100
 Efri-Langeyjarlönd	65.1874	-22.5876	eyjaklasi	100
 Efri-Þverá	65.5366	-18.0475	á	100
 Efri-Þverkvísl	64.9182	-19.1104	á	100
-Efri-Vatnalautahæðir	66.0206	-21.9257	hæð	100
+Efri-Vatnalautahæðir	66.0360	-21.9346	hæð	100
 Efstivegur	64.7495	-23.8138	gönguslóði	100
-Eggjar	64.7697	-20.9924	hryggur	100
+Eggjar	64.7531	-21.0184	hryggur	100
 Eggjar	63.6780	-18.0202	hraun	100
 Egilsá	65.3960	-18.9544	á	100
 Eiðaþinghá	65.3426	-14.3482	sveit	100
 Eiðisskarð (Heiðarhöfn)	66.3750	-15.2505	fiskimið	100
 Einarsskarðskvísl	66.2049	-15.9961	á	100
-Einarsstaðafjall	65.5642	-15.1584	fjall	100
+Einarsstaðafjall	65.5607	-15.1572	fjall	100
 Einbúasandur	65.5651	-15.8563	sandur	100
 Einholtslækur	64.2729	-20.2618	lækur	100
 Eiríksdalsá	65.4994	-14.0042	á	100
 Eiríksfellsá	64.0309	-17.9003	á	100
 Eiríksgrunn	66.2417	-21.5248	fiskimið	100
-Eiríkshnjúkur	65.3750	-18.9623	fjall	100
+Eiríkshnjúkur	65.3707	-18.9426	fjall	100
 Eiríksjökull	64.7768	-20.3942	jökull	100
 Eldborgarhraun	63.9542	-21.4197	hraun	100
 Eldingar	66.5100	-22.3864	fiskimið	100
@@ -97,19 +97,19 @@ Eldvatn	63.6907	-18.4189	á	100
 Elliðakotsheiði	64.0868	-21.5938	heiði	100
 Elliðakotsleið	64.0877	-21.5903	gönguslóði	100
 Elliðavogshraun	64.0913	-21.7404	hraun	100
-Elliði	65.7614	-19.0397	fjall	100
+Elliði	65.7625	-18.9895	fjall	100
 Endalausadalsá	64.3338	-15.0698	á	100
 Engidalsfjöll	66.0275	-23.2099	fjallgarður	100
 Engidalskvísl	64.0767	-21.4411	kvísl	100
 Engilækur	65.4611	-17.2858	lækur	100
-Engisfjall	65.6185	-22.0149	fjall	100
+Engisfjall	65.6271	-22.0036	fjall	100
 Engjadalsá	64.5537	-21.1853	á	100
 Engjalækur	65.3868	-19.9770	lækur	100
 Engjavegur	63.8973	-21.1702	vegur	100
 Ennisá	65.5395	-21.3423	á	100
-Ennishöfði	65.5724	-21.3314	fjall	100
+Ennishöfði	65.5713	-21.3320	fjall	100
 Entujökull	63.7217	-19.2482	jökull	100
-Ernir	66.0703	-23.0728	fjall	100
+Ernir	66.0605	-23.0889	fjall	100
 Esjufjallajökull	64.1073	-16.3350	jökull	100
 Esjufjallarönd (Svartarönd)	64.1391	-16.3410	rani	100
 Eskifjarðará	65.0887	-14.1034	á	100
@@ -129,8 +129,8 @@ Eyrará	64.9987	-14.0273	á	100
 Eyrará	64.0714	-18.0410	á	100
 Eyrarár	64.8932	-13.9217	á	100
 Eyrarbakkabugur	63.6303	-21.0435	fiskimið	100
-Eyrarfjall	65.8076	-22.5956	fjall	100
-Eyrarfjall	66.0612	-17.8390	fjall	100
+Eyrarfjall	65.8085	-22.5951	fjall	100
+Eyrarfjall	66.0715	-17.8347	fjall	100
 Eyrarteigsá	65.0438	-14.5345	á	100
 Eystra-Geldingadalsfjall (Geldingadalsfjöll)	64.1663	-19.9299	fjallgarður	100
 Eystri-Bugakvísl	65.1843	-19.3574	kvísl	100
@@ -146,48 +146,48 @@ Eyvindará (Eyvindarfjarðará)	66.1072	-21.8158	á	100
 Eyvindarfjarðará	66.1072	-21.8158	á	100
 Eyvindarholtsá (Syðstumerkurá)	63.6478	-19.8983	á	100
 Eyvindarstaðaheiði	65.2927	-19.5330	heiði	100
-Efjumýrarhryggir	64.0534	-21.1254	fjall	50
+Efjumýrarhryggir	64.0488	-21.1337	fjall	50
 Efjumýri	64.0436	-21.1382	mýri	50
 Efr-Húsadalur	64.9438	-21.6947	dalur	50
 Efra-Árskógssund	65.4918	-14.5910	drag	50
-Efra-Austmannafall	66.0422	-23.2637	fjall	50
-Efra-Austmannsfall (Efra-Austmannafall)	66.0422	-23.2637	fjall	50
+Efra-Austmannafall	66.0413	-23.2916	fjall	50
+Efra-Austmannsfall (Efra-Austmannafall)	66.0413	-23.2916	fjall	50
 Efra-Bótargil	64.6040	-21.4893	gil	50
-Efra-Dýjafjall	65.9739	-14.9345	fjall	50
+Efra-Dýjafjall	65.9703	-14.9370	fjall	50
 Efra-Eyvindarfjarðarvatn	66.0786	-21.9488	stöðuvatn	50
-Efra-Fjall	65.7263	-19.2738	fjall	50
+Efra-Fjall	65.7194	-19.2759	fjall	50
 Efra-Hörgrasund	65.5046	-14.6334	drag	50
 Efra-Klif	65.3498	-14.0605	brekka	50
 Efra-Melgil	64.0699	-20.9723	gil	50
 Efra-Núpasund	65.5453	-14.5495	drag	50
 Efra-Rauðaberg	64.8247	-20.9237	bjarg	50
 Efra-Reyrhólsgil	64.4206	-21.4861	gil	50
-Efra-Selfjall (Ytra-Selfjall)	65.6513	-19.0203	fjall	50
+Efra-Selfjall (Ytra-Selfjall)	65.6570	-19.0147	fjall	50
 Efra-Þorvaldsgljúfur	63.8628	-18.6065	gljúfur	50
 Efra-Þvergil	66.0676	-17.2476	gil	50
 Efra-Þvergil	65.5886	-13.9364	gil	50
 Efrabólsdalur	65.7819	-22.3408	dalur	50
 Efrafall	65.7982	-19.2685	drag	50
-Efrafell	65.6194	-23.3667	fell	50
+Efrafell	65.6200	-23.3575	fell	50
 Efrafjall	65.6407	-17.5645	brekka	50
-Efrafjall	63.9529	-21.3271	fjall	50
-Efrafjall	65.0598	-13.5778	fjall	50
-Efrafjall	64.6132	-14.4718	fjall	50
+Efrafjall	63.9531	-21.3402	fjall	50
+Efrafjall	65.0548	-13.5826	fjall	50
+Efrafjall	64.6058	-14.4874	fjall	50
 Efrafjall	65.8698	-18.5678	hlíð	50
-Efrafjall	64.9795	-14.9502	fjall	50
-Efrafjall	64.9631	-15.0400	fjall	50
-Efrafjall	64.9318	-15.0660	fjall	50
-Efrafjall	66.0212	-18.9610	fjall	50
-Efrafjall	65.4236	-18.1040	fjall	50
+Efrafjall	64.9796	-14.9466	fjall	50
+Efrafjall	64.9766	-15.0257	fjall	50
+Efrafjall	64.9407	-15.0602	fjall	50
+Efrafjall	66.0136	-18.9578	fjall	50
+Efrafjall	65.4266	-18.0993	fjall	50
 Efrafjall	65.8047	-17.8385	hlíð	50
-Efrafjall	65.7863	-17.8604	fjall	50
-Efrafjall	65.7021	-19.2645	fjall	50
-Efrafjall (Brekkufjall)	66.0145	-19.0708	fjall	50
+Efrafjall	65.7866	-17.8509	fjall	50
+Efrafjall	65.6751	-19.2191	fjall	50
+Efrafjall (Brekkufjall)	66.0073	-19.0708	fjall	50
 Efrahraun (Möðrufellshraun)	65.5148	-18.2059	urð	50
 Efraland	65.4825	-18.9203	hlíð	50
 Efri- Illihjalli	65.0062	-13.7425	hjalli	50
 Efri-Almannadalur	64.1093	-21.7369	dalur	50
-Efri-Ámárhyrna	66.0594	-18.8971	fjall	50
+Efri-Ámárhyrna	66.0536	-18.8874	fjall	50
 Efri-Asknesdalur	65.1762	-13.8846	dalur	50
 Efri-Áveituskurður	64.0440	-20.5150	skurður	50
 Efri-Barðsgötur	65.7483	-17.3245	gönguslóði	50
@@ -212,10 +212,10 @@ Efri-Fláabrún	65.3382	-14.8460	brún	50
 Efri-Fláabrún	65.3418	-14.8373	brún	50
 Efri-Flár	65.4022	-17.4039	brekka	50
 Efri-Flatarhjalli	66.1064	-23.5426	hjalli	50
-Efri-Grænpollaás	65.4169	-17.2317	ás	50
+Efri-Grænpollaás	65.4153	-17.2331	ás	50
 Efri-Grensdalur	65.1863	-21.9509	dalur	50
 Efri-Grjótups	65.3543	-14.2245	brún	50
-Efri-Gylta	65.5194	-23.6581	fjall	50
+Efri-Gylta	65.5212	-23.6642	fjall	50
 Efri-Hafnardalur (Hafnardalir)	65.5958	-24.2820	dalur	50
 Efri-Hálsar (Hálsar)	65.1577	-13.6485	háls	50
 Efri-Hamar	65.1308	-14.7915	hamar	50
@@ -238,7 +238,7 @@ Efri-Kollulág	65.7383	-19.1163	lág	50
 Efri-Kothjalli	65.7613	-23.1659	hjalli	50
 Efri-Kotlækur	65.4061	-20.7361	lækur	50
 Efri-Landsendi	65.7113	-14.4145	graslendi	50
-Efri-Leirárhöfði	64.4640	-21.0127	höfði	50
+Efri-Leirárhöfði	64.4700	-21.0224	höfði	50
 Efri-Markagilsbotnar	64.3517	-20.3155	botn	50
 Efri-Melaflóð	64.1278	-21.1099	votlendi	50
 Efri-Melahryggur	65.0966	-21.2049	hryggur	50
@@ -258,7 +258,7 @@ Efri-Skálar	65.7525	-18.3211	hjalli	50
 Efri-Skammagilsbrún	65.6930	-18.2309	brún	50
 Efri-Skeið	65.3159	-18.2806	klettabelti	50
 Efri-Skriðudalsbrún	65.3353	-20.5056	brún	50
-Efri-Sofndalahaus (Sofndalahöfuð)	63.4808	-19.0171	fjall	50
+Efri-Sofndalahaus (Sofndalahöfuð)	63.4906	-19.0237	fjall	50
 Efri-Steinsmýrarfjara	63.6396	-17.8204	fjara	50
 Efri-Stígur	65.7448	-17.3627	gönguslóði	50
 Efri-Stígur (Stígurinn í Skeiðinni)	65.8920	-17.9417	gönguslóði	50
@@ -272,7 +272,7 @@ Efri-Vatnshornslækur	65.3583	-20.7689	lækur	50
 Efri-Vetrarbrekka	65.4265	-13.7459	brekka	50
 Efriáll	63.6532	-18.2591	kvísl	50
 Efriás	65.6529	-16.0568	ás	50
-Efriásar	65.4046	-20.5833	ás	50
+Efriásar	65.3951	-20.5818	ás	50
 Efribotnar	64.9292	-17.6119	botn	50
 Efribrún	65.6438	-17.4984	brún	50
 Efribrún	65.3355	-18.3215	brún	50
@@ -303,7 +303,7 @@ Efridysjar	65.1655	-15.4414	votlendi	50
 Efrieyjarflóð	63.5455	-18.1410	lækur	50
 Efrigötur	65.7648	-17.5316	gönguslóði	50
 Efrigötur	65.7779	-17.5388	slóði	50
-Efrihæðir	65.9082	-22.2146	hæð	50
+Efrihæðir	65.9057	-22.2196	hæð	50
 Efriháls	64.6779	-21.2829	háls	50
 Efriheiði	63.9751	-20.8137	graslendi	50
 Efrihjalli	65.6223	-22.6621	hjalli	50
@@ -323,7 +323,7 @@ Efrilækur	65.5371	-14.0932	lækur	50
 Efrilauná	65.1271	-14.3488	á	50
 Efrileið	66.0911	-17.3051	mói	50
 Efrimóar (Hallgilsstaðamóar)	65.7616	-17.8983	mói	50
-Efrimúli	65.3672	-14.1814	múli	50
+Efrimúli	65.3624	-14.1702	múli	50
 Efrirönd	65.8605	-17.8867	melur	50
 Efriskurður	65.6142	-17.9924	skurður	50
 Efrislakki	65.5294	-17.5044	brekka	50
@@ -370,8 +370,8 @@ Efstistallur	65.9612	-17.6263	stallur	50
 Efstivegur	65.4466	-13.6564	gönguslóði	50
 Efstufitaráll (Landáll)	63.8729	-16.6053	lækur	50
 Egg	64.9439	-13.9827	egg	50
-Egg (Ásólfsskálaegg)	63.5788	-19.7807	fjall	50
-Eggertshausar	63.7639	-18.8899	fell	50
+Egg (Ásólfsskálaegg)	63.5833	-19.7720	fjall	50
+Eggertshausar	63.7643	-18.9092	fell	50
 Egghryggur	65.4185	-13.6737	hryggur	50
 Eggin	65.6354	-19.8800	brún	50
 Eggin	65.2293	-13.8047	brún	50
@@ -391,13 +391,13 @@ Eggjar	64.7404	-21.7875	klettabelti	50
 Eggjar	65.0277	-14.5208	brún	50
 Eggjar	64.7229	-21.5625	brún	50
 Eggjar	65.4174	-13.8610	egg	50
-Eggjar	63.6785	-19.3767	hryggur	50
+Eggjar	63.6789	-19.3625	hryggur	50
 Eggjar	65.3149	-15.0740	brún	50
 Eggjar	65.9847	-17.6534	brún	50
 Eggjar	65.0036	-13.7402	brún	50
 Eggjar	65.4570	-19.3129	hryggur	50
 Eggjar (Álftavíkureggjar)	65.3897	-13.6746	egg	50
-Eggjar (Hellisás)	65.4434	-19.2867	ás	50
+Eggjar (Hellisás)	65.4398	-19.2819	ás	50
 Eggjatjörn	64.7438	-21.8079	tjörn	50
 Eggskálar	65.4861	-18.2738	skál	50
 Egilsá	66.0232	-18.6986	á	50
@@ -407,7 +407,7 @@ Egilsgil	64.0598	-19.2145	gil	50
 Egilsholtskvísl (Austurkvísl)	65.6365	-19.4414	kvísl	50
 Egilsskarð	64.8325	-23.4573	skarð	50
 Egilsskarð	64.8869	-23.2765	skarð	50
-Egilsstaðafjall	65.6292	-14.8336	fjall	50
+Egilsstaðafjall	65.6240	-14.8205	fjall	50
 Egilsstaðaflói	65.2580	-14.4340	mýri	50
 Egilsstaðaháls	65.2347	-14.3665	háls	50
 Egilsstaðakíll	65.2700	-14.4152	síki	50
@@ -436,7 +436,7 @@ Eilífsdalur	64.2996	-21.6530	dalur	50
 Eilífsvötn	65.7802	-16.5983	stöðuvatn	50
 Einangur	63.8654	-17.9291	dalur	50
 Einangursá	66.0062	-22.1374	á	50
-Einangursfjall	66.0272	-22.0429	fjall	50
+Einangursfjall	66.0296	-22.0396	fjall	50
 Einangursgil	65.5361	-21.9353	gil	50
 Einangursmýri (Einungismýri)	63.7313	-20.5062	mýri	50
 Einarsbrekkur	65.5600	-22.6810	brekka	50
@@ -452,9 +452,9 @@ Einarsstaðaá (Ytri-Skjólgilsá)	64.9448	-14.0292	á	50
 Einarsstaðagata	65.7675	-17.3638	slóði	50
 Einbogakelda	64.1830	-20.5697	kelda	50
 Einbúaás	65.6722	-17.4924	ás	50
-Einbúaás	65.2386	-20.7507	ás	50
+Einbúaás	65.2324	-20.7540	ás	50
 Einbúadrög	64.8832	-21.5730	drög	50
-Einbúafjall	66.4193	-16.4653	fjall	50
+Einbúafjall	66.4182	-16.4647	fjall	50
 Einbúaflá	65.4120	-19.7331	mýri	50
 Einbúafláar	64.8692	-13.9709	hlíð	50
 Einbúaflói	64.5898	-21.3517	mýri	50
@@ -483,27 +483,27 @@ Einbúasíki	63.5687	-18.4985	síki	50
 Einbúaskarð	66.0916	-18.2742	skarð	50
 Einbúatorfur	65.3580	-17.3229	mói	50
 Einbúi	64.7003	-21.7924	graslendi	50
-Einbúi	65.7577	-15.6529	fjall	50
-Einbúi	65.5791	-19.7102	fjall	50
-Einbúi	66.0897	-16.0686	hæð	50
-Einbúi	66.0347	-18.0776	hnjúkur	50
-Einbúi	65.5015	-18.4289	hæð	50
+Einbúi	65.7586	-15.6558	fjall	50
+Einbúi	65.5798	-19.7104	fjall	50
+Einbúi	66.0909	-16.0711	hæð	50
+Einbúi	66.0325	-18.0891	hnjúkur	50
+Einbúi	65.5029	-18.4283	hæð	50
 Einfætingsgil	65.4844	-21.4831	gil	50
 Einhamragil	64.9148	-21.7484	gil	50
 Einhleypingur	65.2905	-14.4160	vað	50
-Einholtsásar	64.2593	-20.2636	ás	50
+Einholtsásar	64.2570	-20.2611	ás	50
 Einhyrningsdalur	65.8357	-19.7790	dalur	50
 Einhyrningsflatir	63.7268	-19.4805	mói	50
 Einhyrningsgil	63.7345	-19.4790	gil	50
 Einhyrningshamrar	63.7644	-18.7227	hamar	50
 Einhyrningslækur	63.7701	-18.7406	lækur	50
 Einhyrningsöxl	63.7532	-19.4436	öxl	50
-Einhyrningur	63.7652	-18.7514	fjall	50
-Einhyrningur	63.7390	-19.4760	fjall	50
+Einhyrningur	63.7656	-18.7568	fjall	50
+Einhyrningur	63.7400	-19.4727	fjall	50
 Einiberjagil	64.8424	-21.5174	gil	50
-Einiberjamúli	64.8508	-21.5340	fjall	50
+Einiberjamúli	64.8506	-21.5332	fjall	50
 Einidalsá	65.5038	-23.6304	á	50
-Einidalsfjall	64.6097	-14.5818	fjall	50
+Einidalsfjall	64.6164	-14.5750	fjall	50
 Einihlíðarbruni	63.9688	-22.0584	hraun	50
 Einilág	64.4264	-19.9755	laut	50
 Einirkinn	64.8562	-23.3946	brekka	50
@@ -512,15 +512,15 @@ Einirshólagil	65.5601	-17.7290	gil	50
 Einistorfur	64.2741	-19.3140	hvammur	50
 Einitjarnarveita	64.6252	-22.2217	lækur	50
 Einkunnir	64.5935	-21.9189	klettur	50
-Einstæðingur	65.1628	-16.7515	fjall	50
-Einstakafjall	65.0533	-13.6138	fjall	50
-Einstakafjall	65.9057	-18.9249	fjall	50
+Einstæðingur	65.1613	-16.7502	fjall	50
+Einstakafjall	65.0538	-13.6124	fjall	50
+Einstakafjall	65.9031	-18.9310	fjall	50
 Einstakagil	65.8590	-23.5619	gil	50
 Einstakatorfa	65.0220	-17.6078	graslendi	50
 Einsteinshellir (Kalmanshellir)	64.8396	-20.1899	hellir	50
 Einstigið	64.4859	-15.0404	gönguslóði	50
 Einstigisgil	63.8675	-19.0952	gil	50
-Einstigsfjall	63.8369	-19.1372	fjall	50
+Einstigsfjall	63.8391	-19.1327	fjall	50
 Einstigslækur	65.4798	-20.9138	lækur	50
 Einstigslækur	64.9552	-14.1278	lækur	50
 Einstígur	63.8768	-20.9401	skurður	50
@@ -546,11 +546,11 @@ Ekjugil	65.9402	-17.8745	gil	50
 Ekjugilslækur	65.9345	-17.8848	lækur	50
 Ekjulág	65.5925	-14.4755	lág	50
 Ekkilsdalur	65.9525	-23.3182	dalur	50
-Ekkjufell	65.2837	-14.4610	fell	50
+Ekkjufell	65.2835	-14.4609	fell	50
 Ekrublá	65.5137	-14.3501	votlendi	50
 Ekruhraun	65.2963	-14.3406	klöpp	50
 Ekrulækur	65.7164	-14.9978	lækur	50
-Ekrutindur	65.2211	-13.8227	tindur	50
+Ekrutindur	65.2277	-13.8197	tindur	50
 Eldá	65.6633	-16.8749	hraun	50
 Eldás	64.5993	-22.0638	ás	50
 Eldborg	63.8435	-22.4712	hraun	50
@@ -575,11 +575,11 @@ Elliðagil	65.3003	-18.9640	gil	50
 Elliðahamar	64.8622	-22.9344	hamar	50
 Elliðakotsbrúnir	64.0861	-21.6383	brún	50
 Elliðatagl	65.3052	-18.9796	rani	50
-Elliðatindar	64.8714	-22.9359	tindur	50
+Elliðatindar	64.8741	-22.9444	tindur	50
 Elliðavatnsheiði	64.0694	-21.7480	heiði	50
 Elliði	65.2974	-18.9670	egg	50
 Emstrá (Fremri-Emstruá)	63.7553	-19.3710	á	50
-Endafell	63.8839	-19.6376	fell	50
+Endafell	63.8816	-19.6388	fell	50
 Endalausidalur	64.6727	-14.7876	dalur	50
 Endalausidalur	64.3377	-15.0814	dalur	50
 Endurvarpsstöðvarvegur	65.7225	-19.4913	vegur	50
@@ -588,7 +588,7 @@ Engi	65.4770	-14.1555	votlendi	50
 Engi (Fossdalsengi)	65.4267	-23.8131	graslendi	50
 Engidalsá	65.5421	-24.3662	á	50
 Engidalsbjörg	65.5243	-14.6051	bjarg	50
-Engidalsfjall	66.1771	-17.0021	fjall	50
+Engidalsfjall	66.1667	-17.0163	fjall	50
 Engidalslækur	65.5189	-14.6131	lækur	50
 Engidalslækur	66.1756	-16.9930	lækur	50
 Engidalslækur (Stekkjarlækur)	66.0828	-15.1763	lækur	50
@@ -610,9 +610,9 @@ Engihlíð	65.0426	-14.8122	hlíð	50
 Engihlíðargil	65.2986	-21.7517	gil	50
 Engimýrargata	64.6933	-20.8299	slóði	50
 Engimýrarlækur	64.6910	-20.7604	lækur	50
-Enginúpur	65.5404	-24.3852	fjall	50
+Enginúpur	65.5369	-24.3914	fjall	50
 Engisbrúnir	65.2927	-17.4483	brún	50
-Engisfjall	66.0900	-18.7404	fjall	50
+Engisfjall	66.0903	-18.7516	fjall	50
 Engisgarður	65.4957	-24.1210	garður	50
 Engislækur	65.5541	-22.2327	lækur	50
 Engislækur	65.2453	-21.4262	lækur	50
@@ -622,7 +622,7 @@ Engislækur	65.4605	-20.4555	lækur	50
 Engislækur	65.2137	-21.7210	lækur	50
 Engislækur	65.3761	-13.8112	lækur	50
 Engisrófulækur	65.2256	-20.7240	lækur	50
-Engitjarnarás	66.4751	-15.9886	ás	50
+Engitjarnarás	66.4707	-15.9985	ás	50
 Engivatnsás	65.6568	-17.4312	ás	50
 Engivatnsáslækur	65.6362	-17.4105	lækur	50
 Engjá	66.0501	-20.1096	á	50
@@ -640,7 +640,7 @@ Engjaey (Engjaeyja)	65.6383	-19.4329	eyja	50
 Engjaeyja	65.6383	-19.4329	eyja	50
 Engjaeyja (Rípureyja)	65.6558	-19.4182	eyja	50
 Engjaeyjarkvísl (Austurkvísl)	65.6365	-19.4414	kvísl	50
-Engjafjall	65.8631	-17.7804	fjall	50
+Engjafjall	65.8725	-17.7656	fjall	50
 Engjaflói	65.4854	-17.2644	mýri	50
 Engjaflói	66.0610	-20.1172	flói	50
 Engjagata	64.0167	-20.6085	slóði	50
@@ -692,12 +692,12 @@ Engjavegur	63.8651	-21.0317	vegur	50
 Engjavegur	63.9623	-21.1572	slóði	50
 Engjavegur að Keldu	65.9655	-17.5121	slóði	50
 Enni	63.8892	-16.6079	graslendi	50
-Enni	64.8941	-23.7382	fjall	50
+Enni	64.8932	-23.7434	fjall	50
 Enni	66.2377	-22.8473	leiti	50
 Enni	63.8586	-21.5557	graslendi	50
 Ennisdalur	65.5396	-21.3338	dalur	50
 Ennisdalur	64.8867	-23.7469	dalur	50
-Ennisfjall	65.7371	-19.3009	fjall	50
+Ennisfjall	65.7319	-19.2936	fjall	50
 Ennisháls (Bitruháls)	65.4976	-21.4456	háls	50
 Ennisstigi	65.5931	-21.3071	bjarg	50
 Entugjá	63.7483	-19.2559	gjá	50
@@ -711,7 +711,7 @@ Esjufjallalón	64.2185	-16.4693	lón	50
 Esjuhorn	64.2702	-21.5657	hyrna	50
 Eskeyjarkvísl	64.2648	-15.5294	kvísl	50
 Eskeyjaroddar	64.2648	-15.5455	engjastykki	50
-Eskifell	64.4757	-15.0557	fell	50
+Eskifell	64.4719	-15.0496	fell	50
 Eskifjarðarheiði	65.1196	-14.1440	heiði	50
 Eskifjörður	65.0605	-14.0071	fjörður	50
 Eskihlíð	64.0742	-19.1397	hlíð	50
@@ -720,24 +720,24 @@ Espihólslækur	65.5464	-18.1611	lækur	50
 Espihólsmúli	65.5477	-18.1840	skriða	50
 Eversgrunn	65.7922	-20.8191	fiskimið	50
 Eydalaaurar	64.7998	-14.1427	melur	50
-Eydalafjall	65.0447	-13.8121	fjall	50
+Eydalafjall	65.0474	-13.8063	fjall	50
 Eydalalækur	64.8005	-14.1304	lækur	50
 Eyðihúsalækur	64.8505	-22.6979	lækur	50
 Eyðikinnargil	64.5676	-14.6926	gil	50
 Eyðisdalsá	64.9435	-21.6181	á	50
 Eyðisdalur	64.9393	-21.6205	dalur	50
 Eyður	64.0539	-16.4954	heiði	50
-Eyja	65.9204	-16.5477	hryggur	50
-Eyja	66.0224	-16.5015	höfði	50
+Eyja	65.9106	-16.5383	hryggur	50
+Eyja	66.0136	-16.5041	höfði	50
 Eyja	64.6591	-21.2231	graslendi	50
 Eyja	65.7084	-17.5509	eyja	50
 Eyja (Húseyja)	65.5370	-19.4122	eyja	50
 Eyjaá	64.7783	-14.1318	á	50
 Eyjabrekar	66.3329	-17.1257	sker	50
-Eyjadalsárfjall	65.6182	-17.5621	fjall	50
+Eyjadalsárfjall	65.6200	-17.5657	fjall	50
 Eyjadalur	64.2728	-21.5319	dalur	50
 Eyjafellsvatn	64.7246	-15.5139	stöðuvatn	50
-Eyjafjall	65.8364	-21.3313	fjall	50
+Eyjafjall	65.8447	-21.3542	fjall	50
 Eyjafjallslækur	63.9055	-16.5377	lækur	50
 Eyjagil	64.0327	-17.0015	gil	50
 Eyjagilslækur	64.0330	-16.9982	lækur	50
@@ -753,7 +753,7 @@ Eyjarhólar	63.9461	-17.6609	hóll	50
 Eyjarlækur (Vöðlalækur)	63.8598	-20.9745	lækur	50
 Eyjarmýri	63.4500	-19.2751	tún	50
 Eyjarnúpur	65.7731	-20.2397	brekka	50
-Eyjarskorarnúpur	65.5002	-24.3384	fjall	50
+Eyjarskorarnúpur	65.5003	-24.3436	fjall	50
 Eyjarsundið (Lundeyjarsund)	65.7634	-19.4217	sund	50
 Eyjarvöllur	63.4581	-19.3097	graslendi	50
 Eyjasund	66.0642	-16.3641	graslendi	50
@@ -790,21 +790,21 @@ Eyrardalur	64.8802	-13.9350	dalur	50
 Eyrardalur	64.9935	-14.0581	dalur	50
 Eyrardalur	65.8787	-23.6756	dalur	50
 Eyraregg	64.8706	-13.9580	brún	50
-Eyrarfjall	66.0001	-21.6139	fjall	50
-Eyrarfjall	66.0191	-22.9443	fjall	50
-Eyrarfjall	65.7098	-23.7337	fjall	50
-Eyrarfjall	65.8969	-23.6957	fjall	50
+Eyrarfjall	65.9998	-21.6147	fjall	50
+Eyrarfjall	66.0205	-22.9450	fjall	50
+Eyrarfjall	65.7042	-23.7512	fjall	50
+Eyrarfjall	65.9001	-23.7033	fjall	50
 Eyrargil	65.8121	-22.5265	gil	50
 Eyrarhlíð	65.4533	-21.4750	hlíð	50
 Eyrarhlíð	65.7950	-22.5521	hlíð	50
 Eyrarhlíð	66.0799	-23.1346	hlíð	50
 Eyrarhlíð	65.9291	-22.8385	hlíð	50
 Eyrarhnútar	64.5799	-21.3440	hóll	50
-Eyrarhöfði (Þorgeirshöfði)	66.1552	-18.1006	höfði	50
+Eyrarhöfði (Þorgeirshöfði)	66.1541	-18.0897	höfði	50
 Eyrarhólmar	65.8544	-17.4973	hólmi	50
 Eyrarhólmi	63.8962	-18.4214	hólmi	50
 Eyrarhryggur	66.0541	-23.5074	garður	50
-Eyrarkambur	64.4553	-21.6510	hryggur	50
+Eyrarkambur	64.4605	-21.6481	hryggur	50
 Eyrarklif	66.0848	-17.8837	klif	50
 Eyrarlækjarfjall (Eyrarlækjarmiðbrún)	65.7201	-14.5575	hjalli	50
 Eyrarlækjarmiðbrún	65.7201	-14.5575	hjalli	50
@@ -820,20 +820,20 @@ Eyrarselsflói	64.9635	-15.2142	flói	50
 Eyrarskarð	64.9716	-14.0818	skarð	50
 Eyrarskógur	64.4378	-21.6384	skógur	50
 Eyrarstrengir	64.0970	-20.2697	strengur	50
-Eyrarurð	66.0927	-17.8754	fjall	50
+Eyrarurð	66.0921	-17.8705	fjall	50
 Eyrarvatn	64.4326	-21.6098	stöðuvatn	50
-Eyraselsfjall	64.9512	-15.1904	fjall	50
+Eyraselsfjall	64.9489	-15.2043	fjall	50
 Eyrin	65.3202	-18.3077	eyri	50
 Eyrin (Bæjarskerseyri)	64.0338	-22.7325	skerjaklasi	50
 Eyrnabakkar	66.2607	-22.8200	bakki	50
 Eysteinsdalur	64.8536	-23.8517	dalur	50
-Eysteinseyrarfell	65.6125	-23.7627	fell	50
+Eysteinseyrarfell	65.6152	-23.7534	fell	50
 Eysteinslækur	65.5225	-20.7296	lækur	50
 Eystra-Austurdalagil	64.0564	-20.5517	gil	50
 Eystra-Gíslholtsvatn	63.9514	-20.4791	stöðuvatn	50
 Eystra-Gljúfur	64.1059	-18.3869	gljúfur	50
 Eystra-Hestgil	64.4686	-21.4520	gil	50
-Eystra-Hrútsfjall	64.0366	-16.7588	fjall	50
+Eystra-Hrútsfjall	64.0408	-16.7519	fjall	50
 Eystra-Húsagil	64.4855	-21.5020	gil	50
 Eystra-Iðunnarstaðagil	64.4978	-21.2368	gil	50
 Eystra-Kambshorn	64.4144	-21.4766	tindur	50
@@ -842,15 +842,15 @@ Eystra-Leirgil	65.5420	-19.2616	gil	50
 Eystra-Meingil	64.1002	-16.9283	gil	50
 Eystra-Miðvatn	63.7504	-18.4512	á	50
 Eystra-Mógil	64.5068	-21.6409	gil	50
-Eystra-Rjúpnafell	64.4743	-19.3024	fell	50
-Eystra-Sandfell	65.5785	-22.0291	fell	50
+Eystra-Rjúpnafell	64.4720	-19.3082	fell	50
+Eystra-Sandfell	65.5771	-22.0266	fell	50
 Eystra-Strýtuskarð	65.9005	-21.4720	skarð	50
 Eystra-Þrándarholt (Þrándarholt)	64.6197	-21.4293	holt	50
 Eystra-Þvergil	64.6593	-20.9461	gil	50
 Eystra-Þvergil	64.5318	-21.7251	gil	50
 Eystra-Tungugil (Holtsárgil)	63.5796	-19.7178	gil	50
 Eystragil	64.4395	-21.6464	gil	50
-Eystrahorn	64.4207	-14.5698	fjall	50
+Eystrahorn	64.4263	-14.5818	fjall	50
 Eystrahraun	63.9481	-20.1708	hraun	50
 Eystrahraun	63.9601	-20.1105	hraun	50
 Eystraskarð	65.0966	-16.6338	skarð	50
@@ -859,12 +859,12 @@ Eystri-Bergvatnsá	64.1424	-17.4517	á	50
 Eystri-Brunadalsá	65.6238	-23.0069	á	50
 Eystri-Brunadalur	65.6205	-23.0049	dalur	50
 Eystri-Fjárhólslækur	63.7808	-18.1552	lækur	50
-Eystri-Fossárhöfði	64.4840	-21.0107	höfði	50
+Eystri-Fossárhöfði	64.4856	-21.0153	höfði	50
 Eystri-Geldingadalur	64.1615	-19.9316	dalur	50
 Eystri-Grímsstaðadalur	65.5500	-15.6720	dalur	50
 Eystri-Grjótárdalur	65.4900	-18.7232	dalur	50
 Eystri-Grýtudalsjökull	65.8091	-18.7377	jökull	50
-Eystri-Hrafnatjarnarhæð	64.5623	-21.3160	hæð	50
+Eystri-Hrafnatjarnarhæð	64.5616	-21.3197	hæð	50
 Eystri-Hrafnbjargará	65.5259	-19.1360	á	50
 Eystri-Hrossadalur	64.2753	-21.3245	dalur	50
 Eystri-Húsá	66.0058	-21.7194	á	50
@@ -880,11 +880,11 @@ Eystri-leyningaá	63.7709	-18.5131	á	50
 Eystri-Loðmundarjökull	64.6441	-19.1954	jökull	50
 Eystri-Miðfellsá	64.1431	-16.2037	á	50
 Eystri-Mjóidalur	65.6909	-19.5111	dalur	50
-Eystri-Rauðkollur	64.5781	-19.1716	fjall	50
+Eystri-Rauðkollur	64.5786	-19.1722	fjall	50
 Eystri-Reykjadalsjökull	65.9176	-18.7336	jökull	50
 Eystri-Sátudalur	64.9274	-21.7553	dalur	50
 Eystri-Selbrekkulækur (Selbrekknalækur)	63.7222	-19.8324	lækur	50
-Eystri-Selhæð	64.7947	-20.8220	hæð	50
+Eystri-Selhæð	64.7938	-20.8281	hæð	50
 Eystri-Seljatungnakvísl	64.1333	-19.9453	á	50
 Eystri-Skíðadalsjökull	65.7615	-18.8176	jökull	50
 Eystri-Skyggnir (Stóri-Skyggnir)	64.1029	-20.1526	hryggur	50
@@ -937,7 +937,7 @@ Efra-Geirsstaðaland	64.2690	-15.4255	engjastykki	25
 Efra-Geldingafell	65.2809	-14.6293	klettabelti	25
 Efra-Gjáholt	65.7627	-19.3665	holt	25
 Efra-Glápavatn	66.4542	-16.0009	stöðuvatn	25
-Efra-Grænafell	65.6222	-23.6805	fell	25
+Efra-Grænafell	65.6231	-23.6845	fell	25
 Efra-Grenshorn	65.6536	-23.3482	klettabelti	25
 Efra-Hádegissund	64.6309	-21.4637	mýri	25
 Efra-Halasund	64.6960	-20.9555	mýri	25
@@ -947,7 +947,7 @@ Efra-Hjallasnið	64.0528	-21.8463	hjalli	25
 Efra-Hnúksskarð	63.9675	-21.2570	skarð	25
 Efra-Hólmasund	65.5260	-22.6210	sund	25
 Efra-Horn	64.9660	-14.9739	klettabelti	25
-Efra-Hraun	65.6490	-17.9268	hryggur	25
+Efra-Hraun	65.6498	-17.9274	hryggur	25
 Efra-Hraun	65.9082	-21.2943	skriða	25
 Efra-Hrísnes	64.6243	-21.8076	nes	25
 Efra-Hvannstóð	64.7467	-14.4686	hjalli	25
@@ -962,13 +962,13 @@ Efra-Kvíaholt	65.4415	-20.9483	holt	25
 Efra-Kýrholt (Efra-Gjáholt)	65.7627	-19.3665	holt	25
 Efra-Langholt (Langholt)	65.4986	-20.0353	holt	25
 Efra-Laugarholt	64.0509	-20.6536	holt	25
-Efra-Leirfell	65.5414	-14.0885	fell	25
+Efra-Leirfell	65.5425	-14.0854	fell	25
 Efra-Litluborgartún	64.0605	-20.6382	tún	25
-Efra-Ljósafjall	64.9559	-13.9489	fjall	25
-Efra-Miðvíkurfjall	66.3519	-23.0084	fjall	25
+Efra-Ljósafjall	64.9549	-13.9489	fjall	25
+Efra-Miðvíkurfjall	66.3524	-23.0055	fjall	25
 Efra-Morfjallagil	63.9330	-16.5657	gil	25
 Efra-Murneyrarskarð	64.0271	-20.4700	skarð	25
-Efra-Nautaflatasker	63.8546	-18.1394	hæð	25
+Efra-Nautaflatasker	63.8555	-18.1419	hæð	25
 Efra-Nesvatn	66.0741	-20.0936	stöðuvatn	25
 Efra-Oddsstaðavatn (Syðra-Oddsstaðavatn)	65.1907	-20.9740	stöðuvatn	25
 Efra-Selsheiði	63.8518	-21.0815	graslendi	25
@@ -988,11 +988,11 @@ Efra-Þverárvatn	65.8479	-21.5000	stöðuvatn	25
 Efra-Þvergil	64.0568	-20.5422	gil	25
 Efra-Þverholt	65.2886	-20.9347	holt	25
 Efra-Torfavað	64.7298	-20.9809	vað	25
-Efra-Torffell	65.5866	-21.6548	hæð	25
+Efra-Torffell	65.5855	-21.6569	hæð	25
 Efra-Tóuhall	65.0466	-14.8891	hjalli	25
 Efra-Urðarhraun	65.1995	-14.7200	holt	25
-Efra-Vörðufell	65.2814	-21.3449	fell	25
-Efra-Vörðuhólaskarð	63.5337	-18.4576	hóll	25
+Efra-Vörðufell	65.2837	-21.3448	fell	25
+Efra-Vörðuhólaskarð	63.5334	-18.4566	hóll	25
 Efraásbreiða	65.7588	-19.2219	hylur	25
 Efraáshvammur	65.7577	-19.2142	hvammur	25
 Efraband	65.5115	-18.2291	klettabelti	25
@@ -1003,14 +1003,14 @@ Efraengi	65.5657	-19.4693	engi	25
 Efraengi	65.4659	-13.8260	engi	25
 Efraengi	66.0382	-19.0079	engi	25
 Efraenni	65.3237	-20.5407	hjalli	25
-Efrafjall	65.3699	-18.2002	fjall	25
-Efrafjall	64.9998	-14.9259	fjall	25
-Efrafjall	65.9066	-18.4934	fjall	25
-Efrafjall	66.1393	-18.9701	fjall	25
-Efrafjall	65.3363	-18.3322	fjall	25
-Efrafjall	65.7793	-17.6067	fjall	25
-Efrafjall	65.7337	-19.2963	fjall	25
-Efrafjallshnjúkur	65.8857	-18.6891	hnjúkur	25
+Efrafjall	65.3762	-18.1997	fjall	25
+Efrafjall	64.9973	-14.9254	fjall	25
+Efrafjall	65.9035	-18.4893	fjall	25
+Efrafjall	66.1380	-18.9771	fjall	25
+Efrafjall	65.3367	-18.3342	fjall	25
+Efrafjall	65.7800	-17.6092	fjall	25
+Efrafjall	65.7321	-19.2944	fjall	25
+Efrafjallshnjúkur	65.8855	-18.6889	hnjúkur	25
 Efragil	63.9211	-20.2835	gil	25
 Efragil	63.9937	-21.1146	gljúfur	25
 Efragil	63.9178	-20.8622	gil	25
@@ -1021,7 +1021,7 @@ Efrahraun	65.7497	-17.2531	hraun	25
 Efraklettabelti	65.6972	-17.7563	klettabelti	25
 Efraland	64.3826	-14.8913	graslendi	25
 Efraland	64.2097	-15.7138	tún	25
-Efraleiti	64.6415	-21.1869	hæð	25
+Efraleiti	64.6380	-21.1886	hæð	25
 Eframeingil	63.9156	-16.6459	gil	25
 Efranes	65.5978	-14.4843	nes	25
 Efranesvatn	64.6596	-21.5331	tjörn	25
@@ -1047,23 +1047,23 @@ Efri-Alda	63.8881	-21.4260	sandur	25
 Efri-Árlautir	66.0519	-22.3625	laut	25
 Efri-Ártungur	66.4389	-22.4119	hlíð	25
 Efri-Ás	65.6653	-17.2974	tún	25
-Efri-Bæjarmelur (Bæjarmelur)	65.2969	-14.5650	ás	25
+Efri-Bæjarmelur (Bæjarmelur)	65.2969	-14.5654	ás	25
 Efri-Banatorfur	65.5175	-15.5041	bali	25
 Efri-Barnármýri	65.1767	-14.1044	mýri	25
 Efri-Baulur (Efri-Beyla)	65.6885	-18.2971	melur	25
 Efri-Bekkir	64.9059	-23.3140	bakki	25
-Efri-Bekkur	65.5604	-20.8412	hæð	25
+Efri-Bekkur	65.5606	-20.8422	hæð	25
 Efri-Beyla	65.6885	-18.2971	melur	25
 Efri-Beylur (Efri-Beyla)	65.6885	-18.2971	melur	25
-Efri-Bjarnhólar	65.1221	-20.7021	hóll	25
+Efri-Bjarnhólar	65.1214	-20.6991	hóll	25
 Efri-Björg	65.1209	-14.4693	hamar	25
 Efri-Björg (Efri-Valabjörg)	65.3333	-14.5515	bjarg	25
 Efri-Bleiksflói	65.1670	-20.9937	mýri	25
 Efri-Botnar	64.3123	-15.1041	botn	25
-Efri-Brautarás	64.6830	-21.9994	ás	25
+Efri-Brautarás	64.6840	-21.9992	ás	25
 Efri-Breiðaskarðsketill	66.1614	-16.4003	laut	25
 Efri-Breiðateigskelda	64.2192	-20.6185	kelda	25
-Efri-Breiðhóll	65.4671	-18.2030	hóll	25
+Efri-Breiðhóll	65.4673	-18.2049	hóll	25
 Efri-Bringur	65.3685	-21.9450	graslendi	25
 Efri-Bringur	64.4135	-21.9157	mói	25
 Efri-Brún	65.3387	-20.8696	ás	25
@@ -1078,11 +1078,11 @@ Efri-Bungur (Syðri-Bungur)	65.7008	-18.2387	holt	25
 Efri-Dalur	64.4036	-15.4105	botn	25
 Efri-Drápsmýrarhjalli	65.9683	-22.6549	hjalli	25
 Efri-Drífandabotnar	63.7527	-18.3130	botn	25
-Efri-Drög (Efri-Fljótadrög)	64.9001	-20.1024	hryggur	25
+Efri-Drög (Efri-Fljótadrög)	64.9004	-20.0948	hryggur	25
 Efri-Dý	63.5700	-18.5494	mýri	25
 Efri-Engihjalli	65.1850	-14.0738	hjalli	25
 Efri-Engjabót	65.6368	-19.4121	engjastykki	25
-Efri-Eyjaregg	63.5584	-18.1937	hryggur	25
+Efri-Eyjaregg	63.5588	-18.1903	hryggur	25
 Efri-Eyjarfjara	63.4731	-18.1339	fjara	25
 Efri-Eyjarflóð	63.5502	-18.1756	mói	25
 Efri-Eyjargarður	64.3037	-20.2960	mannvirkjaleifar - hús	25
@@ -1096,17 +1096,17 @@ Efri-Fláar	65.2407	-15.2261	hlíð	25
 Efri-Fláar	65.3392	-14.8527	hlíð	25
 Efri-Fláar	65.3456	-14.8400	hlíð	25
 Efri-Fláardalur	64.3089	-21.3604	mýri	25
-Efri-Flár	64.5681	-15.1093	ás	25
+Efri-Flár	64.5702	-15.1121	ás	25
 Efri-Flár	64.2150	-15.9497	graslendi	25
 Efri-Flatir	66.0421	-21.6670	engi	25
 Efri-Flesjur	64.6873	-20.8449	hjalli	25
-Efri-Fljótadrög	64.9001	-20.1024	hryggur	25
+Efri-Fljótadrög	64.9004	-20.0948	hryggur	25
 Efri-Flói	65.6491	-19.3389	hagi	25
 Efri-Flói	64.8025	-14.5721	flói	25
 Efri-Flosastallur	65.7115	-17.6835	stallur	25
 Efri-Fossakinnar	65.3985	-21.7292	hjalli	25
 Efri-Fossdalur	63.9585	-17.7008	dalur	25
-Efri-Fosskvíslarhryggur	65.1293	-21.2327	hryggur	25
+Efri-Fosskvíslarhryggur	65.1252	-21.2334	hryggur	25
 Efri-Gæsadalur	64.4578	-15.5841	dalur	25
 Efri-Geirar	65.5959	-20.8750	graslendi	25
 Efri-Geldingalækur	64.0663	-20.9523	lækur	25
@@ -1120,13 +1120,13 @@ Efri-Grænur	65.6758	-17.9052	hlíð	25
 Efri-Grænur	65.8850	-17.8149	votlendi	25
 Efri-Grafarmelar	65.4245	-20.9607	melur	25
 Efri-Grafningur	65.0045	-14.5998	árfarvegur	25
-Efri-Grenhólar	64.0339	-20.0750	hóll	25
+Efri-Grenhólar	64.0340	-20.0752	hóll	25
 Efri-Grenishjalli	64.7983	-13.9350	hjalli	25
 Efri-Grenjabrekkur	64.1215	-20.9629	brekka	25
 Efri-Grjótárlægðir	65.4412	-21.6824	lægð	25
 Efri-Grjótbrún	65.3330	-14.2644	brún	25
 Efri-Grjóthlíð	65.1314	-14.4778	hlíð	25
-Efri-Grófarhöfði	64.0973	-20.7057	hæð	25
+Efri-Grófarhöfði	64.0975	-20.7060	hæð	25
 Efri-Grundir	65.4522	-18.2960	graslendi	25
 Efri-Gunnarslágar	63.7267	-19.9350	lág	25
 Efri-Gunnarsskarðsbotn	64.8548	-14.0833	botn	25
@@ -1160,7 +1160,7 @@ Efri-Hraun	66.0681	-22.2169	urð	25
 Efri-Hraun	65.3728	-13.8368	skriða	25
 Efri-Hraunin (Efri-Hraun)	65.3728	-13.8368	skriða	25
 Efri-Hraunsskál	65.8572	-17.9522	skál	25
-Efri-Hreggjandi	65.0032	-13.7921	hæð	25
+Efri-Hreggjandi	65.0038	-13.7907	hæð	25
 Efri-Hrossadalir	65.2567	-13.8231	dalur	25
 Efri-Hrossahjalli	65.4181	-20.9016	hjalli	25
 Efri-Hrútatær	64.5035	-15.0000	bakki	25
@@ -1168,16 +1168,16 @@ Efri-Húsadalur	65.6124	-24.3007	dalur	25
 Efri-Húsárdalur (Áradalur)	65.3416	-13.8768	dalur	25
 Efri-Húsastallur	65.4350	-19.2299	stallur	25
 Efri-Húsrák	65.1925	-14.0214	hjalli	25
-Efri-Jökladalshæð	65.6172	-24.2833	hæð	25
+Efri-Jökladalshæð	65.6194	-24.2816	hæð	25
 Efri-Kálfadalir	64.0159	-17.6904	dalur	25
 Efri-Kálfagilsborgir	64.8159	-21.5100	klettabelti	25
 Efri-Kambflati	64.7995	-21.2649	kjarr	25
 Efri-Kambur	65.0345	-14.8871	klettabelti	25
 Efri-Karlbotnsbrún	65.5594	-13.8436	brún	25
 Efri-Karlsteigur	64.4090	-14.7277	mýri	25
-Efri-Kathólar	65.5542	-20.8483	hóll	25
+Efri-Kathólar	65.5535	-20.8518	hóll	25
 Efri-Katlatjörn (Stóra-Kattartjörn)	64.0707	-21.1788	stöðuvatn	25
-Efri-Kerhryggur	65.7122	-15.0582	ás	25
+Efri-Kerhryggur	65.7097	-15.0649	ás	25
 Efri-Kistubjörg	65.5423	-20.6856	brún	25
 Efri-Kistuklettar	65.0851	-14.7364	klettabelti	25
 Efri-Kisubotnar	64.6031	-19.1382	botn	25
@@ -1193,7 +1193,7 @@ Efri-Kríutjarnir	65.2960	-21.0060	tjörn	25
 Efri-Krókar	63.8586	-18.0934	krókur	25
 Efri-Krókur	63.8970	-17.7117	krókur	25
 Efri-Krossbrekka	65.6180	-22.7794	brekka	25
-Efri-Krosshólar	65.8948	-17.8286	hóll	25
+Efri-Krosshólar	65.8949	-17.8249	hóll	25
 Efri-Kverkar	65.9016	-17.8914	geiri	25
 Efri-Lægðir (Hrafnagilslægðir)	65.3085	-21.7754	drag	25
 Efri-Lækur	64.0248	-20.5421	lækur	25
@@ -1206,10 +1206,10 @@ Efri-Loftsmýrar	66.1322	-17.1692	mýri	25
 Efri-Lónsás	65.7554	-19.3786	alda	25
 Efri-Lyngbrekkur	63.9203	-21.4491	brekka	25
 Efri-Mannamelar	65.4713	-13.9285	melur	25
-Efri-Markgilshólar	63.9338	-17.7898	hóll	25
+Efri-Markgilshólar	63.9328	-17.7884	hóll	25
 Efri-Merarhjalli	66.1160	-23.4823	hjalli	25
 Efri-Merkjalág	65.7038	-18.3411	laut	25
-Efri-Miðás	64.1049	-20.7964	ás	25
+Efri-Miðás	64.1048	-20.7962	ás	25
 Efri-Miðhjalli	66.3557	-22.9978	hjalli	25
 Efri-Miðmundahvammur	65.7684	-14.4556	hvammur	25
 Efri-Miðskák	63.5154	-18.4073	engi	25
@@ -1229,12 +1229,12 @@ Efri-Mýri	63.7207	-19.8295	mýri	25
 Efri-Nátthagi	65.1778	-14.0803	graslendi	25
 Efri-Nautahjalli	65.5466	-20.9201	brekka	25
 Efri-Nónbotnar	65.3856	-13.7143	botn	25
-Efri-Núpur	65.4094	-14.7368	hnjúkur	25
+Efri-Núpur	65.4102	-14.7369	hnjúkur	25
 Efri-Nýrækt	65.7056	-20.2723	tún	25
 Efri-Ófærarák	64.8769	-14.2121	kinn	25
 Efri-Rangá	64.2759	-15.4043	tún	25
-Efri-Rauðás	64.9302	-15.0344	ás	25
-Efri-Rauðás	64.1777	-20.2056	ás	25
+Efri-Rauðás	64.9315	-15.0294	ás	25
+Efri-Rauðás	64.1783	-20.2066	ás	25
 Efri-Rófur	65.2620	-20.8775	drag	25
 Efri-Rótardalur	64.1142	-21.5765	dalur	25
 Efri-Sandalækur	63.8649	-17.7402	lækur	25
@@ -1246,8 +1246,8 @@ Efri-Sauðabotn	65.2639	-13.6486	skál	25
 Efri-Sauðabotnar	65.2462	-13.7064	botn	25
 Efri-Sauðbalamelar	65.3577	-14.2355	melur	25
 Efri-Sauðdalur	65.9155	-18.4388	hvilft	25
-Efri-Selás	65.3661	-20.8607	ás	25
-Efri-Selás	65.4898	-20.9024	ás	25
+Efri-Selás	65.3677	-20.8603	ás	25
+Efri-Selás	65.4880	-20.8992	ás	25
 Efri-Selbotnar	65.1281	-14.4859	graslendi	25
 Efri-Selbrúnarhjalli	66.0547	-22.2519	hjalli	25
 Efri-Selflói	65.2341	-20.9270	mýri	25
@@ -1259,10 +1259,10 @@ Efri-Selmýri	64.1260	-20.9353	mýri	25
 Efri-Síða	65.5267	-23.2252	brekka	25
 Efri-Sigurðartorfa	63.8989	-16.6506	graslendi	25
 Efri-Sjónarás (Efra-Sjónarhraun)	65.0094	-14.5577	klettur	25
-Efri-Skagi	64.9749	-14.1240	múli	25
+Efri-Skagi	64.9777	-14.1195	múli	25
 Efri-Skál	65.3552	-18.2926	skál	25
 Efri-Skálamelur	66.0513	-17.3312	laut	25
-Efri-Skinney	64.2394	-15.4888	hóll	25
+Efri-Skinney	64.2388	-15.4910	hóll	25
 Efri-Skógarhjalli	65.3065	-13.9033	hjalli	25
 Efri-Skot	64.8535	-13.8376	hvilft	25
 Efri-Skriðnavellir	66.1569	-19.0271	hlíð	25
@@ -1271,10 +1271,10 @@ Efri-Slakkalækur	64.9172	-21.1982	lækur	25
 Efri-Smokkavarða	63.9935	-20.1972	varða	25
 Efri-Sofndalir (Sofndalir)	63.4862	-19.0316	dalur	25
 Efri-Sog	64.2030	-21.4864	graslendi	25
-Efri-Sökkur	64.5765	-21.3656	ás	25
+Efri-Sökkur	64.5780	-21.3781	ás	25
 Efri-Sökkustekkjarmýri	65.9240	-18.5172	mýri	25
 Efri-Sóleyjarhjalli	64.9339	-13.7856	hjalli	25
-Efri-Sótafellskúla	65.4537	-20.7489	fell	25
+Efri-Sótafellskúla	65.4528	-20.7500	fell	25
 Efri-Staðarhvammur	64.7946	-14.1452	bali	25
 Efri-Stallar	64.3567	-21.8662	hlíð	25
 Efri-Stallur	65.6607	-17.9024	stallur	25
@@ -1283,12 +1283,12 @@ Efri-Steinbrekkur (Efri-Steinabrekkur)	65.4798	-23.8756	brekka	25
 Efri-Steinsheiðarmýri	63.7843	-18.2162	mýri	25
 Efri-Steinsmýrarvötn (Steinsmýrarvötn)	63.6657	-17.9743	tjarnasvæði	25
 Efri-Stekkabotnar	65.4724	-13.6484	botn	25
-Efri-Stekkás	65.2478	-14.5121	ás	25
-Efri-Stekkás	65.5681	-14.3768	ás	25
+Efri-Stekkás	65.2482	-14.5124	ás	25
+Efri-Stekkás	65.5674	-14.3781	ás	25
 Efri-Stekkjarflatir (Stekkjarflatir)	65.1191	-21.0514	graslendi	25
 Efri-Stöng	65.0106	-14.9178	hjalli	25
-Efri-Stórás	65.4201	-14.4118	ás	25
-Efri-Stórhæð	65.9360	-17.8993	hæð	25
+Efri-Stórás	65.4210	-14.4118	ás	25
+Efri-Stórhæð	65.9355	-17.9014	hæð	25
 Efri-Stórsteinabotn	64.1291	-16.1261	botn	25
 Efri-Strandarbrekka	65.3397	-13.8270	brekka	25
 Efri-Súlnahjalli	65.0676	-13.6644	hjalli	25
@@ -1302,8 +1302,8 @@ Efri-Svínbugir	63.9642	-17.7030	brún	25
 Efri-Teigarlaut	65.4254	-20.6942	laut	25
 Efri-Þverbrekkur (Þverbrekkur)	64.1213	-21.6916	brekka	25
 Efri-Þverflói	65.2309	-20.7003	mýri	25
-Efri-Þverhryggir	65.5100	-13.9117	hryggur	25
-Efri-Þykkhólar	65.1435	-20.9677	hóll	25
+Efri-Þverhryggir	65.5124	-13.9114	hryggur	25
+Efri-Þykkhólar	65.1428	-20.9638	hóll	25
 Efri-Tjörn	66.2949	-14.9707	tjörn	25
 Efri-Tó	65.2216	-13.6550	graslendi	25
 Efri-Tófudalur	65.3243	-20.4957	dalur	25
@@ -1313,7 +1313,7 @@ Efri-Tungur	65.6807	-23.2288	skógur	25
 Efri-Túnvöllur (Hærri-Túnvöllur)	65.6721	-23.2476	hjalli	25
 Efri-Tvíhlíð (Hærri-Tvíhlíð)	65.1488	-22.0666	hlíð	25
 Efri-Urð	64.1932	-21.6411	urð	25
-Efri-Urð	65.0208	-14.9164	hryggur	25
+Efri-Urð	65.0199	-14.9146	hryggur	25
 Efri-Valabjörg	65.3333	-14.5515	bjarg	25
 Efri-Valabjörg (Efri-Björg)	65.1209	-14.4693	hamar	25
 Efri-Valhylur	65.3378	-20.5958	hylur	25
@@ -1328,8 +1328,8 @@ Efri-Víðigeilar	66.0401	-21.7174	mýri	25
 Efri-Víðirhjalli	65.1358	-14.4904	hjalli	25
 Efri-Vörður	64.8690	-14.4169	brekka	25
 Efrialda	65.4514	-13.7999	alda	25
-Efriás	66.2584	-16.3164	ás	25
-Efriás	65.6470	-15.1636	ás	25
+Efriás	66.2583	-16.3131	ás	25
+Efriás	65.6480	-15.1519	ás	25
 Efribæjarhjalli	64.7467	-14.4943	hjalli	25
 Efribæjartún	65.5065	-14.5222	graslendi	25
 Efribekkur	65.2287	-21.8027	hjalli	25
@@ -1365,8 +1365,8 @@ Efribrún	65.5730	-17.7867	brún	25
 Efribrúnir	63.9520	-20.2404	brún	25
 Efribrúnir	65.5315	-22.2884	brún	25
 Efribrýr	65.2997	-14.6166	brún	25
-Efribunga	65.3718	-20.7620	hæð	25
-Efribunga	65.6218	-20.7192	fjall	25
+Efribunga	65.3722	-20.7646	hæð	25
+Efribunga	65.6206	-20.7190	fjall	25
 Efribunki	65.9247	-18.6220	hjalli	25
 Efridalabotn	66.3526	-14.8185	botn	25
 Efridalir	63.9119	-16.6575	dalur	25
@@ -1416,7 +1416,7 @@ Efrihlíðar	65.0760	-14.9275	hlíð	25
 Efrihlíðarflói	65.5448	-14.6019	flói	25
 Efrihóladalur (Austurdalur)	66.2439	-16.3183	dalur	25
 Efrihólamýrar (Presthólamýrar)	66.2671	-16.3156	mýri	25
-Efrihólar	65.6944	-17.7208	hóll	25
+Efrihólar	65.6932	-17.7212	hóll	25
 Efrihólmasund (Efra-Hólmasund)	65.5260	-22.6210	sund	25
 Efrihólmi	66.1106	-17.2079	oddi	25
 Efrihryggir	64.9686	-14.6079	hryggur	25
@@ -1425,7 +1425,7 @@ Efrihvammur (Hvammur)	64.7832	-23.6695	hvammur	25
 Efrikinn	65.1807	-21.9246	graslendi	25
 Efriklettar	63.7167	-19.8355	klettabelti	25
 Efriklettar	65.7258	-19.1662	klettabelti	25
-Efrikotahnjúkur	65.9865	-17.7283	hnjúkur	25
+Efrikotahnjúkur	65.9854	-17.7293	hnjúkur	25
 Efrilægðir (Efri-Grjótárlægðir)	65.4412	-21.6824	lægð	25
 Efrilækir (Lækir)	65.9211	-17.6514	hlíð	25
 Efrilækur	64.9775	-23.2192	lækur	25
@@ -1448,13 +1448,13 @@ Efriöxl	65.6398	-17.8981	öxl	25
 Efrirani	64.0633	-20.1853	graslendi	25
 Efririmi	64.2055	-20.5366	holt	25
 Efririndi	65.5593	-19.4409	rimi	25
-Efriskafi	65.2886	-17.2751	hóll	25
+Efriskafi	65.2878	-17.2753	hóll	25
 Efriskál	63.5166	-18.8047	botn	25
 Efriskál	65.5174	-18.2262	skál	25
 Efriskálar	65.8148	-17.8503	skál	25
 Efriskálarklettar	65.5184	-18.2346	klettabelti	25
 Efriskeið	65.5284	-20.6919	klettabelti	25
-Efrisker	64.5693	-14.9104	tindur	25
+Efrisker	64.5690	-14.9123	tindur	25
 Efriskógur (Efri-Hallhöfðaskógur)	65.9489	-16.5092	skógur	25
 Efriskot	66.0741	-15.2008	hjalli	25
 Efristallur	65.3090	-20.4801	hjalli	25
@@ -1474,16 +1474,16 @@ Efrivegur	65.1552	-20.9129	slóði	25
 Efrivegur	65.2650	-21.8099	slóði	25
 Efrivíkur	65.2555	-14.4715	mói	25
 Efrivörðustallur	65.4476	-19.0866	stallur	25
-Efsta-Dyngja	65.1757	-21.0202	hóll	25
+Efsta-Dyngja	65.1754	-21.0183	hóll	25
 Efsta-Flá	65.2839	-20.7677	mýri	25
 Efsta-Flatholt	63.9507	-20.2903	holt	25
 Efsta-Hamraskora	65.4822	-13.8717	skora	25
 Efsta-Hlíð	64.8549	-13.9217	hlíð	25
-Efsta-Hraun (Hraun)	65.2138	-14.4308	hæð	25
+Efsta-Hraun (Hraun)	65.2124	-14.4271	hæð	25
 Efsta-Hrosshæð	65.6313	-18.1188	hjalli	25
 Efsta-Kelda	65.2661	-14.4801	kelda	25
 Efsta-Langalág	63.9014	-20.0591	lág	25
-Efsta-Laugarfell	65.6184	-23.6359	fell	25
+Efsta-Laugarfell	65.6202	-23.6386	fell	25
 Efsta-Öxl	65.4775	-20.8900	öxl	25
 Efsta-Sjónarhraun	64.9117	-15.0275	hraun	25
 Efsta-Skál	65.6117	-23.4972	dæld	25
@@ -1498,7 +1498,7 @@ Efstabrún	63.7197	-19.7738	brún	25
 Efstabrún	65.9004	-17.6255	brún	25
 Efstadæla	63.8688	-20.4388	stykki	25
 Efstaengi	65.5557	-18.0411	engjastykki	25
-Efstafell	66.1347	-17.9689	fell	25
+Efstafell	66.1344	-17.9692	fell	25
 Efstafellsbotn	64.4495	-15.3821	botn	25
 Efstafellsþvergil	64.4421	-15.3991	gil	25
 Efstafellsvatn	64.4288	-15.4206	stöðuvatn	25
@@ -1535,7 +1535,7 @@ Efsti-Selbotn	64.9500	-15.0123	hjalli	25
 Efsti-Veiðilækur	63.8064	-20.0935	lækur	25
 Efstiás	66.1304	-17.9618	hæð	25
 Efstiás	65.3122	-20.5126	ás	25
-Efstiás	65.1263	-15.4616	ás	25
+Efstiás	65.1291	-15.4571	ás	25
 Efstibekkur	64.0548	-16.4753	hjalli	25
 Efstidalur	64.1067	-20.3301	dalur	25
 Efstidalur	65.9598	-18.1642	dalur	25
@@ -1564,16 +1564,16 @@ Efstivegur	64.4378	-15.3970	gönguslóði	25
 Efstu-Leiruskipti	64.1687	-15.8815	engjastykki	25
 Efstuhjallabrúnir	64.8144	-14.3489	brún	25
 Efstuhöll	65.6632	-15.2072	votlendi	25
-Eftrihólar	65.5641	-18.1826	hóll	25
+Eftrihólar	65.5649	-18.1833	hóll	25
 Egg	64.7260	-17.6651	tindur	25
 Egg	64.0427	-16.8108	brún	25
 Egg	63.5639	-18.1833	mói	25
 Eggdalur	65.4190	-13.6700	dalur	25
-Eggertshnjúkur	65.2387	-15.9023	fjall	25
+Eggertshnjúkur	65.2397	-15.8992	fjall	25
 Eggin	64.1266	-21.3147	egg	25
-Eggin (Efri-Eyjaregg)	63.5584	-18.1937	hryggur	25
-Eggja	64.6930	-17.9157	tindur	25
-Eggjaborgir (Eggjarborgir)	65.6449	-19.4697	hæð	25
+Eggin (Efri-Eyjaregg)	63.5588	-18.1903	hryggur	25
+Eggja	64.6933	-17.9158	tindur	25
+Eggjaborgir (Eggjarborgir)	65.6464	-19.4718	hæð	25
 Eggjadalur	64.7711	-20.9865	dalur	25
 Eggjadalur	65.7644	-17.3127	dalur	25
 Eggjaflatir	66.0811	-21.5559	graslendi	25
@@ -1585,16 +1585,16 @@ Eggjar	64.1862	-21.2339	klettabelti	25
 Eggjar	66.0844	-18.6985	hnjúkur	25
 Eggjar	64.1031	-20.2335	brún	25
 Eggjar	65.3943	-20.7526	brún	25
-Eggjar	65.4277	-13.6575	hryggur	25
+Eggjar	65.4260	-13.6588	hryggur	25
 Eggjar	66.1101	-19.0543	melur	25
 Eggjar	64.3633	-15.5736	egg	25
-Eggjar	65.4208	-13.6658	hryggur	25
+Eggjar	65.4226	-13.6648	hryggur	25
 Eggjar	63.5612	-19.5844	egg	25
 Eggjar	64.1056	-20.3026	klettabelti	25
 Eggjar (Fjallsbrún)	64.0945	-20.2177	brún	25
 Eggjar (Kálfaskálaeggjar)	63.5698	-19.5758	egg	25
-Eggjarborgir	65.6449	-19.4697	hæð	25
-Eggjarhausar	63.5861	-19.7515	hryggur	25
+Eggjarborgir	65.6464	-19.4718	hæð	25
+Eggjarhausar	63.5869	-19.7500	hryggur	25
 Eggjarjökull	64.2113	-16.1147	jökull	25
 Eggjarnar (Eggjar)	64.1056	-20.3026	klettabelti	25
 Eggjarnes	65.6372	-19.4547	nes	25
@@ -1611,7 +1611,7 @@ Egilsskarð	64.7717	-22.1492	skarð	25
 Egilsskógur	65.4793	-23.6992	skógur	25
 Egilsstaðablá	65.2627	-14.4079	tún	25
 Egilsstaðaklettar	65.2645	-14.4163	klettabelti	25
-Egilsstaðakollur	65.2578	-14.4215	hóll	25
+Egilsstaðakollur	65.2588	-14.4175	hóll	25
 Egilsstaðamýri (Egilsstaðablá)	65.2627	-14.4079	tún	25
 Egilssund	64.3413	-22.0554	sund	25
 Egilstjörn	64.5622	-21.9711	tjörn	25
@@ -1635,7 +1635,7 @@ Eilífð	64.0525	-20.6739	tún	25
 Eilífsárbotnar	65.9798	-17.9439	botn	25
 Eilífsárgil	65.9790	-17.9366	gil	25
 Eilífsárgil	65.9737	-17.8950	gil	25
-Eilífsdalsstafn	64.4386	-14.8778	höfði	25
+Eilífsdalsstafn	64.4371	-14.8764	höfði	25
 Eilífsdalssund	64.2947	-21.6543	mýri	25
 Eilífsdalur	64.4365	-14.8845	dalur	25
 Eilífsselslækur	65.5339	-22.4156	lækur	25
@@ -1660,12 +1660,12 @@ Einarshafnarskurður	63.8796	-21.1632	skurður	25
 Einarshafnarsund	63.8616	-21.1884	sund	25
 Einarshöfn	66.0936	-15.0901	vík	25
 Einarshöfn	63.8644	-21.1721	sjávarlón	25
-Einarshryggur	66.1054	-23.1835	hryggur	25
+Einarshryggur	66.1065	-23.1862	hryggur	25
 Einarsnes	64.5622	-21.8663	nes	25
 Einarsneskot	64.5742	-21.8510	mannvirkjaleifar - hús	25
 Einarsskurður	63.8321	-20.9511	skurður	25
 Einarsstaðagötur (Grasagata)	65.7879	-17.3882	gönguslóði	25
-Einarsstaðahnjúkur	65.5834	-15.0906	hnjúkur	25
+Einarsstaðahnjúkur	65.5809	-15.0924	hnjúkur	25
 Einarsstaðamelur	64.8367	-13.8632	melur	25
 Einarsstaðamýri	65.9479	-17.2942	mýri	25
 Einarsstaðatún	65.9548	-17.3008	tún	25
@@ -1676,7 +1676,7 @@ Einarssund	65.7195	-21.4158	mýri	25
 Einarstóftaflóð	63.9171	-21.1710	tjarnasvæði	25
 Einarsvarða	64.6743	-14.4890	varða	25
 Einarsvogur	65.1705	-22.5485	vogur	25
-Einbúaás	65.2407	-20.6847	ás	25
+Einbúaás	65.2372	-20.6852	ás	25
 Einbúadælur	63.9186	-20.9071	mýri	25
 Einbúadokkir	66.0031	-16.4941	laut	25
 Einbúadrag	65.4196	-19.7325	drag	25
@@ -1744,17 +1744,17 @@ Einbúi	64.4321	-21.6852	hæð	25
 Einbúi	64.3720	-19.8550	hæð	25
 Einbúi	64.9165	-22.7216	tindur	25
 Einbúi	65.6602	-22.6659	klettabelti	25
-Einbúi	64.1214	-21.0696	hnjúkur	25
+Einbúi	64.1213	-21.0699	hnjúkur	25
 Einbúi	63.9463	-22.6878	hólmi	25
-Einbúi	65.8234	-16.8637	fjall	25
+Einbúi	65.8243	-16.8626	fjall	25
 Einbúi	64.8854	-23.4094	holt	25
-Einbúi	66.0954	-18.2805	höfði	25
-Einbúi	65.7604	-18.7955	hnjúkur	25
-Einbúi	65.5936	-18.5685	stapi	25
-Einbúi	65.5790	-15.8819	fell	25
+Einbúi	66.0957	-18.2712	höfði	25
+Einbúi	65.7603	-18.7939	hnjúkur	25
+Einbúi	65.5936	-18.5699	stapi	25
+Einbúi	65.5781	-15.8811	fell	25
 Einbúi	64.8410	-23.5819	holt	25
 Einbúi	64.2092	-20.1231	holt	25
-Einbúi	64.1418	-20.6482	hóll	25
+Einbúi	64.1412	-20.6502	hóll	25
 Einbúi (Stapi)	64.4855	-21.4358	klettur	25
 Einfararholt	64.0490	-20.3643	holt	25
 Einfararholtsbrún	64.0472	-20.3646	brún	25
@@ -1768,8 +1768,8 @@ Einiás	66.1189	-16.3719	árós	25
 Einiberjahnaus	64.1488	-16.0994	klettabelti	25
 Einidalir	65.4958	-23.6402	dalur	25
 Einidalstindur	64.6170	-14.5772	tindur	25
-Einifell	64.4558	-20.2525	fell	25
-Einihlíð	64.0354	-21.8214	hryggur	25
+Einifell	64.4549	-20.2488	fell	25
+Einihlíð	64.0370	-21.8151	hryggur	25
 Einihlíðar	63.9681	-22.0591	hlíð	25
 Einihlíðar	63.8638	-22.2550	hlíð	25
 Einihlíðarkrókur	63.8668	-22.2451	dalur	25
@@ -1778,7 +1778,7 @@ Einirkinn	65.4557	-18.8513	kinn	25
 Einistunga	64.3887	-21.2502	tunga	25
 Einitjörn	64.6376	-22.2050	tjörn	25
 Einsmannsstígur	63.6135	-19.9861	gönguslóði	25
-Einstakafjall	66.0022	-18.9674	fjall	25
+Einstakafjall	66.0031	-18.9646	fjall	25
 Einstakafjallsdalur	65.9160	-18.9135	dalur	25
 Einstakafljót	65.7307	-21.7048	strengur	25
 Einstakahraun	64.3524	-14.9045	hraun	25
@@ -1799,28 +1799,28 @@ Einstigslækjarbreiðar	65.4812	-20.9156	brekka	25
 Einstigslækur	65.2143	-13.6796	lækur	25
 Einstigslækur	64.8687	-14.2376	lækur	25
 Einstigslækur	65.2363	-15.2101	lækur	25
-Einstígur	65.3021	-19.0819	hryggur	25
+Einstígur	65.3011	-19.0865	hryggur	25
 Einstígur	63.8435	-21.3880	gönguslóði	25
 Einvígi	65.2820	-20.1997	gil	25
-Eiríkagnýpa	64.6357	-19.0252	tindur	25
+Eiríkagnýpa	64.6323	-19.0243	tindur	25
 Eiríkavatn	65.5268	-14.3460	stöðuvatn	25
 Eiríksbrekka	65.6276	-22.6918	brekka	25
 Eiríksdalshlíðar	65.5216	-14.0395	hlíð	25
-Eiríksfell	64.4589	-21.1618	fell	25
+Eiríksfell	64.4590	-21.1633	fell	25
 Eiríksflötur	65.6680	-17.3276	graslendi	25
-Eiríkshorn	65.7319	-23.9805	múli	25
+Eiríkshorn	65.7310	-23.9877	múli	25
 Eiríksnípa	64.7995	-20.5208	klettabelti	25
-Eiríksstaðaásar	64.5446	-22.1233	ás	25
-Eiríksstaðahöfði	65.4900	-19.7227	höfði	25
+Eiríksstaðaásar	64.5448	-22.1231	ás	25
+Eiríksstaðahöfði	65.4880	-19.7226	höfði	25
 Eiríksstaðavatn	64.5489	-22.1156	stöðuvatn	25
 Eiríkstóftarlækur	65.6121	-17.3088	lækur	25
 Eitraðihólmi	63.7884	-18.4801	hólmi	25
 Eiturhólalækur	64.3326	-20.3134	lækur	25
-Eiturhólar	64.7042	-20.7819	hóll	25
+Eiturhólar	64.7025	-20.7831	hóll	25
 Eiturhraun	65.0373	-14.7937	klöpp	25
 Eiturkrókur	64.4433	-21.3650	mýri	25
 Eiturlækur	64.7765	-23.6299	lækur	25
-Eiturtindur	65.5584	-13.8686	tindur	25
+Eiturtindur	65.5588	-13.8692	tindur	25
 Ekidæld	65.5576	-14.2894	drag	25
 Ekisund	65.5987	-14.1124	mýri	25
 Ekjusund	65.4329	-14.2780	mýri	25
@@ -1865,8 +1865,8 @@ Ellistaðatorfur	63.7769	-18.5372	graslendi	25
 Elsunýrækt	65.6357	-14.2843	tún	25
 Emburhöfði	65.1392	-22.4316	eyja	25
 en í sveigunum verður nokkuð stór mýri (Klapparholtsmýri)	64.0115	-20.8416	mýri	25
-Endahnjúkur	65.2148	-14.1124	hnjúkur	25
-Endahnjúkur	65.2754	-14.0996	hnjúkur	25
+Endahnjúkur	65.2140	-14.1109	hnjúkur	25
+Endahnjúkur	65.2755	-14.1015	hnjúkur	25
 Endalausi dalur	64.3204	-18.4387	dalur	25
 Endi	64.9945	-14.0263	brekka	25
 Engelskur	66.4605	-22.9602	sker	25
@@ -1904,9 +1904,9 @@ Engið	65.7193	-19.5300	engjastykki	25
 Engið (Neðri-Mýrar)	65.7562	-19.3954	engi	25
 Engidalsbrúnir	65.5017	-13.7246	brún	25
 Engidalsháls	65.3931	-14.4755	háls	25
-Engidalshnaus	65.3848	-14.7923	hæð	25
+Engidalshnaus	65.3866	-14.7903	hæð	25
 Engidalsholt	65.3933	-14.4831	holt	25
-Engidalshryggur	65.3038	-14.5474	hryggur	25
+Engidalshryggur	65.3038	-14.5468	hryggur	25
 Engidalsnef	64.0833	-21.9509	hraun	25
 Engidalur	65.3886	-14.4720	dalur	25
 Engidalur	63.7804	-20.0203	dalur	25
@@ -1943,9 +1943,9 @@ Engimýri	63.4992	-18.8701	mýri	25
 Engimýri	64.6871	-20.7735	mýri	25
 Engines	65.3556	-13.9151	nes	25
 Engines (Nautanes)	65.9190	-17.5370	nes	25
-Engisás	65.1804	-20.9920	ás	25
-Engisás	65.2005	-21.0010	ás	25
-Engisás	65.4435	-14.2781	ás	25
+Engisás	65.1805	-20.9835	ás	25
+Engisás	65.2021	-21.0020	ás	25
+Engisás	65.4461	-14.2754	ás	25
 Engisbörð	65.2585	-20.9119	bakki	25
 Engisbörð	65.2609	-20.9958	holt	25
 Engisbrekkur	65.4589	-13.7284	brekka	25
@@ -1979,7 +1979,7 @@ Engjadalur	66.0693	-19.2485	dalur	25
 Engjaennið	64.0300	-20.7721	engi	25
 Engjaeyjartá	65.6298	-19.4275	nes	25
 Engjafit (Engifit)	64.7548	-14.5206	tún	25
-Engjafjall	63.8986	-22.0645	fjall	25
+Engjafjall	63.8977	-22.0664	fjall	25
 Engjaflói	65.5087	-20.9272	mýri	25
 Engjaflói	65.5238	-20.9196	mýri	25
 Engjaflói	65.2790	-20.7191	mýri	25
@@ -1998,7 +1998,7 @@ Engjaháls	64.9685	-13.9224	háls	25
 Engjahjalli	65.6379	-22.6485	hjalli	25
 Engjahjalli	65.3954	-13.6820	hjalli	25
 Engjahjalli	64.8151	-13.9040	hjalli	25
-Engjahólar	65.7434	-19.3493	hóll	25
+Engjahólar	65.7417	-19.3489	hóll	25
 Engjahólmi	65.7441	-18.2990	hólmi	25
 Engjahólsdælar	63.9606	-20.6014	graslendi	25
 Engjaholt	64.2250	-20.4954	holt	25
@@ -2018,7 +2018,7 @@ Engjalækur	64.9946	-22.6566	lækur	25
 Engjalág	65.5696	-17.6875	lág	25
 Engjalágar	65.7974	-17.9525	lág	25
 Engjamelur	64.5454	-21.6369	melur	25
-Engjamúli	64.0448	-21.1931	hóll	25
+Engjamúli	64.0451	-21.1961	hóll	25
 Engjamýri	63.9293	-20.2783	mýri	25
 Engjamýri	63.7052	-20.5284	mýri	25
 Engjamýri (Skipti)	63.9472	-20.5311	mýri	25
@@ -2059,7 +2059,7 @@ Engjaskörð	64.6856	-21.6324	skarð	25
 Engjaspottar	65.1866	-22.2467	mýri	25
 Engjateigar (Teigar)	65.6698	-17.3300	graslendi	25
 Engjatengur (Tengur)	65.6296	-17.0868	nes	25
-Engjatjarnarás	64.2064	-20.2073	ás	25
+Engjatjarnarás	64.2073	-20.2043	ás	25
 Engjatún	63.9558	-20.7373	tún	25
 Engjatún	63.9072	-21.0597	tún	25
 Engjatún	63.9121	-20.9629	tún	25
@@ -2095,7 +2095,7 @@ Enni	65.2131	-21.1698	mýri	25
 Enni	65.5318	-14.2172	votlendi	25
 Enni	65.1357	-14.5132	mýri	25
 Enni	65.8513	-23.4267	engi	25
-Enni	64.1812	-21.5303	hæð	25
+Enni	64.1807	-21.5280	hæð	25
 Enni	65.8332	-21.8062	hlíð	25
 Enni	65.2572	-14.5913	graslendi	25
 Enni	64.2787	-21.4471	graslendi	25
@@ -2105,7 +2105,7 @@ Enni	65.3253	-14.3804	tún	25
 Enni	65.7493	-17.8327	brekka	25
 Enni	65.5234	-13.8433	mýri	25
 Enni	66.0329	-23.1741	graslendi	25
-Enni	66.3469	-22.6552	fjall	25
+Enni	66.3473	-22.6495	fjall	25
 Enni	65.5657	-14.1589	votlendi	25
 Enni	65.6035	-14.4864	drag	25
 Enni	65.2351	-14.4044	holt	25
@@ -2126,7 +2126,7 @@ Ennin	65.5309	-13.8372	mýri	25
 Ennin	66.1018	-18.6721	hlíð	25
 Ennisbrún	65.1743	-14.6714	graslendi	25
 Ennisflói	64.7645	-21.3530	tún	25
-Ennishólar	65.1883	-20.9313	hóll	25
+Ennishólar	65.1898	-20.9341	hóll	25
 Ennishólsbrekkur	65.2780	-20.6585	brekka	25
 Enniskotsteigur	65.4897	-20.5184	mýri	25
 Ennislækur	65.6163	-22.7110	lækur	25
@@ -2134,9 +2134,9 @@ Ennislækur	65.6274	-17.3277	lækur	25
 Ennislækur	66.1025	-18.6703	lækur	25
 Ennismýrar	66.0999	-17.2067	mýri	25
 Ennismýri	64.1785	-21.5344	mýri	25
-Ennisöxl	65.7365	-19.3036	fjall	25
+Ennisöxl	65.7349	-19.3025	fjall	25
 Ennisvatn	65.5516	-21.3535	stöðuvatn	25
-Entukollur	63.7015	-19.2637	fjall	25
+Entukollur	63.7017	-19.2631	fjall	25
 er heita Dýjakrókar (33). (Dýjakrókar)	64.1156	-20.7159	mýri	25
 er mýrarblettur og uppsprettur (Dýjakrókar)	64.1156	-20.7159	mýri	25
 Erlendarhnaus (Ellindarhnaus)	65.1026	-14.6886	klettur	25
@@ -2153,7 +2153,7 @@ Esjugrunn	65.0887	-22.9589	landgrunn	25
 Eskey	64.2623	-15.5166	holt	25
 Eskeyjarbakki	65.9522	-17.4081	bakki	25
 Eskeyjarkvísl	65.9526	-17.4070	kvísl	25
-Eski	65.0824	-14.1647	hóll	25
+Eski	65.0804	-14.1649	hóll	25
 Eskigrasey	65.0978	-22.4490	eyja	25
 Eskiholtsbjalli	64.0374	-20.0288	holt	25
 Eskiholtsbrún	64.0404	-20.0609	hryggur	25
@@ -2164,9 +2164,9 @@ Eskivatnskvísl (Eskivatnskjaftur)	64.1242	-18.8346	árós	25
 Espihólsnes	65.5394	-18.1162	tún	25
 Essið	65.4809	-23.9593	vegur	25
 Éthólar	65.7909	-16.7865	hóll	25
-Exnesfell	65.4752	-14.1793	fell	25
+Exnesfell	65.4744	-14.1756	fell	25
 Ey	63.9007	-17.8962	graslendi	25
-Ey	63.8428	-18.1147	hnjúkur	25
+Ey	63.8431	-18.1150	hnjúkur	25
 Eydalaholt	64.8012	-14.1301	melur	25
 Eyði-Sandvíkurengjar	63.9252	-21.0366	engi	25
 Eyði-Sandvíkurmýrin	63.8905	-21.0410	mýri	25
@@ -2176,10 +2176,10 @@ Eyðihlíð	64.3322	-20.0798	hlíð	25
 Eyðisdalsdrög	64.9246	-21.6139	drög	25
 Eyðnadalur	64.0499	-16.4862	dalur	25
 Eyðnaskarð	64.0579	-16.4882	skarð	25
-Eyðnatindur	64.0509	-16.4660	tindur	25
+Eyðnatindur	64.0511	-16.4667	tindur	25
 Eyður	64.2488	-21.0670	mói	25
-Eyfellshorn	64.2996	-21.5111	hryggur	25
-Eyfirðingahólar	64.9874	-18.9946	hóll	25
+Eyfellshorn	64.2982	-21.5129	hryggur	25
+Eyfirðingahólar	64.9862	-18.9934	hóll	25
 Eyfirðingaleið	64.3368	-20.3539	slóði	25
 Eyfreyjuneslækur	64.6715	-14.3365	lækur	25
 Eyfreyjunesvík	64.6762	-14.3364	vík	25
@@ -2187,15 +2187,15 @@ Eyja	63.6538	-20.4242	graslendi	25
 Eyja	65.9477	-17.4869	holt	25
 Eyja	65.6239	-14.4217	graslendi	25
 Eyja	64.3084	-20.2891	graslendi	25
-Eyja	66.2000	-16.3736	ás	25
+Eyja	66.1989	-16.3715	ás	25
 Eyja	65.9293	-17.5708	eyja	25
 Eyja (Grænaneseyja)	65.1268	-13.7523	engjastykki	25
 Eyjadalaheiði	63.9912	-20.8689	graslendi	25
 Eyjadalir	63.9902	-20.8678	graslendi	25
 Eyjadalur	66.0254	-16.5063	dalur	25
 Eyjafell	64.2985	-21.5237	hryggur	25
-Eyjafell	64.7212	-15.5131	fell	25
-Eyjafjall	63.9317	-16.5677	fjall	25
+Eyjafell	64.7207	-15.5141	fell	25
+Eyjafjall	63.9349	-16.5693	fjall	25
 Eyjaflóð	63.8502	-21.0681	kelda	25
 Eyjaháls	64.3567	-15.1273	háls	25
 Eyjalón	63.8908	-17.8851	stöðuvatn	25
@@ -2204,7 +2204,7 @@ Eyjamýri	63.9913	-20.8617	mýri	25
 Eyjar	63.8875	-16.7364	graslendi	25
 Eyjar	64.3538	-15.1367	graslendi	25
 Eyjar	64.3068	-14.9693	mýri	25
-Eyjarás	65.9019	-16.5187	ás	25
+Eyjarás	65.9019	-16.5188	ás	25
 Eyjarendi	65.1961	-22.5557	tangi	25
 Eyjarendi	65.3765	-22.8981	nes	25
 Eyjarey	65.7673	-20.2911	eyja	25
@@ -2226,8 +2226,8 @@ Eyjavatn (Neðra-Eyjavatn)	65.7305	-23.1308	stöðuvatn	25
 Eyjavöð	65.5844	-17.0782	vað	25
 Eyjavötn	65.7830	-22.6575	vatnasvæði	25
 Eyjólfsdælamýri	64.0520	-20.4770	mýri	25
-Eyjólfsfjall	64.2483	-16.2449	fjall	25
-Eyjólfshryggur	65.4978	-20.8330	hryggur	25
+Eyjólfsfjall	64.2514	-16.2400	fjall	25
+Eyjólfshryggur	65.4987	-20.8299	hryggur	25
 Eyjólfsstaðamýri	65.8436	-17.4200	engjastykki	25
 Eyjólfsstaðarnes	65.1942	-14.5122	nes	25
 Eyjumór	66.1982	-16.4578	mói	25
@@ -2236,7 +2236,7 @@ Eyktajaðar	64.5006	-14.6229	mói	25
 Eyktargnípa (Dómagnýpa)	65.3654	-15.5228	öxl	25
 Eyktargnípulækur	65.3916	-15.5124	lækur	25
 Eylendi	65.5375	-20.3627	graslendi	25
-Eyrahólar	66.0554	-20.1456	hóll	25
+Eyrahólar	66.0550	-20.1480	hóll	25
 Eyrar	65.6409	-22.6581	eyri	25
 Eyrar	65.9746	-17.5759	eyri	25
 Eyrar	63.6304	-20.0640	graslendi	25
@@ -2315,7 +2315,7 @@ Eyrarbót	65.8538	-23.3339	vík	25
 Eyrarbrot	65.6306	-17.5226	vað	25
 Eyrardalur (Eyvarardalur)	65.6027	-23.9514	dalur	25
 Eyrarengi	66.0686	-17.8664	mýri	25
-Eyrarfjall	64.9952	-14.0935	fjall	25
+Eyrarfjall	64.9898	-14.0878	fjall	25
 Eyrarflöt	64.2156	-20.5564	eyri	25
 Eyrarflötur	65.7266	-17.8139	tún	25
 Eyrargarður	64.1871	-20.5843	garður	25
@@ -2323,9 +2323,9 @@ Eyrargata	64.9713	-23.1415	gönguslóði	25
 Eyrargil	65.8298	-17.2696	gil	25
 Eyrarháls	66.0282	-21.5959	háls	25
 Eyrarhlíð	65.9002	-23.6735	hlíð	25
-Eyrarhnjúkur	66.0900	-17.8424	hnjúkur	25
-Eyrarhöfði (Eyrarhóll)	66.1063	-17.8723	hóll	25
-Eyrarhóll	66.1063	-17.8723	hóll	25
+Eyrarhnjúkur	66.0896	-17.8448	hnjúkur	25
+Eyrarhöfði (Eyrarhóll)	66.1065	-17.8729	hóll	25
+Eyrarhóll	66.1065	-17.8729	hóll	25
 Eyrarhólmi	65.4756	-21.3888	hólmi	25
 Eyrarhólmi	64.6439	-21.5108	hólmi	25
 Eyrarhvammur	65.9651	-22.8249	hvammur	25
@@ -2340,7 +2340,7 @@ Eyrarkrókur	64.4464	-21.2196	krókur	25
 Eyrarlækur	64.9707	-23.1396	lækur	25
 Eyrarlækur	65.6397	-14.9825	lækur	25
 Eyrarlandsháls	65.6666	-18.1509	háls	25
-Eyrarlandshnjúkur	65.6323	-20.0188	hnjúkur	25
+Eyrarlandshnjúkur	65.6326	-20.0149	hnjúkur	25
 Eyrarlandshöfði	65.6603	-18.0114	hjalli	25
 Eyrarlandsholt	65.6730	-18.1024	holt	25
 Eyrarlandsmýri	65.6502	-18.0392	engjastykki	25
@@ -2385,32 +2385,32 @@ Eyrin	63.7190	-18.4331	hólmi	25
 Eyrin	64.7316	-21.4196	eyri	25
 Eyrin (Stekkjarnes)	64.6603	-21.4267	nes	25
 Eyruggagil	63.7561	-20.0833	gil	25
-Eystra-Bæjarfjall	64.1284	-21.1260	fjall	25
+Eystra-Bæjarfjall	64.1301	-21.1288	fjall	25
 Eystra-Blönduvatn	64.6509	-22.0842	stöðuvatn	25
 Eystra-Botnatagl	64.3056	-15.3873	graslendi	25
-Eystra-Brúnahorn (Eystrabrúnahorn)	64.0786	-20.2408	hryggur	25
+Eystra-Brúnahorn (Eystrabrúnahorn)	64.0803	-20.2349	hryggur	25
 Eystra-Dalholt	64.2520	-21.2840	holt	25
 Eystra-Eggjatagl	64.7925	-20.9385	rani	25
 Eystra-Ferðamannahraun	64.3128	-15.3033	hraun	25
 Eystra-Fjárhústangavik	64.2633	-20.4097	laut	25
 Eystra-Gömlubæjartorfugil	63.7577	-18.4340	gil	25
-Eystra-Hamarsfell	64.5077	-21.6802	fell	25
+Eystra-Hamarsfell	64.5073	-21.6813	fell	25
 Eystra-Heiðarhorn	64.1706	-20.5474	graslendi	25
 Eystra-Heiðartagl	63.9430	-20.2976	hryggur	25
 Eystra-Hólsvatn	65.6191	-19.6691	stöðuvatn	25
 Eystra-Koltungugil	64.5057	-14.8131	gil	25
-Eystra-Lambafell	63.9551	-22.0812	fell	25
-Eystra-Lambafell	64.1886	-20.0100	fell	25
+Eystra-Lambafell	63.9560	-22.0805	fell	25
+Eystra-Lambafell	64.1875	-20.0110	fell	25
 Eystra-Lambhúsgil	64.4736	-21.2819	gil	25
 Eystra-Langholt	63.8803	-20.4072	holt	25
 Eystra-Litlahraunsvatn	63.8559	-21.1116	stöðuvatn	25
 Eystra-Lynghausagil	63.5485	-19.5897	gil	25
 Eystra-Markagil	64.1414	-15.9927	gil	25
-Eystra-Mófell	64.4195	-20.6015	fell	25
+Eystra-Mófell	64.4188	-20.6027	fell	25
 Eystra-Myrkholt	64.3022	-20.2161	holt	25
 Eystra-Ormsflóð	63.8446	-21.0782	votlendi	25
-Eystra-Sandfell	64.5764	-21.1530	fell	25
-Eystra-Sandfell	65.5942	-19.6591	fell	25
+Eystra-Sandfell	64.5735	-21.1528	fell	25
+Eystra-Sandfell	65.5938	-19.6585	fell	25
 Eystra-Skarðahraun	64.1759	-15.8293	hraun	25
 Eystra-Skorrhólsgil	64.4977	-21.3868	gil	25
 Eystra-Spóholtsgil	64.7509	-20.8915	gil	25
@@ -2419,7 +2419,7 @@ Eystra-Þjófagil	64.0769	-20.9238	gil	25
 Eystra-Þorgeirsvatn (Þorgeirsvötn)	66.4516	-16.2609	vatnasvæði	25
 Eystra-Þorvaldsvatn	64.8294	-20.7439	stöðuvatn	25
 Eystra-Tröllkonugil	64.9160	-21.7799	gil	25
-Eystrabrúnahorn	64.0786	-20.2408	hryggur	25
+Eystrabrúnahorn	64.0803	-20.2349	hryggur	25
 Eystragil	64.7207	-21.2733	gil	25
 Eystragil	64.0158	-16.4829	gil	25
 Eystragil	63.7936	-18.1793	gil	25
@@ -2429,7 +2429,7 @@ Eystrasíki (Tungusíki)	63.8208	-20.9313	síki	25
 Eystraskarð	63.8971	-21.4758	skarð	25
 Eystrasund	64.3867	-14.9312	lækur	25
 Eystrasund	64.2205	-21.8598	sund	25
-Eystri-Alviðrudalsás	64.2370	-20.2134	ás	25
+Eystri-Alviðrudalsás	64.2382	-20.2116	ás	25
 Eystri-Ásfjallsöxl	64.0517	-21.9394	öxl	25
 Eystri-Bæjarlækur. (Austur-Bæjarlækur)	64.2580	-21.2707	lækur	25
 Eystri-Bæjarskora	64.1354	-16.0626	gil	25
@@ -2443,35 +2443,35 @@ Eystri-Drophellislækur	64.1362	-16.0717	lækur	25
 Eystri-Fattirimi	63.7490	-18.3289	rani	25
 Eystri-Fellsfjara	64.0534	-16.1531	fjara	25
 Eystri-Flatholtsmýri	64.2074	-20.3397	mýri	25
-Eystri-Gagnheiðarhnjúkur	65.2065	-14.2091	hnjúkur	25
+Eystri-Gagnheiðarhnjúkur	65.2064	-14.2088	hnjúkur	25
 Eystri-Gatnhóll	63.9887	-20.1849	hóll	25
 Eystri-Gil	65.4870	-21.9468	lækur	25
 Eystri-Gömlárgil	63.7562	-18.4291	gil	25
 Eystri-Gráhryggur	64.0709	-21.6903	hraun	25
-Eystri-Háitangi	63.6902	-18.8606	hryggur	25
+Eystri-Háitangi	63.6912	-18.8640	hryggur	25
 Eystri-Háls	63.7468	-18.3555	háls	25
 Eystri-Háskálm	64.5901	-14.1751	bjarg	25
 Eystri-Hnappeyjarstaðir	64.2367	-15.6517	eyja	25
-Eystri-Höfði (Austurhöfði)	64.1360	-20.9995	hæð	25
+Eystri-Höfði (Austurhöfði)	64.1363	-20.9983	hæð	25
 Eystri-Hofsá	63.6083	-19.9770	lækur	25
 Eystri-Hólafarvegur	63.6691	-18.2975	árfarvegur	25
-Eystri-Hrafnarbjörg	64.2023	-15.7540	hryggur	25
+Eystri-Hrafnarbjörg	64.2004	-15.7574	hryggur	25
 Eystri-Hrafnatjörn	64.5636	-21.3281	tjörn	25
 Eystri-Hraunbrún	63.9241	-17.6984	brún	25
 Eystri-Hrísmóar	64.7040	-21.1740	mói	25
-Eystri-Hrosshæð	64.4738	-21.3751	hæð	25
+Eystri-Hrosshæð	64.4733	-21.3755	hæð	25
 Eystri-Hrúteyja	65.6162	-19.4381	eyja	25
-Eystri-Hrútmúli	64.1390	-20.1181	múli	25
-Eystri-Hvalhnúkur	63.9405	-21.7054	hnjúkur	25
+Eystri-Hrútmúli	64.1362	-20.1208	múli	25
+Eystri-Hvalhnúkur	63.9418	-21.7036	hnjúkur	25
 Eystri-Hveralækur	64.4916	-21.1772	lækur	25
-Eystri-Hvítingshæð	64.1118	-20.9676	hæð	25
+Eystri-Hvítingshæð	64.1127	-20.9661	hæð	25
 Eystri-Hvörf	64.2429	-20.1335	gil	25
 Eystri-Klaufabrekknajökull	65.9059	-18.7863	jökull	25
 Eystri-Kolsstaðahlíð (Hlíð)	64.7342	-20.9171	hlíð	25
 Eystri-Kreppuhagar	64.7776	-16.3168	graslendi	25
 Eystri-Króklækur	63.8801	-16.6766	lækur	25
 Eystri-Krubbsskál	66.0229	-17.2495	laut	25
-Eystri-Lakahnúta	64.0566	-16.4233	höfði	25
+Eystri-Lakahnúta	64.0571	-16.4246	höfði	25
 Eystri-Lakar	64.0550	-16.4177	klöpp	25
 Eystri-Lambhúsdalur	63.8569	-17.8954	dalur	25
 Eystri-Meltungur	63.7863	-18.5224	melur	25
@@ -2482,16 +2482,17 @@ Eystri-Múlahlíð	64.8790	-22.8506	hlíð	25
 Eystri-Rangatjörn	66.0210	-20.1261	tjörn	25
 Eystri-Sandur	63.9419	-20.1651	graslendi	25
 Eystri-Saurdalur	63.7532	-19.9406	slakki	25
-Eystri-Skógarhæðir	66.0509	-16.8333	hæð	25
+Eystri-Skógarhæðir	66.0482	-16.8338	hæð	25
 Eystri-Skorur (Skorur)	64.0293	-17.4426	gil	25
 Eystri-Skotmannstjörn	64.5160	-21.0760	tjörn	25
 Eystri-Skrautholtahlíð	64.1779	-20.1849	holt	25
+Eystri-Skyggnir	64.1026	-20.1575	hryggur	25
 Eystri-Slattardalur	64.8033	-14.3654	dalur	25
 Eystri-Stekkjarlækur	64.7100	-21.1416	lækur	25
-Eystri-Svíahnúkur	64.4072	-17.2659	hnjúkur	25
+Eystri-Svíahnúkur	64.4070	-17.2659	hnjúkur	25
 Eystri-Þrengsli	64.2832	-21.5610	dalur	25
-Eystri-Þrengslisás (Stóri-Þrengslisás)	64.1301	-20.2401	ás	25
-Eystri-Þumalgrófarás	64.1165	-20.2736	ás	25
+Eystri-Þrengslisás (Stóri-Þrengslisás)	64.1302	-20.2388	ás	25
+Eystri-Þumalgrófarás	64.1144	-20.2776	ás	25
 Eystri-Þverlækur	63.9328	-20.8060	lækur	25
 Eystri-Tjarnarlækur	64.4978	-21.1325	lækur	25
 Eystri-Túngarður	65.3988	-22.6392	garður	25
@@ -2500,14 +2501,14 @@ Eystri-Varmalækur	63.9324	-20.8316	dys	25
 Eystri-Vatnaás (Efri-Vatnaás)	64.0733	-21.5739	alda	25
 Eystri-Vatnsstæði (Vatnsstæði)	64.0158	-20.5725	mýri	25
 Eystri-Vífilsjökull	65.8090	-18.8898	jökull	25
-Eystri-Vörðuás	64.1074	-20.1389	ás	25
+Eystri-Vörðuás	64.1073	-20.1408	ás	25
 Eystri-Vörður (Eystrivörður)	64.2519	-19.5261	hæð	25
 Eystribakki	64.0730	-20.2480	bakki	25
 Eystriboði	64.7606	-22.6379	boði	25
 Eystrieyri	64.0717	-20.4577	tún	25
 Eystriflói	65.9094	-17.3266	flói	25
 Eystrigróf	64.0703	-20.2310	gil	25
-Eystrihnaus	64.0502	-20.5618	ás	25
+Eystrihnaus	64.0512	-20.5600	ás	25
 Eystrihvammsbrýr	63.9855	-16.4413	klettabelti	25
 Eystrikinnar	63.9629	-17.5730	graslendi	25
 Eystrikinnar	63.9729	-17.5658	hlíð	25
@@ -2527,7 +2528,7 @@ Eyvíkurholt	64.0213	-20.7350	holt	25
 Eyvíkurmýri	66.0985	-17.2949	mýri	25
 Eyvindaralda	64.6084	-18.6044	alda	25
 Eyvindarárnes	65.2749	-14.3928	nes	25
-Eyvindarárrani (Rani)	65.2681	-14.3785	hæð	25
+Eyvindarárrani (Rani)	65.2682	-14.3777	hæð	25
 Eyvindarlækur	65.8089	-17.4251	á	25
 Eyvindarlón (Eyvindarverslón)	64.6213	-18.4862	lón	25
 Eyvindarmelur	64.8870	-23.9766	graslendi	25
@@ -2536,7 +2537,7 @@ Eyvindarskál	66.0549	-23.7875	laut	25
 Eyvindarskálargangar	66.0599	-23.7840	hlíð	25
 Eyvindarverslón	64.6213	-18.4862	lón	25
 Eyvindastaðamýri (Hestamýri)	64.1044	-22.0085	byggðarkjarni	25
-Eyvindstungnakollur	64.2304	-15.8127	hæð	25
+Eyvindstungnakollur	64.2310	-15.8134	hæð	25
 Ebbagjóta	66.2632	-22.2735	lág	10
 Ebenesarklakkar	63.5053	-20.6063	sker	10
 Eddareitur	65.0370	-14.9502	graslendi	10
@@ -2565,7 +2566,7 @@ Efra-Brandsnaust	65.4291	-22.7707	naust	10
 Efra-Brautarholt	65.7539	-19.3320	holt	10
 Efra-Breiðagil	66.1253	-17.2163	gil	10
 Efra-Brúarholt	64.8401	-23.0127	holt	10
-Efra-Búrfell	64.5965	-14.4313	fell	10
+Efra-Búrfell	64.5958	-14.4317	fell	10
 Efra-Dalamynni	63.8553	-20.1077	dalsmynni	10
 Efra-Djúpalón	64.7542	-23.8980	lón	10
 Efra-Enni	65.8543	-17.4367	mýri	10
@@ -2582,15 +2583,15 @@ Efra-Gil	65.5048	-13.7934	lægð	10
 Efra-Gimbrarholt	65.1460	-14.4977	holt	10
 Efra-Græfratún	64.6244	-21.5875	tún	10
 Efra-Grafargerði	66.2188	-16.4392	mannvirkjaleifar - hús	10
-Efra-Grásteinsbreiðaenni	65.0638	-14.5554	bunga	10
+Efra-Grásteinsbreiðaenni	65.0637	-14.5555	bunga	10
 Efra-Grjótholt	64.2344	-20.2306	holt	10
 Efra-Grýlulæksbarð	65.0179	-14.9319	barð	10
-Efra-Grýtubrjóst	65.3115	-13.9018	bunga	10
+Efra-Grýtubrjóst	65.3109	-13.9041	bunga	10
 Efra-Háaleitishraun	64.2406	-15.6916	hraun	10
 Efra-Hádegishólssund	65.5882	-20.9097	mýri	10
 Efra-Háholt	65.1781	-20.8757	holt	10
 Efra-Háholt	65.6910	-17.2192	holt	10
-Efra-Hall	65.8514	-17.8627	hryggur	10
+Efra-Hall	65.8514	-17.8620	hryggur	10
 Efra-Hálskot	65.9493	-18.4464	mannvirkjaleifar - hús	10
 Efra-Háuklettasund	65.5767	-20.9262	mýri	10
 Efra-Heinaberg	66.2482	-16.2600	bjarg	10
@@ -2612,7 +2613,7 @@ Efra-Hvolhraun	63.5462	-19.6929	klettur	10
 Efra-Jarðfall	63.9595	-21.2624	tún	10
 Efra-Kaplabotnshraun	64.7942	-13.9345	klettur	10
 Efra-Katlagreni	65.5808	-20.8600	klettur	10
-Efra-Kjalhraun	65.8094	-14.9466	hæð	10
+Efra-Kjalhraun	65.8077	-14.9508	hæð	10
 Efra-Klapparstykki	65.5265	-18.0978	tún	10
 Efra-Klif	63.9333	-17.7317	klif	10
 Efra-Klif	65.3257	-18.2799	skriða	10
@@ -2655,8 +2656,8 @@ Efra-Sauravað	65.3357	-20.9011	vað	10
 Efra-Sel	65.5374	-18.1636	sel	10
 Efra-Sel	64.6892	-20.8082	sel	10
 Efra-Selásdrag	65.4875	-20.9008	drag	10
-Efra-Selfell	65.3966	-20.5350	fell	10
-Efra-Selfell (Stóra-Selfell)	65.3976	-20.5329	fell	10
+Efra-Selfell	65.3965	-20.5337	fell	10
+Efra-Selfell (Stóra-Selfell)	65.3973	-20.5319	fell	10
 Efra-Selholt	64.1237	-20.4549	holt	10
 Efra-Seljamýrarholt	64.2762	-20.5329	holt	10
 Efra-Sjávarfljót	65.0976	-21.7633	hylur	10
@@ -2696,11 +2697,11 @@ Efra-tún	65.0858	-14.8395	tún	10
 Efra-Tvívörðusund	64.8291	-21.2695	flói	10
 Efra-Varp	64.4223	-15.2220	laut	10
 Efra-Vegholt	65.4415	-20.9403	holt	10
-Efra-Virki	65.4800	-24.0018	hóll	10
+Efra-Virki	65.4809	-24.0002	hóll	10
 Efra-Víti	65.3524	-20.6066	laut	10
 Efrabæjarflatatún	64.1329	-16.0609	tún	10
-Efrabarð	65.5870	-20.6558	ás	10
-Efrabarð	65.5998	-20.6578	ás	10
+Efrabarð	65.5871	-20.6561	ás	10
+Efrabarð	65.5999	-20.6581	ás	10
 Efraból	65.7914	-22.3426	mannvirkjaleifar - hús	10
 Efraból	65.4443	-22.6367	mannvirkjaleifar - hús	10
 Efrabyrgi	65.5003	-13.7566	hvammur	10
@@ -2738,9 +2739,9 @@ Efraklif	65.3645	-14.2810	klettur	10
 Efraklif	64.9593	-14.1310	klif	10
 Efrakot (Tunguhlíð)	65.4051	-19.2419	mannvirkjaleifar - hús	10
 Efralambhús	66.0089	-17.6748	mannvirkjaleifar - hús	10
-Efralandshólmi	64.3774	-14.8809	hóll	10
+Efralandshólmi	64.3780	-14.8805	hóll	10
 Efraleiti	65.7035	-20.2602	hæð	10
-Efraleiti	66.1147	-16.4184	hæð	10
+Efraleiti	66.1146	-16.4173	hæð	10
 Efraleiti	66.0906	-16.8108	leiti	10
 Efraleiti	65.5310	-13.7447	hjalli	10
 Efralón	64.2873	-20.5172	lón	10
@@ -2755,7 +2756,7 @@ Efranesmór	65.7398	-17.2444	mói	10
 Efranesvað	64.6739	-21.5402	vað	10
 Efranúpseyrar	65.1218	-20.7443	eyri	10
 Efrarif	65.4622	-22.3091	rif	10
-Efraris	65.4204	-20.5815	hæð	10
+Efraris	65.4203	-20.5814	hæð	10
 Efrarot	64.2507	-15.5123	kelda	10
 Efrasel	65.6929	-18.3358	mannvirkjaleifar - hús	10
 Efrasel	65.5501	-18.1737	sel	10
@@ -2823,7 +2824,7 @@ Efravatn	65.0928	-20.9235	stöðuvatn	10
 Efravatn	65.2338	-14.6002	stöðuvatn	10
 Efravatn	65.0088	-23.1851	stöðuvatn	10
 Efri Bótarhóll	63.8275	-20.7197	hóll	10
-Efri Kvíahæð (Efri-Kvíahæðir)	64.6535	-21.2428	hæð	10
+Efri Kvíahæð (Efri-Kvíahæðir)	64.6528	-21.2425	hæð	10
 Efri og Neðri-Mýrarvöllur (Mýrvöllur)	65.4531	-21.6622	graslendi	10
 Efri- og Neðri-Þemba (Þemba)	65.4751	-23.5787	tún	10
 Efri-Æðarklettur	65.4046	-22.2364	sker	10
@@ -2835,20 +2836,20 @@ Efri-Árkrókur	65.3510	-14.5588	krókur	10
 Efri-Ármót	64.8494	-13.8542	kvísl	10
 Efri-Árnabotnsklettur	65.3362	-14.3720	klettur	10
 Efri-Arnartindsbásar	64.1430	-15.9840	steinn	10
-Efri-Arnatindur	64.1437	-15.9826	tindur	10
+Efri-Arnatindur	64.1438	-15.9828	tindur	10
 Efri-Arnhólmi	65.5303	-22.5603	hólmi	10
 Efri-Arnórsstaðir	65.4877	-23.2252	mannvirkjaleifar - hús	10
-Efri-Ás	65.7339	-17.9312	ás	10
-Efri-Ás	65.6941	-17.8621	ás	10
+Efri-Ás	65.7346	-17.9321	ás	10
+Efri-Ás	65.6945	-17.8623	ás	10
 Efri-Ásakotseyri	64.1694	-20.4268	eyri	10
-Efri-Ásar	65.2402	-21.7781	ás	10
+Efri-Ásar	65.2401	-21.7783	ás	10
 Efri-Ásar	65.7371	-19.3548	melur	10
 Efri-Aurbrekka	65.4763	-23.9531	brekka	10
 Efri-Austurheiðarfoss	64.0250	-16.9646	foss	10
 Efri-Bæjarás	65.6261	-17.3332	ás	10
 Efri-Bæjarhjalli	65.5176	-13.6417	hjalli	10
-Efri-Bæjarhóll	65.7377	-17.9212	hóll	10
-Efri-Bæjarhóll (Bæjarbrekka)	65.5819	-18.0915	hóll	10
+Efri-Bæjarhóll	65.7376	-17.9216	hóll	10
+Efri-Bæjarhóll (Bæjarbrekka)	65.5818	-18.0919	hóll	10
 Efri-Bæjarklettur	65.3281	-14.3818	klettur	10
 Efri-Bæjarmelur	65.7709	-17.8713	melur	10
 Efri-Bælisklettar	64.4790	-21.9702	klettur	10
@@ -2860,7 +2861,7 @@ Efri-Bakki	65.7264	-19.1063	mannvirkjaleifar - hús	10
 Efri-Bali	65.4930	-21.9019	tún	10
 Efri-Bardagagrund	65.7209	-23.7359	grund	10
 Efri-Barki	65.2216	-21.6374	hylur	10
-Efri-Barnhúsás	65.1206	-20.9537	ás	10
+Efri-Barnhúsás	65.1205	-20.9543	ás	10
 Efri-Bauluklettur	65.4172	-13.7184	klettur	10
 Efri-Beitarhúsahjalli (Efri-Gerðishjalli)	65.7804	-17.8805	hjalli	10
 Efri-Bekkur	65.4625	-23.1545	brekka	10
@@ -2871,7 +2872,7 @@ Efri-Bergvík	64.2389	-21.8299	eyðibýli	10
 Efri-Berjabotn	65.1847	-14.6344	botn	10
 Efri-Berjalaut	65.7310	-18.3696	laut	10
 Efri-Bessahjalli	65.3943	-13.6759	hjalli	10
-Efri-Biskupsdýhóll	64.3199	-15.2310	hóll	10
+Efri-Biskupsdýhóll	64.3199	-15.2301	hóll	10
 Efri-Bjarnhólakeldur	65.1234	-20.7083	kelda	10
 Efri-Björg (Björg)	65.2460	-21.7333	klettur	10
 Efri-Bolabrekka	65.0389	-13.8620	brekka	10
@@ -2889,7 +2890,7 @@ Efri-Breið	64.7177	-21.5040	graslendi	10
 Efri-Breiða	65.3393	-17.2504	hylur	10
 Efri-Breiðhilla	66.1708	-23.5467	hjalli	10
 Efri-Breiðihjalli	65.0913	-14.8363	tún	10
-Efri-Breiðuhlíðarhaus	63.4963	-19.2857	hæð	10
+Efri-Breiðuhlíðarhaus	63.4964	-19.2860	hæð	10
 Efri-Breiðumýrarkrókur	65.5770	-14.4845	mýri	10
 Efri-Brekka	65.6667	-17.8707	brekka	10
 Efri-Brekkur	65.8912	-20.2916	brekka	10
@@ -2902,7 +2903,7 @@ Efri-Brjóst	65.9401	-19.6825	brún	10
 Efri-Bróðir	65.7326	-19.1802	steinn	10
 Efri-Bróðir	65.5940	-17.5227	melur	10
 Efri-Brú	64.1014	-20.9942	eyðibýli	10
-Efri-Brúarás	65.3323	-14.3595	ás	10
+Efri-Brúarás	65.3327	-14.3600	ás	10
 Efri-Brúarhylur	65.0118	-21.9411	hylur	10
 Efri-Brúarstrengur	65.1737	-21.7062	strengur	10
 Efri-Brunney	65.5133	-22.7620	eyja	10
@@ -2920,7 +2921,7 @@ Efri-Dagteigur	63.7325	-19.9898	teigur	10
 Efri-Dalatorfa	65.7142	-20.2501	graslendi	10
 Efri-Dalbrekka	65.5482	-22.8223	brekka	10
 Efri-Dalbrekka	65.5510	-22.8287	brekka	10
-Efri-Dalshóll	65.4516	-20.5819	hóll	10
+Efri-Dalshóll	65.4517	-20.5816	hóll	10
 Efri-Dalshöll	66.0904	-17.2403	brekka	10
 Efri-dalur	65.3971	-14.2885	dalur	10
 Efri-Dauðamelur	64.3990	-21.5655	melur	10
@@ -2954,7 +2955,7 @@ Efri-Einbúi (Einbúi)	65.1941	-14.4851	klettur	10
 Efri-Einiberjahólmi	65.1586	-22.4900	hólmi	10
 Efri-Ektahvammur	64.1050	-20.2787	hvammur	10
 Efri-Elínarsteinar	65.4996	-18.2096	steinn	10
-Efri-Enghóll	65.7353	-19.3383	hóll	10
+Efri-Enghóll	65.7351	-19.3375	hóll	10
 Efri-Engisklettur	64.8004	-21.6333	klettur	10
 Efri-Engjabotn	64.9749	-13.9284	dæld	10
 Efri-Engjabrún (Engjabrún)	65.3645	-13.7493	brún	10
@@ -2981,7 +2982,7 @@ Efri-Finnstaðaháls	65.2991	-14.3718	holt	10
 Efri-Fjárhúshóll	64.7083	-21.0693	hóll	10
 Efri-Fjósatunga	64.7103	-21.2491	tún	10
 Efri-Fjósbakki	64.4180	-14.8537	bakki	10
-Efri-Fjóshóll	65.5458	-18.0806	hóll	10
+Efri-Fjóshóll	65.5457	-18.0806	hóll	10
 Efri-Fláar	65.4992	-13.6254	graslendi	10
 Efri-Fláar	64.9948	-13.6695	öxl	10
 Efri-Flagðalágarmelur	65.9698	-18.2062	melur	10
@@ -3003,7 +3004,7 @@ Efri-Fossdalsbrún	63.9564	-17.7017	brún	10
 Efri-Fossgilshvammur	65.4100	-18.1530	hvammur	10
 Efri-Fossinn	64.6882	-20.8062	foss	10
 Efri-Fosskinn	65.4090	-20.7505	hvammur	10
-Efri-Fosskinnarhóll	65.4094	-20.7451	hóll	10
+Efri-Fosskinnarhóll	65.4095	-20.7447	hóll	10
 Efri-Fylgsni	65.5369	-24.3170	stokkur	10
 Efri-Gangur	65.5343	-24.4557	klettabelti	10
 Efri-Gapi	63.9720	-16.8190	hvammur	10
@@ -3018,7 +3019,7 @@ Efri-Giljatungur	65.3706	-20.8122	melur	10
 Efri-Gilskjaftur	65.8538	-17.4411	lækur	10
 Efri-Gjátangar	64.4559	-15.4133	holt	10
 Efri-Gogghetta (Gogghetta)	65.4851	-21.9301	klettur	10
-Efri-Gömluhólar	63.9214	-17.7526	hóll	10
+Efri-Gömluhólar	63.9214	-17.7533	hóll	10
 Efri-Görguskál	65.8985	-17.9169	skál	10
 Efri-Götuhúsbali	65.2047	-13.7980	tún	10
 Efri-Grábotnubotnar	65.0553	-14.0542	botn	10
@@ -3033,7 +3034,7 @@ Efri-Grafir	63.9924	-20.5858	mógröf	10
 Efri-Grashali	65.4499	-17.3019	mói	10
 Efri-Grásteinn	63.8422	-18.0638	klettur	10
 Efri-Grásteinn	64.1167	-21.0035	steinn	10
-Efri-Grenhólar	63.6532	-18.2825	hóll	10
+Efri-Grenhólar	63.6534	-18.2826	hóll	10
 Efri-Grenismelur	65.5419	-13.6990	melur	10
 Efri-Grenshilla	66.0948	-23.3703	hjalli	10
 Efri-Grenshjalli	66.0989	-23.3786	hjalli	10
@@ -3042,7 +3043,7 @@ Efri-Grjótárós	65.1544	-21.0089	árós	10
 Efri-Grjótás	65.0615	-14.6375	melur	10
 Efri-Grjótbotn	65.5780	-13.9357	botn	10
 Efri-Grjóthóll	64.3071	-20.3336	hóll	10
-Efri-Grjóthóll	64.6020	-21.4103	hóll	10
+Efri-Grjóthóll	64.6020	-21.4100	hóll	10
 Efri-Grjóthóll	65.7527	-17.8446	hóll	10
 Efri-Grjóthóll	65.5710	-17.7654	hóll	10
 Efri-Grjótskál	65.4222	-20.7643	skál	10
@@ -3069,7 +3070,7 @@ Efri-Háls	65.8480	-17.8432	engjastykki	10
 Efri-Hálsbrún	65.1643	-14.5185	melur	10
 Efri-Hálsdalur	64.8486	-13.8034	dalur	10
 Efri-Hamarendar	63.9061	-21.2972	klöpp	10
-Efri-Hamarendaþúfa	63.9072	-21.2984	hóll	10
+Efri-Hamarendaþúfa	63.9072	-21.2985	hóll	10
 Efri-Hamrar	65.4817	-13.8736	hamar	10
 Efri-Harðbaksgrund	65.6017	-15.1306	engi	10
 Efri-Harðivöllur	63.8496	-17.9837	graslendi	10
@@ -3083,10 +3084,10 @@ Efri-Hellrar	63.9631	-17.5144	skúti	10
 Efri-Hellur	64.7021	-21.6442	klöpp	10
 Efri-Hellurauf	65.5236	-16.9403	hraun	10
 Efri-Hestabrekkur	64.7181	-21.2195	brekka	10
-Efri-Hestadalsbrún	63.9971	-20.2810	ás	10
+Efri-Hestadalsbrún	63.9957	-20.2814	ás	10
 Efri-Hestaklettur	65.4210	-20.7104	klettur	10
 Efri-Hestatangar	64.6520	-22.3351	nes	10
-Efri-Hestur	65.5762	-14.0208	hryggur	10
+Efri-Hestur	65.5763	-14.0206	hryggur	10
 Efri-Hetta	63.4492	-20.2662	klettur	10
 Efri-Heyhlíðar	64.9502	-13.8601	engjastykki	10
 Efri-Hjáleiga	65.5544	-13.8180	tún	10
@@ -3096,17 +3097,17 @@ Efri-Hjallar	65.6020	-24.3529	klettabelti	10
 Efri-Hjallhóll	65.1388	-22.5330	hólmi	10
 Efri-Hjalli	65.5867	-15.0282	melur	10
 Efri-Hlaup	65.1963	-20.7658	flúðir	10
-Efri-Hlaupahóll	65.1967	-20.7719	hóll	10
+Efri-Hlaupahóll	65.1967	-20.7720	hóll	10
 Efri-Hlíð	64.9993	-14.6243	brekka	10
 Efri-Hlífarnesflaga	65.5207	-22.7722	hólmi	10
 Efri-Hnaus	66.4556	-22.9291	hóll	10
 Efri-Hnausar	64.9208	-15.0893	stallur	10
-Efri-Hnífilhóll	65.0695	-20.7448	hóll	10
-Efri-Hnjúkkinn	64.1180	-21.7590	hnjúkur	10
+Efri-Hnífilhóll	65.0693	-20.7447	hóll	10
+Efri-Hnjúkkinn	64.1181	-21.7583	hnjúkur	10
 Efri-Hnjúkur	65.4438	-18.1151	hnjúkur	10
 Efri-Hnúkskinnar	65.2030	-22.4691	brekka	10
 Efri-hnúkur	64.8849	-22.1950	hnjúkur	10
-Efri-Hnúta	64.4334	-14.8879	hóll	10
+Efri-Hnúta	64.4337	-14.8885	hóll	10
 Efri-Hnútubotn	65.0178	-14.6411	botn	10
 Efri-Höfði (Litlihöfði)	65.6620	-19.4487	holt	10
 Efri-Hólagrund	65.3579	-18.2354	tún	10
@@ -3121,9 +3122,9 @@ Efri-Hörgárdalur	65.7093	-14.4432	botn	10
 Efri-Hornlaut	66.0006	-22.6401	laut	10
 Efri-Hrafnabjörg	65.4784	-20.7343	klettabelti	10
 Efri-Hrafnaböltur	65.8476	-23.4390	hjalli	10
-Efri-Hrafnahnjúkar	64.8218	-13.9476	hnjúkur	10
+Efri-Hrafnahnjúkar	64.8218	-13.9479	hnjúkur	10
 Efri-Hrafnanafaskál	66.2020	-16.3943	skál	10
-Efri-Hrafnsdalshæðir	65.4264	-20.9394	hæð	10
+Efri-Hrafnsdalshæðir	65.4257	-20.9391	hæð	10
 Efri-Hrafnsdalur	65.4261	-20.9380	dalur	10
 Efri-Hreppsengi	64.5492	-21.7518	engjastykki	10
 Efri-Hringur	65.7865	-17.9128	teigur	10
@@ -3133,9 +3134,9 @@ Efri-Hríshólmi	65.1676	-22.5550	hólmi	10
 Efri-Hrökur	63.8540	-20.8561	engi	10
 Efri-Hrólfsgerðisklettur	65.0564	-14.8700	klettur	10
 Efri-Hrossamýri	64.8406	-13.8582	votlendi	10
-Efri-Hruni	65.3265	-18.2635	hóll	10
+Efri-Hruni	65.3265	-18.2633	hóll	10
 Efri-Hrúthólmi	65.2765	-22.3997	eyja	10
-Efri-Hundaþúfur	64.9070	-21.1990	hóll	10
+Efri-Hundaþúfur	64.9067	-21.1986	hóll	10
 Efri-Húsahvammur	65.2624	-22.3364	hvammur	10
 Efri-Húsalækjarhvammur	65.1151	-20.7363	hvammur	10
 Efri-Húseyrarkrókur	64.9782	-14.6339	krókur	10
@@ -3146,9 +3147,9 @@ Efri-Hvammur	65.5294	-20.9318	hvammur	10
 Efri-Hvammur	65.6625	-17.8978	hvammur	10
 Efri-Hvammur	65.3231	-18.2719	hvammur	10
 Efri-Hveradalir	64.6281	-19.2421	dalur	10
-Efri-Hvíthóll	66.1047	-17.1694	hóll	10
+Efri-Hvíthóll	66.1044	-17.1701	hóll	10
 Efri-Hvörf	65.2889	-20.0474	hvammur	10
-Efri-Imbuhóll	65.6449	-18.1055	hóll	10
+Efri-Imbuhóll	65.6448	-18.1055	hóll	10
 Efri-Johnson	64.7568	-21.0897	hylur	10
 Efri-Jökulbotn	65.2677	-13.6249	botn	10
 Efri-Jónsbotnar	65.0305	-14.6703	hvammur	10
@@ -3160,7 +3161,7 @@ Efri-Kálfhólarófa	64.7282	-20.8706	kjarr	10
 Efri-Kambbotn	64.8804	-14.4295	alda	10
 Efri-Kambgilsbotn	64.4380	-14.8270	botn	10
 Efri-Kambur	64.6963	-20.9889	rani	10
-Efri-Kambur	65.0992	-21.0304	höfði	10
+Efri-Kambur	65.0992	-21.0300	höfði	10
 Efri-Kaplabeinsdalur	65.0742	-20.7544	dalur	10
 Efri-Kásir	63.7566	-18.4137	tunga	10
 Efri-Kastalahvammur	65.8525	-17.4330	hvammur	10
@@ -3179,7 +3180,7 @@ Efri-Klakkur (Innri-Klakkur)	65.5394	-22.1766	sker	10
 Efri-Klapparmýri	65.9760	-18.2181	engjastykki	10
 Efri-Klettar	64.5394	-21.3867	klettabelti	10
 Efri-Klifbotnar	64.8474	-13.8684	slakki	10
-Efri-Klifhóll	65.3262	-18.2791	hóll	10
+Efri-Klifhóll	65.3262	-18.2787	hóll	10
 Efri-Klittnafoss	63.7546	-20.0635	foss	10
 Efri-Klofasteinar (Klofasteinar)	65.5087	-18.1787	steinn	10
 Efri-klöpp	65.7366	-17.9209	klöpp	10
@@ -3188,8 +3189,8 @@ Efri-Kofamelur	66.0415	-17.3128	melur	10
 Efri-Kolabotn	65.3773	-14.2693	botn	10
 Efri-Kolahjalli	65.1902	-14.0648	hjalli	10
 Efri-Kolgrafargilstorfa	64.0266	-16.9976	alda	10
-Efri-Kollhóll	65.7527	-18.2492	hóll	10
-Efri-Kollhóll	65.3883	-20.6003	hóll	10
+Efri-Kollhóll	65.7528	-18.2490	hóll	10
+Efri-Kollhóll	65.3882	-20.6005	hóll	10
 Efri-Kollhóll	65.8858	-17.9573	melur	10
 Efri-Kollumelur	65.0131	-13.6845	melur	10
 Efri-Kollumelur	65.0301	-13.8239	melur	10
@@ -3198,15 +3199,15 @@ Efri-Kosningastrengur	64.7552	-21.1009	strengur	10
 Efri-Köst	64.7745	-21.6188	brún	10
 Efri-Köst	65.2007	-21.7067	klettabelti	10
 Efri-Kotbakki	65.3752	-20.6162	bakki	10
-Efri-Kothóll	65.4451	-20.9634	hóll	10
-Efri-Kothóll	64.3996	-21.9955	hóll	10
+Efri-Kothóll	65.4452	-20.9628	hóll	10
+Efri-Kothóll	64.3997	-21.9962	hóll	10
 Efri-Kotmöl	66.5273	-16.2047	melur	10
 Efri-Krákumelur	65.0851	-14.6112	melur	10
 Efri-Kringlóttiklettur	65.2739	-14.4606	klettur	10
 Efri-Kringluhvammur	65.4832	-21.8887	hvammur	10
 Efri-Kríuhóll	65.5645	-14.1709	hóll	10
 Efri-Kríutjarnir	66.4756	-16.5389	tjörn	10
-Efri-Krókhóll	65.7345	-19.1214	hóll	10
+Efri-Krókhóll	65.7343	-19.1200	hóll	10
 Efri-Krókur	63.8758	-17.6939	krókur	10
 Efri-Krókur	64.9123	-20.5753	mói	10
 Efri-Krókur (Stórikrókur)	65.2293	-21.4125	bugða	10
@@ -3232,11 +3233,11 @@ Efri-Kúhóll	65.3514	-18.2773	hóll	10
 Efri-Kúpa	65.3842	-14.7030	dæld	10
 Efri-Kvíadalur	65.7056	-21.5852	dalur	10
 Efri-Kvíagilsbotnar	64.4924	-21.1187	botn	10
-Efri-Kvíahæðir	64.6535	-21.2428	hæð	10
+Efri-Kvíahæðir	64.6528	-21.2425	hæð	10
 Efri-Kvíamýri	65.2382	-14.5141	mýri	10
 Efri-Kvíar	63.9539	-17.7606	hvammur	10
 Efri-Kvíar	65.6679	-17.5291	mannvirkjaleifar - hús	10
-Efri-Kvíhóll	65.5619	-18.1398	hóll	10
+Efri-Kvíhóll	65.5621	-18.1399	hóll	10
 Efri-Kýrlág	65.4551	-20.7242	laut	10
 Efri-Kýrlág	65.4940	-20.3934	laut	10
 Efri-Lá	64.9465	-23.3605	mannvirkjaleifar - hús	10
@@ -3259,11 +3260,11 @@ Efri-Langhólmafossar	65.6355	-17.1647	foss	10
 Efri-Langhólmi	65.0643	-22.5189	hólmi	10
 Efri-Langhólmi	65.0637	-22.3834	hólmi	10
 Efri-Langhólmi	65.5243	-22.2859	hólmi	10
-Efri-Langihryggur	65.3814	-14.7110	hryggur	10
+Efri-Langihryggur	65.3822	-14.7082	hryggur	10
 Efri-Langtjarnarhóll	65.8308	-17.8625	hóll	10
 Efri-Lásvíkurhjalli	66.1106	-23.4177	hjalli	10
 Efri-Laug	65.7458	-17.3762	laug	10
-Efri-Laugarás	63.9966	-20.7610	ás	10
+Efri-Laugarás	63.9967	-20.7613	ás	10
 Efri-Laugardælaeyja	63.9463	-20.9875	eyja	10
 Efri-Leira	64.3764	-14.7968	tún	10
 Efri-Leirdæl	64.0211	-20.5072	tjörn	10
@@ -3274,19 +3275,19 @@ Efri-Leyningur	65.3698	-13.7104	hvilft	10
 Efri-Leynir	65.3800	-20.5987	laut	10
 Efri-Leynir	63.9779	-20.1600	laut	10
 Efri-Leynir	63.5782	-19.8113	graslendi	10
-Efri-Leynishóll	65.3798	-20.5972	hóll	10
+Efri-Leynishóll	65.3799	-20.5975	hóll	10
 Efri-Leynitorfur	63.9924	-16.4457	brekka	10
 Efri-Lindaklettur	64.3193	-15.2081	klettur	10
 Efri-Litlasáta	64.4685	-21.2628	klettur	10
 Efri-Ljósstararflói	65.2964	-21.0406	mýri	10
 Efri-Lúpubotn	64.2104	-15.9417	botn	10
 Efri-Lynghamrar	63.5484	-19.6977	klettabelti	10
-Efri-Magnúsarhóll	65.1929	-21.0408	hóll	10
+Efri-Magnúsarhóll	65.1931	-21.0409	hóll	10
 Efri-Mannsás	65.5189	-14.1718	ás	10
 Efri-Markasteinn	63.9667	-20.7479	klettur	10
-Efri-Markhóll	64.0256	-20.5358	hóll	10
+Efri-Markhóll	64.0255	-20.5356	hóll	10
 Efri-Markklettur	65.4665	-19.2162	klettur	10
-Efri-Matarhóll	64.0458	-20.5989	hóll	10
+Efri-Matarhóll	64.0458	-20.5990	hóll	10
 Efri-Matarlaut	65.5011	-20.3497	laut	10
 Efri-Mávarák	64.9012	-13.6226	brún	10
 Efri-Mávatorfa	65.4748	-13.6206	torfa	10
@@ -3307,8 +3308,8 @@ Efri-Miklalækjarbotnar	64.4778	-19.1013	botn	10
 Efri-Mjóagilsbreiðar	65.2632	-21.6677	graslendi	10
 Efri-Mjóidalur (Heimri-Mjódalur)	65.6421	-22.6713	dalur	10
 Efri-Móar	65.4285	-22.7700	mói	10
-Efri-Móhóll (Stóri-Móhóll)	64.4548	-21.9640	hóll	10
-Efri-Moldhólar	65.4109	-21.8514	hóll	10
+Efri-Móhóll (Stóri-Móhóll)	64.4546	-21.9643	hóll	10
+Efri-Moldhólar	65.4109	-21.8505	hóll	10
 Efri-Mómelur	64.6636	-21.3203	melur	10
 Efri-Mór	65.6689	-17.8712	mói	10
 Efri-Mór (Efri-Lambamór)	65.2905	-18.4541	graslendi	10
@@ -3342,7 +3343,7 @@ Efri-Núpar	65.5432	-14.5464	klettur	10
 Efri-Nykurfoss	65.3680	-14.2934	foss	10
 Efri-Nýrækt	65.5787	-20.2638	tún	10
 Efri-Nýræktir	65.2768	-14.4526	tún	10
-Efri-Oddsstaðavatnshóll	65.1915	-20.9671	hóll	10
+Efri-Oddsstaðavatnshóll	65.1917	-20.9670	hóll	10
 Efri-Ófæruhjallar	64.4191	-15.3168	hjalli	10
 Efri-Ólapyttur	64.8345	-20.8984	hylur	10
 Efri-Ormstangi	65.4260	-22.6817	nes	10
@@ -3355,10 +3356,10 @@ Efri-Pottur	64.7551	-21.1248	hylur	10
 Efri-Pyttalág	64.4873	-21.1403	laut	10
 Efri-Rák	65.6965	-14.4266	bjarg	10
 Efri-Rauðamelsskál	65.7260	-19.3069	skál	10
-Efri-Rauðhóll	65.4086	-20.7241	hóll	10
+Efri-Rauðhóll	65.4085	-20.7245	hóll	10
 Efri-Rauðhólsflöt	64.0825	-20.8389	graslendi	10
 Efri-Rauðhólskrókur	63.9832	-20.2691	mýri	10
-Efri-Refshöfði	65.3632	-14.7661	hóll	10
+Efri-Refshöfði	65.3632	-14.7662	hóll	10
 Efri-Reiðdalur	66.1399	-17.2375	hvammur	10
 Efri-Reitur	65.7736	-19.3474	tún	10
 Efri-Rekstrarhóll	65.6830	-17.6167	hóll	10
@@ -3370,8 +3371,8 @@ Efri-Rof	63.9261	-17.6778	tunga	10
 Efri-Rófa	63.9448	-21.2566	engjastykki	10
 Efri-Rófuhóll	65.7395	-19.1665	hóll	10
 Efri-Rúst	63.9890	-21.1306	mannvirkjaleifar - hús	10
-Efri-Sandborgir	65.6335	-14.4055	hóll	10
-Efri-Sandhóll	65.7044	-19.1224	hóll	10
+Efri-Sandborgir	65.6334	-14.4059	hóll	10
+Efri-Sandhóll	65.7042	-19.1249	hóll	10
 Efri-Sandskörð	64.0042	-20.5163	graslendi	10
 Efri-Sandvík	64.5494	-21.9057	vík	10
 Efri-Sandvíkurbjarg	66.5539	-17.9992	bjarg	10
@@ -3379,7 +3380,7 @@ Efri-Sauðahellir (Syðri-Sauðahellir)	64.0536	-21.8748	hellir	10
 Efri-Sauðárkrókur	65.3750	-15.0118	oddi	10
 Efri-Sauðatorfa	63.7147	-18.5489	graslendi	10
 Efri-Sauðavellir	65.0007	-13.6248	hlíð	10
-Efri-Sauðdalshaus	65.9208	-18.4420	hóll	10
+Efri-Sauðdalshaus	65.9201	-18.4410	hóll	10
 Efri-Sauðey	65.5030	-22.7449	eyja	10
 Efri-Sauðsteinsmýri	64.0992	-20.9667	mýri	10
 Efri-Sauradalur	65.3347	-20.8856	laut	10
@@ -3391,8 +3392,8 @@ Efri-Seldalur	65.5128	-13.8545	dalur	10
 Efri-Seldalur	65.5566	-17.7722	hjalli	10
 Efri-Selhjalli	65.0447	-14.1066	hjalli	10
 Efri-Selhjalli	64.3720	-15.4291	hjalli	10
-Efri-Selhóll	64.6924	-20.8104	hóll	10
-Efri-Selhóll	65.2465	-21.3574	hóll	10
+Efri-Selhóll	64.6923	-20.8101	hóll	10
+Efri-Selhóll	65.2467	-21.3577	hóll	10
 Efri-Seljavegsvarða	65.5051	-24.4875	varða	10
 Efri-Selkelda	65.5570	-14.2437	kelda	10
 Efri-Sellækur	66.0811	-16.3322	lækur	10
@@ -3405,13 +3406,13 @@ Efri-Sigmundarhvammur	66.1419	-17.2357	hvammur	10
 Efri-Síkishóll	64.0332	-20.3131	hóll	10
 Efri-Silungatjörn	65.5367	-22.8166	tjörn	10
 Efri-Sjónarhóll	65.7133	-18.2574	hóll	10
-Efri-Sjónarhóll	65.1738	-21.0207	hóll	10
-Efri-Sjónarhóll	65.4168	-20.7705	hóll	10
+Efri-Sjónarhóll	65.1735	-21.0203	hóll	10
+Efri-Sjónarhóll	65.4167	-20.7704	hóll	10
 Efri-Sjónarhóll	65.4952	-23.6524	mannvirkjaleifar - hús	10
 Efri-Sjónarhóll	65.7985	-21.8263	hóll	10
-Efri-Sjónarhóll	65.2261	-21.7420	hóll	10
+Efri-Sjónarhóll	65.2261	-21.7413	hóll	10
 Efri-Sjónarhóll (Sjónarhóll)	65.8195	-17.3021	hóll	10
-Efri-Sjónarhóll (Sjónarhóll)	65.5562	-22.7807	hóll	10
+Efri-Sjónarhóll (Sjónarhóll)	65.5560	-22.7790	hóll	10
 Efri-Skakkhyrna	65.5825	-20.2538	stykki	10
 Efri-Skál	65.5911	-20.8177	skál	10
 Efri-Skál	66.0499	-17.3237	laut	10
@@ -3420,23 +3421,23 @@ Efri-Skálaklettur	65.2394	-14.5445	klettur	10
 Efri-Skálarflötur	65.5217	-17.6804	graslendi	10
 Efri-Skammárós	64.8160	-20.8838	árós	10
 Efri-Skeiðmelur	64.8142	-21.4726	melur	10
-Efri-Skerhóll	64.3375	-20.2892	hóll	10
+Efri-Skerhóll	64.3375	-20.2898	hóll	10
 Efri-Skjólahjalli	64.4159	-15.3664	hjalli	10
-Efri-Skjólahnúkur	64.4239	-15.3436	hnjúkur	10
+Efri-Skjólahnúkur	64.4239	-15.3428	hnjúkur	10
 Efri-Skjöldur	65.4214	-21.7459	tún	10
 Efri-Skjöldur	65.5874	-13.8624	hjalli	10
 Efri-Skjólkambur	64.1373	-16.0405	klettabelti	10
 Efri-Skjólsteinn	64.4247	-14.5881	steinn	10
-Efri-Skógarhöfði	65.0348	-14.3141	höfði	10
-Efri-Skógarhólar	64.0533	-20.3003	hóll	10
-Efri-Skógarhóll	65.6761	-17.8951	hóll	10
+Efri-Skógarhöfði	65.0353	-14.3139	höfði	10
+Efri-Skógarhólar	64.0536	-20.3001	hóll	10
+Efri-Skógarhóll	65.6760	-17.8950	hóll	10
 Efri-Skógarreitur	65.5334	-18.1510	skógur	10
 Efri-Skollabotnar	64.9657	-14.9828	botn	10
-Efri-Skollhæð	65.2084	-14.4121	hæð	10
+Efri-Skollhæð	65.2083	-14.4123	hæð	10
 Efri-Skorur	63.5496	-19.6807	gil	10
 Efri-Skriða	65.3990	-21.0685	skriða	10
 Efri-Skriðuhjalli	64.4136	-15.3209	hjalli	10
-Efri-Skriðuhóll	64.3350	-15.2422	hóll	10
+Efri-Skriðuhóll	64.3350	-15.2420	hóll	10
 Efri-Skyggnir	64.0655	-21.7370	hóll	10
 Efri-Slakki	65.2031	-14.0069	hjalli	10
 Efri-Slakki	65.3202	-18.2821	dæld	10
@@ -3447,7 +3448,7 @@ Efri-Slétta	64.3850	-15.2873	graslendi	10
 Efri-Slitur	65.2210	-21.7431	graslendi	10
 Efri-Slóðaholt	65.2806	-21.0616	holt	10
 Efri-Smáhóll	65.8946	-17.8466	hóll	10
-Efri-Smalaskáli	64.1709	-21.4923	hóll	10
+Efri-Smalaskáli	64.1709	-21.4922	hóll	10
 Efri-Smalastrengur	64.8193	-20.9488	strengur	10
 Efri-Smérbrekkur	63.7222	-19.8271	brekka	10
 Efri-Smjörbotn	65.1686	-15.3015	bali	10
@@ -3458,13 +3459,13 @@ Efri-Sniðalækur	63.8314	-18.0309	lækur	10
 Efri-Snjódís	64.0359	-20.2454	steinn	10
 Efri-Snjógilsmelur	65.0677	-14.6415	melur	10
 Efri-Snoppa	65.5817	-20.8966	brún	10
-Efri-Snoppa	65.4964	-20.8797	höfði	10
+Efri-Snoppa	65.4962	-20.8791	höfði	10
 Efri-Snös	65.2307	-14.4188	klettur	10
 Efri-Sóleyjarbotnar	64.9939	-14.9270	botn	10
 Efri-Spillir (Stóri-Spillir)	65.1970	-22.5203	sker	10
 Efri-Stallur	65.4604	-20.7325	hjalli	10
 Efri-Stallur	65.5978	-20.6683	hjalli	10
-Efri-Stapi	64.3640	-21.8912	stapi	10
+Efri-Stapi	64.3639	-21.8910	stapi	10
 Efri-Stapi	65.5030	-21.9090	klettur	10
 Efri-Stefnir	66.1200	-23.5373	brún	10
 Efri-Steinabrekkur	65.5343	-22.2609	brekka	10
@@ -3472,13 +3473,13 @@ Efri-Steinahjalli	65.4486	-18.2298	hjalli	10
 Efri-Steinbogi	63.7509	-20.0316	klettur	10
 Efri-Steinsmýrarrétt	63.6615	-18.0098	rétt	10
 Efri-Stekkamelur	65.0683	-14.5651	melur	10
-Efri-Stekkás	65.4452	-14.3226	ás	10
-Efri-Stekkjarás	64.2925	-21.7448	ás	10
+Efri-Stekkás	65.4473	-14.3221	ás	10
+Efri-Stekkjarás	64.2921	-21.7457	ás	10
 Efri-Stekkjarbotnar	65.5493	-13.8512	botn	10
 Efri-Stekkjarbunga	65.1325	-20.9127	holt	10
 Efri-Stekkjarflöt	65.4522	-13.6667	graslendi	10
 Efri-Stekkjarhöfði	65.9659	-18.1943	hóll	10
-Efri-Stekkjarhóll	65.2204	-20.7942	hóll	10
+Efri-Stekkjarhóll	65.2202	-20.7939	hóll	10
 Efri-Stekkjarhvammur	65.7359	-19.2347	stekkur	10
 Efri-Stekkjarklettar	65.5889	-20.9016	klettabelti	10
 Efri-Stekkjarlág	65.7308	-17.2360	hvammur	10
@@ -3491,8 +3492,8 @@ Efri-Stokkafoss	65.4518	-21.6555	foss	10
 Efri-Stöpull	63.7182	-19.7123	hamar	10
 Efri-Stórfiskasker	65.5141	-22.6313	sker	10
 Efri-Stórhöfði	65.2836	-14.3726	holt	10
-Efri-Stórhóll	64.3543	-15.2617	hóll	10
-Efri-Stórhóll	65.7084	-17.9150	hóll	10
+Efri-Stórhóll	64.3546	-15.2620	hóll	10
+Efri-Stórhóll	65.7083	-17.9165	hóll	10
 Efri-Stóribotn	65.1105	-14.5059	bolli	10
 Efri-Stóristeinn	64.0671	-20.5085	steinn	10
 Efri-Stóristeinn	65.7043	-19.1287	steinn	10
@@ -3502,16 +3503,16 @@ Efri-Streitishjalli	65.4486	-13.6841	hjalli	10
 Efri-Strengir	64.5881	-21.5799	strengur	10
 Efri-Strengur	65.2232	-21.6347	strengur	10
 Efri-Strípur	65.3691	-13.7116	drangur	10
-Efri-Strýta	64.3190	-15.2293	hóll	10
+Efri-Strýta	64.3190	-15.2295	hóll	10
 Efri-Strýtumelur	65.3728	-14.5546	melur	10
 Efri-Stúfar	66.1513	-23.5905	klettur	10
-Efri-Súlnahnaus	65.0681	-13.6561	fjall	10
+Efri-Súlnahnaus	65.0680	-13.6565	fjall	10
 Efri-Sultartorfur	65.5847	-13.8832	hjalli	10
 Efri-Sundey	65.4776	-22.3932	eyja	10
 Efri-Svæður	65.1408	-14.5122	mýri	10
 Efri-Svarðargrafir	65.4512	-18.2178	mógröf	10
 Efri-Svarðargrafir	65.9881	-18.3833	mógröf	10
-Efri-Svartás	64.0696	-20.5140	ás	10
+Efri-Svartás	64.0695	-20.5145	ás	10
 Efri-Svarthamrar	64.0758	-16.9321	hamar	10
 Efri-Syðrihöll	65.4010	-18.2207	hjalli	10
 Efri-Sýrlækur	63.8274	-20.7285	mannvirkjaleifar - hús	10
@@ -3535,8 +3536,8 @@ Efri-Tjarnarbotn	65.5468	-13.7050	botn	10
 Efri-Tjarnarbotnar	64.9912	-14.0730	botn	10
 Efri-Tjarnarbotnar	65.5387	-13.8577	botn	10
 Efri-Tjarnarhólatjörn	64.0712	-20.9607	tjörn	10
-Efri-Tjarnarsundsás	64.5920	-21.5559	ás	10
-Efri-Tjarnhóll	65.2732	-20.8991	hóll	10
+Efri-Tjarnarsundsás	64.5908	-21.5573	ás	10
+Efri-Tjarnhóll	65.2732	-20.8987	hóll	10
 Efri-Tjörn	65.1524	-14.5211	tjarnasvæði	10
 Efri-Tó	65.3389	-18.3117	dæld	10
 Efri-Tóarbarð	65.2193	-13.6592	hjalli	10
@@ -3544,12 +3545,12 @@ Efri-Tóarhjalli	65.5865	-13.8741	hjalli	10
 Efri-tóftir (Bjarnargilskot)	66.0323	-19.0013	mannvirkjaleifar - hús	10
 Efri-Torfdalsmelur	65.7326	-19.1964	melur	10
 Efri-Torfdalur	65.1772	-20.7856	dalur	10
-Efri-Torfhóll	64.3208	-15.4894	hóll	10
+Efri-Torfhóll	64.3208	-15.4892	hóll	10
 Efri-Torfmýri	63.6099	-19.9884	mýri	10
 Efri-Torfmýri	65.3557	-14.3067	mýri	10
 Efri-Trésey	65.5304	-22.8495	eyja	10
 Efri-Tröllafoss	65.7098	-19.8927	foss	10
-Efri-Tröllhöfði	65.6911	-17.9050	hóll	10
+Efri-Tröllhöfði	65.6912	-17.9050	hóll	10
 Efri-Trygghóll	63.8502	-22.0653	hóll	10
 Efri-Tunga	65.5832	-24.1380	mannvirkjaleifar - hús	10
 Efri-Tunga	64.8684	-14.3929	tunga	10
@@ -3562,13 +3563,13 @@ Efri-Urðarhjalli (Urðarhjalli)	65.7631	-23.4086	hjalli	10
 Efri-Utustuskákarhólmi	63.8637	-16.6908	hólmi	10
 Efri-Útverkabakki	64.1075	-20.4604	bakki	10
 Efri-Vaðall	65.1922	-22.5378	vaðall	10
-Efri-Vaðshóll	65.2208	-20.8751	hóll	10
+Efri-Vaðshóll	65.2208	-20.8752	hóll	10
 Efri-Valagilshylur	65.6492	-15.2092	hylur	10
 Efri-Valahjallar	64.6607	-14.3154	hjalli	10
 Efri-Vallmór	65.6525	-17.3109	mói	10
 Efri-Valnadý	63.9382	-16.5181	graslendi	10
 Efri-Vatnshjalli	64.4486	-14.6068	hjalli	10
-Efri-Vatnshólar	65.3750	-21.0453	hóll	10
+Efri-Vatnshólar	65.3755	-21.0456	hóll	10
 Efri-Vatnsskarðsbrekka	65.5610	-13.9913	brekka	10
 Efri-Vatnsstæði	64.0178	-20.5681	votlendi	10
 Efri-Viðarlág	66.2205	-16.4231	laut	10
@@ -3577,8 +3578,8 @@ Efri-Víðihjalli	65.5653	-22.5680	hjalli	10
 Efri-Víðilæksbreiðuhjalli	66.0484	-22.2859	hjalli	10
 Efri-Víðilæksbreiður (Hærri-Víðilæksbreiður)	66.0500	-22.2823	graslendi	10
 Efri-Víkurmelur	65.0291	-13.7980	melur	10
-Efri-Völkuhóll	65.2046	-20.9305	hóll	10
-Efri-Vörðuhóll	65.5286	-18.1520	hóll	10
+Efri-Völkuhóll	65.2047	-20.9311	hóll	10
+Efri-Vörðuhóll	65.5286	-18.1521	hóll	10
 Efri-Vörðuhólmi	65.4283	-22.2054	hólmi	10
 Efri-Vörðumelur	65.7884	-17.4280	melur	10
 Efri-Vörðumelur	65.7434	-19.2441	melur	10
@@ -3586,7 +3587,7 @@ Efri-Votahvammsskál	65.9007	-18.0067	skál	10
 Efri-Vothamrar	64.3697	-15.2512	hamar	10
 Efri-Votihjalli	65.6857	-18.2153	mýri	10
 Efri-Ystaklöpp	65.5423	-14.5216	klöpp	10
-Efrialda	64.2590	-20.5105	hæð	10
+Efrialda	64.2593	-20.5076	hæð	10
 Efriáll	63.8413	-17.8687	kvísl	10
 Efriás	65.6510	-17.9938	brún	10
 Efriásendi	65.3470	-14.3344	ás	10
@@ -3700,7 +3701,7 @@ Efrihæð	65.7186	-18.3058	hæð	10
 Efrihæð	65.4450	-18.1614	tún	10
 Efrihæðarklauf	65.7190	-18.3037	laut	10
 Efrihæðir	64.0242	-16.9923	mannvirkjaleifar - hús	10
-Efrihæðir	65.5527	-13.8379	bunga	10
+Efrihæðir	65.5529	-13.8394	bunga	10
 Efrihagi	65.5453	-18.1170	tún	10
 Efrihamar	65.3943	-20.6827	hamar	10
 Efrihamar	63.7184	-19.7935	torfa	10
@@ -3716,38 +3717,38 @@ Efrihjalli	65.7869	-21.7229	hjalli	10
 Efrihlíð	64.9907	-22.7479	mannvirkjaleifar - hús	10
 Efrihlíð	65.5922	-14.5685	hlíð	10
 Efrihlíð	66.0005	-17.6708	hlíð	10
-Efrihnaus	65.2139	-13.8492	hóll	10
+Efrihnaus	65.2138	-13.8492	hóll	10
 Efrihnausmýri	64.6998	-14.1785	mýri	10
 Efrihnjúkur	65.7315	-17.8637	hnjúkur	10
-Efrihnúkur	65.0612	-14.6628	hnjúkur	10
+Efrihnúkur	65.0612	-14.6627	hnjúkur	10
 Efrihnúta	63.9670	-16.4744	tindur	10
 Efrihöfði	64.6708	-21.0002	brún	10
 Efrihöfn	66.1620	-16.9797	brekka	10
 Efrihólakot (Kot)	66.2505	-16.3345	mannvirkjaleifar - hús	10
 Efrihólamýrar	66.2619	-16.3069	mýri	10
-Efrihólar	63.9219	-17.6882	hóll	10
-Efrihólar	64.9781	-14.6169	hóll	10
+Efrihólar	63.9219	-17.6880	hóll	10
+Efrihólar	64.9773	-14.6145	hóll	10
 Efrihólatjörn (Tjörn)	66.2529	-16.3417	tjörn	10
 Efrihóll	65.8293	-19.3354	mannvirkjaleifar - hús	10
 Efrihóll	65.1858	-22.2816	hóll	10
 Efrihóll	65.7452	-18.3116	hóll	10
-Efrihóll	64.3114	-20.2204	hóll	10
-Efrihóll	65.4068	-20.7078	hóll	10
-Efrihóll	64.1698	-15.8455	hóll	10
+Efrihóll	64.3112	-20.2204	hóll	10
+Efrihóll	65.4068	-20.7076	hóll	10
+Efrihóll	64.1701	-15.8461	hóll	10
 Efrihóll	64.0774	-20.1525	tún	10
 Efrihöll	65.6609	-17.3061	brekka	10
 Efrihöll	65.6358	-17.3258	brekka	10
 Efrihóll	66.0348	-19.0066	hóll	10
 Efrihóll	65.6737	-19.1194	melur	10
 Efrihóll	65.3568	-14.4197	hóll	10
-Efrihóll (Tjarnarhóll)	65.3595	-14.3908	hóll	10
+Efrihóll (Tjarnarhóll)	65.3596	-14.3906	hóll	10
 Efrihólmi	64.1824	-20.4058	hólmi	10
 Efrihólmi	64.0249	-20.4125	graslendi	10
 Efriholt	65.6459	-22.6626	holt	10
 Efriholt	65.1854	-21.0458	holt	10
 Efrihrammar	65.5018	-20.7039	melur	10
 Efrihrísar	64.7303	-22.2488	holt	10
-Efrihryggur	65.3029	-14.3110	ás	10
+Efrihryggur	65.3038	-14.3096	ás	10
 Efrihús	65.1835	-20.7872	mannvirkjaleifar - hús	10
 Efrihús	64.9999	-14.9588	mannvirkjaleifar - hús	10
 Efrihús	65.3419	-15.0380	mannvirkjaleifar - hús	10
@@ -3762,7 +3763,7 @@ Efrikambur	64.1181	-19.9441	brún	10
 Efrikarl	64.1256	-20.4841	steinn	10
 Efrikatlabrún	65.4969	-20.9592	brún	10
 Efrikinn	65.3462	-20.5890	brekka	10
-Efrikinn	64.6686	-21.3134	hæð	10
+Efrikinn	64.6688	-21.3132	hæð	10
 Efriklappir	65.6975	-18.3496	klettur	10
 Efriklauf	65.6325	-18.0816	skarð	10
 Efriklauf	66.2414	-16.3077	gil	10
@@ -3785,7 +3786,7 @@ Efrikriki	64.1235	-21.7800	bakki	10
 Efrikrókur	64.1370	-20.2913	bugða	10
 Efrikrókur	65.3414	-18.2696	krókur	10
 Efrikrókur	63.6489	-18.2585	krókur	10
-Efrikúla	64.9699	-22.6097	fjall	10
+Efrikúla	64.9706	-22.6110	fjall	10
 Efrilækir	64.1952	-21.6654	lækur	10
 Efrilágar	64.6078	-21.4517	laut	10
 Efrilaut	64.2249	-20.5219	laut	10
@@ -3816,12 +3817,12 @@ Efrimýri	65.8644	-17.9118	tún	10
 Efrimýri	66.1437	-17.1879	mýri	10
 Efrimýri	65.1620	-15.3220	mýri	10
 Efrinibba	65.1803	-21.0404	hóll	10
-Efrinibba	65.2172	-20.7899	hóll	10
+Efrinibba	65.2171	-20.7898	hóll	10
 Efrinibba	65.5044	-14.1655	klettur	10
 Efrinibba	64.9407	-14.1491	brún	10
 Efrinípa	66.0086	-17.6820	brún	10
 Efriós	64.2603	-20.3822	árós	10
-Efririndi	66.0663	-20.0857	hryggur	10
+Efririndi	66.0657	-20.0849	hryggur	10
 Efririndi	65.7825	-21.7171	geiri	10
 Efrirönd	65.6858	-17.8766	brekka	10
 Efriskák	66.0839	-16.3373	skógur	10
@@ -3842,7 +3843,7 @@ Efrisléttur (Svuntumýri)	65.6035	-24.3455	mýri	10
 Efrislitur	64.5815	-22.3595	sund	10
 Efrisneið	64.4709	-21.2663	engjastykki	10
 Efrisneið	64.5611	-21.5941	engjastykki	10
-Efrisneiðarhryggur	64.5614	-21.5957	hryggur	10
+Efrisneiðarhryggur	64.5603	-21.5996	hryggur	10
 Efristallur	64.7380	-20.8997	klettur	10
 Efristallur	65.6419	-19.4660	stallur	10
 Efristapi	65.2138	-21.6495	steinn	10
@@ -3924,7 +3925,7 @@ Efstaey	65.0228	-22.8491	eyja	10
 Efstaeyjarflaga	65.0238	-22.8483	eyja	10
 Efstaeyri	64.5430	-21.7097	eyri	10
 Efstaeyri	65.5342	-17.0236	engjastykki	10
-Efstafellstindur	64.4548	-15.3911	tindur	10
+Efstafellstindur	64.4547	-15.3904	tindur	10
 Efstafles	63.8882	-20.3594	graslendi	10
 Efstafles	63.8946	-20.3548	hvammur	10
 Efstaflöt	65.6761	-17.3534	tún	10
@@ -3934,8 +3935,8 @@ Efstahnúta	65.5712	-17.6845	hæð	10
 Efstahólf	63.8620	-20.8301	engjastykki	10
 Efstahorn	63.5371	-18.3578	graslendi	10
 Efstahraun	65.2126	-14.4331	skógur	10
-Efstahraun	65.6242	-14.4522	hæð	10
-Efstahraun	65.2251	-14.5939	hryggur	10
+Efstahraun	65.6241	-14.4520	hæð	10
+Efstahraun	65.2249	-14.5939	hryggur	10
 Efstahús	65.2094	-20.8217	mannvirkjaleifar - hús	10
 Efstahús	65.2058	-13.8000	mannvirkjaleifar - hús	10
 Efstahús	65.1273	-20.6500	mannvirkjaleifar - hús	10
@@ -3969,7 +3970,7 @@ Efstaskák	64.1424	-20.5590	engi	10
 Efstaskál	65.6285	-22.6010	skál	10
 Efstaskarð	66.1772	-21.7604	skarð	10
 Efstaskeið	65.5587	-18.0121	hjalli	10
-Efstasker	63.9482	-17.7037	hæð	10
+Efstasker	63.9492	-17.7019	hæð	10
 Efstasker	65.0431	-22.6371	sker	10
 Efstasker	65.6193	-20.3034	flúðir	10
 Efstastykki	65.1298	-13.7882	tún	10
@@ -3980,7 +3981,7 @@ Efstastykki	65.4554	-18.1537	tún	10
 Efstastykki	65.2965	-13.9132	stykki	10
 Efstasund	65.7502	-21.4035	mýri	10
 Efstatjörn	65.0361	-14.5703	tjörn	10
-Efstatorfa	64.2183	-20.2867	hóll	10
+Efstatorfa	64.2187	-20.2864	hóll	10
 Efstatún	65.9720	-17.3722	tún	10
 Efstatún	65.3840	-20.2181	tún	10
 Efstatunga	65.7252	-17.5544	spilda	10
@@ -4004,26 +4005,26 @@ Efsti-Einbúi	65.2056	-14.6686	klettur	10
 Efsti-Flötur	65.3606	-18.2539	tún	10
 Efsti-Geithúsaklettur	64.4041	-15.3500	klettur	10
 Efsti-Grænhöfði	65.6741	-17.9162	melur	10
-Efsti-Haugur	65.2643	-21.1021	hóll	10
+Efsti-Haugur	65.2643	-21.1018	hóll	10
 Efsti-Hjalli	64.4324	-15.2368	hjalli	10
 Efsti-Hjalli	64.4426	-15.2807	hjalli	10
 Efsti-Hjalli	66.0704	-18.6303	hjalli	10
 Efsti-Hnaggur	64.7935	-13.9606	sker	10
 Efsti-Hringur	64.9974	-13.9422	hvammur	10
 Efsti-Hringur	65.3605	-18.2874	graslendi	10
-Efsti-Hríshóll	65.2429	-14.3819	hóll	10
+Efsti-Hríshóll	65.2430	-14.3820	hóll	10
 Efsti-Hrúgustaðaklettur	65.4763	-14.2201	klettur	10
-Efsti-Múli	66.4506	-22.4257	fjall	10
+Efsti-Múli	66.4509	-22.4250	fjall	10
 Efsti-Mýrarhjalli	65.6290	-22.6120	hjalli	10
 Efsti-Norðureyjarhólmi	65.1468	-22.5167	hólmi	10
-Efsti-Ölvershóll	65.3691	-20.8900	hóll	10
+Efsti-Ölvershóll	65.3689	-20.8896	hóll	10
 Efsti-Sandhóll	63.8855	-20.4933	hóll	10
 Efsti-Sjónarhóll	65.9690	-18.1784	melur	10
 Efsti-Skipshylur	65.0974	-20.6253	hylur	10
 Efsti-Sláttur	65.4548	-18.1670	tún	10
 Efsti-Urðarfótur	65.8262	-17.8702	hryggur	10
-Efstiás	65.4911	-20.9649	ás	10
-Efstiás	65.7837	-18.1792	ás	10
+Efstiás	65.4909	-20.9650	ás	10
+Efstiás	65.7829	-18.1802	ás	10
 Efstibær	64.4641	-21.2218	mannvirkjaleifar - hús	10
 Efstibali	64.4696	-15.0458	laut	10
 Efstibás	64.7589	-21.5178	skorningur	10
@@ -4048,7 +4049,7 @@ Efstifoss	63.8726	-18.1048	foss	10
 Efstifoss	64.7336	-20.9220	foss	10
 Efstifoss	65.7519	-18.0549	foss	10
 Efstifoss	64.8457	-22.7166	foss	10
-Efstiheygarður	65.5764	-14.1070	hóll	10
+Efstiheygarður	65.5763	-14.1071	hóll	10
 Efstihjalli	66.0289	-18.2651	hjalli	10
 Efstihjalli	66.0626	-18.2774	hjalli	10
 Efstihjalli	66.4310	-22.9396	hjalli	10
@@ -4062,13 +4063,13 @@ Efstihjalli	65.3352	-14.4175	hjalli	10
 Efstihjalli	64.7998	-13.9459	hjalli	10
 Efstihjalli (Hæstihjalli)	66.0389	-22.3249	hjalli	10
 Efstihnaus	63.9779	-16.4860	hamar	10
-Efstihnaus	65.4223	-20.8643	hóll	10
+Efstihnaus	65.4223	-20.8647	hóll	10
 Efstihnaus	64.3631	-15.2391	skriða	10
 Efstihnúkur	63.8819	-21.5843	hraunborg	10
 Efstihöfði	64.1588	-16.0212	klettur	10
 Efstihöfði	63.5565	-19.6066	hæð	10
-Efstihóll	64.6517	-21.2350	hóll	10
-Efstihóll	65.7409	-19.2126	hóll	10
+Efstihóll	64.6519	-21.2354	hóll	10
+Efstihóll	65.7409	-19.2124	hóll	10
 Efstihóll	64.0444	-20.5390	hóll	10
 Efstihólmi	64.1625	-20.5613	hólmi	10
 Efstihólmi	65.3162	-22.2652	hólmi	10
@@ -4092,7 +4093,7 @@ Efstimelur	65.6026	-17.9708	melur	10
 Efstimelur	64.9699	-14.9745	melur	10
 Efstimelur	65.7346	-19.2327	melur	10
 Efstistallur	64.7971	-21.3064	hjalli	10
-Efstistallur	64.7351	-21.5504	stapi	10
+Efstistallur	64.7344	-21.5516	stapi	10
 Efstistallur	65.8880	-17.9413	stallur	10
 Efstistallur	65.8846	-17.9667	stallur	10
 Efstistapi	64.3157	-22.0237	holt	10
@@ -4109,7 +4110,7 @@ Efstu-Landamerkjalautir (Efstulautir)	66.0462	-22.3747	laut	10
 Efstu-Mýrar	65.4476	-21.8016	mýri	10
 Efstu-Útverk	64.1159	-20.4357	graslendi	10
 Efstubakkar	64.8698	-22.4534	bakki	10
-Efstubrúnarhóll	64.6606	-14.6306	hóll	10
+Efstubrúnarhóll	64.6603	-14.6307	hóll	10
 Efstubrúnarvað	63.7202	-19.7709	vað	10
 Efstudý	65.8580	-17.4396	lind	10
 Efstufitartagl	63.8654	-16.6200	engjastykki	10
@@ -4118,7 +4119,7 @@ Efstulautir	66.0462	-22.3747	laut	10
 Efti-Mýrarblettur	65.3822	-19.2153	tún	10
 Egðinn	64.1618	-21.8552	vík	10
 Egg	64.1783	-15.9810	klettur	10
-Egg	65.7610	-14.4277	tindur	10
+Egg	65.7597	-14.4271	tindur	10
 Egg	64.4179	-14.5653	brún	10
 Egg	66.0303	-18.9653	egg	10
 Egg	63.7570	-18.8636	egg	10
@@ -4134,8 +4135,8 @@ Eggeyri	65.6876	-21.3958	eyri	10
 Egghóll	65.5839	-20.2339	hóll	10
 Eggjabakkar	65.1400	-15.3690	bakki	10
 Eggjadalskjaftur	64.7721	-20.9692	dalsmynni	10
-Eggjahnúkur	65.3227	-14.5838	hnjúkur	10
-Eggjahóll	66.1018	-22.6585	hóll	10
+Eggjahnúkur	65.3229	-14.5846	hnjúkur	10
+Eggjahóll	66.1018	-22.6586	hóll	10
 Eggjaholt	66.0264	-16.5902	holt	10
 Eggjaklakkur	65.4588	-22.1378	sker	10
 Eggjalaut	65.8762	-17.4849	laut	10
@@ -4144,13 +4145,13 @@ Eggjanef	63.4477	-20.1843	höfði	10
 Eggjanef	63.3897	-20.3233	höfði	10
 Eggjapollur	64.9835	-23.3019	tjörn	10
 Eggjar	65.1126	-20.7526	brún	10
-Eggjar	63.4460	-20.2964	tindur	10
+Eggjar	63.4459	-20.2937	tindur	10
 Eggjar	64.9547	-22.6133	klettabelti	10
 Eggjar	63.6829	-19.5880	klettur	10
 Eggjar	64.0725	-20.0444	klettabelti	10
 Eggjar	64.0935	-20.2162	klettur	10
 Eggjar	64.0811	-17.4788	brún	10
-Eggjar	63.9528	-20.4157	hóll	10
+Eggjar	63.9529	-20.4159	hóll	10
 Eggjar	63.5166	-18.8122	brún	10
 Eggjar	63.6909	-19.4625	egg	10
 Eggjar	64.0657	-20.5146	klettabelti	10
@@ -4243,9 +4244,9 @@ Eilífsbrú	64.5823	-21.7277	mannvirkjaleifar - brú	10
 Eilífsdalskot	64.2944	-21.6647	mannvirkjaleifar - hús	10
 Eilífsgljúfur	64.1862	-19.8361	gljúfur	10
 Eilífshellir	64.4346	-14.8916	hellir	10
-Eilífshóll	64.2632	-21.6489	hóll	10
+Eilífshóll	64.2618	-21.6489	hóll	10
 Eilífsöxl	66.0761	-18.2417	hryggur	10
-Eilífstindur	64.2578	-21.6509	tindur	10
+Eilífstindur	64.2573	-21.6516	tindur	10
 Eilífur	66.0755	-18.2519	tindur	10
 Eima	63.8322	-21.6942	mannvirkjaleifar - hús	10
 Eimuból	63.8688	-21.6299	mannvirkjaleifar - hús	10
@@ -4256,7 +4257,7 @@ Eimuvarir	63.8317	-21.6956	fjara	10
 Einangur	63.9523	-17.7358	gljúfur	10
 Einangur	64.2816	-21.7012	foss	10
 Einangursbarð	65.5012	-20.9228	bakki	10
-Einangurshóll	64.2820	-15.2344	hóll	10
+Einangurshóll	64.2821	-15.2343	hóll	10
 Einangursholt	65.5014	-20.9184	holt	10
 Einarsbalar	65.0809	-13.6487	bali	10
 Einarsbeð	65.7832	-17.5844	spilda	10
@@ -4287,15 +4288,15 @@ Einarshaugur	63.4468	-18.9006	hóll	10
 Einarshellir	64.3315	-15.4159	hellir	10
 Einarshöfn	66.0358	-14.9280	lending	10
 Einarshóll	65.6362	-22.6766	hóll	10
-Einarshóll	64.2673	-15.4251	hóll	10
-Einarshóll	64.2587	-15.4592	hóll	10
-Einarshóll	64.2350	-15.5193	hóll	10
+Einarshóll	64.2674	-15.4249	hóll	10
+Einarshóll	64.2589	-15.4593	hóll	10
+Einarshóll	64.2345	-15.5197	hóll	10
 Einarshóll	65.5071	-18.2024	melur	10
 Einarshóll	63.8408	-20.9941	hóll	10
 Einarshóll	63.8381	-21.0030	hóll	10
-Einarshóll	64.7316	-21.4402	hóll	10
+Einarshóll	64.7315	-21.4405	hóll	10
 Einarshóll	65.0383	-13.8733	graslendi	10
-Einarshóll (Einishóll)	65.5663	-17.7239	hóll	10
+Einarshóll (Einishóll)	65.5661	-17.7239	hóll	10
 Einarshólmasker	65.3956	-22.7587	sker	10
 Einarshólmavað	65.8030	-21.7844	vað	10
 Einarshólmi	65.3964	-22.7586	hólmi	10
@@ -4313,18 +4314,18 @@ Einarskíll	66.0994	-16.8266	kíll	10
 Einarsklakkur	63.3697	-20.4127	sker	10
 Einarslón	64.7505	-23.8854	mannvirkjaleifar - hús	10
 Einarsmýri	64.2261	-21.7174	mýri	10
-Einarsnef	64.0594	-21.8690	hryggur	10
+Einarsnef	64.0604	-21.8664	hryggur	10
 Einarsnes	64.0519	-20.1689	graslendi	10
 Einarsnes (Framnes)	66.0206	-20.4304	nes	10
 Einarsnesskot	64.4685	-22.1484	mannvirkjaleifar - hús	10
 Einarssboði	65.1207	-22.5739	sker	10
 Einarssel	64.6923	-21.6667	mannvirkjaleifar - hús	10
 Einarssel	65.2257	-20.6934	sel	10
-Einarsselshólar	65.2330	-21.2202	hóll	10
+Einarsselshólar	65.2327	-21.2188	hóll	10
 Einarsselsvötn	65.2213	-21.1977	vatnasvæði	10
 Einarsskemma	63.6011	-18.3978	hellir	10
 Einarsstaðaás	66.2435	-16.3884	melur	10
-Einarsstaðaás	64.8336	-13.8654	ás	10
+Einarsstaðaás	64.8340	-13.8639	ás	10
 Einarsstaðabás	64.8322	-13.8668	lending	10
 Einarsstaðaflúð	64.8317	-13.8658	skerjaklasi	10
 Einarsstaðagarðslaug	65.7230	-17.3493	laug	10
@@ -4362,9 +4363,9 @@ Einarsvogsflaga	65.1721	-22.5516	sker	10
 Einarsvöllur	64.6841	-21.6391	tún	10
 Einarsvör	64.5881	-22.3562	vík	10
 Einarsvörðuholt	65.4801	-20.3896	holt	10
-Einbogi	64.1794	-20.5768	hóll	10
+Einbogi	64.1791	-20.5763	hóll	10
 Einbú	65.5445	-23.1570	sker	10
-Einbúaás	65.3132	-21.0181	ás	10
+Einbúaás	65.3133	-21.0184	ás	10
 Einbúabali	65.4218	-17.7616	bali	10
 Einbúablá	65.2629	-14.3846	mýri	10
 Einbúabolli	65.5619	-17.6760	bolli	10
@@ -4401,8 +4402,8 @@ Einbúahellir	65.9179	-16.5515	hellir	10
 Einbúahjalli	65.4542	-13.6822	hjalli	10
 Einbúahlíð	65.6531	-17.9041	hlíð	10
 Einbúahnjúkur	66.0906	-18.2592	hnjúkur	10
-Einbúahólar	63.9245	-20.4763	hóll	10
-Einbúahóll (Lænuhóll)	64.3060	-15.2379	hóll	10
+Einbúahólar	63.9247	-20.4758	hóll	10
+Einbúahóll (Lænuhóll)	64.3061	-15.2381	hóll	10
 Einbúaholt	65.3106	-21.0155	holt	10
 Einbúaholt	64.2225	-20.4892	holt	10
 Einbúahraun	64.2951	-15.1817	hraun	10
@@ -4460,7 +4461,7 @@ Einbúar	64.0114	-22.1477	klettur	10
 Einbúar	64.8730	-13.9710	steinn	10
 Einbúar	65.1707	-14.5579	steinn	10
 Einbúar	65.5646	-14.0814	klettur	10
-Einbúar	65.6830	-19.4658	hóll	10
+Einbúar	65.6830	-19.4667	hóll	10
 Einbúaskál	65.5951	-18.5688	skál	10
 Einbúasteinn	64.8344	-20.6365	steinn	10
 Einbúasteinn	65.7172	-19.1256	steinn	10
@@ -4635,125 +4636,125 @@ Einbúi	64.3182	-20.2875	hóll	10
 Einbúi	64.2273	-21.0679	klettur	10
 Einbúi	64.3603	-21.9639	steinn	10
 Einbúi	63.4489	-20.2610	klettur	10
-Einbúi	65.1712	-21.0191	hóll	10
-Einbúi	65.2063	-13.7482	hóll	10
+Einbúi	65.1713	-21.0190	hóll	10
+Einbúi	65.2067	-13.7484	hóll	10
 Einbúi	65.4777	-20.4996	hæð	10
-Einbúi	65.2388	-20.8828	hóll	10
-Einbúi	65.2005	-20.8314	hóll	10
-Einbúi	65.3401	-20.5864	hryggur	10
+Einbúi	65.2389	-20.8827	hóll	10
+Einbúi	65.2006	-20.8314	hóll	10
+Einbúi	65.3396	-20.5855	hryggur	10
 Einbúi	64.7784	-21.3309	klettur	10
-Einbúi	65.2781	-20.8921	hóll	10
-Einbúi	65.4266	-20.6379	hóll	10
-Einbúi	65.3497	-20.7520	hóll	10
+Einbúi	65.2782	-20.8924	hóll	10
+Einbúi	65.4266	-20.6378	hóll	10
+Einbúi	65.3497	-20.7518	hóll	10
 Einbúi	64.5900	-21.6878	holt	10
 Einbúi	64.5790	-21.7290	holt	10
-Einbúi	65.2428	-20.6349	hóll	10
-Einbúi	65.3769	-20.7520	hóll	10
-Einbúi	65.2482	-20.6861	hóll	10
-Einbúi	65.2638	-20.6488	hóll	10
-Einbúi	64.3269	-20.1400	hóll	10
-Einbúi	64.5992	-21.5439	ás	10
+Einbúi	65.2428	-20.6348	hóll	10
+Einbúi	65.3769	-20.7521	hóll	10
+Einbúi	65.2482	-20.6862	hóll	10
+Einbúi	65.2640	-20.6488	hóll	10
+Einbúi	64.3269	-20.1403	hóll	10
+Einbúi	64.5991	-21.5444	ás	10
 Einbúi	65.6203	-22.6699	klettur	10
-Einbúi	64.3024	-20.2405	hóll	10
-Einbúi	64.1700	-20.5427	hóll	10
+Einbúi	64.3021	-20.2408	hóll	10
+Einbúi	64.1702	-20.5431	hóll	10
 Einbúi	64.3090	-20.3213	hóll	10
-Einbúi	64.2733	-20.4014	hóll	10
+Einbúi	64.2734	-20.4012	hóll	10
 Einbúi	64.0982	-20.5222	hóll	10
-Einbúi	64.1734	-20.4690	hóll	10
-Einbúi	64.2090	-20.5215	hóll	10
+Einbúi	64.1732	-20.4691	hóll	10
+Einbúi	64.2091	-20.5211	hóll	10
 Einbúi	64.1779	-20.3341	holt	10
 Einbúi	65.7114	-14.8270	höfði	10
-Einbúi	64.2522	-20.2521	hóll	10
-Einbúi	63.9647	-20.1944	hóll	10
+Einbúi	64.2521	-20.2520	hóll	10
+Einbúi	63.9645	-20.1944	hóll	10
 Einbúi	64.0196	-20.1311	klettur	10
 Einbúi	64.9757	-22.6131	klettur	10
 Einbúi	64.0905	-20.6781	holt	10
 Einbúi	64.0544	-20.6870	hóll	10
-Einbúi	64.0252	-20.1770	hóll	10
-Einbúi	65.2374	-20.7623	hóll	10
+Einbúi	64.0253	-20.1772	hóll	10
+Einbúi	65.2375	-20.7624	hóll	10
 Einbúi	65.5682	-20.9334	klettur	10
 Einbúi	65.6031	-20.8876	klettur	10
-Einbúi	65.4035	-21.0246	hóll	10
-Einbúi	65.1233	-21.0531	hóll	10
+Einbúi	65.4033	-21.0244	hóll	10
+Einbúi	65.1232	-21.0532	hóll	10
 Einbúi	64.9060	-13.6436	sker	10
 Einbúi	65.3062	-20.9149	hóll	10
-Einbúi	65.4347	-20.9703	hæð	10
-Einbúi	65.4331	-20.9561	hæð	10
-Einbúi	65.0663	-21.0458	hóll	10
+Einbúi	65.4347	-20.9704	hæð	10
+Einbúi	65.4332	-20.9562	hæð	10
+Einbúi	65.0662	-21.0455	hóll	10
 Einbúi	64.7456	-21.4508	holt	10
 Einbúi	65.6384	-20.6343	klettur	10
-Einbúi	65.1598	-20.8094	hóll	10
+Einbúi	65.1596	-20.8090	hóll	10
 Einbúi	65.3325	-21.0145	hóll	10
 Einbúi	64.7919	-21.1187	klettur	10
-Einbúi	65.3366	-21.0635	hóll	10
+Einbúi	65.3363	-21.0633	hóll	10
 Einbúi	65.2750	-20.8672	holt	10
 Einbúi	65.3241	-20.6676	hóll	10
 Einbúi	65.5090	-20.6583	klettur	10
-Einbúi	65.2559	-20.8874	hóll	10
-Einbúi	65.1543	-20.7033	hóll	10
-Einbúi	65.4658	-20.7083	hóll	10
+Einbúi	65.2561	-20.8882	hóll	10
+Einbúi	65.1540	-20.7037	hóll	10
+Einbúi	65.4658	-20.7079	hóll	10
 Einbúi	65.4642	-20.6853	klettur	10
 Einbúi	65.2895	-20.9019	klettur	10
-Einbúi	65.1332	-20.6748	hnjúkur	10
+Einbúi	65.1333	-20.6744	hnjúkur	10
 Einbúi	65.5252	-20.6856	klettur	10
 Einbúi	65.4080	-20.7194	klif	10
-Einbúi	65.6589	-20.7533	hóll	10
+Einbúi	65.6588	-20.7533	hóll	10
 Einbúi	65.4358	-20.6746	klettur	10
-Einbúi	65.6104	-20.7565	hóll	10
+Einbúi	65.6105	-20.7563	hóll	10
 Einbúi	65.5293	-20.6444	klettur	10
 Einbúi	65.4909	-20.6959	hóll	10
-Einbúi	64.8879	-14.6867	hóll	10
+Einbúi	64.8879	-14.6869	hóll	10
 Einbúi	65.1848	-22.4223	holt	10
 Einbúi	65.3083	-14.3281	klettur	10
 Einbúi	65.3631	-14.3815	klettur	10
 Einbúi	65.9898	-15.1861	steinn	10
 Einbúi	64.0743	-20.2539	hóll	10
-Einbúi	65.2525	-21.1581	hóll	10
+Einbúi	65.2526	-21.1574	hóll	10
 Einbúi	65.7718	-20.2639	klettur	10
-Einbúi	64.1116	-19.1477	hóll	10
-Einbúi	64.6908	-21.0949	hóll	10
+Einbúi	64.1119	-19.1476	hóll	10
+Einbúi	64.6907	-21.0947	hóll	10
 Einbúi	65.0990	-22.3731	sker	10
-Einbúi	64.5224	-21.1824	ás	10
-Einbúi	64.0042	-20.8970	hóll	10
-Einbúi	64.1261	-16.0529	hóll	10
-Einbúi	63.9800	-20.3046	hóll	10
+Einbúi	64.5225	-21.1819	ás	10
+Einbúi	64.0041	-20.8967	hóll	10
+Einbúi	64.1262	-16.0530	hóll	10
+Einbúi	63.9803	-20.3046	hóll	10
 Einbúi	64.5558	-21.7329	holt	10
-Einbúi	65.3395	-20.8510	hóll	10
+Einbúi	65.3394	-20.8518	hóll	10
 Einbúi	64.2285	-20.6136	holt	10
-Einbúi	65.2239	-21.0262	hóll	10
-Einbúi	64.2034	-20.4585	hóll	10
-Einbúi	63.9926	-21.1417	hóll	10
+Einbúi	65.2239	-21.0258	hóll	10
+Einbúi	64.2033	-20.4589	hóll	10
+Einbúi	63.9928	-21.1420	hóll	10
 Einbúi	65.5238	-20.9611	klettur	10
-Einbúi	64.1522	-20.4867	hóll	10
+Einbúi	64.1524	-20.4865	hóll	10
 Einbúi	65.6278	-22.6375	steinn	10
-Einbúi	64.1711	-20.3875	hóll	10
+Einbúi	64.1712	-20.3871	hóll	10
 Einbúi	65.5336	-22.5710	klettur	10
 Einbúi	66.0803	-19.1142	hóll	10
 Einbúi	65.1941	-14.4851	klettur	10
 Einbúi	64.1886	-20.4642	mói	10
-Einbúi	65.2035	-21.0210	hóll	10
+Einbúi	65.2033	-21.0209	hóll	10
 Einbúi	64.5490	-21.8005	klettur	10
-Einbúi	64.3085	-15.2346	hóll	10
+Einbúi	64.3086	-15.2349	hóll	10
 Einbúi	65.3904	-20.8730	hamar	10
-Einbúi	65.4182	-20.7760	hóll	10
+Einbúi	65.4182	-20.7763	hóll	10
 Einbúi	64.1063	-19.9674	skógur	10
-Einbúi	65.7314	-17.2659	hóll	10
-Einbúi	64.0673	-20.0583	hóll	10
+Einbúi	65.7314	-17.2654	hóll	10
+Einbúi	64.0673	-20.0584	hóll	10
 Einbúi	65.4869	-18.1023	klettabelti	10
 Einbúi	65.0872	-22.5019	holt	10
 Einbúi	64.0700	-20.2095	holt	10
-Einbúi	64.6610	-21.2927	hóll	10
+Einbúi	64.6611	-21.2924	hóll	10
 Einbúi	64.4567	-21.2225	klettur	10
 Einbúi	64.4709	-21.3647	holt	10
-Einbúi	64.3400	-14.9125	höfði	10
-Einbúi	64.2837	-15.1431	hóll	10
+Einbúi	64.3401	-14.9125	höfði	10
+Einbúi	64.2838	-15.1434	hóll	10
 Einbúi	64.2846	-15.2120	hóll	10
 Einbúi	64.2962	-15.1839	hóll	10
 Einbúi	64.3668	-15.4066	klettur	10
-Einbúi	64.3000	-15.4815	hóll	10
+Einbúi	64.3003	-15.4815	hóll	10
 Einbúi	64.7444	-21.5492	klettur	10
 Einbúi	64.7606	-21.3290	klettur	10
-Einbúi	66.0089	-17.2838	hnjúkur	10
+Einbúi	66.0087	-17.2842	hnjúkur	10
 Einbúi	65.4909	-17.2774	holt	10
 Einbúi	66.0040	-17.3798	holt	10
 Einbúi	65.3022	-14.5559	klettur	10
@@ -4765,15 +4766,15 @@ Einbúi	64.8353	-13.8129	klettur	10
 Einbúi	65.9362	-23.5369	steinn	10
 Einbúi	64.7149	-21.4387	klettur	10
 Einbúi	65.0336	-22.7768	holt	10
-Einbúi	64.7654	-21.4736	hóll	10
-Einbúi	64.8927	-23.7552	hryggur	10
+Einbúi	64.7653	-21.4735	hóll	10
+Einbúi	64.8926	-23.7551	hryggur	10
 Einbúi	65.8361	-23.1800	steinn	10
 Einbúi	65.8450	-23.4153	hagi	10
-Einbúi	64.2382	-21.3970	hóll	10
+Einbúi	64.2381	-21.3977	hóll	10
 Einbúi	65.1620	-14.5342	klettur	10
-Einbúi	64.2108	-21.5178	hóll	10
-Einbúi	64.0916	-21.6549	hóll	10
-Einbúi	64.9161	-21.3098	stapi	10
+Einbúi	64.2106	-21.5176	hóll	10
+Einbúi	64.0914	-21.6551	hóll	10
+Einbúi	64.9159	-21.3097	stapi	10
 Einbúi	65.8937	-18.4563	hóll	10
 Einbúi	65.0843	-14.5904	hóll	10
 Einbúi	66.0341	-16.6079	klettur	10
@@ -4795,23 +4796,23 @@ Einbúi	65.0248	-14.5911	melur	10
 Einbúi	65.2867	-14.5137	klettur	10
 Einbúi	63.9783	-22.3634	hóll	10
 Einbúi	63.8787	-22.3116	klettur	10
-Einbúi	65.3240	-15.9363	hóll	10
+Einbúi	65.3239	-15.9366	hóll	10
 Einbúi	65.5984	-14.4648	klettur	10
 Einbúi	66.0822	-17.2981	klettur	10
-Einbúi	65.4849	-21.8451	hóll	10
-Einbúi	65.2642	-14.3859	hóll	10
+Einbúi	65.4849	-21.8455	hóll	10
+Einbúi	65.2640	-14.3856	hóll	10
 Einbúi	64.7481	-21.5315	steinn	10
 Einbúi	63.6998	-19.5295	hæð	10
 Einbúi	65.2109	-14.4537	holt	10
 Einbúi	65.2167	-14.4243	holt	10
 Einbúi	65.5612	-17.6755	hóll	10
 Einbúi	64.9256	-21.1133	steinn	10
-Einbúi	65.4245	-17.7618	hóll	10
+Einbúi	65.4244	-17.7619	hóll	10
 Einbúi	64.9347	-15.0534	klettur	10
 Einbúi	64.9582	-15.1740	klettur	10
 Einbúi	64.9672	-15.1500	klettur	10
 Einbúi	65.7516	-19.1939	melur	10
-Einbúi	65.7512	-19.2234	hóll	10
+Einbúi	65.7510	-19.2235	hóll	10
 Einbúi	64.9764	-13.8820	klettur	10
 Einbúi	64.6628	-22.2651	holt	10
 Einbúi	65.8098	-18.5833	klettur	10
@@ -4819,13 +4820,13 @@ Einbúi	65.9073	-18.5019	klettur	10
 Einbúi	65.4624	-22.3937	sker	10
 Einbúi	64.9927	-15.0529	klettur	10
 Einbúi	65.6848	-17.5730	hóll	10
-Einbúi	65.7628	-19.1683	hóll	10
+Einbúi	65.7631	-19.1681	hóll	10
 Einbúi	65.3791	-13.7951	klettur	10
 Einbúi	65.2345	-13.8395	klettur	10
 Einbúi	65.1779	-22.6355	holt	10
 Einbúi	65.3785	-13.9216	klettur	10
 Einbúi	65.3882	-20.2027	bjarg	10
-Einbúi	65.0240	-22.7559	hóll	10
+Einbúi	65.0239	-22.7557	hóll	10
 Einbúi	64.9961	-22.9102	stapi	10
 Einbúi	65.3893	-13.7611	klettur	10
 Einbúi	65.7992	-17.9173	mannvirkjaleifar - hús	10
@@ -4833,7 +4834,7 @@ Einbúi	65.6526	-17.9011	klettur	10
 Einbúi	64.9553	-21.6405	hæð	10
 Einbúi	64.9033	-21.5743	klettur	10
 Einbúi	65.5040	-13.7219	hóll	10
-Einbúi	64.8432	-21.2709	hóll	10
+Einbúi	64.8432	-21.2708	hóll	10
 Einbúi	64.8347	-21.2453	steinn	10
 Einbúi	65.4542	-13.6826	steinn	10
 Einbúi	64.8513	-14.1886	klif	10
@@ -4846,7 +4847,7 @@ Einbúi	64.9316	-13.6976	alda	10
 Einbúi	65.0198	-14.2761	klettur	10
 Einbúi	63.8527	-20.9631	klettur	10
 Einbúi	65.8634	-17.9177	skógur	10
-Einbúi	65.9288	-17.2856	hóll	10
+Einbúi	65.9287	-17.2854	hóll	10
 Einbúi	63.8903	-21.1254	klettur	10
 Einbúi	64.7727	-14.4582	klettur	10
 Einbúi	64.7583	-14.4811	bjarg	10
@@ -4874,19 +4875,19 @@ Einbúi	65.0014	-13.9356	klettur	10
 Einbúi	65.4951	-20.3259	klettur	10
 Einbúi	65.5842	-20.1286	klettur	10
 Einbúi	65.3234	-21.8557	bakki	10
-Einbúi	64.0024	-20.7663	hóll	10
+Einbúi	64.0022	-20.7661	hóll	10
 Einbúi	65.2845	-22.3259	klettur	10
 Einbúi	65.4906	-14.6198	klettur	10
 Einbúi	65.3437	-22.0105	klettur	10
 Einbúi	64.8628	-14.4160	klettur	10
 Einbúi	65.3272	-21.7336	klettur	10
 Einbúi	63.7329	-20.0883	hóll	10
-Einbúi	65.1697	-21.8906	hóll	10
+Einbúi	65.1698	-21.8911	hóll	10
 Einbúi	65.1548	-21.9023	hóll	10
-Einbúi	65.1848	-21.2949	hóll	10
+Einbúi	65.1847	-21.2949	hóll	10
 Einbúi	65.3128	-18.2827	klettur	10
-Einbúi	63.8924	-20.2798	hóll	10
-Einbúi	63.9048	-20.2684	hóll	10
+Einbúi	63.8925	-20.2796	hóll	10
+Einbúi	63.9049	-20.2684	hóll	10
 Einbúi	65.5792	-14.5513	klettur	10
 Einbúi	65.4478	-14.3449	klettur	10
 Einbúi	65.7332	-17.3671	holt	10
@@ -4900,40 +4901,40 @@ Einbúi	64.0116	-20.1654	hóll	10
 Einbúi	64.1679	-20.2158	holt	10
 Einbúi	64.0979	-20.3338	klettur	10
 Einbúi	65.7575	-17.6181	steinn	10
-Einbúi	64.2575	-20.2197	ás	10
+Einbúi	64.2573	-20.2198	ás	10
 Einbúi	64.1212	-20.3276	klettur	10
 Einbúi	65.7817	-18.0461	klettabelti	10
 Einbúi	65.0691	-21.7537	hóll	10
 Einbúi	64.1436	-20.2918	klettur	10
-Einbúi	64.3084	-20.1361	hóll	10
+Einbúi	64.3082	-20.1361	hóll	10
 Einbúi	64.1813	-20.1322	holt	10
 Einbúi	64.1369	-21.1069	hóll	10
 Einbúi	64.1093	-21.8483	hóll	10
 Einbúi	64.1882	-20.2657	klettur	10
-Einbúi	64.1678	-20.2733	hóll	10
+Einbúi	64.1678	-20.2736	hóll	10
 Einbúi	64.1955	-20.2710	hóll	10
-Einbúi	64.1869	-20.2628	hnjúkur	10
+Einbúi	64.1870	-20.2631	hnjúkur	10
 Einbúi	63.9826	-20.5638	klettur	10
 Einbúi	65.0656	-14.9567	steinn	10
-Einbúi	64.0977	-20.4358	hóll	10
-Einbúi	64.0918	-20.4561	hóll	10
+Einbúi	64.0975	-20.4360	hóll	10
+Einbúi	64.0918	-20.4560	hóll	10
 Einbúi	64.1899	-20.2121	hóll	10
 Einbúi	64.0491	-20.5704	klettur	10
 Einbúi	64.1118	-20.4068	hóll	10
 Einbúi	64.0964	-20.3908	hóll	10
 Einbúi	65.5284	-20.1306	klettur	10
 Einbúi	65.0808	-22.4398	holt	10
-Einbúi	64.0560	-20.9500	hóll	10
+Einbúi	64.0561	-20.9499	hóll	10
 Einbúi	65.5805	-14.0344	klettur	10
-Einbúi	64.0677	-20.9586	hóll	10
-Einbúi	64.0427	-20.9182	hóll	10
-Einbúi	64.0612	-20.9371	hóll	10
+Einbúi	64.0677	-20.9583	hóll	10
+Einbúi	64.0425	-20.9181	hóll	10
+Einbúi	64.0612	-20.9368	hóll	10
 Einbúi	64.6898	-21.4906	klettur	10
 Einbúi	64.6942	-21.5491	holt	10
-Einbúi	64.0627	-20.7400	hóll	10
-Einbúi	64.1093	-20.6919	hóll	10
+Einbúi	64.0626	-20.7402	hóll	10
+Einbúi	64.1094	-20.6919	hóll	10
 Einbúi	64.1770	-20.6181	holt	10
-Einbúi	64.0758	-20.7870	hóll	10
+Einbúi	64.0758	-20.7874	hóll	10
 Einbúi	64.6991	-21.5055	holt	10
 Einbúi	64.6526	-21.6535	hóll	10
 Einbúi	63.6613	-18.2722	hóll	10
@@ -4962,16 +4963,16 @@ Einbúi	64.9976	-13.6078	klettabelti	10
 Einbúi	65.0353	-13.6188	klettur	10
 Einbúi	65.0163	-15.5576	steinn	10
 Einbúi	65.1421	-22.1767	holt	10
-Einbúi	65.4881	-19.3709	hóll	10
+Einbúi	65.4880	-19.3704	hóll	10
 Einbúi	65.4663	-19.3213	hóll	10
-Einbúi	65.4175	-19.2816	hóll	10
+Einbúi	65.4173	-19.2815	hóll	10
 Einbúi	65.4429	-19.2539	hóll	10
 Einbúi	65.4230	-19.2199	hóll	10
-Einbúi	65.4120	-19.2791	hóll	10
+Einbúi	65.4121	-19.2791	hóll	10
 Einbúi	65.0519	-13.9230	klettur	10
 Einbúi	65.2905	-13.9461	klettur	10
-Einbúi	65.3796	-19.1586	hóll	10
-Einbúi	65.3586	-19.1909	hóll	10
+Einbúi	65.3797	-19.1587	hóll	10
+Einbúi	65.3583	-19.1909	hóll	10
 Einbúi	65.6978	-19.4508	klettur	10
 Einbúi	65.6529	-19.4399	hóll	10
 Einbúi	65.6544	-19.4682	holt	10
@@ -4989,12 +4990,12 @@ Einbúi (Háimelur)	65.6778	-18.4167	hóll	10
 Einbúi (Rjúpnaklettur)	65.4141	-21.8103	klettur	10
 Einbúi (Sauðafoss)	63.6137	-19.9700	foss	10
 Einbúi (Síðumúlaeinbúi)	64.7511	-21.1687	klettur	10
-Einbúi (Skilhraun)	65.2372	-14.4308	hóll	10
+Einbúi (Skilhraun)	65.2372	-14.4313	hóll	10
 Einbúi (Steindórsstaðaeinbúi)	64.6237	-21.2336	hóll	10
 Einbúinn	65.3213	-18.2277	klettur	10
 Einbúinn	65.4308	-18.4001	hóll	10
-Einbúinn (Einbúi)	63.9926	-21.1417	hóll	10
-Eindrangur (Baulhóll)	63.8274	-18.0557	hóll	10
+Einbúinn (Einbúi)	63.9928	-21.1420	hóll	10
+Eindrangur (Baulhóll)	63.8274	-18.0555	hóll	10
 Einfætingstjörn	64.5136	-22.1100	tjörn	10
 Einfararholtsþúfa	64.0477	-20.3647	hóll	10
 Eingelsás	64.9416	-13.6812	alda	10
@@ -5004,14 +5005,14 @@ Einhamarsrjóður	65.6769	-23.2407	rjóður	10
 Einhöfði	66.3994	-15.9153	höfði	10
 Einhöfði	66.4033	-15.9500	höfði	10
 Einhöfði	65.0563	-13.9407	klöpp	10
-Einhóll	65.0354	-21.5732	hóll	10
-Einhóll	64.4643	-21.3767	hóll	10
-Einhóll	66.2315	-16.3800	hæð	10
-Einhóll	65.5352	-17.6583	hóll	10
-Einhóll	65.9114	-18.1556	hóll	10
+Einhóll	65.0353	-21.5728	hóll	10
+Einhóll	64.4641	-21.3769	hóll	10
+Einhóll	66.2316	-16.3792	hæð	10
+Einhóll	65.5354	-17.6585	hóll	10
+Einhóll	65.9113	-18.1552	hóll	10
 Einhólseyri	64.4651	-21.3779	eyri	10
 Einholt	65.3488	-20.8265	holt	10
-Einholt	65.0861	-14.6095	hæð	10
+Einholt	65.0861	-14.6097	hæð	10
 Einholt	64.8326	-13.8661	mannvirkjaleifar - hús	10
 Einholtsboði	64.2247	-15.2282	boði	10
 Einholtshólmar	64.2782	-15.4204	hólmi	10
@@ -5032,15 +5033,15 @@ Einiberjagren	64.2789	-21.0085	skúti	10
 Einiberjahæðir	64.2812	-20.9958	hæð	10
 Einiberjahamar	65.1827	-22.3878	klettur	10
 Einiberjahólar	63.9629	-22.3066	hóll	10
-Einiberjahóll	64.7838	-21.2820	hóll	10
-Einiberjahóll	64.7790	-21.4443	hóll	10
-Einiberjahóll	63.9845	-22.2066	hóll	10
+Einiberjahóll	64.7838	-21.2823	hóll	10
+Einiberjahóll	64.7785	-21.4455	hóll	10
+Einiberjahóll	63.9842	-22.2079	hóll	10
 Einiberjahóll	63.8467	-22.5932	hóll	10
 Einiberjahóll (Marknef)	63.5396	-18.4024	hóll	10
 Einiberjatangi	65.0391	-14.8443	nes	10
 Einibjarg	65.8536	-17.4149	klettur	10
 Einidrangur	63.4568	-20.6173	sker	10
-Einifell	64.7105	-21.5707	fell	10
+Einifell	64.7108	-21.5711	fell	10
 Einihilla	64.9701	-13.8581	sylla	10
 Einihlíð	64.8357	-13.8816	mannvirkjaleifar - hús	10
 Einihlíðargafl	64.0384	-21.8119	öxl	10
@@ -5049,12 +5050,12 @@ Einir	63.8793	-20.1928	klettur	10
 Einireykir	65.4435	-22.1908	hver	10
 Einirhóll	65.4996	-17.7708	melur	10
 Einirkinn	64.9315	-15.0236	brekka	10
-Einirshóll	64.2990	-20.1462	hóll	10
+Einirshóll	64.2993	-20.1456	hóll	10
 Einisdalshraun	63.8356	-22.4567	hraun	10
 Einisdalur	63.8361	-22.4595	dalur	10
 Einisey	65.1121	-22.6332	eyja	10
 Einishóll	65.6984	-18.3086	hóll	10
-Einishóll	65.5663	-17.7239	hóll	10
+Einishóll	65.5661	-17.7239	hóll	10
 Einishólslág	65.5654	-17.7250	lág	10
 Einisholt	65.5910	-20.2450	holt	10
 Einisklapparbolli	65.7823	-18.0469	bolli	10
@@ -5075,7 +5076,7 @@ Einstæðingar (Eikurnar)	65.0632	-14.8539	lundur	10
 Einstæðingur	64.1254	-16.1486	klettur	10
 Einstæðingur	64.8993	-20.6027	steinn	10
 Einstæðingur	64.1654	-15.8574	graslendi	10
-Einstakaborg	64.6834	-21.0486	hóll	10
+Einstakaborg	64.6834	-21.0482	hóll	10
 Einstakaborg	65.6888	-18.0333	klöpp	10
 Einstakaborg	65.6137	-23.7135	klettur	10
 Einstakaeyri	65.7311	-21.7037	eyri	10
@@ -5120,17 +5121,17 @@ Einstakihöfði	65.2198	-14.4172	melur	10
 Einstakihóll	65.7622	-19.3394	hóll	10
 Einstakihóll	65.4722	-18.2287	hóll	10
 Einstakihóll	65.8028	-19.6754	hóll	10
-Einstakihóll	65.3094	-20.8702	hóll	10
-Einstakihóll	65.2878	-20.9609	hóll	10
-Einstakihóll	65.0909	-20.7426	hóll	10
-Einstakihóll	66.0407	-17.3169	hóll	10
-Einstakihóll	65.3021	-20.8110	hóll	10
+Einstakihóll	65.3092	-20.8703	hóll	10
+Einstakihóll	65.2878	-20.9606	hóll	10
+Einstakihóll	65.0910	-20.7427	hóll	10
+Einstakihóll	66.0408	-17.3165	hóll	10
+Einstakihóll	65.3019	-20.8106	hóll	10
 Einstakihóll	65.3204	-14.4305	hóll	10
-Einstakihóll	65.7028	-17.5672	hóll	10
-Einstakihóll	65.7797	-17.9353	hóll	10
-Einstakihóll	65.7841	-17.8895	hóll	10
+Einstakihóll	65.7026	-17.5674	hóll	10
+Einstakihóll	65.7794	-17.9354	hóll	10
+Einstakihóll	65.7842	-17.8887	hóll	10
 Einstakihóll	65.7503	-17.8664	hóll	10
-Einstakihóll	66.1681	-17.1825	hóll	10
+Einstakihóll	66.1673	-17.1819	hóll	10
 Einstakiklettur	63.8801	-16.6085	klettur	10
 Einstakiklettur	65.1854	-14.6300	klettur	10
 Einstakiklettur	65.6305	-17.9775	klettabelti	10
@@ -5185,7 +5186,7 @@ Einvígi	65.6982	-23.6222	tindur	10
 Einvígið (Vígi)	63.8150	-20.0522	klettabelti	10
 Einvígisfoss	65.2815	-20.2010	foss	10
 Einvígisgjóta	65.6964	-23.6245	gjóta	10
-Einvörðuás	64.2734	-20.4644	ás	10
+Einvörðuás	64.2735	-20.4642	ás	10
 Eiríksbær	65.0882	-22.5049	mannvirkjaleifar - hús	10
 Eiríksbakkahylur	64.0862	-20.4744	hylur	10
 Eiríksbali	63.5758	-18.1266	bali	10
@@ -5209,8 +5210,8 @@ Eiríkshnjúkur	65.6792	-18.8043	hnjúkur	10
 Eiríkshöfðanes (Eiríkshöfði)	65.5699	-19.3776	bakki	10
 Eiríkshöfði	64.1950	-20.1116	holt	10
 Eiríkshöfði	65.5699	-19.3776	bakki	10
-Eiríkshóll	65.0257	-22.2609	hóll	10
-Eiríkshóll	64.1154	-21.5683	hóll	10
+Eiríkshóll	65.0255	-22.2611	hóll	10
+Eiríkshóll	64.1156	-21.5682	hóll	10
 Eiríkshólmi	64.2123	-15.6858	eyri	10
 Eiríkshylur	64.0577	-20.3778	hylur	10
 Eiríksker	65.3558	-14.4119	tún	10
@@ -5268,28 +5269,28 @@ Eiríksvöllur	64.6179	-21.6598	tún	10
 Eiríksvöllur	64.7453	-21.4592	tún	10
 Eiríksvöllur	64.9476	-23.3698	graslendi	10
 Eiríksvöllur (Eyrisvellir)	65.1858	-22.2769	tún	10
-Eiríkur	65.2344	-20.7927	hóll	10
+Eiríkur	65.2343	-20.7926	hóll	10
 Eiríkur	65.7813	-19.2483	steinn	10
 Eirkvörn	65.1931	-21.6762	hylur	10
 Eirnýjarhaugur	66.0047	-21.6134	hóll	10
 Eistu	65.9706	-18.2241	sker	10
-Eistu	65.9099	-18.0614	hóll	10
+Eistu	65.9096	-18.0611	hóll	10
 Eistun	66.0170	-18.4110	sker	10
 Eitra	63.5588	-19.7866	mannvirkjaleifar - hús	10
 Eitra	63.4918	-19.2784	mýri	10
 Eitraðaholt	64.9499	-21.6039	holt	10
 Eitraðihnúkur	65.5129	-23.4873	hnjúkur	10
 Eiturgrjót	64.9084	-14.5733	klettur	10
-Eiturhæð	64.5919	-21.2377	hæð	10
-Eiturhólar	64.3322	-20.3135	hóll	10
-Eiturhóll	64.2967	-20.5068	hóll	10
-Eiturhóll	64.0110	-17.5990	hóll	10
-Eiturhóll	63.9641	-21.5096	hóll	10
+Eiturhæð	64.5919	-21.2378	hæð	10
+Eiturhólar	64.3319	-20.3144	hóll	10
+Eiturhóll	64.2966	-20.5067	hóll	10
+Eiturhóll	64.0109	-17.5994	hóll	10
+Eiturhóll	63.9639	-21.5096	hóll	10
 Eiturhóll	64.1301	-21.4122	hóll	10
-Eiturhóll	64.0155	-20.6779	hóll	10
+Eiturhóll	64.0161	-20.6764	hóll	10
 Eiturhryggur	64.8659	-14.2010	hryggur	10
 Eiturklauf	64.1489	-20.1036	skarð	10
-Eiturklaufarás	64.1492	-20.1014	ás	10
+Eiturklaufarás	64.1489	-20.1011	ás	10
 Eiturklettar	64.1566	-21.8453	klettur	10
 Eiturklettur	64.9312	-14.7127	klettur	10
 Eiturmelar	65.2883	-14.6528	melur	10
@@ -5306,8 +5307,8 @@ Ekisund	65.5153	-14.2944	mýri	10
 Ekisund	65.2619	-14.4854	votlendi	10
 Ekisund	65.5560	-14.2827	drag	10
 Ekisund	65.3759	-14.2998	flói	10
-Ekisundsás	65.5555	-14.2814	ás	10
-Ekjuhóll	64.3007	-15.2240	hóll	10
+Ekisundsás	65.5549	-14.2820	ás	10
+Ekjuhóll	64.3009	-15.2235	hóll	10
 Ekjusundstjörn	65.4280	-14.2800	tjörn	10
 Ekkja	65.6446	-20.7591	holt	10
 Ekkjufellsbeitarhús	65.2867	-14.4529	mannvirkjaleifar - hús	10
@@ -5356,7 +5357,7 @@ Ekrubarð	63.9053	-16.5931	brún	10
 Ekrubotn	64.3428	-15.4595	graslendi	10
 Ekrubrekka	65.1948	-22.4507	brekka	10
 Ekruhamar	65.2974	-14.3484	hamar	10
-Ekruhöfði	65.4974	-21.9820	höfði	10
+Ekruhöfði	65.4971	-21.9818	höfði	10
 Ekruholt	65.2983	-14.3446	holt	10
 Ekruholt	65.1795	-22.4184	holt	10
 Ekruhorn	65.4033	-21.9366	nes	10
@@ -5410,7 +5411,7 @@ Eldhamrahorn	64.9048	-23.2873	klettur	10
 Eldhamrar	64.9037	-23.2842	hamar	10
 Eldhamrar	65.4883	-21.8960	hamar	10
 Eldhamraskál	64.9046	-23.2829	skál	10
-Eldhóll	64.0120	-21.1863	hóll	10
+Eldhóll	64.0121	-21.1864	hóll	10
 Eldhólshver	64.0112	-21.1860	hver	10
 Eldhús (Reykhús)	65.5472	-19.3750	mannvirkjaleifar - hús	10
 Eldhúsbakki	65.3657	-21.8530	engi	10
@@ -5418,7 +5419,7 @@ Eldhúsbrekka	64.8259	-14.2098	brekka	10
 Eldhúsflöt	65.5407	-22.0492	tún	10
 Eldhúsgjót	64.8258	-14.2115	gil	10
 Eldhúsgluggsholt	66.0970	-16.8653	holt	10
-Eldhúshóll	65.1705	-14.5938	hóll	10
+Eldhúshóll	65.1705	-14.5940	hóll	10
 Eldhúshóll	65.1966	-14.5447	hóll	10
 Eldhúshólmi	65.2259	-20.8089	hólmi	10
 Eldhúshómi	65.2982	-20.8604	hólmi	10
@@ -5436,9 +5437,9 @@ Eldiviðarflötur	64.1814	-15.8777	graslendi	10
 Eldiviðarhóll	63.9189	-20.3387	hóll	10
 Eldiviðarhóll	64.1581	-20.1897	hóll	10
 Eldiviðarhóll	63.8512	-20.5339	hóll	10
-Eldiviðarhóll	63.9428	-20.4394	hóll	10
+Eldiviðarhóll	63.9429	-20.4394	hóll	10
 Eldiviðarhóll	63.9098	-20.4004	hóll	10
-Eldiviðarhóll (Járnhaus)	65.6842	-19.5132	hóll	10
+Eldiviðarhóll (Járnhaus)	65.6844	-19.5136	hóll	10
 Eldjárnsstaðabunga	65.3893	-19.8021	hæð	10
 Eldjárnsstaðir	66.2277	-15.1246	mannvirkjaleifar - hús	10
 Eldkast	65.1383	-14.5414	á	10
@@ -5455,7 +5456,7 @@ Eldri-Salthóll	63.8523	-21.1201	hóll	10
 Eldri-Sunnanbyggjararétt	63.4981	-18.3513	rétt	10
 Eldri-Upphagarétt	63.5713	-18.5542	rétt	10
 Eldriði	64.5959	-14.1529	bjarg	10
-Eldriði	63.7379	-18.3074	hryggur	10
+Eldriði	63.7382	-18.3069	hryggur	10
 Eldsey	65.0614	-22.5334	eyja	10
 Eldseyjarflögur	65.0634	-22.5285	skerjaklasi	10
 Eldshólmar	64.8419	-22.3103	graslendi	10
@@ -5480,7 +5481,7 @@ Elftingarmór	65.5008	-20.3506	mói	10
 Elftingarrimar	64.0431	-20.5298	graslendi	10
 Elftingarrimi	64.6877	-21.6226	tún	10
 Elftingastykki	63.9587	-20.3238	stykki	10
-Elífstindur	66.4433	-22.3992	tindur	10
+Elífstindur	66.4432	-22.3995	tindur	10
 Elín	64.1072	-20.2290	varða	10
 Elín	64.8204	-20.9421	hylur	10
 Elínarblettur	64.5667	-21.4596	tún	10
@@ -5515,7 +5516,7 @@ Ellið	64.6560	-21.4288	tún	10
 Ellið	64.7100	-21.3001	tún	10
 Ellið	65.3443	-18.2419	tún	10
 Ellið	65.0366	-14.9525	tún	10
-Elliðaás	65.2751	-21.0198	ás	10
+Elliðaás	65.2752	-21.0192	ás	10
 Elliðaeyjartangar	63.4616	-20.1738	tangi	10
 Elliðaflói	65.2747	-21.0185	mýri	10
 Elliðahorn	65.7571	-19.1016	klettur	10
@@ -5528,11 +5529,11 @@ Ellindagerði	65.2647	-16.9411	mannvirkjaleifar - hús	10
 Ellindagerði	65.2352	-15.3754	eyðibýli	10
 Ellindahólmi	64.2180	-15.6899	hólmi	10
 Ellindarbotn	64.8640	-14.4133	kvos	10
-Ellindarhóll	64.8635	-14.4125	hóll	10
+Ellindarhóll	64.8636	-14.4117	hóll	10
 Ellindsbotn (Ellisbotn)	65.1900	-14.6920	botn	10
-Ellindsbotnshæð (Ellisbotnshæð)	65.1906	-14.6935	hæð	10
+Ellindsbotnshæð (Ellisbotnshæð)	65.1907	-14.6943	hæð	10
 Ellisbotn	65.1900	-14.6920	botn	10
-Ellisbotnshæð	65.1906	-14.6935	hæð	10
+Ellisbotnshæð	65.1907	-14.6943	hæð	10
 Ellisnös	64.9425	-23.3020	hjalli	10
 Ellulaut	64.3067	-20.3255	laut	10
 Elsa	65.2290	-15.1727	varða	10
@@ -5575,8 +5576,8 @@ Enghóll	65.7476	-17.3956	hóll	10
 Enghóll	65.8422	-17.4041	mannvirkjaleifar - hús	10
 Enghóll	65.6808	-17.3366	hóll	10
 Enghóll	65.6760	-18.3807	hóll	10
-Enghóll	65.5173	-17.4713	hóll	10
-Enghóll	64.0962	-21.7792	hóll	10
+Enghóll	65.5174	-17.4709	hóll	10
+Enghóll	64.0967	-21.7785	hóll	10
 Enghóll (Engjahóll)	63.9575	-20.8041	hóll	10
 Enghóll (Engjahóll)	63.9042	-20.0496	hóll	10
 Enghólmi	65.1155	-22.4438	hólmi	10
@@ -5626,7 +5627,7 @@ Engidalur	66.1810	-18.9606	mannvirkjaleifar - hús	10
 Engidalur	64.0843	-21.9488	dalur	10
 Engidalur	65.3054	-14.5495	dalur	10
 Engidalur	65.5128	-13.8595	dalur	10
-Engifitarhraun	64.7555	-14.5118	hryggur	10
+Engifitarhraun	64.7549	-14.5113	hryggur	10
 Engigarður	63.4556	-19.0257	mannvirkjaleifar - hús	10
 Engihjallahnaus	65.1132	-13.7665	klettur	10
 Engihjallaskarð	64.9373	-13.8228	skarð	10
@@ -5639,28 +5640,28 @@ Engiklauf	65.5652	-14.2824	skora	10
 Engiklettur (Skútaklettur)	65.8832	-17.4541	hellir	10
 Engilækjarós	65.4223	-17.2895	árós	10
 Engilág	65.7226	-17.3705	laut	10
-Engilbertsás	65.2861	-21.0239	ás	10
+Engilbertsás	65.2858	-21.0219	ás	10
 Engilsvík	63.8351	-21.7076	vík	10
 Engimelur	64.8180	-21.3946	melur	10
 Engimýrarfjara	64.9366	-13.7241	fjara	10
 Engimýri	64.9357	-13.7245	drag	10
 Engisandsgjóta	65.6108	-24.0185	gil	10
-Engisás	65.1681	-20.9759	ás	10
-Engisás	65.2586	-20.9051	ás	10
-Engisás	65.4186	-14.3638	ás	10
+Engisás	65.1684	-20.9770	ás	10
+Engisás	65.2577	-20.9050	ás	10
+Engisás	65.4182	-14.3655	ás	10
 Engisbotnar	65.4965	-13.7452	botn	10
-Engisflói	65.0866	-21.0585	hóll	10
+Engisflói	65.0875	-21.0542	hóll	10
 Engishjalli	65.4639	-13.8248	hjalli	10
-Engishólar	65.3604	-20.7248	hóll	10
-Engishólar	65.2222	-20.7181	hóll	10
-Engishólar	65.2570	-20.9809	hóll	10
-Engishóll	65.1837	-20.8694	hóll	10
+Engishólar	65.3601	-20.7266	hóll	10
+Engishólar	65.2221	-20.7180	hóll	10
+Engishólar	65.2569	-20.9788	hóll	10
+Engishóll	65.1837	-20.8688	hóll	10
 Engishóll	65.2068	-20.8529	hóll	10
-Engishóll	65.3577	-20.7304	hóll	10
-Engishóll	65.0885	-21.0512	hóll	10
-Engishóll	65.2569	-20.9857	hóll	10
-Engishóll	65.2957	-20.9533	hóll	10
-Engishóll	65.2610	-20.9072	hóll	10
+Engishóll	65.3575	-20.7313	hóll	10
+Engishóll	65.0885	-21.0513	hóll	10
+Engishóll	65.2570	-20.9860	hóll	10
+Engishóll	65.2957	-20.9531	hóll	10
+Engishóll	65.2609	-20.9072	hóll	10
 Engishólstjörn	65.0896	-21.0441	tjörn	10
 Engiskelda	65.5355	-22.5745	kelda	10
 Engiskriki	65.4641	-13.8270	engi	10
@@ -5680,7 +5681,7 @@ Engjabakki	64.6785	-21.5472	bakki	10
 Engjabarð	65.1347	-13.7587	brekka	10
 Engjabjörg	64.7366	-23.7482	bjarg	10
 Engjabörð	64.9704	-13.9281	gróf	10
-Engjaborg	64.5856	-21.7288	hóll	10
+Engjaborg	64.5854	-21.7287	hóll	10
 Engjaborg	64.1041	-21.8894	mannvirkjaleifar - hús	10
 Engjabreiðar	65.3728	-20.8830	brekka	10
 Engjabrekka	65.5762	-20.8153	mannvirkjaleifar - hús	10
@@ -5700,7 +5701,7 @@ Engjadalur	65.0378	-14.5690	kvos	10
 Engjadalur	64.2562	-20.3227	dalur	10
 Engjadalur	65.6797	-19.5101	dalur	10
 Engjafax	63.8538	-21.1152	graslendi	10
-Engjafjall	66.0235	-17.7956	fjall	10
+Engjafjall	66.0237	-17.7943	fjall	10
 Engjaflóð	63.9239	-21.3086	mýri	10
 Engjaflöt	64.2677	-21.1734	graslendi	10
 Engjaflöt	65.1485	-20.7511	graslendi	10
@@ -5728,8 +5729,8 @@ Engjahjalli	65.7702	-17.8658	hjalli	10
 Engjahólabakki	63.8956	-20.5911	bakki	10
 Engjahólar	65.8037	-17.4249	hóll	10
 Engjahólar	63.9283	-20.9288	hóll	10
-Engjahólar	65.2754	-20.7713	hóll	10
-Engjahólar	66.1063	-17.2566	hóll	10
+Engjahólar	65.2738	-20.7724	hóll	10
+Engjahólar	66.1064	-17.2563	hóll	10
 Engjahóll	63.9575	-20.8041	hóll	10
 Engjahóll	63.9598	-20.8291	hóll	10
 Engjahóll	64.6188	-21.6461	hóll	10
@@ -5742,7 +5743,7 @@ Engjahóll	65.4595	-18.1681	hóll	10
 Engjahóll	65.7726	-19.1286	hóll	10
 Engjahóll	63.8490	-20.9432	hóll	10
 Engjahóll	63.9015	-20.9706	hóll	10
-Engjahóll	64.0403	-20.6110	hóll	10
+Engjahóll	64.0404	-20.6108	hóll	10
 Engjahóll	63.9621	-20.6010	hóll	10
 Engjahóll	63.8953	-20.5901	hóll	10
 Engjahóll	65.3101	-18.2484	hóll	10
@@ -5757,10 +5758,10 @@ Engjaholt	64.2004	-20.3771	holt	10
 Engjaholt	65.9704	-18.2174	holt	10
 Engjaholt	64.1353	-20.5728	holt	10
 Engjahraun	65.6249	-14.4353	holt	10
-Engjahraun	65.3820	-14.2575	hryggur	10
+Engjahraun	65.3820	-14.2574	hryggur	10
 Engjahraunsgreni	64.7327	-20.8587	urð	10
-Engjahryggur	65.1298	-13.7881	hryggur	10
-Engjahryggur	65.2458	-14.5578	hryggur	10
+Engjahryggur	65.1304	-13.7888	hryggur	10
+Engjahryggur	65.2459	-14.5577	hryggur	10
 Engjahvammur	65.8850	-17.9932	engi	10
 Engjahvammur	65.8925	-18.0364	hvammur	10
 Engjahver	63.8893	-22.0327	hver	10
@@ -5816,10 +5817,10 @@ Engjarúst	64.8434	-23.0068	mannvirkjaleifar - hús	10
 Engjaskarð	63.8526	-20.4815	laut	10
 Engjaskarð	63.8944	-20.3676	hvammur	10
 Engjaskarð	63.8602	-20.5033	skarð	10
-Engjaskarðshóll	63.8528	-20.4822	hóll	10
+Engjaskarðshóll	63.8527	-20.4821	hóll	10
 Engjasporður	64.5388	-21.3166	tún	10
-Engjastapi	64.7401	-21.5746	ás	10
-Engjastapi	64.7441	-21.4236	hóll	10
+Engjastapi	64.7400	-21.5756	ás	10
+Engjastapi	64.7440	-21.4232	hóll	10
 Engjastapi	64.6096	-21.5563	holt	10
 Engjasteinar	64.7372	-20.8258	steinn	10
 Engjastykki (Engjar)	65.1326	-13.7819	stykki	10
@@ -5870,7 +5871,7 @@ Ennakrikavarða	66.5007	-16.0229	varða	10
 Ennakriki	66.4764	-15.9585	nes	10
 Ennakrókur	65.5666	-14.1600	drag	10
 Ennalág	65.3553	-17.2657	lág	10
-Ennanef	66.0069	-18.4026	höfði	10
+Ennanef	66.0068	-18.4025	höfði	10
 Ennasund	65.3642	-18.2619	tún	10
 Ennaþúfa	66.4775	-15.9504	hóll	10
 Ennholt	64.0200	-20.7403	holt	10
@@ -5890,13 +5891,13 @@ Enni	66.5339	-18.0004	tún	10
 Enni	65.6704	-19.4955	graslendi	10
 Enni	65.1830	-14.6565	klettur	10
 Enni	64.1015	-19.9616	brún	10
-Enni	65.1730	-21.0276	hæð	10
+Enni	65.1728	-21.0274	hæð	10
 Enni	65.1188	-21.0027	holt	10
 Enni	65.1860	-20.9315	hvammur	10
 Enni	64.2776	-15.4653	brekka	10
 Enni	64.5380	-21.6577	brekka	10
 Enni	64.1317	-16.0109	tún	10
-Enni	64.3598	-21.5052	hæð	10
+Enni	64.3596	-21.5045	hæð	10
 Enni	63.9070	-16.5944	tún	10
 Enni	65.6487	-20.7666	tjörn	10
 Enni	64.1887	-15.7498	graslendi	10
@@ -5922,7 +5923,7 @@ Enni	66.4238	-22.8921	brekka	10
 Enni	65.0281	-14.9232	ræma	10
 Enni	65.3452	-14.3938	brekka	10
 Enni	65.0298	-14.6193	brún	10
-Enni	65.4824	-21.8759	fjall	10
+Enni	65.4822	-21.8760	fjall	10
 Enni	63.7154	-19.7397	brún	10
 Enni	65.2118	-14.4369	mýri	10
 Enni	65.7337	-17.9185	votlendi	10
@@ -5958,7 +5959,7 @@ Enni	65.8738	-17.8518	votlendi	10
 Enni	65.1726	-14.6764	votlendi	10
 Enni	64.1367	-20.5855	bali	10
 Enni	63.6578	-18.2503	nes	10
-Enni	64.9879	-13.7108	hryggur	10
+Enni	64.9879	-13.7111	hryggur	10
 Enni	65.8963	-17.8676	engjastykki	10
 Enni	65.7281	-17.8292	brekka	10
 Enni	65.2648	-14.4850	slakki	10
@@ -5970,18 +5971,18 @@ Ennið	65.7431	-19.2196	tún	10
 Ennið	63.9127	-21.0692	tún	10
 Enniengjar	65.0305	-14.6168	graslendi	10
 Ennin	66.0067	-18.4022	holt	10
-Ennin	65.7549	-17.9828	hryggur	10
+Ennin	65.7549	-17.9832	hryggur	10
 Ennin	65.3628	-18.2641	engjastykki	10
 Ennin	65.7825	-18.0584	brekka	10
-Ennisborg	65.8177	-22.5404	hæð	10
+Ennisborg	65.8175	-22.5405	hæð	10
 Ennisbreiður	65.2307	-21.3290	graslendi	10
 Ennishall	65.6273	-17.3261	brekka	10
 Ennishlíð	64.8958	-23.7279	hlíð	10
-Ennishóll	65.2788	-20.6571	hóll	10
+Ennishóll	65.2783	-20.6566	hóll	10
 Ennishorn	65.1723	-14.6777	drag	10
 Ennishús	64.8586	-14.2153	stekkur	10
 Ennishúsadý	64.8595	-14.2163	dý	10
-Ennishúsamelur	64.8588	-14.2134	hóll	10
+Ennishúsamelur	64.8587	-14.2134	hóll	10
 Ennishúshall	64.8580	-14.2159	engjastykki	10
 Ennislón	63.6579	-18.2487	lón	10
 Ennismelur	65.5285	-13.7638	melur	10
@@ -5989,11 +5990,11 @@ Ennismýrardrag	66.0995	-17.2000	drag	10
 Ennisskál	65.5541	-17.7189	alda	10
 Enska-húsið	64.5916	-21.6138	mannvirkjaleifar - hús	10
 Enskadysin	66.5432	-18.0193	dys	10
-Enta	63.7144	-19.2007	hnjúkur	10
+Enta	63.7146	-19.2009	hnjúkur	10
 Epjuteigur	64.0328	-20.3971	graslendi	10
 Erfiður	65.4433	-22.6457	mannvirkjaleifar - hús	10
 Erfiður	65.4410	-22.1476	sker	10
-Erfiður	64.2264	-21.6845	hryggur	10
+Erfiður	64.2273	-21.6857	hryggur	10
 Erfingi	64.4258	-21.5760	dys	10
 Erfingjasund	64.4271	-21.5612	mýri	10
 Erill	64.0095	-20.1309	mannvirkjaleifar - hús	10
@@ -6033,7 +6034,7 @@ Erlindarrof	63.7994	-16.6397	bakki	10
 Erlingsbrekka	64.7110	-21.0900	brekka	10
 Erlingsgrunn	65.6256	-16.9395	lind	10
 Ernir	65.4673	-20.6775	holt	10
-Ernir	66.4141	-23.0477	hóll	10
+Ernir	66.4140	-23.0483	hóll	10
 Erta	63.8256	-21.6680	mannvirkjaleifar - hús	10
 Esja	64.2603	-16.4662	tindur	10
 Esjubergssel	64.2191	-21.5237	sel	10
@@ -6044,16 +6045,16 @@ Eskifell	64.4791	-15.0455	mannvirkjaleifar - hús	10
 Eskifellskofi	64.4729	-15.0413	mannvirkjaleifar - hús	10
 Eskihlíð	64.7913	-14.0121	mannvirkjaleifar - hús	10
 Eskiholt	64.0392	-20.0484	mannvirkjaleifar - hús	10
-Eskiholt (Öskjuholt)	64.0104	-22.1315	hryggur	10
+Eskiholt (Öskjuholt)	64.0105	-22.1315	hryggur	10
 Eskiholt-I	64.0384	-20.0324	holt	10
 Eskiholt-II	64.0395	-20.0393	holt	10
 Eskiholt-III	64.0368	-20.0365	mannvirkjaleifar - hús	10
-Eskiholtshóll	64.0341	-20.0658	hóll	10
+Eskiholtshóll	64.0341	-20.0663	hóll	10
 Eskines	64.0984	-21.9567	nes	10
 Eskineseyrar	64.0995	-21.9568	hólmi	10
 Espigrund	65.5468	-18.1186	mannvirkjaleifar - hús	10
-Espihóll	65.5357	-18.1265	hóll	10
-Essisás	66.0606	-16.8155	ás	10
+Espihóll	65.5362	-18.1257	hóll	10
+Essisás	66.0607	-16.8154	ás	10
 Exi	63.9314	-19.9486	klettur	10
 Ey	63.6169	-18.1299	graslendi	10
 Ey	65.4752	-23.6484	eyja	10
@@ -6091,7 +6092,7 @@ Eyjabakki	64.3710	-14.8931	bakki	10
 Eyjabakki	63.5473	-19.6175	graslendi	10
 Eyjabára	66.4873	-15.9315	graslendi	10
 Eyjaboði	65.0178	-23.0207	sker	10
-Eyjafjallshólar	63.9269	-16.5627	hóll	10
+Eyjafjallshólar	63.9281	-16.5623	hóll	10
 Eyjaflöt	64.1743	-21.8605	graslendi	10
 Eyjaflötur (Eyjuflötur)	66.1970	-16.4464	mói	10
 Eyjahóll	64.3036	-21.5591	mannvirkjaleifar - hús	10
@@ -6106,12 +6107,12 @@ Eyjamöl	66.5317	-16.1021	melur	10
 Eyjan	65.6124	-20.8681	hólmi	10
 Eyjan	63.9393	-22.6754	eyja	10
 Eyjan	65.7413	-21.5094	eyja	10
-Eyjan	66.0655	-16.3641	hóll	10
+Eyjan	66.0659	-16.3646	hóll	10
 Eyjan	65.9228	-17.4452	hólmi	10
 Eyjan (Hólmi)	65.7294	-17.3685	hólmi	10
 Eyjan (Miðjanesey)	65.4607	-22.3132	eyja	10
-Eyjan í Strútsveri	63.8306	-18.9123	fell	10
-Eyjan í Þvergljúfri	63.7614	-18.7875	hæð	10
+Eyjan í Strútsveri	63.8307	-18.9126	fell	10
+Eyjan í Þvergljúfri	63.7619	-18.7882	hæð	10
 Eyjar	64.5490	-14.6160	graslendi	10
 Eyjarásflói	65.9020	-16.5242	mýri	10
 Eyjarbakkaklettar	65.6129	-20.8636	klettur	10
@@ -6166,12 +6167,12 @@ Eyjargarðspollur	65.9659	-17.5425	tjörn	10
 Eyjargil	63.8436	-18.1105	gil	10
 Eyjarhalar	66.0306	-18.4200	skerjaklasi	10
 Eyjarhaus	65.8722	-21.3092	klettur	10
-Eyjarhaus	65.4759	-23.6490	hæð	10
+Eyjarhaus	65.4759	-23.6493	hæð	10
 Eyjarhellir	63.4714	-19.2806	hellir	10
 Eyjarhlein	66.5106	-16.2414	tangi	10
 Eyjarhóll	64.3084	-20.2952	hóll	10
-Eyjarhóll	64.9844	-23.3043	hóll	10
-Eyjarhóll	63.4605	-19.2811	hóll	10
+Eyjarhóll	64.9845	-23.3046	hóll	10
+Eyjarhóll	63.4603	-19.2813	hóll	10
 Eyjarhólmi	65.8182	-17.5102	hólmi	10
 Eyjarhólmi	65.7764	-17.2683	hólmi	10
 Eyjarhólmi	65.4304	-21.1920	hólmi	10
@@ -6221,7 +6222,7 @@ Eyjatættur	63.8882	-16.7396	mannvirkjaleifar - hús	10
 Eyjavað	64.0132	-20.3490	vað	10
 Eyjavogur	65.4090	-23.0395	vogur	10
 Eyjólfína	65.1435	-14.7664	varða	10
-Eyjólfsás	64.5982	-21.6926	ás	10
+Eyjólfsás	64.5983	-21.6926	ás	10
 Eyjólfsblettur	64.4890	-21.1207	graslendi	10
 Eyjólfsboði	65.4077	-22.8062	boði	10
 Eyjólfsbryggja	65.3762	-22.9184	mannvirkjaleifar - bryggja	10
@@ -6353,8 +6354,8 @@ Eyrarengishóll	66.0738	-17.8697	hóll	10
 Eyrarfljót	64.8861	-23.6165	hylur	10
 Eyrarfoss	64.4285	-21.6620	foss	10
 Eyrargrund	66.2405	-22.6012	grund	10
-Eyrarhólar	63.7206	-18.4385	hóll	10
-Eyrarhóll	65.8569	-17.3960	hóll	10
+Eyrarhólar	63.7206	-18.4383	hóll	10
+Eyrarhóll	65.8569	-17.3959	hóll	10
 Eyrarhóll	65.8603	-15.0403	hóll	10
 Eyrarhólmi	64.1808	-20.5930	hólmi	10
 Eyrarhólmi	65.4529	-19.3335	hólmi	10
@@ -6493,7 +6494,7 @@ Eyri	63.7241	-18.4393	eyri	10
 Eyri	64.1042	-21.1018	tún	10
 Eyri	63.9801	-20.4305	eyri	10
 Eyri	64.6776	-21.5505	hólmi	10
-Eyri	64.1150	-20.5747	höfði	10
+Eyri	64.1151	-20.5748	höfði	10
 Eyri	63.8409	-22.0916	mannvirkjaleifar - hús	10
 Eyri	65.0828	-15.5281	eyri	10
 Eyri	65.2937	-13.9180	eyri	10
@@ -6551,14 +6552,14 @@ Eysteinsvað	63.8492	-21.7186	vað	10
 Eysteinsvík	63.4475	-20.3023	vík	10
 Eysteinsvíkurtangi	63.4474	-20.3035	tangi	10
 Eysteinsvötn	64.1737	-20.1017	tjarnasvæði	10
-Eysti-Ægissíða	64.2625	-15.1773	höfði	10
+Eysti-Ægissíða	64.2626	-15.1770	höfði	10
 Eystra -Brúarhró (Ytra-Brúarhró)	65.7517	-17.2578	hraun	10
 Eystra-Bæjargil (Kapellugil)	64.0871	-20.2551	gil	10
 Eystra-Bæjarholt	64.1775	-20.5248	holt	10
 Eystra-Bjarnarholt	64.3786	-21.7770	holt	10
 Eystra-Borgartún	63.7685	-18.1932	tún	10
 Eystra-Brunanef	63.4009	-20.2797	tangi	10
-Eystra-Buganef	63.9051	-21.4381	múli	10
+Eystra-Buganef	63.9059	-21.4390	múli	10
 Eystra-Drangsklif	63.8782	-16.6338	klif	10
 Eystra-Einholt	63.8525	-20.9997	holt	10
 Eystra-Einstakahraun	64.1991	-15.7282	hraun	10
@@ -6569,21 +6570,21 @@ Eystra-Fúsarof	63.3872	-20.3206	brekka	10
 Eystra-Gatnatún	64.1276	-16.0147	tún	10
 Eystra-Háabarð	64.4018	-21.5719	skógur	10
 Eystra-Háafellsvatn	64.7359	-21.2145	tjörn	10
-Eystra-Háastapatagl	64.7468	-20.9895	höfði	10
-Eystra-Hæðartagl	64.1867	-20.3550	hóll	10
+Eystra-Háastapatagl	64.7465	-20.9907	höfði	10
+Eystra-Hæðartagl	64.1863	-20.3561	hóll	10
 Eystra-Haganef	63.4451	-20.1894	tangi	10
 Eystra-Hellnholt	64.0715	-20.1305	holt	10
 Eystra-Hestabrekkuholt	64.7771	-21.5702	holt	10
 Eystra-Hestabrekkusund (Neðra-Hestabrekkusund)	64.7779	-21.5710	mýri	10
 Eystra-Holt	64.1616	-15.8311	klettur	10
 Eystra-Hrossagil	64.6467	-21.2837	gil	10
-Eystra-Hvannhillunef	63.4507	-20.1914	höfði	10
+Eystra-Hvannhillunef	63.4506	-20.1914	höfði	10
 Eystra-Kambahraun	64.1859	-15.8249	hraun	10
 Eystra-Kotatungugil	64.5793	-21.4836	gil	10
 Eystra-Kríusker	64.2237	-15.6754	graslendi	10
 Eystra-Kyrki	64.2885	-15.4796	kelda	10
 Eystra-Kýrmúlasund	64.5600	-21.6172	mýri	10
-Eystra-Lambafell	64.7604	-20.6957	hnjúkur	10
+Eystra-Lambafell	64.7600	-20.6963	hnjúkur	10
 Eystra-Lambamóahraun	64.3361	-14.9098	hraun	10
 Eystra-Langagil	64.1358	-20.1463	gil	10
 Eystra-Langaland	64.5720	-21.5188	tún	10
@@ -6633,13 +6634,13 @@ Eystri-Ægissíðutangi	64.2616	-15.1793	tangi	10
 Eystri-Austurstöng	65.4184	-22.6652	sker	10
 Eystri-Bátstangi	63.8648	-21.7047	nes	10
 Eystri-Bergsendi	63.8347	-22.0130	bjarg	10
-Eystri-Berjabrekknahóll	64.1103	-20.1253	hóll	10
-Eystri-Bjalli	63.6093	-19.9926	hæð	10
+Eystri-Berjabrekknahóll	64.1108	-20.1256	hóll	10
+Eystri-Bjalli	63.6092	-19.9926	hæð	10
 Eystri-Björg	64.1791	-20.1385	holt	10
 Eystri-Björnshólmi (Austari-Bjarnahólmi)	66.1107	-16.8156	hólmi	10
 Eystri-Borg	64.8268	-22.5206	holt	10
 Eystri-Borgarhólatjörn	63.5045	-18.3752	tjörn	10
-Eystri-Borgarhóll	63.7400	-20.0737	hóll	10
+Eystri-Borgarhóll	63.7394	-20.0739	hóll	10
 Eystri-Bótarboði	64.5811	-14.2776	boði	10
 Eystri-Botnar	63.8057	-18.4771	botn	10
 Eystri-Bræðraborg	63.8397	-21.0650	mannvirkjaleifar - hús	10
@@ -6648,7 +6649,7 @@ Eystri-Brúar	65.9008	-17.4184	mannvirkjaleifar - hús	10
 Eystri-Brúarmelur	65.9285	-17.3241	melur	10
 Eystri-bugar	63.9064	-21.4330	mýri	10
 Eystri-Bugarás	63.8468	-21.0777	geiri	10
-Eystri-Dimmugrófarás	64.2976	-20.1389	ás	10
+Eystri-Dimmugrófarás	64.2977	-20.1376	ás	10
 Eystri-Djúpadalsmelur	64.5785	-21.5221	melur	10
 Eystri-Dýjatorfur	64.1357	-16.0223	graslendi	10
 Eystri-Einbúi	64.1858	-15.8178	klettur	10
@@ -6658,7 +6659,7 @@ Eystri-Elftingargróf	63.8760	-16.6751	hvammur	10
 Eystri-Fífufit	63.8669	-17.8174	graslendi	10
 Eystri-Fjárklettar	63.9697	-21.2508	klettur	10
 Eystri-Flatisteinn	63.9603	-17.5779	steinn	10
-Eystri-Flóahryggur (Austari-Flóahryggur)	65.6441	-17.9248	hryggur	10
+Eystri-Flóahryggur (Austari-Flóahryggur)	65.6445	-17.9244	hryggur	10
 Eystri-Folaldalág	64.7464	-20.8733	graslendi	10
 Eystri-Folaldaskerstangi	64.2392	-15.0162	tangi	10
 Eystri-Fossamýri	64.0955	-21.0057	mýri	10
@@ -6668,18 +6669,18 @@ Eystri-Geldingahóll (Nyrðri-Geldingahóll)	63.9959	-22.3097	hóll	10
 Eystri-Geldingalækur	63.8863	-20.2539	mannvirkjaleifar - hús	10
 Eystri-Gildra	64.4236	-14.7217	graslendi	10
 Eystri-Görn	63.9227	-16.8116	graslendi	10
-Eystri-Grænsás	63.9030	-20.7779	ás	10
+Eystri-Grænsás	63.9028	-20.7777	ás	10
 Eystri-Grafir	63.8462	-20.9954	mógröf	10
 Eystri-Grafir	63.9769	-20.5791	mógröf	10
 Eystri-Gráhóll	63.7609	-20.1362	hóll	10
 Eystri-Grandahaus	64.0864	-22.0194	sker	10
 Eystri-Grandi	64.0251	-20.2235	graslendi	10
-Eystri-Grensás (Eystri-Grænsás)	63.9030	-20.7779	ás	10
-Eystri-Grímhóll	64.0812	-20.3307	hóll	10
+Eystri-Grensás (Eystri-Grænsás)	63.9028	-20.7777	ás	10
+Eystri-Grímhóll	64.0814	-20.3309	hóll	10
 Eystri-Grjóthóll	63.7255	-19.8230	hæð	10
 Eystri-Gullaklettur	64.4294	-14.6806	klettur	10
 Eystri-Gvendartorfa	64.1353	-16.0005	graslendi	10
-Eystri-Háalandshnúkur	63.9434	-17.7124	hnjúkur	10
+Eystri-Háalandshnúkur	63.9433	-17.7124	hnjúkur	10
 Eystri-Háalda	64.1032	-16.1033	alda	10
 Eystri-Háamelsbrekka	64.7611	-20.8449	brekka	10
 Eystri-Háatorfa	63.7388	-18.2852	tunga	10
@@ -6689,12 +6690,12 @@ Eystri-Hákallavík	64.2392	-14.9921	vík	10
 Eystri-Halaklettur	64.2979	-15.3996	klettur	10
 Eystri-Haugar (Fjárhústóft)	63.9489	-20.9163	mannvirkjaleifar - hús	10
 Eystri-Haukatorfa	64.1323	-16.0203	graslendi	10
-Eystri-Helguhóll	64.0980	-20.1479	hóll	10
+Eystri-Helguhóll	64.0983	-20.1477	hóll	10
 Eystri-Hestaklettur	63.8303	-22.4523	klettur	10
 Eystri-Hestdalir	64.1877	-15.7641	dalur	10
 Eystri-Hesthúslækur	64.4935	-21.1661	lækur	10
 Eystri-Heygarðshólmi	65.6470	-19.4095	hólmi	10
-Eystri-Hóll	64.1725	-20.3748	hóll	10
+Eystri-Hóll	64.1726	-20.3749	hóll	10
 Eystri-Hólmakofi	63.8874	-16.5242	grjótbyrgi	10
 Eystri-Hólmatorfa	64.1344	-16.1013	graslendi	10
 Eystri-Holtsendi	63.9264	-20.2998	holt	10
@@ -6710,7 +6711,7 @@ Eystri-Hringur	64.4144	-21.7434	mýri	10
 Eystri-Hrísgróf	64.0963	-20.2864	gróf	10
 Eystri-Hrísmóar	64.7049	-21.1338	mói	10
 Eystri-Hryggir	64.1348	-16.0158	klettur	10
-Eystri-Hryggur	64.4388	-14.6663	hryggur	10
+Eystri-Hryggur	64.4392	-14.6662	hryggur	10
 Eystri-Hvammur	64.1763	-21.5341	hvammur	10
 Eystri-Illósklettar	63.8194	-20.9637	rif	10
 Eystri-Jökulhlíð	65.8939	-18.9544	hlíð	10
@@ -6725,22 +6726,22 @@ Eystri-Kofradalur	66.3976	-22.8883	dalur	10
 Eystri-Kompur (Efri-Kompur)	64.6263	-21.5803	holt	10
 Eystri-Kópavogur	65.4563	-21.0590	vogur	10
 Eystri-Kór	63.8955	-16.5880	skúti	10
-Eystri-Kothóll	63.8648	-20.8516	hóll	10
+Eystri-Kothóll	63.8647	-20.8514	hóll	10
 Eystri-Krókur	63.7340	-20.0948	mýri	10
 Eystri-Kúadalur	63.9581	-21.2724	lág	10
 Eystri-Lágskálm	64.5901	-14.1786	bjarg	10
 Eystri-Lambadalur	64.0066	-19.9543	laut	10
-Eystri-Lambasundshnaus	64.4329	-15.4127	hóll	10
+Eystri-Lambasundshnaus	64.4331	-15.4131	hóll	10
 Eystri-Lambhagi	64.1608	-21.2073	tún	10
 Eystri-Lambhúsmelur	64.5457	-21.4198	melur	10
 Eystri-Langalág	64.2420	-20.2359	lág	10
-Eystri-Latur	63.8517	-18.0733	hæð	10
+Eystri-Latur	63.8520	-18.0719	hæð	10
 Eystri-Látur	63.8327	-22.2279	tangi	10
 Eystri-Laxárhvammur	63.7733	-18.1003	hvammur	10
 Eystri-Leirdalur	64.2248	-20.6183	graslendi	10
 Eystri-Leiruhólmi	64.3969	-15.3180	hólmi	10
-Eystri-Leirumýrarhóll	63.8182	-18.4309	hóll	10
-Eystri-Lestamannahóll	65.1619	-20.9678	hóll	10
+Eystri-Leirumýrarhóll	63.8184	-18.4311	hóll	10
+Eystri-Lestamannahóll	65.1621	-20.9680	hóll	10
 Eystri-Leyningar	63.7702	-18.5191	gil	10
 Eystri-Leynir	63.5458	-19.5950	laut	10
 Eystri-Loftskjól	64.6552	-14.2678	holt	10
@@ -6750,15 +6751,15 @@ Eystri-Lyngtó	63.5970	-19.9465	hlíð	10
 Eystri-Malarteigur	64.3941	-14.7538	mýri	10
 Eystri-Mannklakkur	63.4428	-20.0757	sker	10
 Eystri-Markadalur	64.2000	-20.3311	dalur	10
-Eystri-Markhóll	64.2186	-20.3132	hóll	10
+Eystri-Markhóll	64.2184	-20.3135	hóll	10
 Eystri-Melós	63.7802	-17.2617	árós	10
 Eystri-Melur	64.6647	-21.2095	tún	10
 Eystri-Miðhnúkur	64.0011	-20.3633	hóll	10
 Eystri-Miklalækjarbotnar (Efri-Miklalækjarbotnar)	64.4778	-19.1013	botn	10
-Eystri-Moldhóll	64.3143	-15.4665	hóll	10
+Eystri-Moldhóll	64.3145	-15.4668	hóll	10
 Eystri-Múlakinn	63.9947	-16.4495	brekka	10
 Eystri-Múlalág	65.8079	-17.9391	drag	10
-Eystri-Mýrdalsás	65.2136	-21.3000	ás	10
+Eystri-Mýrdalsás	65.2118	-21.2977	ás	10
 Eystri-Nátthagi	64.7478	-20.8496	laut	10
 Eystri-Náttmálavarða	64.7307	-21.0278	varða	10
 Eystri-Oddi (Oddi)	64.6622	-21.2109	graslendi	10
@@ -6773,16 +6774,16 @@ Eystri-Saltvík	64.8724	-13.7627	vík	10
 Eystri-Sandháls	63.5467	-19.5998	háls	10
 Eystri-Sandhólsmýri	64.5605	-21.6008	mýri	10
 Eystri-Sauðahústóftir	63.9547	-20.6035	mannvirkjaleifar - hús	10
-Eystri-Sauðhóll	65.6911	-17.2639	hóll	10
+Eystri-Sauðhóll	65.6909	-17.2628	hóll	10
 Eystri-Selhóll	63.8796	-20.4757	hóll	10
 Eystri-Selhóll	63.8716	-20.9426	hóll	10
 Eystri-Síkur	63.9103	-17.7910	hvammur	10
-Eystri-Sílavíkurhóll	64.2609	-15.1981	hóll	10
+Eystri-Sílavíkurhóll	64.2609	-15.1979	hóll	10
 Eystri-Sinubrennur (Kálfasteinabrekkur)	63.5936	-19.9365	brekka	10
 Eystri-Sjónarhóll	63.9854	-20.2151	hóll	10
 Eystri-Sjónarhóll	66.0778	-16.8768	hóll	10
-Eystri-Sjónarhóll (Stóri-Sjónarhóll)	64.4100	-21.7947	hóll	10
-Eystri-Skarðsás	64.1304	-20.2538	ás	10
+Eystri-Sjónarhóll (Stóri-Sjónarhóll)	64.4100	-21.7950	hóll	10
+Eystri-Skarðsás	64.1300	-20.2532	ás	10
 Eystri-Skarðsmýri	65.9029	-17.2560	mýri	10
 Eystri-Skipaboði	65.3458	-22.9968	boði	10
 Eystri-Skjöldur	64.9775	-21.6113	tún	10
@@ -6803,8 +6804,8 @@ Eystri-Þvottatangi	63.8494	-21.0673	nes	10
 Eystri-Torfdalir	64.5513	-21.3369	laut	10
 Eystri-Túnbotn	63.9106	-21.0800	tún	10
 Eystri-Tunga	63.7218	-20.4725	mannvirkjaleifar - hús	10
-Eystri-Tvíhóll	65.3378	-20.7898	hóll	10
-Eystri-Tvísteinahólar	63.8996	-20.2178	hóll	10
+Eystri-Tvíhóll	65.3375	-20.7899	hóll	10
+Eystri-Tvísteinahólar	63.8990	-20.2184	hóll	10
 Eystri-Tvítóla	64.2420	-21.1119	sker	10
 Eystri-Uppspretta	63.9216	-20.2991	lind	10
 Eystri-Urðarjökull	65.5269	-13.9174	jökull	10
@@ -6814,8 +6815,8 @@ Eystri-Varphólmi	63.8300	-20.9849	hólmi	10
 Eystri-Vatnsklettur	64.6803	-21.2048	klettur	10
 Eystri-Vikbotn	63.8912	-16.6432	botn	10
 Eystri-Volgudý	64.4903	-21.1496	volgra	10
-Eystri-Vörðuás	64.2100	-20.0729	ás	10
-Eystri-Vörðuás	64.1828	-20.1598	ás	10
+Eystri-Vörðuás	64.2102	-20.0731	ás	10
+Eystri-Vörðuás	64.1829	-20.1600	ás	10
 Eystribakkar	64.5676	-21.4893	bakki	10
 Eystribakki	64.7386	-20.8913	bakki	10
 Eystribali	63.9328	-20.1819	mýri	10
@@ -6836,14 +6837,14 @@ Eystriháls	63.9824	-16.4328	háls	10
 Eystriháls	64.1878	-20.1366	háls	10
 Eystrihattur	63.6764	-19.4780	drangur	10
 Eystrihjáleiga (Stúfholtshjáleiga)	63.9815	-20.3710	mannvirkjaleifar - hús	10
-Eystrihöfði	64.6630	-21.1680	höfði	10
+Eystrihöfði	64.6630	-21.1682	höfði	10
 Eystrihóll	63.9183	-20.4170	hóll	10
-Eystrihóll	64.6919	-21.1044	hóll	10
+Eystrihóll	64.6913	-21.1040	hóll	10
 Eystrihóll	64.4304	-21.7916	hóll	10
 Eystrihóll	64.0473	-20.1589	hóll	10
 Eystrihóll	64.4688	-21.3941	graslendi	10
 Eystrihólmi	63.8925	-20.2589	hólmi	10
-Eystrihryggur	63.9071	-20.3300	hryggur	10
+Eystrihryggur	63.9084	-20.3314	hryggur	10
 Eystrihvammar	64.3521	-15.4928	hvammur	10
 Eystrihvammur	63.9852	-16.4382	hvammur	10
 Eystrijaðar	64.2093	-20.5057	bakki	10
@@ -6863,7 +6864,7 @@ Eystrirunni	64.0738	-20.9215	mói	10
 Eystriskák	63.7366	-20.3501	engjastykki	10
 Eystriskriður	64.6466	-21.2258	skriða	10
 Eystrislétta	63.9414	-17.6991	tún	10
-Eystristapar	64.6044	-21.4472	stapi	10
+Eystristapar	64.6045	-21.4477	stapi	10
 Eystritangi	63.7567	-20.3718	tunga	10
 Eystritangi	64.1054	-21.9772	tangi	10
 Eystritindur	64.1889	-15.8899	tindur	10
@@ -6899,9 +6900,9 @@ Eyvindargata	65.6372	-22.6472	gönguslóði	10
 Eyvindargötubrún	65.6368	-22.6458	brún	10
 Eyvindarhilla	66.2521	-21.9648	brún	10
 Eyvindarhjalli	66.0912	-22.6612	hjalli	10
-Eyvindarhöfði	64.7624	-21.3674	höfði	10
+Eyvindarhöfði	64.7621	-21.3678	höfði	10
 Eyvindarhöfði	65.4917	-13.7991	melur	10
-Eyvindarhöfði	65.4868	-14.3191	ás	10
+Eyvindarhöfði	65.4883	-14.3199	ás	10
 Eyvindarhola	64.8703	-20.2960	hellir	10
 Eyvindarhola	64.8690	-23.8860	gjóta	10
 Eyvindarhóll	65.3884	-18.1663	hóll	10

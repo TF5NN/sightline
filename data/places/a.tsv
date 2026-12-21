@@ -5,16 +5,16 @@ Akranes	64.3176	-22.0486	byggðarkjarni	1000
 Arnarvatnsheiði	64.9235	-20.5196	heiði	1000
 Ásbyrgi	66.0149	-16.5036	gljúfur	1000
 Aðalbólsháls	65.1620	-20.5900	háls	500
-Aðalbólskollur (Fjallskollur)	65.0236	-15.5965	fjall	500
-Æsustaðafjall	65.5507	-19.8778	fjall	500
+Aðalbólskollur (Fjallskollur)	65.0229	-15.5928	fjall	500
+Æsustaðafjall	65.5520	-19.8761	fjall	500
 Afrétt	66.3558	-15.7664	afréttur	500
 Afrétt	64.8757	-14.0515	afréttur	500
 Afrétt	64.5079	-14.8159	afréttur	500
 Afrétt (Desjarmýrarafrétt)	65.4410	-13.7942	afréttur	500
-Afréttarfjall	65.1938	-18.5102	fjall	500
-Akrafjall	64.3366	-21.9120	fjall	500
+Afréttarfjall	65.1935	-18.5091	fjall	500
+Akrafjall	64.3437	-21.9436	fjall	500
 Álfgeirstungur (Ásgeirstungur)	65.0244	-19.3204	tunga	500
-Álftadalsfjall	65.0403	-15.9026	fjall	500
+Álftadalsfjall	65.0330	-15.9303	fjall	500
 Álftafjarðarheiði	65.9742	-23.1377	heiði	500
 Álftafjörður	65.0062	-22.6463	fjörður	500
 Álftanes	64.1053	-22.0192	byggðarkjarni	500
@@ -23,19 +23,19 @@ Akrafjall	64.3366	-21.9120	fjall	500
 Álftavatn	63.8548	-19.2457	stöðuvatn	500
 Álftavatn	64.0283	-20.9752	stöðuvatn	500
 Álftavatnshæðir	65.2245	-14.8470	hæð	500
-Álftavíkurfjall	65.3802	-13.6848	fjall	500
+Álftavíkurfjall	65.3805	-13.6865	fjall	500
 Almenningsárvötn	65.7875	-15.1546	vatnasvæði	500
-Almenningsfjall	65.4513	-18.6284	fjall	500
+Almenningsfjall	65.4383	-18.6082	fjall	500
 Almenningur	65.5019	-17.8898	hlíð	500
 Andakíll	64.5712	-21.6902	sveit	500
 Andakílsá	64.5425	-21.7098	á	500
 Andey	64.8962	-13.6931	eyja	500
 Apavatn	64.1749	-20.6561	stöðuvatn	500
-Aratungufjall	65.7272	-22.0003	fjall	500
+Aratungufjall	65.7182	-22.0410	fjall	500
 Aravatn	66.0242	-20.1689	stöðuvatn	500
-Árbakkafjall	65.8273	-20.2176	fjall	500
-Arnardalsalda	65.1926	-16.1179	fjall	500
-Arnardalsfjöll	65.1370	-16.0450	hryggur	500
+Árbakkafjall	65.8247	-20.1961	fjall	500
+Arnardalsalda	65.1852	-16.0907	fjall	500
+Arnardalsfjöll	65.1326	-16.0535	hryggur	500
 Arnarfjöll	65.9311	-15.4787	fjallgarður	500
 Arnarfjörður	65.7917	-23.8640	fjörður	500
 Arnarvatn-litla	64.8944	-20.4980	stöðuvatn	500
@@ -43,11 +43,11 @@ Arnarvatn-litla	64.8944	-20.4980	stöðuvatn	500
 Arney	65.1483	-22.6749	eyja	500
 Ásgeirstungur	65.0244	-19.3204	tunga	500
 Ásheiði	65.9815	-16.5950	heiði	500
-Atley	63.6698	-18.6648	fjall	500
+Atley	63.6807	-18.6659	fjall	500
 Auðkúluháls (Svínadalsháls)	65.4588	-19.9731	háls	500
 Aurar	65.1843	-14.2135	eyri	500
-Aurar	65.1707	-14.4208	hryggur	500
-Aurar	64.9171	-14.5170	fjall	500
+Aurar	65.1423	-14.4388	hryggur	500
+Aurar	64.9133	-14.4757	fjall	500
 Austari-Héraðsvötn	65.6822	-19.4134	á	500
 Austur-Landeyjar	63.6032	-20.2101	sveit	500
 Austurárdalsháls	65.1755	-20.7225	háls	500
@@ -56,7 +56,7 @@ Austurfjörur	64.2404	-15.0360	rif	500
 Austursandur	66.1296	-16.5147	sandur	500
 Austursléttuheiði	66.4983	-16.1177	heiði	500
 Austurvötn (Austari-Héraðsvötn)	65.6822	-19.4134	á	500
-Axlarfjall	64.7565	-14.6448	fjall	500
+Axlarfjall	64.7348	-14.6250	fjall	500
 Aðaldalur	65.8702	-17.3863	dalur	250
 Affall	63.6717	-20.1854	á	250
 Akurnesingasvið (Vestrahraun)	64.3752	-22.7212	fiskimið	250
@@ -94,7 +94,7 @@ Affallsaurar	63.6943	-19.9452	sandur	100
 Affallsfarvegur (Affallsaurar)	63.6943	-19.9452	sandur	100
 Afstapahraun	63.9828	-22.1150	hraun	100
 Akradalsá	65.5411	-19.1233	á	100
-Akrafjall	65.5233	-19.2112	fjall	100
+Akrafjall	65.5136	-19.1957	fjall	100
 Akraós	64.6654	-22.3912	árós	100
 Akureyjar	65.3623	-22.2382	eyjaklasi	100
 Akureyrarvegur (Gullvegur)	65.5929	-17.3583	gönguslóði	100
@@ -105,7 +105,7 @@ Akurnesingasvið	64.3057	-22.3765	fiskimið	100
 Álfsteinsá	64.5143	-21.7159	á	100
 Álftá	64.6123	-22.1367	á	100
 Álftabrekkujökull	64.8768	-19.0280	jökull	100
-Álftadalsdyngja	65.0383	-16.0656	fjall	100
+Álftadalsdyngja	65.0403	-16.0602	fjall	100
 Álftadalur	65.0486	-15.9328	dalur	100
 Álftafjörður	66.0063	-23.0007	fjörður	100
 Álftafjörður	64.5691	-14.5000	fjörður	100
@@ -119,13 +119,13 @@ Akurnesingasvið	64.3057	-22.3765	fiskimið	100
 Állinn	65.1233	-23.7508	fiskimið	100
 Almenningar	63.7292	-19.3800	afréttur	100
 Almenningsá	64.3002	-20.3099	á	100
-Almenningsfjall	65.7340	-18.6765	fjall	100
-Almenningsöxl	65.5113	-17.9179	fjall	100
+Almenningsfjall	65.7160	-18.6798	fjall	100
+Almenningsöxl	65.4935	-17.9421	fjall	100
 Almenningsvegurinn	64.0768	-21.4718	gönguslóði	100
 Almenningur	64.0120	-22.0369	hraun	100
-Almenningur	65.7376	-15.1503	fjall	100
+Almenningur	65.7497	-15.1874	fjall	100
 Álsbrún	66.6814	-24.0065	fiskimið	100
-Alviðrufjall	65.9466	-23.5956	fjall	100
+Alviðrufjall	65.9508	-23.6159	fjall	100
 Ambáttará (Ambáttardalsá)	65.5428	-20.8446	á	100
 Ambáttardalsá	65.5428	-20.8446	á	100
 Ambáttardalur	65.5430	-20.8450	dalur	100
@@ -140,7 +140,7 @@ Aratunguá	65.7187	-21.9667	á	100
 Árdalur	66.0897	-18.7165	dalur	100
 Áreyjaá	65.0188	-14.3923	á	100
 Árkvíslar	63.7086	-18.3630	á	100
-Ármannsfell	64.3178	-21.0388	fell	100
+Ármannsfell	64.3267	-21.0325	fell	100
 Arnarbýla	65.5213	-23.4691	á	100
 Arnarbýlisá (Arnarbýla)	65.5213	-23.4691	á	100
 Arnardalsá	66.0575	-23.0487	á	100
@@ -163,13 +163,13 @@ Arnstapahraun (Afstapahraun)	63.9828	-22.1150	hraun	100
 Ás	65.7667	-19.1891	rani	100
 Ásbrandsá	64.3875	-20.1329	á	100
 Ásdalsá	65.5769	-14.6377	á	100
-Ásfjall	64.6567	-20.9562	fjall	100
+Ásfjall	64.6384	-20.9196	fjall	100
 Ásgeirsá	65.3618	-20.5705	á	100
 Ásgil	64.6806	-20.9803	lækur	100
 Ásólfsskálaheiði	63.5862	-19.7354	heiði	100
-Ástaðafjall	64.0350	-21.2530	fjall	100
+Ástaðafjall	64.0458	-21.2357	fjall	100
 Atlastaðaá	65.8486	-19.8232	á	100
-Augastaðafjall	64.6380	-20.9907	fjall	100
+Augastaðafjall	64.6245	-20.9700	fjall	100
 Austara-Eylendi (Austur-Eylendið)	65.6733	-19.4070	graslendi	100
 Austari-Álkantur	66.3588	-17.7766	fiskimið	100
 Austari-Jökulsárjökull	64.9398	-18.7131	jökull	100
@@ -186,7 +186,7 @@ Austurdalir	65.1999	-17.2074	dalur	100
 Austurdalsá (Austurá)	65.8465	-19.1287	á	100
 Austurdalur	65.3213	-18.9618	dalur	100
 Austurdalur	63.8043	-19.6729	dalur	100
-Austurfjall	65.8884	-17.9270	fjall	100
+Austurfjall	65.8931	-17.9256	fjall	100
 Austurfljót	64.4076	-15.3793	á	100
 Austurgilsá	65.5916	-17.2593	á	100
 Austurháls	63.9265	-22.0204	fjallgarður	100
@@ -213,7 +213,7 @@ Axarhraun	63.8606	-20.0161	hraun	100
 Áargata	63.9264	-21.0670	slóði	50
 Áarkvísl	65.7507	-14.8968	kvísl	50
 Ábæjardalur	65.3071	-18.8413	dalur	50
-Ábæjarfjall	65.2967	-18.8140	fjall	50
+Ábæjarfjall	65.2954	-18.7935	fjall	50
 Ábótalækur	64.5431	-19.7166	á	50
 Ábótargata (Þverárgata)	65.9274	-17.3710	slóði	50
 Aðalbólsvegur	64.9488	-15.1982	slóði	50
@@ -227,7 +227,7 @@ Aðgerðará	64.3835	-15.1242	á	50
 Æðarvötn	66.5125	-16.0982	vatnasvæði	50
 Æðey	66.0995	-22.6625	eyja	50
 Ægissíðugil	63.8446	-20.4130	gil	50
-Ærfjall	64.0163	-16.5001	fjall	50
+Ærfjall	64.0217	-16.5478	fjall	50
 Ærhúslækur	65.1326	-14.7644	lækur	50
 Ærhúslækur	65.0394	-13.8707	lækur	50
 Ærhúslækur (Nýjahúslækur)	65.1019	-14.8185	lækur	50
@@ -237,14 +237,14 @@ Aðgerðará	64.3835	-15.1242	á	50
 Ærvíkurhöfði	65.9868	-17.4028	höfði	50
 Æsugil	65.3064	-21.8581	gil	50
 Æsumýri	63.8531	-18.4346	mýri	50
-Æsustaðafjall	64.1679	-21.6116	fjall	50
+Æsustaðafjall	64.1685	-21.6131	fjall	50
 Æsustaðaskriður	65.5360	-19.8894	skriða	50
 Æsustígsgata	64.7625	-21.3076	slóði	50
 Æsusund	65.3630	-23.1527	sund	50
 Ætulækur	65.2665	-22.3783	lækur	50
 Áfangabrekkuá	65.4449	-14.8936	á	50
-Áfangafell	65.1674	-19.7369	fell	50
-Áfangafellshali	65.1957	-19.7353	fell	50
+Áfangafell	65.1622	-19.7342	fell	50
+Áfangafellshali	65.1938	-19.7331	fell	50
 Áfangaflá	65.2057	-19.7650	mýri	50
 Áfangagil	64.1042	-19.5453	gil	50
 Áfangagil	63.9897	-17.9222	gil	50
@@ -279,9 +279,9 @@ Afréttará	65.6059	-13.8853	á	50
 Afréttará	64.9105	-14.5642	lækur	50
 Afréttarárdrög	64.9186	-14.5564	mýri	50
 Afréttardalur	65.7476	-23.1592	dalur	50
-Afréttarfjall	65.6828	-14.6506	fjall	50
-Afréttarfjall	64.7398	-14.5631	fjall	50
-Afréttarfjall	64.6971	-14.7782	fjall	50
+Afréttarfjall	65.6784	-14.6607	fjall	50
+Afréttarfjall	64.7278	-14.5726	fjall	50
+Afréttarfjall	64.6968	-14.7945	fjall	50
 Afréttargarður	65.7670	-19.0825	garður	50
 Afréttargil	65.8813	-21.8523	gil	50
 Afréttargil	64.9447	-22.5836	gil	50
@@ -299,14 +299,14 @@ Afréttarklettar	64.9071	-14.5409	klettabelti	50
 Afréttarlækur	64.6490	-14.9162	lækur	50
 Afréttarskarð	65.1208	-13.5468	skarð	50
 Afréttarskarð	65.3101	-14.1158	skarð	50
-Afréttartindur	65.3061	-14.0462	tindur	50
+Afréttartindur	65.3094	-14.0452	tindur	50
 Afréttisá	63.5117	-18.8697	á	50
 Afviksá	66.1147	-18.2203	á	50
 Agnúastaðahryggur	65.3670	-18.1376	melur	50
 Ágústarskurður	64.0194	-20.5610	skurður	50
 Áin	65.6073	-24.3305	á	50
 Áin	66.3313	-14.7712	á	50
-Akraás	66.0453	-19.1233	hæð	50
+Akraás	66.0448	-19.1243	hæð	50
 Akradalur	65.5472	-19.1826	dalur	50
 Akraey (Mikley)	65.5322	-19.3444	graslendi	50
 Akranes	64.6539	-22.4227	nes	50
@@ -316,9 +316,9 @@ Akstaðajökull	63.6445	-19.7140	jökull	50
 Aksturslág	66.0311	-17.3485	slóði	50
 Aksturslág	66.1298	-17.2162	lág	50
 Akureyjar	65.0137	-23.0141	eyjaklasi	50
-Akurfell	65.2396	-13.6421	fell	50
+Akurfell	65.2449	-13.6396	fell	50
 Akurgil	65.2395	-13.6207	gil	50
-Akurshólar	65.5827	-20.3565	hóll	50
+Akurshólar	65.5818	-20.3542	hóll	50
 Akurvellir	64.2195	-21.4609	graslendi	50
 Álaflóð	63.9241	-21.0850	votlendi	50
 Álagarður	63.6813	-19.9358	garður	50
@@ -334,14 +334,14 @@ Akurvellir	64.2195	-21.4609	graslendi	50
 Álavað	65.0351	-14.9219	vað	50
 Álbotn (Árbotnar)	63.7470	-20.4717	kelda	50
 Alda	65.0935	-14.9350	alda	50
-Alda	64.1445	-20.7644	hæð	50
+Alda	64.1408	-20.7557	hæð	50
 Alda (Öldur)	64.2233	-19.0951	alda	50
 Alda (Öldur)	64.1030	-20.7204	alda	50
 Aldaháls	65.1968	-14.7425	háls	50
-Aldan	64.0919	-19.5863	fjall	50
+Aldan	64.0939	-19.5786	fjall	50
 Aldan (Móeiðarhvolsalda)	63.7609	-20.3010	gönguslóði	50
 Álfaborgarlækur	65.2951	-14.0352	lækur	50
-Álfadalsfjall	66.0410	-23.7199	fjall	50
+Álfadalsfjall	66.0388	-23.7254	fjall	50
 Álfadalur	66.0323	-23.7116	dalur	50
 Álfagil	65.1878	-22.0909	gil	50
 Álfagilskambur (Hríshlíðarkambur)	65.1921	-22.0841	kambur	50
@@ -351,7 +351,7 @@ Alfaraholt	64.4899	-22.0825	hóll	50
 Alfaravegurinn	64.0970	-21.5637	gönguslóði	50
 Álfhólar	64.8346	-23.1291	hóll	50
 Álfholtshringur	64.3714	-21.8473	gönguslóði	50
-Álfsfell	66.4086	-22.6916	fell	50
+Álfsfell	66.4075	-22.6915	fell	50
 Álfsskarð	66.1640	-22.5611	skarð	50
 Álfsstaðavegur	64.0570	-20.4941	vegur	50
 Álfstaðaá	66.2905	-22.3835	á	50
@@ -361,27 +361,27 @@ Alfaravegurinn	64.0970	-21.5637	gönguslóði	50
 Álftabotnar	66.2061	-14.9765	laut	50
 Álftabrekkuhorn	64.8913	-19.1923	tunga	50
 Álftabrekkur	64.8792	-19.1809	brekka	50
-Álftabungur	63.9294	-18.4794	hæð	50
+Álftabungur	63.9337	-18.4737	hæð	50
 Álftadalsá	65.6403	-23.8484	á	50
 Álftadalsá	65.5993	-22.3922	á	50
-Álftadalshæðir	65.0405	-15.9943	hæð	50
+Álftadalshæðir	65.0324	-16.0092	hæð	50
 Álftadalskrókur	65.0794	-15.8993	bugða	50
 Álftadalslækur	65.4869	-20.7163	lækur	50
-Álftadalsmúli	65.5851	-22.3952	múli	50
+Álftadalsmúli	65.5920	-22.3812	múli	50
 Álftadalur	65.4876	-20.7163	dalur	50
 Álftadalur	65.0011	-21.5261	dalur	50
 Álftadalur	65.5857	-22.4083	dalur	50
 Álftadalur	64.0581	-17.6681	dalur	50
 Álftadalur	65.6438	-23.8391	dalur	50
-Álftadyngja	65.9457	-15.8138	fjall	50
+Álftadyngja	65.9444	-15.8110	fjall	50
 Álftadyngjufjallgarður	65.9616	-15.7793	fjallgarður	50
-Álftafell	64.8710	-14.0169	fell	50
+Álftafell	64.8733	-14.0216	fell	50
 Álftafitjardrög (Álftafitjarkvísl)	64.3046	-18.9760	kvísl	50
 Álftafitjarkvísl	64.3046	-18.9760	kvísl	50
 Álftagrófará	65.7926	-22.4746	á	50
 Álftagrófardalur	65.8003	-22.4804	dalur	50
 Álftahjalli	65.7498	-23.2046	hjalli	50
-Álftahnúkar	65.7266	-21.8919	hnjúkur	50
+Álftahnúkar	65.7264	-21.8922	hnjúkur	50
 Álftakíll	65.6672	-14.3609	kíll	50
 Álftaklettar	64.5169	-21.0308	klettur	50
 Álftaklettasundslækur	64.5192	-21.0518	lækur	50
@@ -400,11 +400,11 @@ Alfaravegurinn	64.0970	-21.5637	gönguslóði	50
 Álftaskál	65.8745	-23.7593	dalur	50
 Álftaskarð	63.8645	-19.2619	skarð	50
 Álftaskarð	65.6480	-21.7276	skarð	50
-Álftaskarðshryggur	63.8706	-19.2239	hryggur	50
+Álftaskarðshryggur	63.8747	-19.2158	hryggur	50
 Álftaskörð	64.7684	-21.9308	skarð	50
 Álftatjarnaás	65.6646	-16.0775	ás	50
 Álftatjarnarflæða	65.2010	-17.2823	votlendi	50
-Álftatjarnarhæðir	66.2751	-16.2977	hæð	50
+Álftatjarnarhæðir	66.2772	-16.3004	hæð	50
 Álftatjarnarlækur	64.0562	-21.1999	lækur	50
 Álftatorfa	64.3460	-20.0717	hæð	50
 Álftatungur	65.6498	-21.7422	rani	50
@@ -414,9 +414,9 @@ Alfaravegurinn	64.0970	-21.5637	gönguslóði	50
 Álftavatnsdalur	65.9901	-15.2359	dalur	50
 Álftavatnsgata	64.0428	-20.9304	slóði	50
 Álftavatnsgróf	65.6170	-15.3131	lækur	50
-Álftavatnshæðir	65.2758	-15.2517	hæð	50
+Álftavatnshæðir	65.2739	-15.2516	hæð	50
 Álftavatnshlíð	65.4709	-14.6440	hlíð	50
-Álftavatnshryggur	65.6172	-15.3258	hryggur	50
+Álftavatnshryggur	65.6224	-15.3126	hryggur	50
 Álftavatnslækur	64.9059	-20.3007	lækur	50
 Álftavíkureggjar	65.3897	-13.6746	egg	50
 Álftavogur	65.5737	-17.0408	vogur	50
@@ -440,7 +440,7 @@ Almenningaskarð	66.4336	-22.3959	skarð	50
 Almenningaskarð	66.4330	-22.7637	skarð	50
 Almenningsháls	65.7522	-18.9531	háls	50
 Almenningshlíð	64.8201	-22.0458	hlíð	50
-Almenningshnakki	66.0787	-18.9187	fjall	50
+Almenningshnakki	66.0783	-18.9139	fjall	50
 Almenningslækur	65.9669	-17.8779	lækur	50
 Almenningsskál	65.9579	-19.1998	skál	50
 Almenningsvegur	64.0176	-22.2437	vegur	50
@@ -456,7 +456,7 @@ Alnbogagil	64.3101	-20.6937	gil	50
 Alviðra	64.6862	-21.2936	háls	50
 Alviðruhólmur	63.5601	-18.4955	hólmi	50
 Ámárá	66.0870	-18.8614	á	50
-Ámárhyrna	66.0745	-18.8755	fjall	50
+Ámárhyrna	66.0695	-18.8924	fjall	50
 Ámastekkakvísl	64.3918	-14.7841	kvísl	50
 Ambáttará	65.7681	-19.9550	á	50
 Ambáttardalur	65.7561	-19.9744	dalur	50
@@ -464,10 +464,10 @@ Amtmannsás	65.6573	-16.6001	ás	50
 Ámundabotnalækur	63.9501	-18.2948	lækur	50
 Ámundabotnar	63.9556	-18.2926	botn	50
 Ánahyrna	64.8563	-23.2223	hyrna	50
-Ánamúli (Ánarmúli)	65.7676	-23.4154	fjall	50
-Ánarmúli	65.7676	-23.4154	fjall	50
+Ánamúli (Ánarmúli)	65.7677	-23.4046	fjall	50
+Ánarmúli	65.7677	-23.4046	fjall	50
 Ánastaðaá	64.8771	-14.5027	lækur	50
-Ánastaðafjall	65.3718	-18.0984	fjall	50
+Ánastaðafjall	65.3825	-18.1101	fjall	50
 Ánastaðahjalli	65.3614	-18.1107	hjalli	50
 Ánavatn	65.2172	-15.5304	stöðuvatn	50
 Ánavatnsháls	65.1866	-15.5581	háls	50
@@ -482,15 +482,15 @@ Andbrekkur	66.3828	-22.7652	hjalli	50
 Andbrekkur	66.4193	-22.9640	brekka	50
 Andrésargil	65.6561	-22.1293	gil	50
 Andrésfjósateigur (Teigar)	64.0193	-20.5772	graslendi	50
-Andri	65.1159	-14.1063	fjall	50
+Andri	65.1214	-14.0979	fjall	50
 Ánhamar	64.6164	-22.2242	hamar	50
 Annað-Gil	65.2268	-21.8347	gil	50
 Annarlækur	65.0898	-13.8955	lækur	50
 Annes	64.9385	-20.7968	nes	50
-Antafjall	64.0525	-16.5288	fjall	50
+Antafjall	64.0525	-16.5462	fjall	50
 Apá	64.1559	-20.7087	lækur	50
 Apalækjarskál	65.7896	-18.4154	skál	50
-Arafjall	66.1311	-23.1687	fjall	50
+Arafjall	66.1276	-23.1917	fjall	50
 Aragerðislækur	64.9429	-14.0634	lækur	50
 Arahnúta	64.1881	-16.0989	rani	50
 Arakotsskurður	64.0021	-20.5643	skurður	50
@@ -498,8 +498,8 @@ Arakotsskurður	64.0021	-20.5643	skurður	50
 Aratungudalur	65.7194	-21.9481	dalur	50
 Aratungugil	65.7321	-21.9364	gil	50
 Aravatnsá	66.0367	-20.1709	á	50
-Aravatnshaugur (Aravatnskjölur)	66.0280	-20.1495	hæð	50
-Aravatnskjölur	66.0280	-20.1495	hæð	50
+Aravatnshaugur (Aravatnskjölur)	66.0246	-20.1456	hæð	50
+Aravatnskjölur	66.0246	-20.1456	hæð	50
 Árbæjargil	63.8718	-20.3387	gil	50
 Árbæjargötur	63.8900	-20.0204	slóði	50
 Árbæjarlækur	63.9472	-21.0434	lækur	50
@@ -523,7 +523,7 @@ Aravatnskjölur	66.0280	-20.1495	hæð	50
 Arfadalsvík	63.8234	-22.4922	vík	50
 Árfar	64.2366	-21.1697	lækur	50
 Arfavatnslækur	64.9103	-20.4884	lækur	50
-Árfjall	65.9076	-19.2977	fjall	50
+Árfjall	65.9107	-19.2847	fjall	50
 Árgangsklettar	64.8667	-22.9153	klettabelti	50
 Árgil	63.9653	-20.0342	gil	50
 Árgil	65.2294	-13.6454	gil	50
@@ -542,7 +542,7 @@ Arfavatnslækur	64.9103	-20.4884	lækur	50
 Árhraunsbraut	63.9761	-20.6257	slóði	50
 Árhraunsgata hin forna	63.9870	-20.6312	slóði	50
 Árhraunslækur	63.7416	-18.7255	lækur	50
-Árhyrna (Árfjall)	65.9076	-19.2977	fjall	50
+Árhyrna (Árfjall)	65.9107	-19.2847	fjall	50
 Árkargi	63.7453	-18.4052	hraun	50
 Arkarlækur	64.3696	-21.9215	lækur	50
 Árkrókur	66.1801	-15.1255	bugða	50
@@ -550,8 +550,8 @@ Arkarlækur	64.3696	-21.9215	lækur	50
 Árkvarnarlækur	63.7163	-19.8277	lækur	50
 Árkvarni	63.7713	-18.2144	á	50
 Árlækur	65.2865	-13.8602	á	50
-Ármannsfell	65.5952	-23.3154	fell	50
-Ármannsfell	65.7305	-18.9376	hryggur	50
+Ármannsfell	65.5951	-23.3254	fell	50
+Ármannsfell	65.7136	-18.9324	hryggur	50
 Ármannskvísl	63.7701	-18.0747	á	50
 Ármót	64.8470	-13.9154	hlíð	50
 Ármótahvammur	66.0198	-15.1426	hvammur	50
@@ -559,8 +559,8 @@ Arkarlækur	64.3696	-21.9215	lækur	50
 Ármótsbakkar	63.9817	-20.9569	bakki	50
 Ármúlahlíð	66.0646	-22.4387	hlíð	50
 Ármúlastykki	65.1282	-15.8384	graslendi	50
-Ármúli	65.1030	-15.8521	fjall	50
-Ármúli	66.0519	-22.4336	fjall	50
+Ármúli	65.1021	-15.8505	fjall	50
+Ármúli	66.0526	-22.4360	fjall	50
 Arná	64.9226	-22.2544	á	50
 Árnaborgir	63.9548	-20.2102	klettabelti	50
 Árnabotn	64.9115	-23.0158	dalur	50
@@ -572,7 +572,7 @@ Arná	64.9226	-22.2544	á	50
 Árnakrókur	64.0258	-21.5876	hvilft	50
 Árnalækur	65.5796	-20.8715	lækur	50
 Arnaldsstaðaskógur	64.9641	-15.0279	skógur	50
-Árnanesmúli	64.3719	-15.1123	fjall	50
+Árnanesmúli	64.3776	-15.0771	fjall	50
 Arnarbæli	65.0064	-19.5735	klettur	50
 Arnarbæliseyjar	63.9352	-21.2232	hólmi	50
 Arnarbælisflóð	63.9428	-21.2294	mýri	50
@@ -583,7 +583,7 @@ Arnarbýlisdalur (Fjalldalur)	65.5533	-23.5376	dalur	50
 Arnardalir	63.5278	-19.2571	dalur	50
 Arnardalseyrar	65.2595	-16.0431	eyri	50
 Arnardalsháls	66.0902	-23.0227	háls	50
-Arnardalsmúli	65.2002	-16.1506	fjall	50
+Arnardalsmúli	65.1927	-16.1558	fjall	50
 Arnardalsskarð	64.8749	-23.2560	skarð	50
 Arnardalur	64.8976	-23.2560	dalur	50
 Árnárdalur	66.0843	-18.8755	dalur	50
@@ -592,15 +592,15 @@ Arnardrag	65.1314	-15.6894	drög	50
 Arnardrangshólmur	63.7084	-17.9287	graslendi	50
 Arnardrangshraun	63.5837	-18.3842	hraun	50
 Arnarey	65.5818	-17.1426	eyja	50
-Arnarfell	64.2179	-21.0770	hæð	50
-Arnarfell hið litla	64.7092	-18.6597	fell	50
-Arnarfell hið mikla	64.6932	-18.6576	fell	50
+Arnarfell	64.2240	-21.0672	hæð	50
+Arnarfell hið litla	64.7077	-18.6778	fell	50
+Arnarfell hið mikla	64.6945	-18.6625	fell	50
 Arnarfellsalda	64.6202	-18.6440	alda	50
 Arnarfellsver	64.6288	-18.6216	graslendi	50
 Arnargil	65.1678	-21.5124	gil	50
 Arnargilshryggur	63.6297	-19.8834	hryggur	50
 Arnargljúfur	63.6146	-18.2582	gljúfur	50
-Arnarhaus	64.6969	-18.6790	hæð	50
+Arnarhaus	64.6972	-18.6839	hæð	50
 Arnarhöfði	65.3175	-19.7823	höfði	50
 Arnarhólslækur	65.7396	-15.1376	lækur	50
 Arnarholt	64.0051	-20.8356	holt	50
@@ -617,7 +617,7 @@ Arnarnesvík	65.8704	-18.2477	vík	50
 Arnarnesvík (Arnarnesvogur)	64.0969	-21.9408	vogur	50
 Arnarnesvogur	64.0969	-21.9408	vogur	50
 Arnarstaðadalur	66.2047	-16.3584	dalur	50
-Arnarstaðafjall	66.0095	-19.3148	fjall	50
+Arnarstaðafjall	66.0021	-19.2903	fjall	50
 Arnarstaðatungur	65.2549	-18.2443	hlíð	50
 Arnarstakksheiði	63.4451	-18.9686	heiði	50
 Arnarstapaá	65.6897	-24.0347	á	50
@@ -631,26 +631,26 @@ Arnarvatn	66.4991	-16.1260	stöðuvatn	50
 Arnarvatn	65.5928	-15.3891	stöðuvatn	50
 Arnarvatn-Stóra	64.9594	-20.3178	stöðuvatn	50
 Arnarvatnsá	65.5812	-17.1332	á	50
-Arnarvatnsásar	65.5725	-17.1239	ás	50
+Arnarvatnsásar	65.5656	-17.1171	ás	50
 Arnarvatnshæðir	64.9269	-20.3080	hæð	50
 Arnarvatnslækur	66.2753	-15.9503	lækur	50
-Árnaselsfjall	64.3618	-15.4810	fjall	50
+Árnaselsfjall	64.3671	-15.4670	fjall	50
 Árnaselsgróf	65.4536	-18.1501	gil	50
 Árnaskriðugil	64.7501	-20.6480	gil	50
 Árnastaðalækur	65.3982	-14.8115	lækur	50
 Árnastaðamýrar	64.8235	-14.1536	mýri	50
 Árnastokkur	63.7244	-19.8661	lækur	50
 Arnbólalækur	65.1903	-13.9116	lækur	50
-Arndísarstaðabunga	65.6540	-17.4932	fjall	50
-Arndísarstaðafell (Arndísarstaðabunga)	65.6540	-17.4932	fjall	50
+Arndísarstaðabunga	65.6471	-17.4907	fjall	50
+Arndísarstaðafell (Arndísarstaðabunga)	65.6471	-17.4907	fjall	50
 Arndísarstaðagil (Bæjargil)	65.6443	-17.5036	gil	50
 Árnes (Gilsbakkaárnes)	64.9005	-20.5855	nes	50
 Árnesdalur	65.9910	-21.5617	dalur	50
-Árnesfjall	66.0133	-21.5478	fjall	50
+Árnesfjall	66.0114	-21.5519	fjall	50
 Árnesflói	64.7984	-20.8434	tjarnasvæði	50
 Árnesgil	64.8008	-20.8129	gil	50
 Árnessporður	64.0216	-20.3883	eyri	50
-Arnfinnsfjall	66.1103	-18.6430	fjall	50
+Arnfinnsfjall	66.1133	-18.6427	fjall	50
 Arngarðshólar	65.5578	-16.9927	hóll	50
 Arngerðareyrarháls	65.8825	-22.3613	háls	50
 Arngrímstjarnarhólar	64.6650	-21.8069	hóll	50
@@ -659,36 +659,36 @@ Arnheiðarstaðaháls	65.1510	-14.8205	háls	50
 Arnkötludalur	65.5980	-21.7496	dalur	50
 Arnórsgata (Arnórsgötur)	65.7334	-17.2909	gönguslóði	50
 Arnórsgötur	65.7334	-17.2909	gönguslóði	50
-Arnórsstaðafjall (Blankur)	65.5020	-23.2289	fjall	50
-Arnórsstaðahnjúkur	65.2591	-15.2291	hnjúkur	50
+Arnórsstaðafjall (Blankur)	65.5039	-23.2308	fjall	50
+Arnórsstaðahnjúkur	65.2633	-15.2238	hnjúkur	50
 Arnórsstaðahyrna	65.4969	-23.2224	hyrna	50
-Arnórsstaðamúli	65.2875	-15.2091	fjall	50
+Arnórsstaðamúli	65.2804	-15.2170	fjall	50
 Arnórsstaðapartur	65.2778	-15.1739	hlíð	50
 Árskógar	64.1183	-19.7170	skógur	50
 Árskógsströnd	65.9320	-18.4018	sveit	50
 Ártorfur	64.1510	-19.6434	graslendi	50
-Ártungnahöfuð	63.5218	-19.2386	fjall	50
-Ártungufjall	65.8188	-22.7831	fjall	50
+Ártungnahöfuð	63.5309	-19.2348	fjall	50
+Ártungufjall	65.8199	-22.7927	fjall	50
 Ártungur	65.9097	-23.3004	rani	50
 Ártungur	66.2076	-22.5758	rani	50
 Ártungur	66.3548	-22.9778	engjastykki	50
 Árvallargil	64.2317	-21.7709	gil	50
 Ás	65.8745	-17.4860	ás	50
 Ás	65.7364	-17.4569	mói	50
-Ás	65.1672	-20.7454	ás	50
+Ás	65.1568	-20.7366	ás	50
 Ás	65.5217	-20.6284	klettabelti	50
 Ás	64.8580	-14.0053	hlíð	50
 Ás	65.5981	-15.3979	alda	50
 Ás	65.4930	-18.1879	ás	50
 Ás	64.8996	-15.3177	klettabelti	50
-Ás	64.0864	-20.8512	ás	50
-Ás	64.7921	-22.2668	ás	50
+Ás	64.0859	-20.8526	ás	50
+Ás	64.7995	-22.2538	ás	50
 Ás	65.3941	-19.2115	ás	50
-Ás	65.7023	-19.4407	ás	50
+Ás	65.7009	-19.4427	ás	50
 Ás	65.7161	-15.0102	ás	50
-Ás (Bakkaásar)	65.8487	-18.2125	ás	50
+Ás (Bakkaásar)	65.8554	-18.2161	ás	50
 Ás (Hólkotsás)	66.0832	-17.2768	ás	50
-Ás (Sellandaás)	65.4592	-17.0953	ás	50
+Ás (Sellandaás)	65.4719	-17.1016	ás	50
 Ásabrýr	65.4923	-14.5843	hryggur	50
 Ásahlíð	65.8545	-17.4485	hjalli	50
 Ásahlíð	65.9012	-18.6593	hlíð	50
@@ -702,26 +702,26 @@ Asalækur (Asnalækur)	65.2306	-21.7738	lækur	50
 Ásar	65.4430	-17.3361	ás	50
 Ásar	65.5900	-20.2169	sveit	50
 Ásar	66.1624	-23.3364	ás	50
-Ásar	63.9233	-21.7515	hæð	50
+Ásar	63.9230	-21.7515	hæð	50
 Ásar	64.2939	-20.7233	urð	50
-Ásar	65.0865	-20.9351	ás	50
-Ásar	65.4072	-20.7915	ás	50
+Ásar	65.0845	-20.9228	ás	50
+Ásar	65.4089	-20.8011	ás	50
 Ásar	64.4841	-15.0835	heiði	50
-Ásar	64.2399	-20.2717	ás	50
-Ásar	64.6059	-21.6018	ás	50
-Ásar	65.2234	-14.4631	ás	50
+Ásar	64.2403	-20.2723	ás	50
+Ásar	64.6054	-21.5988	ás	50
+Ásar	65.2236	-14.4543	ás	50
 Ásar	65.7787	-19.3420	melur	50
-Ásar	64.8178	-14.1946	ás	50
-Ásar	63.9276	-21.4136	hæð	50
+Ásar	64.8226	-14.1781	ás	50
+Ásar	63.9336	-21.4237	hæð	50
 Ásar	64.0609	-20.9415	mói	50
-Ásar	64.8458	-13.8191	ás	50
-Ásar	65.6723	-19.4665	ás	50
-Ásar (Arnarvatnsásar)	65.5725	-17.1239	ás	50
-Ásás (Ás)	65.7023	-19.4407	ás	50
+Ásar	64.8483	-13.8107	ás	50
+Ásar	65.6803	-19.4708	ás	50
+Ásar (Arnarvatnsásar)	65.5656	-17.1171	ás	50
+Ásás (Ás)	65.7009	-19.4427	ás	50
 Ásaskarð	65.5384	-19.9760	skarð	50
 Ásavegur	63.8770	-20.8604	vegur	50
 Ásavegur	63.9213	-20.7576	vegur	50
-Ásbjarnarfell	65.0155	-18.8484	fell	50
+Ásbjarnarfell	65.0121	-18.8444	fell	50
 Ásbjarnarnes	65.5257	-20.5662	nes	50
 Ásbrandshólmi	64.4065	-20.1372	graslendi	50
 Ásbrú	63.9684	-22.5804	byggðarkjarni	50
@@ -731,13 +731,13 @@ Asalækur (Asnalækur)	65.2306	-21.7738	lækur	50
 Ásdokk	65.5323	-17.4253	mýri	50
 Ásendalækur	65.3424	-19.8708	lækur	50
 Ásendalækur	65.6496	-21.7108	lækur	50
-Ásfjall	64.6674	-20.9766	fjall	50
-Ásfjall	66.1204	-23.4150	fjall	50
-Ásfjall	64.0521	-21.9427	fjall	50
+Ásfjall	64.6592	-20.9636	fjall	50
+Ásfjall	66.1188	-23.4063	fjall	50
+Ásfjall	64.0514	-21.9430	fjall	50
 Ásgarðsbrúnir (Brúnir)	64.0413	-20.9569	brún	50
 Ásgarðsdalsá	65.5423	-20.8160	á	50
 Ásgarðsdalur	65.5384	-20.8143	dalur	50
-Ásgarðsfjall	64.6813	-19.2832	fjall	50
+Ásgarðsfjall	64.6809	-19.2823	fjall	50
 Ásgarðsflói	65.2187	-21.7651	flói	50
 Ásgarðsgljúfur	64.6654	-19.2918	gljúfur	50
 Ásgarðshraun	65.3070	-21.6729	urð	50
@@ -753,17 +753,17 @@ Asalækur (Asnalækur)	65.2306	-21.7738	lækur	50
 Ásgrímsstaðalækur	65.5587	-14.2850	lækur	50
 Áshagi	65.3674	-20.2184	engjastykki	50
 Áshlíð	65.4458	-19.2829	hlíð	50
-Áshöfði	66.0197	-16.4609	höfði	50
+Áshöfði	66.0165	-16.4604	höfði	50
 Ásinn	65.7544	-18.2300	ás	50
-Ásinn	65.3120	-20.6432	ás	50
+Ásinn	65.2939	-20.6369	ás	50
 Ásinn (Ásar)	65.7787	-19.3420	melur	50
-Ásinn (Bæjarás)	65.3206	-20.6908	ás	50
-Ásinn (Hellisás)	65.4434	-19.2867	ás	50
+Ásinn (Bæjarás)	65.3188	-20.6970	ás	50
+Ásinn (Hellisás)	65.4398	-19.2819	ás	50
 Ásinn (Hólkotsás)	66.0832	-17.2768	ás	50
 Áskelda	64.6024	-21.6877	kelda	50
 Áskelsgata (Áskelsgötur)	65.7400	-17.2799	slóði	50
 Áskelsgötur	65.7400	-17.2799	slóði	50
-Askja	65.0954	-14.1908	fjall	50
+Askja	65.1005	-14.2007	fjall	50
 Askja	65.3901	-13.9893	skál	50
 Ásklif	65.1965	-14.6146	klettabelti	50
 Asknesá	65.1887	-13.8840	á	50
@@ -776,13 +776,13 @@ Asknesá	65.1887	-13.8840	á	50
 Áslákslág	65.8369	-17.4070	kvísl	50
 Ásláksstaðabrún	65.6877	-18.2286	brún	50
 Ásláksstaðalækur	65.6888	-18.2020	lækur	50
-Áslákstungnafjall	64.1593	-19.8811	fjall	50
+Áslákstungnafjall	64.1610	-19.8767	fjall	50
 Áslákstungnahæð (Áslákstunguhæðir)	64.1423	-19.9000	hæð	50
 Áslákstunguhæðir	64.1423	-19.9000	hæð	50
 Áslákstungur	64.1400	-19.8935	tunga	50
 Áslaugslágarskurður	64.1234	-20.7531	lækur	50
 Ásmundargil	65.4435	-20.4818	gil	50
-Ásmundarnúpur	65.4431	-20.4691	tindur	50
+Ásmundarnúpur	65.4414	-20.4697	tindur	50
 Ásmundarrass	65.4922	-17.0639	flúðir	50
 Ásmundarstaðavík	66.5013	-15.9541	vík	50
 Ásmundartunga	64.3783	-21.2502	tunga	50
@@ -792,24 +792,24 @@ Asnakjálki	65.7714	-17.4679	mói	50
 Asnalækur	65.2306	-21.7738	lækur	50
 Ásnes (Bæjarnes)	65.6938	-19.4233	nes	50
 Ásólfsgilslækur	65.1337	-20.7628	lækur	50
-Ásólfsskálaegg	63.5788	-19.7807	fjall	50
+Ásólfsskálaegg	63.5833	-19.7720	fjall	50
 Ásólfsskálatungur	63.5838	-19.7242	tunga	50
-Ásólfsstaðafell (Ásólfsstaðafjall)	64.1197	-19.9961	fjall	50
-Ásólfsstaðafjall	64.1197	-19.9961	fjall	50
+Ásólfsstaðafell (Ásólfsstaðafjall)	64.1236	-19.9940	fjall	50
+Ásólfsstaðafjall	64.1236	-19.9940	fjall	50
 Ásólfsstaðanes	64.0891	-19.9953	nes	50
 Ásólfsstaðaskógur	64.1177	-19.9767	skógur	50
 Asparvíkurdalur	65.8252	-21.3555	dalur	50
-Asparvíkurfjall	65.8127	-21.3386	fjall	50
+Asparvíkurfjall	65.8146	-21.3458	fjall	50
 Áss-Hrísey (Hríseyja)	65.7100	-19.4200	eyja	50
 Ássandur	66.0320	-16.4629	sandur	50
 Ássandur (Áskvísl)	65.7041	-19.4275	kvísl	50
 Ásselsás	66.1862	-15.1718	ás	50
 Ásselsland (Selfjall)	65.2070	-14.6737	graslendi	50
-Ástagl	65.6939	-19.4322	hryggur	50
+Ástagl	65.6978	-19.4343	hryggur	50
 Ástunga	65.7838	-19.2720	tunga	50
 Ástunga (Úttunga)	65.7978	-19.3211	tunga	50
 Ásugrunn	63.4619	-20.5914	fiskimið	50
-Ásunnarstaðafell	64.8487	-14.3299	fjall	50
+Ásunnarstaðafell	64.8449	-14.3031	fjall	50
 Ásvörðuslóð	64.1656	-22.3090	fiskimið	50
 Atladalur	66.3561	-22.7109	dalur	50
 Atlalækur	64.9724	-20.2782	lækur	50
@@ -817,14 +817,14 @@ Atlalækur	65.3673	-14.7572	lækur	50
 Atlavíkurlækur	65.0872	-14.7684	lækur	50
 Atleyjarmoldir	63.6673	-18.6857	flag	50
 Auðbjargarstaðaá (Stórilækur)	66.0994	-16.9591	lækur	50
-Auðbrekkufjall	65.7523	-18.3522	fjall	50
+Auðbrekkufjall	65.7608	-18.3567	fjall	50
 Auðbrekkulækur	65.7461	-18.3186	lækur	50
 Auðihrísdalur	65.6956	-23.6387	dalur	50
 Auðkúluheiði	65.2949	-19.8230	heiði	50
-Auðnaás	65.7102	-17.2254	ás	50
+Auðnaás	65.7035	-17.2273	ás	50
 Auðnagata	65.7191	-17.2671	gönguslóði	50
 Auðnagata (Brekkugata)	65.7264	-17.2385	gönguslóði	50
-Auðnahyrna	66.0495	-18.7344	fjall	50
+Auðnahyrna	66.0468	-18.7490	fjall	50
 Auðnaöxl	65.5883	-23.0156	öxl	50
 Auðnaselsstígur	63.9890	-22.2637	slóði	50
 Auðnaskál	65.5848	-23.0032	skál	50
@@ -854,7 +854,7 @@ Auralækur	65.1440	-13.7548	lækur	50
 Auralækur	64.1209	-20.2865	lækur	50
 Auralækur	63.5481	-18.3898	lækur	50
 Auralækur	65.0885	-13.6554	lækur	50
-Auralda	64.5718	-18.0157	hæð	50
+Auralda	64.5731	-18.0158	hæð	50
 Aurar	63.9038	-17.7420	hraun	50
 Aurar	63.9486	-17.6118	eyri	50
 Aurar	63.8174	-18.0373	sandur	50
@@ -867,14 +867,14 @@ Aurar	65.4821	-13.6950	melur	50
 Aurar	63.5785	-18.3583	sandur	50
 Aurbrekka	65.6122	-23.6946	brekka	50
 Aurbrún	65.1467	-14.4542	brún	50
-Aurholt	65.5529	-24.2456	hæð	50
+Aurholt	65.5485	-24.2460	hæð	50
 Aurlækur	65.4924	-13.8127	lækur	50
 Ausa	64.7074	-21.8310	laut	50
 Ausa	66.0320	-18.2419	skál	50
-austan í honum Makkaklappir. Þetta er norðurhluti Bæjarfjalls. (Bæjarfjall)	65.9506	-17.6189	fjall	50
+austan í honum Makkaklappir. Þetta er norðurhluti Bæjarfjalls. (Bæjarfjall)	65.9550	-17.6360	fjall	50
 Austan við fjallið	65.3528	-17.3484	melur	50
 Austara Álftavatnsdrag	65.9618	-15.2278	drög	50
-Austara-Bláfell	65.9716	-15.0077	fell	50
+Austara-Bláfell	65.9651	-15.0124	fell	50
 Austara-Botnagil	65.9734	-18.1253	gil	50
 Austara-Drag	65.2576	-18.4467	alda	50
 Austara-drag	65.4010	-19.0851	drag	50
@@ -905,13 +905,13 @@ Austari-Hvanndalsá	66.0716	-17.7720	á	50
 Austari-Hvanndalssandur	66.0772	-17.7596	fjara	50
 Austari-Hvanndalur	66.0690	-17.7725	dalur	50
 Austari-Lækur	65.1097	-14.6425	lækur	50
-Austari-Lambárhnjúkur (Lambárhnjúkur)	65.7089	-18.8903	hnjúkur	50
+Austari-Lambárhnjúkur (Lambárhnjúkur)	65.7020	-18.9003	hnjúkur	50
 Austari-Rjúpnalækur	65.7885	-20.1333	lækur	50
 Austari-Rönd (Austasta-Rönd)	65.9269	-17.4610	holt	50
 Austari-Sjávargata	65.9754	-17.4765	slóði	50
-Austari-Skarðshæð	66.0844	-15.5508	hæð	50
+Austari-Skarðshæð	66.0788	-15.5601	hæð	50
 Austari-Skessuskál	65.8239	-17.7301	skál	50
-Austari-Skógarmannafjöll	65.5890	-16.5293	fjall	50
+Austari-Skógarmannafjöll	65.5915	-16.5268	fjall	50
 Austari-Sveigbarmur	65.6915	-17.5675	brún	50
 Austari-Þríhyrningskrókar	65.1706	-15.6859	krókur	50
 Austari-Þverá	65.2449	-14.2303	á	50
@@ -927,17 +927,17 @@ Austastagil	65.4323	-17.0172	gil	50
 Austastagjá	64.8054	-14.3528	gil	50
 Austastaslóð. (Hornvörðuvegur)	65.9218	-17.4899	slóði	50
 Austastiás	65.7597	-17.1442	ás	50
-Austastihryggur	63.7059	-18.8459	hryggur	50
+Austastihryggur	63.7058	-18.8461	hryggur	50
 Austastilækur	66.0546	-15.1608	lækur	50
 Austdalur	65.2610	-13.7736	dalur	50
 Austmannafallabrekka	66.0423	-23.2295	brekka	50
-Austmannafjall (Efra-Austmannafall)	66.0422	-23.2637	fjall	50
-Austmannafjall (Neðra-Austmannafall)	66.0395	-23.2391	fjall	50
-Austmannsbunga	63.6752	-19.0851	hnjúkur	50
+Austmannafjall (Efra-Austmannafall)	66.0413	-23.2916	fjall	50
+Austmannafjall (Neðra-Austmannafall)	66.0384	-23.2625	fjall	50
+Austmannsbunga	63.6759	-19.0831	hnjúkur	50
 Austmannsdalsá	65.7468	-23.8604	á	50
 Austmannsdalur	65.7432	-23.8641	dalur	50
-Austmannsfjall (Efra-Austmannafall)	66.0422	-23.2637	fjall	50
-Austmannsfjall (Neðra-Austmannafall)	66.0395	-23.2391	fjall	50
+Austmannsfjall (Efra-Austmannafall)	66.0413	-23.2916	fjall	50
+Austmannsfjall (Neðra-Austmannafall)	66.0384	-23.2625	fjall	50
 Austur á Eyrum	65.4287	-19.1359	eyri	50
 Austur-Fífa (Fífa)	65.9773	-17.5007	graslendi	50
 Austur-Flateyjarfjara	64.2257	-15.5237	fjara	50
@@ -945,9 +945,9 @@ Austur-Háls (Austurháls)	64.9999	-15.5486	háls	50
 Austur-Hellnagata	65.9031	-17.5039	gönguslóði	50
 Austur-Hólmur	65.5116	-19.3568	graslendi	50
 Austur-Klofningar	64.2929	-20.6616	gljúfur	50
-Austur-Króksfjall	65.3065	-17.6095	fjall	50
+Austur-Króksfjall	65.3033	-17.6122	fjall	50
 Austur-Slétta (Austursléttuheiði)	66.4153	-16.1384	heiði	50
-Austur-Snasir (Snasir)	63.9014	-20.4208	hæð	50
+Austur-Snasir (Snasir)	63.9016	-20.4201	hæð	50
 Austur-Þvergil	65.2428	-21.8565	gil	50
 Austurá	64.9072	-23.1106	á	50
 Austurá	66.0518	-18.0773	á	50
@@ -970,7 +970,7 @@ Austurbæjarlækur	63.9192	-21.3959	lækur	50
 Austurbæjarmýri	63.8897	-21.0802	mýri	50
 Austurbakkar	65.6320	-19.4246	bakki	50
 Austurbarmur	63.9724	-19.0094	brún	50
-Austurbjallar	64.0210	-18.9430	fjall	50
+Austurbjallar	64.0228	-18.9424	fjall	50
 Austurbjallavötn	64.0232	-18.9231	stöðuvatn	50
 Austurbörð	65.5821	-17.7408	barð	50
 Austurbotn	64.2757	-18.7076	stöðuvatn	50
@@ -997,11 +997,11 @@ Austurdragsjökull	65.4491	-18.5246	jökull	50
 Austurey	64.0642	-20.4032	hólmi	50
 Austureyja	65.6988	-19.3973	eyja	50
 Austureyja (Engjaeyja)	65.6383	-19.4329	eyja	50
-Austurfell	63.7578	-18.8528	fell	50
-Austurfjall	64.2816	-20.3612	fell	50
-Austurfjall	64.3354	-15.6579	fjall	50
-Austurfjall	64.1224	-19.9374	fjall	50
-Austurfjall	64.4451	-14.6247	fjall	50
+Austurfell	63.7578	-18.8608	fell	50
+Austurfjall	64.2804	-20.3725	fell	50
+Austurfjall	64.3386	-15.6811	fjall	50
+Austurfjall	64.1224	-19.9386	fjall	50
+Austurfjall	64.4421	-14.6066	fjall	50
 Austurfjöll	64.6634	-16.5854	fjallgarður	50
 Austurfjörutangi	64.2372	-15.1737	tangi	50
 Austurfljót	64.2932	-15.2513	á	50
@@ -1028,7 +1028,7 @@ Austurgilslækur	65.4351	-18.8075	lækur	50
 Austurgilstunga	66.0519	-22.2236	rani	50
 Austurgjá	64.4602	-15.4312	gjá	50
 Austurgróf	65.4604	-17.0765	síki	50
-Austurhæðir	64.7952	-14.6953	hæð	50
+Austurhæðir	64.7974	-14.6990	hæð	50
 Austurháls	65.9693	-14.8676	háls	50
 Austurháls	64.3035	-20.4376	háls	50
 Austurháls	64.9999	-15.5486	háls	50
@@ -1036,10 +1036,10 @@ Austurheiði	64.0343	-16.9436	heiði	50
 Austurheiði	64.0405	-20.1880	heiði	50
 Austurheiði	64.0092	-20.3010	heiði	50
 Austurhlíð	65.6394	-23.0828	hlíð	50
-Austurhorn (Eystrahorn)	64.4207	-14.5698	fjall	50
+Austurhorn (Eystrahorn)	64.4263	-14.5818	fjall	50
 Austurhraun	64.0483	-20.0844	hraun	50
 Austurhraunin	63.8970	-19.8105	hraun	50
-Austurhryggur	64.5667	-20.6246	hryggur	50
+Austurhryggur	64.5613	-20.6333	hryggur	50
 Austurjaðar	63.9530	-20.2239	hraun	50
 Austurkiki	65.9278	-23.3310	laut	50
 Austurkíll (Kíll)	65.5691	-17.0836	lækur	50
@@ -1070,7 +1070,7 @@ Austurmýri	64.0129	-20.5212	tún	50
 Austurmýri	65.9607	-17.5308	mýri	50
 Austurmýri (Steinkotsmýri)	63.8783	-21.1021	mýri	50
 Austurnes	64.0358	-20.6862	nes	50
-Austurnúpur	66.0637	-20.3641	fjall	50
+Austurnúpur	66.0578	-20.3712	fjall	50
 Austursellækur	65.2458	-21.3368	lækur	50
 Austursíða	65.2767	-20.8303	graslendi	50
 Austurskógar	64.4764	-14.9938	skógur	50
@@ -1086,7 +1086,7 @@ Austurveggur	65.7702	-16.2007	klettabelti	50
 Austurvíðralækur	65.9021	-16.5123	lækur	50
 Austvaðsholtsmýri	63.9118	-20.2687	mýri	50
 Ausuá	65.8358	-23.3950	á	50
-Ausufjall	65.8300	-23.3564	fjall	50
+Ausufjall	65.8164	-23.3538	fjall	50
 Ausugil	66.0338	-18.2689	gil	50
 Ausulækur	64.5563	-21.7549	lækur	50
 Ausulækur	64.8262	-21.6973	lækur	50
@@ -1104,7 +1104,7 @@ Ausulækur	64.8262	-21.6973	lækur	50
 Axará	64.9207	-15.2822	lækur	50
 Axarákvísl	64.9223	-15.2961	kvísl	50
 Axarárvatn	64.9487	-15.3464	stöðuvatn	50
-Axarfell	64.6012	-15.2178	fell	50
+Axarfell	64.6089	-15.2530	fell	50
 Axarfellsjökull	64.6040	-15.2662	jökull	50
 Axarhraunshali	65.5668	-14.5383	klettabelti	50
 Axarlækjarás	65.5441	-17.4052	ás	50
@@ -1128,13 +1128,13 @@ Axlarlækur	65.3974	-20.0881	lækur	50
 Axlarlækur	65.2253	-21.2965	lækur	50
 Axlarlækur (Kofalækur)	65.8214	-17.6275	lækur	50
 Axlarstallur	65.5838	-17.7864	stallur	50
-Axlartindur	64.7824	-15.6016	fjall	50
+Axlartindur	64.7811	-15.6091	fjall	50
 Axlir	65.5522	-14.5249	öxl	50
 Axlir	65.0025	-14.0640	öxl	50
 Axlir	65.4376	-15.5223	öxl	50
 Axlir	66.1030	-16.3105	öxl	50
 Axlir	65.4618	-23.7676	öxl	50
-Axlir	65.8523	-14.9072	hæð	50
+Axlir	65.8543	-14.9102	hæð	50
 Axlir	63.7091	-18.7845	öxl	50
 Á dýjum	65.7131	-17.5670	votlendi	25
 Á milli fjalla	65.5258	-20.6881	laut	25
@@ -1146,8 +1146,8 @@ Axlir	63.7091	-18.7845	öxl	50
 Á Rifinu	63.9184	-18.5531	bakki	25
 Á Skriðum	65.5696	-13.8712	skriða	25
 Á Stekkum	64.8384	-22.7220	holt	25
-Áarás	64.2065	-20.0722	ás	25
-Áarás	64.2043	-20.1489	ás	25
+Áarás	64.2078	-20.0704	ás	25
+Áarás	64.2052	-20.1479	ás	25
 Áarhólmakíll	64.3020	-15.2605	kvísl	25
 Ábótaver	64.5322	-19.7414	mýri	25
 að þarna hafi fyrir löngu síðan hrapað maður að nafni Semingur og beðið bana. (HPH hafði heyrt að Semingur þessi hafi verið langafi BóluHjálmars (Semingsbás)	66.0173	-17.6745	vík	25
@@ -1155,7 +1155,7 @@ Aðalbólseyrar	65.1110	-20.6368	eldstöð	25
 Aðalbólsslakki	65.0162	-15.5340	skarð	25
 Aðalbólsvegur	65.0193	-15.5516	gönguslóði	25
 Aðalbrú	63.9473	-21.2532	mannvirkjaleifar - brú	25
-Aðalhryggur	64.2497	-21.4691	hryggur	25
+Aðalhryggur	64.2477	-21.4708	hryggur	25
 Ádalir	66.3378	-22.6410	dalur	25
 Aðhald	65.8894	-17.3033	gerði	25
 Aðseturshilla	65.5602	-22.8208	klettur	25
@@ -1171,15 +1171,15 @@ Aðseturshilla	65.5602	-22.8208	klettur	25
 Æðartjörn	66.0862	-20.3759	tjörn	25
 Æðarvatnsþúfa	66.4448	-16.1340	hæð	25
 Ægissíðuey (Gunnarsholtsey)	63.8247	-20.4229	eyja	25
-Ægissíðuheiði (Austurheiði)	63.8556	-20.4013	hæð	25
+Ægissíðuheiði (Austurheiði)	63.8558	-20.4001	hæð	25
 Ægissíðusund	63.8548	-20.4125	mýri	25
 Ægisstallur	63.4327	-20.2606	brekka	25
 Æluengi	64.5813	-21.7354	engjastykki	25
 Ærbúshjalli (Arabólshjalli)	64.6259	-14.4711	hjalli	25
 Ærfjallsegg	64.0197	-16.4710	klettabelti	25
-Ærfjallshöfuð	64.0211	-16.5124	fjall	25
-Ærfjallskambur	64.0099	-16.4432	hryggur	25
-Ærfjallsrönd (Ærfjallskambur)	64.0099	-16.4432	hryggur	25
+Ærfjallshöfuð	64.0215	-16.5135	fjall	25
+Ærfjallskambur	64.0133	-16.4571	hryggur	25
+Ærfjallsrönd (Ærfjallskambur)	64.0133	-16.4571	hryggur	25
 Ærgata	64.0088	-19.9634	gönguslóði	25
 Ærhjallahlíð	65.0448	-14.1822	hlíð	25
 Ærhólar	63.9261	-21.3915	hóll	25
@@ -1229,7 +1229,7 @@ Afrétt	64.6440	-14.8914	afréttur	25
 Afrétt	65.6115	-13.8853	hlíð	25
 Afrétt	66.5051	-16.1307	nes	25
 Afrétt	64.2274	-15.8756	afréttur	25
-Afrétt	64.8392	-23.5975	fjall	25
+Afrétt	64.8380	-23.6042	fjall	25
 Afrétt	65.0409	-13.5671	brekka	25
 Afrétt	65.0751	-13.5017	hlíð	25
 Afréttarbalar	64.9014	-14.5570	hvammur	25
@@ -1241,7 +1241,7 @@ Afréttarhorn	64.7082	-14.7586	hjalli	25
 Afréttarklettar	64.2244	-15.8805	klettabelti	25
 Afréttarskriður	65.6127	-13.8880	skriða	25
 Afréttarsporður	64.2246	-15.8643	tunga	25
-Afréttartindur	64.5142	-14.9280	tindur	25
+Afréttartindur	64.5140	-14.9293	tindur	25
 Afréttisbrekka	65.9506	-23.2382	brekka	25
 Afstapagljúfur	63.8400	-18.4943	gljúfur	25
 Afstapatjarnir	64.4933	-21.0999	tjarnasvæði	25
@@ -1252,12 +1252,12 @@ Aftökuvík	66.0347	-18.7636	gil	25
 Afvatnabrekkur	63.9112	-22.0390	brekka	25
 Afvik	66.1100	-18.2392	skál	25
 Afviksjökull	66.0913	-18.2540	jökull	25
-Agnásar	65.6535	-17.2528	ás	25
+Agnásar	65.6552	-17.2550	ás	25
 Agnesarskarð	65.4255	-20.7320	skarð	25
 Agnholt	64.6536	-21.6097	holt	25
 Áhaldsfit	63.7849	-18.4646	eyri	25
 Áin á Sandinum	63.9547	-21.2580	lækur	25
-Akbrautar-Dímon (Dímon)	64.0099	-20.4080	hóll	25
+Akbrautar-Dímon (Dímon)	64.0113	-20.4069	hóll	25
 Akragarður	64.2769	-21.8456	garður	25
 Akrahólmar (Akralynghólmar)	64.6727	-22.3623	hólmi	25
 Akrahylur	65.5398	-19.3397	hylur	25
@@ -1299,7 +1299,7 @@ Akurmelur	64.5393	-21.7080	melur	25
 Akursborgir	65.2001	-21.8277	klettabelti	25
 Akurshorn	65.5742	-20.3758	oddi	25
 Akurshvolf	65.2132	-21.8380	graslendi	25
-Akursleiti	65.1943	-21.8222	hæð	25
+Akursleiti	65.1952	-21.8233	hæð	25
 Akursmýrar	65.2089	-21.8261	tún	25
 Akursoddi	65.2058	-21.8139	nes	25
 Akursvík	65.2019	-21.8146	vík	25
@@ -1307,7 +1307,7 @@ Akurtraðir	65.7598	-23.9098	slóði	25
 Akurtún	65.1131	-22.5939	graslendi	25
 Ákvæði	63.5952	-19.9573	graslendi	25
 Álá	64.3132	-21.9310	á	25
-Álaborg	64.0443	-22.6694	hóll	25
+Álaborg	64.0476	-22.6682	hóll	25
 Álaeyrar	65.0340	-14.9225	eyri	25
 Álaflói	64.6534	-21.7186	mýri	25
 Álagagil	66.0310	-19.0076	gil	25
@@ -1339,7 +1339,7 @@ Akurtún	65.1131	-22.5939	graslendi	25
 Albogakelda	64.1461	-20.5112	kelda	25
 Albogi	64.1538	-20.5036	holt	25
 Albogi (Olnbogi)	63.8548	-21.8222	nes	25
-Albrunadalsfell (Árbrúnadalsfell)	65.6054	-23.7561	fell	25
+Albrunadalsfell (Árbrúnadalsfell)	65.6048	-23.7476	fell	25
 Albrunadalur (Árbrúnadalur)	65.6019	-23.7627	dalur	25
 Alda	64.0732	-19.9884	hryggur	25
 Alda	64.5554	-21.4830	alda	25
@@ -1357,7 +1357,7 @@ Alda	65.6361	-16.3306	alda	25
 Alda	65.2592	-14.0126	alda	25
 Aldamótaskógur (Tunguskógur)	65.4776	-19.3270	skógur	25
 Aldan	63.9968	-19.0050	alda	25
-Aldan	64.1317	-20.7408	hæð	25
+Aldan	64.1315	-20.7415	hæð	25
 Aldey	65.3696	-17.3438	eyja	25
 Aldingarður	63.9690	-20.6691	hóll	25
 Aldingarður	64.6581	-21.3285	tún	25
@@ -1368,24 +1368,24 @@ Aldísarhlíðar	64.6551	-19.2080	hlíð	25
 Álfahraunsbalalækur	64.9328	-13.7055	á	25
 Alfaraleið	63.8660	-21.7704	gönguslóði	25
 Álfasíki	65.8437	-17.4977	lækur	25
-Álfaskeið	64.0870	-20.4238	hæð	25
+Álfaskeið	64.0878	-20.4205	hæð	25
 Álfasund	64.0119	-22.3556	vík	25
-Álfatraðarsneið	64.9326	-21.8958	fjall	25
-Álffjall	65.0036	-13.7108	fjall	25
+Álfatraðarsneið	64.9330	-21.8961	fjall	25
+Álffjall	65.0026	-13.7087	fjall	25
 Álfgerðarholt	64.6086	-21.9556	holt	25
 Álfheiðartjörn	64.5421	-22.1219	tjörn	25
-Álfhólar	65.0729	-14.2101	hóll	25
-Álfhólar	65.0079	-14.1854	hóll	25
+Álfhólar	65.0740	-14.2080	hóll	25
+Álfhólar	65.0072	-14.1875	hóll	25
 Álfhólasund	65.6818	-15.0862	drag	25
 Álfhóll	64.2448	-20.5427	hóll	25
 Álfhóll	65.5002	-20.9264	holt	25
-Álfhóll	65.9042	-20.2928	hóll	25
+Álfhóll	65.9033	-20.2930	hóll	25
 Álfhólstún	65.9027	-17.3164	tún	25
 Álfhólsvatn	65.2907	-20.9361	stöðuvatn	25
 Álfhyrna	66.1242	-18.9184	hyrna	25
 Álfsnesvík	64.1868	-21.7611	vík	25
 Álfsstaðamýri	64.0640	-20.4951	graslendi	25
-Álfsstaðaskyggnir	64.0657	-20.5207	ás	25
+Álfsstaðaskyggnir	64.0658	-20.5211	ás	25
 Álfsteigar	63.8923	-22.0432	graslendi	25
 Álftadæla	63.9654	-20.3143	hvammur	25
 Álftadalir	65.3238	-17.3589	dalur	25
@@ -1397,18 +1397,18 @@ Alfaraleið	63.8660	-21.7704	gönguslóði	25
 Álftafit	64.9540	-15.7410	fit	25
 Álftafjarnarflói	65.1791	-15.3517	flói	25
 Álftaflá	65.1667	-20.1352	mýri	25
-Álftaflataás	65.9227	-16.4399	ás	25
+Álftaflataás	65.9194	-16.4419	ás	25
 Álftaflóð	63.9093	-20.9978	votlendi	25
 Álftaflögur	65.4195	-22.2338	sker	25
 Álftaflögur	65.4754	-22.1440	sker	25
 Álftaflögur	65.5609	-23.1466	skerjaklasi	25
 Álftagerðisengjar	65.5599	-17.0615	engi	25
 Álftagerðishylur	65.5410	-19.4260	hylur	25
-Álftahnúkar	65.7543	-21.5055	hæð	25
+Álftahnúkar	65.7541	-21.5116	hæð	25
 Álftahnúkatjörn	65.7505	-21.5041	tjarnasvæði	25
 Álftahnúkavatn	65.7185	-21.8960	stöðuvatn	25
-Álftahóll (Álftarhólar)	64.0149	-20.9557	hóll	25
-Álftahryggur	65.7989	-14.9919	hryggur	25
+Álftahóll (Álftarhólar)	64.0152	-20.9591	hóll	25
+Álftahryggur	65.7971	-14.9960	hryggur	25
 Álftakíll	65.3679	-17.1488	hvammur	25
 Álftaklettasund	64.5182	-21.0461	graslendi	25
 Álftalautir	64.1147	-21.1147	laut	25
@@ -1419,7 +1419,7 @@ Alfaraleið	63.8660	-21.7704	gönguslóði	25
 Álftapollar	65.3544	-20.6771	tjörn	25
 Álftárdalsbotn (Álftadalsbotn)	64.0715	-17.6969	botn	25
 Álftárdalsbrýr (Álftadalsbrýr)	64.0597	-17.6504	brún	25
-Álftarhólar	64.0149	-20.9557	hóll	25
+Álftarhólar	64.0152	-20.9591	hóll	25
 Álftarhólatögl	64.0130	-20.9670	alda	25
 Álftáróseyjar	64.5578	-22.2675	eyjaklasi	25
 Álftaróslækur	64.2199	-20.6481	lækur	25
@@ -1433,7 +1433,7 @@ Alfaraleið	63.8660	-21.7704	gönguslóði	25
 Álftatangi	65.5537	-20.6269	sandtangi	25
 Álftatjarnarblá	65.4846	-13.8288	flói	25
 Álftatjarnarflaga	66.2809	-16.2972	tjörn	25
-Álftatjarnarhöfði	65.2465	-14.6318	hóll	25
+Álftatjarnarhöfði	65.2470	-14.6323	hóll	25
 Álftatjarnir	66.0514	-17.2368	tjörn	25
 Álftatjarnir	65.6588	-16.0686	tjarnasvæði	25
 Álftatjörn	66.2762	-16.2924	tjörn	25
@@ -1476,8 +1476,8 @@ Almenningsáreyrar	65.7644	-15.0796	eyri	25
 Almenningsbrún	65.5115	-20.9666	brún	25
 Almenningseggjar	65.5481	-13.6854	egg	25
 Almenningseyrar	64.5092	-21.2893	eyri	25
-Almenningsfell	65.9680	-17.9055	fell	25
-Almenningshólar	65.7590	-18.9402	hóll	25
+Almenningsfell	65.9685	-17.9127	fell	25
+Almenningshólar	65.7581	-18.9425	hóll	25
 Almenningslækur	64.7423	-23.6737	lækur	25
 Almenningsmýri	63.7960	-18.1369	mýri	25
 Almenningsmýri	64.1491	-20.5940	mýri	25
@@ -1486,7 +1486,7 @@ Almenningsnöf (Almenningsnef)	66.1576	-19.0462	nes	25
 Almenningsöxl	65.5422	-17.9267	öxl	25
 Almenningur	65.5495	-13.6796	bjarg	25
 Almenningur	64.5054	-21.5454	graslendi	25
-Almenningur	63.7997	-18.1384	fjall	25
+Almenningur	63.7999	-18.1420	fjall	25
 Alnbogaás (Olnbogalág)	65.7207	-17.3033	laut	25
 Alnbogi	64.3068	-20.6895	graslendi	25
 Alnbogi	64.2228	-21.6051	hlíð	25
@@ -1498,12 +1498,12 @@ Altari	65.1824	-13.7247	hamar	25
 Altarisjaðar	65.5048	-13.6159	brekka	25
 Altariskvísl	64.7093	-20.9986	kvísl	25
 Álútur	63.9413	-21.1362	hamar	25
-Álútur	64.0399	-21.1470	tindur	25
+Álútur	64.0404	-21.1489	tindur	25
 Alvíð Óla	65.2106	-17.8761	gil	25
 Alviðra	65.8231	-17.3721	graslendi	25
 Alviðra	63.5544	-18.4918	hólmi	25
 Alviðrubakkar	65.9307	-23.6194	bakki	25
-Alviðrudalsás	64.2288	-20.2337	ás	25
+Alviðrudalsás	64.2312	-20.2270	ás	25
 Alviðrudalsgil	64.2245	-20.2388	gil	25
 Alviðruháls	64.6835	-21.2883	háls	25
 Alviðruhamrar	63.4362	-18.4128	hamar	25
@@ -1533,16 +1533,16 @@ Angaflögur	65.9707	-17.6055	mýri	25
 Áningsfit	63.8796	-18.5346	eyri	25
 Antartíka	65.8981	-17.3339	tún	25
 Apavatnsnes	64.1547	-20.6735	nes	25
-Aphóll	64.1577	-20.7096	hóll	25
+Aphóll	64.1577	-20.7100	hóll	25
 Arabæjartangi	63.7970	-20.7608	nes	25
 Arabólshjalli	64.6259	-14.4711	hjalli	25
 Áradalur	65.3416	-13.8768	dalur	25
 Arahellislækur	63.8780	-16.6283	lækur	25
-Arahnjúkur	65.9246	-19.1518	hnjúkur	25
+Arahnjúkur	65.9228	-19.1549	hnjúkur	25
 Arahvammur	65.5180	-16.8539	hvammur	25
 Arakotsflóð	63.9975	-20.5815	mýri	25
 Arakotsstykki	63.9796	-20.5985	graslendi	25
-Árás	65.1627	-20.8184	ás	25
+Árás	65.1610	-20.8185	ás	25
 Araselskíll	65.5663	-14.1483	kíll	25
 Áráskelda	65.1657	-20.8174	kelda	25
 Aravatn	65.2725	-20.7192	stöðuvatn	25
@@ -1560,7 +1560,7 @@ Aravatn	65.2725	-20.7192	stöðuvatn	25
 Árbót	65.2293	-13.6320	vík	25
 Árbótarvað (Bótarvað)	65.8979	-17.4183	vað	25
 Árbrokssund (Orfbrotssund)	66.0611	-20.1200	votlendi	25
-Árbrúnadalsfell	65.6054	-23.7561	fell	25
+Árbrúnadalsfell	65.6048	-23.7476	fell	25
 Árbrúnadalur	65.6019	-23.7627	dalur	25
 Árbugur (Árkrókur)	65.6498	-20.6720	bugða	25
 Arbúshjalli (Arabólshjalli)	64.6259	-14.4711	hjalli	25
@@ -1572,45 +1572,45 @@ Arbúshjalli (Arabólshjalli)	64.6259	-14.4711	hjalli	25
 Arðbúshjalli (Arabólshjalli)	64.6259	-14.4711	hjalli	25
 Árdrag	65.4894	-17.5000	graslendi	25
 Árdráttur (Dráttur)	64.0082	-19.9242	afréttur	25
-Áreiðarhóll	64.4655	-18.6733	hóll	25
+Áreiðarhóll	64.4650	-18.6740	hóll	25
 Árengidalsbrúnir	63.7722	-18.3808	brún	25
 Áreyjar	64.2259	-15.6475	nes	25
-Áreyjatindur	65.0326	-14.3949	tindur	25
+Áreyjatindur	65.0317	-14.3994	tindur	25
 Áreyrar	65.2717	-22.3602	eyri	25
 Áreyrar	65.0746	-14.8588	eyri	25
 Áreyrar	65.7842	-14.9683	eyri	25
-Árfell	64.1715	-20.1599	fell	25
+Árfell	64.1709	-20.1621	fell	25
 Árfellsgil	64.1641	-20.1732	gil	25
-Árfjall	63.7659	-18.4335	fjall	25
+Árfjall	63.7658	-18.4316	fjall	25
 Árgil	64.8639	-22.9132	gil	25
 Árgil	66.1223	-23.4442	gil	25
 Árgil	65.4258	-17.4204	gil	25
 Árgilsbugur	63.9681	-20.0532	bugða	25
 Árgilshjalli	65.4798	-19.2148	hjalli	25
-Árgilskúla	64.8615	-22.9135	hæð	25
+Árgilskúla	64.8628	-22.9140	hæð	25
 Árgilsstaðaflói (Ásgeirsstaðaflói)	65.7850	-17.2730	lygna	25
 Árgilsstaðavað (Ásgeirsstaðavað)	65.7836	-17.2716	vað	25
 Árgötur	65.4851	-20.5516	slóði	25
 Árhafnartangi	64.9178	-13.9176	tangi	25
 Árhamrabotn	65.1822	-14.7182	botn	25
-Árhamrahraun	65.1910	-14.7096	hæð	25
+Árhamrahraun	65.1942	-14.7099	hæð	25
 Árhamrar	65.1821	-14.7067	hamar	25
 Árhellur (Óshellur)	63.8713	-21.1915	sker	25
 Árhlaupsgrafningur	65.1673	-14.7029	drag	25
-Árhnjúkur	66.1056	-17.9239	hnjúkur	25
+Árhnjúkur	66.1040	-17.9299	hnjúkur	25
 Árhnúksgil	64.7605	-20.8802	gil	25
 Árhöfði	66.2403	-22.6562	höfði	25
 Árhöfn	64.5892	-14.1804	vík	25
 Árhólakambur	65.7224	-17.2669	hryggur	25
 Árhólalækur	65.7233	-17.2705	lækur	25
 Árhólamýri	65.7196	-17.2770	mýri	25
-Árhólar	65.7204	-17.2723	hóll	25
+Árhólar	65.7207	-17.2732	hóll	25
 Árhólasund	65.7224	-17.2741	mýri	25
-Árhóll	63.7600	-18.4435	hóll	25
+Árhóll	63.7613	-18.4429	hóll	25
 Árhólmar	64.1189	-21.8419	hólmi	25
 Árholtssund	65.7184	-17.2833	hvammur	25
 Árhvammsskógur (Kasthvammsskógur)	65.7446	-17.2331	skógur	25
-Arkarkollur	65.9924	-21.4306	hnjúkur	25
+Arkarkollur	65.9923	-21.4306	hnjúkur	25
 Arkarlækjarnes	64.3746	-21.9216	nes	25
 Árklettur	63.9680	-20.0593	klettur	25
 Árklofar	65.7459	-18.2944	graslendi	25
@@ -1632,7 +1632,7 @@ Arkarlækjarnes	64.3746	-21.9216	nes	25
 Árlaugsstaðamelar	63.9499	-20.1220	melur	25
 Árlautaholt	66.0479	-22.3475	holt	25
 Árlönd	66.1239	-19.0414	graslendi	25
-Árlönd	65.9888	-18.9870	hóll	25
+Árlönd	65.9886	-18.9849	hóll	25
 Ármannsgil	64.3118	-21.0840	gil	25
 Ármelar	65.7211	-19.3668	melur	25
 Ármið	65.3574	-13.7165	fiskimið	25
@@ -1669,9 +1669,9 @@ Armóður	63.8986	-20.5065	mýri	25
 Árnakrókur	64.0960	-21.6088	krókur	25
 Árnamór	63.9111	-21.1676	kelda	25
 Arnaneslón	66.1259	-16.7645	lón	25
-Arnarás	65.2224	-20.7769	ás	25
+Arnarás	65.2216	-20.7748	ás	25
 Arnarbæli	63.9520	-17.6515	höfði	25
-Arnarbæli	64.8071	-21.4282	hóll	25
+Arnarbæli	64.8077	-21.4306	hóll	25
 Arnarbæli	64.2741	-20.4095	tún	25
 Arnarbæli	65.1134	-15.4770	melur	25
 Arnarbælisborg	65.1630	-22.4320	klettabelti	25
@@ -1685,6 +1685,7 @@ Arnardalur	66.3301	-14.7954	dalur	25
 Arnarey	65.1514	-22.5320	eyja	25
 Arnarey	65.1064	-22.4287	eyja	25
 Arnarey	64.5992	-14.1836	eyja	25
+Arnarfell	63.8642	-22.0520	fell	25
 Arnarfellsbrekka	64.6886	-18.6545	brekka	25
 Arnarfellshyrna	65.9353	-15.4998	hyrna	25
 Arnarflói	64.9028	-23.2508	mýri	25
@@ -1696,7 +1697,7 @@ Arnargnípugil	63.9826	-20.7307	gil	25
 Arnarhamar	64.3468	-15.2341	hamar	25
 Arnarhlíð	64.8950	-23.2509	hlíð	25
 Arnarhólablá	65.3651	-13.8490	mýri	25
-Arnarhólar	64.6985	-20.8259	hóll	25
+Arnarhólar	64.6981	-20.8265	hóll	25
 Arnarhólar	64.2004	-21.7037	hóll	25
 Arnarhóll	65.6483	-17.5302	hóll	25
 Arnarhóll	65.7952	-18.1913	eyja	25
@@ -1705,7 +1706,7 @@ Arnarhóll	63.5460	-19.7638	hóll	25
 Arnarhóll	64.3269	-20.2409	hóll	25
 Arnarhóll	65.7292	-15.1215	hóll	25
 Arnarhóll	65.2423	-19.4915	hóll	25
-Arnarhóll	65.6881	-16.7973	hóll	25
+Arnarhóll	65.6880	-16.7971	hóll	25
 Arnarhólsengjar	63.8435	-20.9284	engi	25
 Arnarhólsflói	65.7664	-19.2885	dys	25
 Arnarhólslág	65.8308	-17.3782	laut	25
@@ -1720,7 +1721,7 @@ Arnarhreiðursdalur	65.4123	-21.2841	lægð	25
 Arnarhreiðursvatn	65.4163	-21.2971	stöðuvatn	25
 Arnarhvolf	65.4781	-23.5667	hlíð	25
 Arnarhylur	65.4254	-20.2871	hylur	25
-Arnarhyrna	64.8577	-23.3062	fjall	25
+Arnarhyrna	64.8579	-23.3142	fjall	25
 Arnarklettabelti (Arnarklettar)	65.2830	-13.9856	klettabelti	25
 Arnarklettar	65.2830	-13.9856	klettabelti	25
 Arnarklif	64.8839	-23.2737	brekka	25
@@ -1731,12 +1732,12 @@ Arnarnes (Innstavogsnes)	64.3464	-22.0302	nes	25
 Arnarnesháls	64.1010	-21.9229	háls	25
 Arnarnesholt (Arnarnesháls)	64.1010	-21.9229	háls	25
 Arnarnesnafir	65.8655	-18.2273	hyrna	25
-Arnarnípa	63.9039	-22.0587	fjall	25
-Arnarnípa	63.9637	-21.0685	tindur	25
+Arnarnípa	63.9063	-22.0573	fjall	25
+Arnarnípa	63.9647	-21.0671	tindur	25
 Arnarnöf	66.1688	-18.1922	bjarg	25
 Arnarnúpshvilft	65.8873	-23.7032	skál	25
 Arnarnúpur	65.5134	-24.4661	hóll	25
-Arnarnúpur	65.9039	-23.7158	tindur	25
+Arnarnúpur	65.9057	-23.7137	tindur	25
 Arnarpollur	64.0916	-18.8685	tjörn	25
 Arnarsæti	63.9720	-16.8500	tún	25
 Arnarsetur	64.6924	-22.0051	klettur	25
@@ -1750,13 +1751,13 @@ Arnarstaðahlíð	66.0072	-19.3357	hlíð	25
 Arnarstaðamóar	65.3898	-18.2352	tún	25
 Arnarstaðavatn	66.1913	-16.0709	stöðuvatn	25
 Arnarstaðavogur	65.0297	-22.7685	vogur	25
-Arnarstakkur	63.4609	-19.0152	fjall	25
+Arnarstakkur	63.4594	-19.0156	fjall	25
 Arnarstapaborg	64.6297	-22.0709	holt	25
 Arnarstapahlíð	65.7754	-22.6318	hlíð	25
 Arnarstapar	64.5367	-21.6754	holt	25
 Arnarstapi	65.7449	-20.2683	stapi	25
 Arnarstapi	64.6229	-14.4307	hamar	25
-Arnarþúfur	64.0547	-21.5954	hóll	25
+Arnarþúfur	64.0543	-21.5965	hóll	25
 Arnartindar	64.7152	-14.1582	klettabelti	25
 Arnartungur	64.3167	-15.1649	brekka	25
 Arnarvatn	65.6250	-17.3963	stöðuvatn	25
@@ -1781,9 +1782,9 @@ Arnarvatnshellur	65.5827	-17.1126	hraun	25
 Árnateigur	64.0207	-20.5609	graslendi	25
 Árnatóttalækur	64.9972	-14.6228	lækur	25
 Árnavörðubrún	65.5334	-20.9216	brún	25
-Arnbjargarhjúkur. (Miðmundardalshnjúkur)	64.3040	-21.6255	hnjúkur	25
-Arnbjargarhólar	65.3615	-18.1878	hóll	25
-Arnbjarnarháls	66.1556	-19.0373	hryggur	25
+Arnbjargarhjúkur. (Miðmundardalshnjúkur)	64.3042	-21.6261	hnjúkur	25
+Arnbjargarhólar	65.3633	-18.1922	hóll	25
+Arnbjarnarháls	66.1526	-19.0275	hryggur	25
 Arnbjartarholt	65.2999	-20.8295	holt	25
 Arndísargil	65.5835	-22.2611	gil	25
 Arndísarholt	65.1356	-21.0549	holt	25
@@ -1801,7 +1802,7 @@ Arndísarkelda	65.1367	-21.0567	kelda	25
 Árnesholt	66.0043	-21.5357	holt	25
 Árneskrókur	66.0146	-21.5143	vík	25
 Árnesmýrar (Efri-Höll)	65.4050	-19.2591	mýri	25
-Árnestindur	66.0175	-21.5373	tindur	25
+Árnestindur	66.0170	-21.5370	tindur	25
 Arneyjarstrengur	65.1431	-22.6660	sund	25
 Arngrímsdalur	65.2197	-21.0504	dalur	25
 Arnhöfðamýri	65.1534	-14.6264	mýri	25
@@ -1831,7 +1832,7 @@ Arnþórsholtsdalur	64.5714	-21.4078	dalur	25
 Ártungur	65.0939	-13.9152	hlíð	25
 Ártungur	66.2102	-22.7913	engjastykki	25
 Ártúnsgil	64.1230	-20.2274	gil	25
-Ártúnshöfði	64.1303	-21.8256	höfði	25
+Ártúnshöfði	64.1293	-21.8261	höfði	25
 Árvallardalur	64.2191	-21.7757	dalur	25
 Árvallarsneiðing	64.2202	-21.7674	skorningur	25
 Árvík	66.3273	-14.7720	vík	25
@@ -1842,40 +1843,39 @@ Arnþórsholtsdalur	64.5714	-21.4078	dalur	25
 Ás	63.8352	-20.2234	hóll	25
 Ás	64.2581	-20.4703	ás	25
 Ás	66.0022	-17.3858	graslendi	25
-Ás	65.3559	-20.5799	ás	25
-Ás	64.6311	-21.4484	ás	25
-Ás	65.3251	-20.5695	ás	25
-Ás	65.2966	-20.5519	hæð	25
-Ás	64.0061	-20.4595	ás	25
-Ás	64.6918	-21.2127	ás	25
-Ás	64.6870	-21.2106	ás	25
-Ás	65.4237	-20.5358	hæð	25
-Ás	65.5266	-20.9505	ás	25
-Ás	65.1295	-14.6646	ás	25
-Ás	65.2994	-14.5402	ás	25
-Ás	64.2855	-20.2469	ás	25
-Ás	64.6091	-21.4405	ás	25
+Ás	65.3538	-20.5784	ás	25
+Ás	64.6334	-21.4461	ás	25
+Ás	65.3204	-20.5645	ás	25
+Ás	65.2955	-20.5536	hæð	25
+Ás	64.0059	-20.4591	ás	25
+Ás	64.6894	-21.2139	ás	25
+Ás	64.6847	-21.2178	ás	25
+Ás	65.4165	-20.5389	hæð	25
+Ás	65.5267	-20.9498	ás	25
+Ás	65.1278	-14.6661	ás	25
+Ás	65.3003	-14.5410	ás	25
+Ás	64.2878	-20.2390	ás	25
+Ás	64.6093	-21.4428	ás	25
 Ás	64.5815	-21.5613	holt	25
-Ás	63.8422	-18.0561	hæð	25
+Ás	63.8428	-18.0556	hæð	25
 Ás	63.9850	-20.3694	holt	25
-Ás	65.3951	-14.4055	ás	25
-Ás	65.4198	-14.4208	ás	25
-Ás	65.5502	-14.3798	ás	25
-Ás	65.3658	-14.3728	ás	25
+Ás	65.3991	-14.4044	ás	25
+Ás	65.4210	-14.4217	ás	25
+Ás	65.5507	-14.3802	ás	25
+Ás	65.3685	-14.3720	ás	25
 Ás	65.6952	-17.5742	ás	25
-Ás	65.7403	-17.9291	ás	25
+Ás	65.7393	-17.9320	ás	25
 Ás	65.5297	-13.7570	melur	25
 Ás	65.4750	-13.8468	melur	25
-Ás	65.3816	-14.5300	ás	25
-Ás	64.5930	-22.0395	ás	25
-Ás	65.2081	-21.3298	ás	25
-Ás	63.9091	-21.4147	múli	25
-Ás	63.9142	-21.4075	ás	25
+Ás	65.3831	-14.5277	ás	25
+Ás	64.5954	-22.0359	ás	25
+Ás	65.2057	-21.3271	ás	25
+Ás	63.9092	-21.4122	múli	25
+Ás	63.9174	-21.4093	ás	25
 Ás	65.8583	-17.3083	tún	25
-Ás	65.7443	-19.3812	ás	25
+Ás	65.7442	-19.3813	ás	25
 Ás (Háls)	65.1848	-13.8135	melur	25
-Ás (Lónsás)	65.7481	-19.3807	ás	25
-Ás (Mykjunesás)	63.9477	-20.3613	ás	25
+Ás (Mykjunesás)	63.9514	-20.3629	ás	25
 Ásabrýr	65.4598	-14.2804	brún	25
 Ásaflói	65.1466	-22.1500	mýri	25
 Ásakíll	64.8528	-14.4146	kíll	25
@@ -1899,52 +1899,52 @@ Arnþórsholtsdalur	64.5714	-21.4078	dalur	25
 Ásar	65.7994	-22.7538	melur	25
 Ásar	65.9167	-20.2901	hæð	25
 Ásar	65.8335	-18.2294	ás	25
-Ásar	65.3021	-20.7708	ás	25
-Ásar	65.3495	-20.7810	ás	25
-Ásar	65.3506	-20.7913	ás	25
-Ásar	64.1775	-21.6678	ás	25
-Ásar	64.0602	-20.6586	ás	25
-Ásar	65.4014	-20.8284	ás	25
-Ásar	65.3806	-20.8224	ás	25
-Ásar	64.6231	-14.7562	ás	25
-Ásar	64.7361	-21.6196	ás	25
+Ásar	65.3056	-20.7705	ás	25
+Ásar	65.3512	-20.7807	ás	25
+Ásar	65.3554	-20.7902	ás	25
+Ásar	64.1765	-21.6657	ás	25
+Ásar	64.0578	-20.6615	ás	25
+Ásar	65.4003	-20.8253	ás	25
+Ásar	65.3831	-20.8244	ás	25
+Ásar	64.6248	-14.7525	ás	25
+Ásar	64.7341	-21.6184	ás	25
 Ásar	64.2619	-15.6437	klettur	25
-Ásar	65.3376	-20.9827	ás	25
-Ásar	65.5368	-24.1699	hæð	25
-Ásar	65.5675	-17.9482	ás	25
-Ásar	65.2400	-21.7858	ás	25
-Ásar	65.1615	-21.5965	ás	25
-Ásar	63.7819	-18.1690	hæð	25
-Ásar	63.9770	-22.5527	hæð	25
-Ásar	65.7674	-17.9364	ás	25
+Ásar	65.3367	-20.9824	ás	25
+Ásar	65.5348	-24.1783	hæð	25
+Ásar	65.5670	-17.9540	ás	25
+Ásar	65.2396	-21.7862	ás	25
+Ásar	65.1602	-21.5959	ás	25
+Ásar	63.7830	-18.1679	hæð	25
+Ásar	63.9780	-22.5543	hæð	25
+Ásar	65.7658	-17.9387	ás	25
 Ásar	66.0859	-17.2752	ás	25
-Ásar	65.3627	-21.9790	ás	25
-Ásar	65.5315	-22.1758	ás	25
-Ásar	64.7054	-21.6795	ás	25
-Ásar	66.3420	-23.1179	ás	25
-Ásar	65.8811	-17.8474	ás	25
-Ásar	65.7653	-17.6149	ás	25
-Ásar	66.1452	-17.2308	ás	25
-Ásar	64.7282	-21.3839	ás	25
-Ásar	63.8852	-22.0266	ás	25
-Ásar	65.7205	-23.9818	ás	25
-Ásar	65.2454	-14.5418	ás	25
-Ásar	65.3835	-14.3207	ás	25
-Ásar	65.3832	-21.2141	ás	25
-Ásar	65.1419	-22.1671	ás	25
-Ásar (Bæjarás)	64.6714	-21.4385	ás	25
-Ásar (Illugastaðaásar)	65.6024	-17.7849	ás	25
-Ásar (Kattarásar)	64.0739	-20.5413	ás	25
-Ásar (Neðriás)	66.1183	-17.2334	ás	25
-Ásarnir	65.9900	-18.3935	ás	25
-Ásarnir (Steðjaásar)	64.6220	-21.4891	ás	25
+Ásar	65.3633	-21.9737	ás	25
+Ásar	65.5315	-22.1733	ás	25
+Ásar	64.7065	-21.6705	ás	25
+Ásar	66.3444	-23.1210	ás	25
+Ásar	65.8744	-17.8448	ás	25
+Ásar	65.7624	-17.6179	ás	25
+Ásar	66.1419	-17.2279	ás	25
+Ásar	64.7273	-21.3872	ás	25
+Ásar	63.8876	-22.0225	ás	25
+Ásar	65.7176	-23.9799	ás	25
+Ásar	65.2436	-14.5434	ás	25
+Ásar	65.3797	-14.3178	ás	25
+Ásar	65.3867	-21.2125	ás	25
+Ásar	65.1411	-22.1623	ás	25
+Ásar (Bæjarás)	64.6718	-21.4376	ás	25
+Ásar (Illugastaðaásar)	65.6002	-17.7813	ás	25
+Ásar (Kattarásar)	64.0737	-20.5411	ás	25
+Ásar (Neðriás)	66.1199	-17.2298	ás	25
+Ásarnir	65.9895	-18.3936	ás	25
+Ásarnir (Steðjaásar)	64.6232	-21.4842	ás	25
 Ásauðarskarð	65.7172	-18.4009	skarð	25
 Ásavegur	63.8651	-20.8833	vegur	25
 Ásbakkar	64.3962	-22.0281	bakki	25
 Ásbarð	65.5976	-17.7798	barð	25
 Ásbjarg (Bjarg)	65.2389	-14.6465	bjarg	25
 Ásbjarnarvötn	65.0412	-18.7909	vatnasvæði	25
-Ásborgir (Nónborgir)	65.6898	-19.4557	hæð	25
+Ásborgir (Nónborgir)	65.6907	-19.4559	hæð	25
 Ásbotn	65.3531	-14.3260	lægð	25
 Ásbrandsstaðamóar	65.7139	-14.8859	mói	25
 Ásbrún	65.7522	-17.9225	tún	25
@@ -1964,16 +1964,16 @@ Arnþórsholtsdalur	64.5714	-21.4078	dalur	25
 Ásendatjörn	65.3529	-19.8753	tjörn	25
 Ásendi	63.8546	-20.4909	hryggur	25
 Ásendi	65.3507	-20.5780	brekka	25
-Ásendi	64.6162	-21.3480	ás	25
-Ásendi	65.4802	-17.0843	ás	25
-Ásendi	65.7800	-19.2503	ás	25
-Ásendi	65.7400	-19.5282	ás	25
+Ásendi	64.6158	-21.3459	ás	25
+Ásendi	65.4764	-17.0874	ás	25
+Ásendi	65.7778	-19.2437	ás	25
+Ásendi	65.7405	-19.5284	ás	25
 Ásflatir	64.0441	-21.9577	skál	25
 Ásflöt	64.0953	-20.8329	graslendi	25
 Ásgarðsengi	64.5768	-21.7519	engjastykki	25
 Ásgarðsfit	64.5644	-21.7785	engjastykki	25
-Ásgarðshöfði	64.5608	-21.7835	höfði	25
-Ásgarðshryggur	64.6765	-19.3037	hryggur	25
+Ásgarðshöfði	64.5610	-21.7834	höfði	25
+Ásgarðshryggur	64.6736	-19.3045	hryggur	25
 Ásgarðsneshillur	65.8701	-23.4925	klettabelti	25
 Ásgarðsstokkur (Heimastokkur)	64.5662	-21.7739	lækur	25
 Ásgarður	65.8726	-23.4808	garður	25
@@ -1997,24 +1997,24 @@ Arnþórsholtsdalur	64.5714	-21.4078	dalur	25
 Ásgrímsstaðasandur	65.6260	-14.1422	sandur	25
 Ásgrímsstaðavatn	65.5594	-14.2762	stöðuvatn	25
 Áshalar	65.6850	-17.4317	ás	25
-Áshaus	65.4493	-19.2914	ás	25
+Áshaus	65.4489	-19.2902	ás	25
 Áshildarholtsvatn	65.7291	-19.6161	stöðuvatn	25
 Áshildarmýri	63.9710	-20.6285	mýri	25
 Áshjalli	65.7045	-18.3544	hjalli	25
 Áshlíð	64.6992	-21.0134	hlíð	25
-Áshöfuð (Áshaus)	65.4493	-19.2914	ás	25
-Áshólar	63.6532	-18.4999	hóll	25
+Áshöfuð (Áshaus)	65.4489	-19.2902	ás	25
+Áshólar	63.6549	-18.5026	hóll	25
 Ásholt	66.0671	-19.0969	holt	25
-Áshryggur	65.8704	-14.7711	hryggur	25
+Áshryggur	65.8714	-14.7670	hryggur	25
 Ásinn	65.4974	-18.1200	ás	25
-Ásinn	65.4051	-20.6317	ás	25
-Ásinn	65.2336	-20.8034	ás	25
-Ásinn	65.6239	-20.8036	ás	25
-Ásinn	65.3874	-20.9170	ás	25
-Ásinn	65.4730	-18.2087	ás	25
-Ásinn	65.6542	-19.3574	ás	25
+Ásinn	65.4022	-20.6336	ás	25
+Ásinn	65.2357	-20.8022	ás	25
+Ásinn	65.6226	-20.8049	ás	25
+Ásinn	65.3862	-20.9119	ás	25
+Ásinn	65.4695	-18.2212	ás	25
+Ásinn	65.6521	-19.3562	ás	25
 Ásinn (Ás)	65.9090	-17.4135	ás	25
-Ásinn (Flatás)	65.1888	-14.6566	ás	25
+Ásinn (Flatás)	65.1871	-14.6564	ás	25
 Ásinn (Laufás)	65.8926	-18.0622	kjarr	25
 Áskelseyjarsund	65.4425	-22.9957	sund	25
 Askja	65.6733	-14.7895	rani	25
@@ -2047,7 +2047,7 @@ Askneseyri	65.1958	-13.8804	eyri	25
 Ásselsvatn	66.1989	-15.1869	stöðuvatn	25
 Ássorti	65.6854	-19.4370	mýri	25
 Ássund	65.7058	-19.4536	mýri	25
-Ástagl (Lágiás)	65.7114	-19.4500	ás	25
+Ástagl (Lágiás)	65.7100	-19.4468	ás	25
 Ástjörn	66.0273	-16.4698	tjörn	25
 Ástjörn	65.3389	-20.2774	tjörn	25
 Ástríðarhryggur	65.3531	-14.2923	ás	25
@@ -2059,7 +2059,7 @@ Askneseyri	65.1958	-13.8804	eyri	25
 Atkelda	64.2138	-20.4379	kelda	25
 Atlagerðistangi	64.0123	-22.3503	tangi	25
 Atlagirðing	65.5461	-19.3854	garður	25
-Atlanúpur	66.3744	-15.9218	fjall	25
+Atlanúpur	66.3704	-15.9209	fjall	25
 Atlastaðahlíð	66.4571	-22.9343	hlíð	25
 Atlastaðaós	66.4441	-22.9217	árós	25
 Atlavík	65.0908	-14.7748	vík	25
@@ -2085,11 +2085,11 @@ Auðnasýling	65.8838	-18.7095	laut	25
 Auðnavað	65.7194	-17.2216	vað	25
 Auðnir	64.2536	-19.6546	mýri	25
 Auðnir	65.6125	-16.9130	holt	25
-Auðnufell	65.5481	-20.0237	fell	25
+Auðnufell	65.5484	-20.0268	fell	25
 Auðnugil	64.2802	-20.3543	gil	25
 Auðnugilsmóar	64.1773	-20.2861	mói	25
 Auðnukotsflói	65.4246	-21.2075	flói	25
-Auðsstaðahnúkur (Miðmundahnúkur)	64.6494	-21.0870	hnjúkur	25
+Auðsstaðahnúkur (Miðmundahnúkur)	64.6468	-21.0888	hnjúkur	25
 Auðunargjá	65.5699	-14.0572	gjá	25
 Auðunarhólatún	64.6968	-22.2942	tún	25
 Auðunarrimi	63.8986	-21.1860	mýri	25
@@ -2173,7 +2173,7 @@ Ausa	65.8242	-19.1856	skál	25
 Austan Akurmelsins	64.6431	-21.4453	graslendi	25
 Austan í Hæðum	65.3936	-17.3876	graslendi	25
 Austan við vatn	63.9570	-20.9363	graslendi	25
-Austara-Gæsadalsfjall	66.1293	-17.0266	fjall	25
+Austara-Gæsadalsfjall	66.1269	-17.0250	fjall	25
 Austara-Hallarvatn	65.3055	-20.0217	stöðuvatn	25
 Austara-Kerlingarnef	65.3639	-19.1423	melur	25
 Austara-Skarðsengi	65.4660	-15.8731	engjastykki	25
@@ -2191,19 +2191,19 @@ Austari-Ástjörn (Ástjörn)	65.3389	-20.2774	tjörn	25
 Austari-Bjarghólsgræna	65.8473	-17.7391	engjastykki	25
 Austari-Fellshnúta	65.9599	-16.4925	holt	25
 Austari-Flá	65.2623	-20.7149	mýri	25
-Austari-Grunnavatnsás	65.1508	-20.8408	ás	25
+Austari-Grunnavatnsás	65.1505	-20.8407	ás	25
 Austari-Hrúteyja (Eystri-Hrúteyja)	65.6162	-19.4381	eyja	25
-Austari-Kjóamýrarás	65.6723	-17.3754	ás	25
+Austari-Kjóamýrarás	65.6742	-17.3760	ás	25
 Austari-Klauf	65.4340	-19.2420	drag	25
 Austari-Megðuholt	65.6516	-17.0500	holt	25
 Austari-Melar	65.4730	-19.3162	melur	25
 Austari-Melar	65.4679	-19.3106	melur	25
-Austari-Mjóavatnsás	65.4321	-14.3282	ás	25
+Austari-Mjóavatnsás	65.4320	-14.3281	ás	25
 Austari-Moldskurður	65.1648	-21.0123	skurður	25
 Austari-Rjúpnalækjarskál	65.7915	-20.1377	skál	25
 Austari-Skafi	65.2929	-17.2946	melur	25
-Austari-Skafi (Efriskafi)	65.2886	-17.2751	hóll	25
-Austari-Skjölduás	65.6687	-17.2778	ás	25
+Austari-Skafi (Efriskafi)	65.2878	-17.2753	hóll	25
+Austari-Skjölduás	65.6722	-17.2779	ás	25
 Austari-Skjöldumýri	65.6770	-17.2814	mýri	25
 Austari-Smáralækur (Smáralækur)	65.7455	-19.3144	lækur	25
 Austari-Stallar	65.8517	-17.7872	stallur	25
@@ -2219,19 +2219,19 @@ Austarilaut	66.1739	-17.1543	laut	25
 Austariræma	65.6796	-17.2224	engjastykki	25
 Austarirenna	65.6891	-17.2260	lækur	25
 Austarivík	66.0342	-14.9630	vík	25
-Austasta Snæfell	65.2600	-14.1946	fell	25
-Austasta-Skálafell	65.9103	-14.8749	fell	25
+Austasta Snæfell	65.2608	-14.1931	fell	25
+Austasta-Skálafell	65.9069	-14.8767	fell	25
 Austasta-Þverhlíð	64.8976	-23.1709	hlíð	25
 Austastaalda	64.2187	-21.6318	alda	25
 Austastabót	63.8198	-21.6409	vík	25
 Austastaeyja	64.4112	-15.2902	eyja	25
-Austastafell	63.7979	-18.4158	fell	25
+Austastafell	63.8001	-18.4138	fell	25
 Austastafellsmýri	63.7919	-18.4133	mýri	25
 Austastagil	63.6988	-18.4346	gil	25
 Austastagil	63.7020	-18.8419	gil	25
-Austastahæð	66.0773	-15.1036	hæð	25
+Austastahæð	66.0768	-15.1073	hæð	25
 Austastaholt	63.8309	-18.0814	holt	25
-Austastahorn (Selhorn)	63.7894	-19.9607	tindur	25
+Austastahorn (Selhorn)	63.7889	-19.9633	tindur	25
 Austastalág	64.7508	-20.9717	laut	25
 Austastalón	64.1992	-18.2086	stöðuvatn	25
 Austastaskák	63.5213	-18.3882	stykki	25
@@ -2242,16 +2242,16 @@ Austastatorfa	63.7478	-18.5351	hlíð	25
 Austastatunga	64.4861	-21.4998	tunga	25
 Austastavik	65.8989	-19.0259	botn	25
 Austasti-Giljadalur	64.4226	-15.1598	dalur	25
-Austasti-Kollás	65.6232	-17.1929	ás	25
-Austastiás	64.1067	-20.7841	ás	25
+Austasti-Kollás	65.6229	-17.1927	ás	25
+Austastiás	64.1073	-20.7849	ás	25
 Austastiháls	64.3220	-15.6143	háls	25
 Austastihnjúkur	65.8476	-17.4332	hnjúkur	25
 Austastihólmi	64.4484	-14.7961	rani	25
 Austastihólmi (Austarihólmi)	65.6646	-19.4042	hólmi	25
-Austastihryggur	64.6392	-21.3177	hryggur	25
-Austastiskyggnir	64.0813	-20.0613	hæð	25
+Austastihryggur	64.6349	-21.3272	hryggur	25
+Austastiskyggnir	64.0818	-20.0572	hæð	25
 Austdalsháls	65.2853	-13.7939	háls	25
-Austmannsdalsnúpur	65.7490	-23.8507	fjall	25
+Austmannsdalsnúpur	65.7482	-23.8516	fjall	25
 austur á Dölum (Þverdalir)	65.7215	-19.5038	dalur	25
 Austur-Bæjarlækur	64.2580	-21.2707	lækur	25
 Austur-Breiðutunga	64.2953	-20.4168	tunga	25
@@ -2278,15 +2278,15 @@ Austurárdalur	64.9052	-23.1168	dalur	25
 Austurárdalur	65.6016	-22.3743	dalur	25
 Austurárgil	65.0971	-20.6259	gil	25
 Austurárgljúfur	65.6878	-22.6350	gljúfur	25
-Austurás	63.7290	-18.5399	ás	25
+Austurás	63.7308	-18.5410	ás	25
 Austurás	65.3532	-14.3830	ás	25
-Austurás	65.4912	-14.2558	ás	25
-Austurás	64.0726	-20.5280	ás	25
-Austurásar	63.9281	-21.7277	hnjúkur	25
-Austurásar	64.7256	-21.3816	ás	25
-Austurásar	63.7755	-18.1597	hæð	25
+Austurás	65.4937	-14.2538	ás	25
+Austurás	64.0729	-20.5277	ás	25
+Austurásar	63.9305	-21.7286	hnjúkur	25
+Austurásar	64.7251	-21.3858	ás	25
+Austurásar	63.7770	-18.1623	hæð	25
 Austurásar	65.7894	-19.3347	melur	25
-Austuraxlir	65.3885	-14.3367	ás	25
+Austuraxlir	65.3861	-14.3383	ás	25
 Austurbæjarengjar	63.9089	-20.8999	graslendi	25
 Austurbæjarengjar (Engjar)	63.5198	-18.3923	engjastykki	25
 Austurbæjarmýrar	63.9029	-20.9615	mýri	25
@@ -2334,7 +2334,7 @@ Austureyja	64.1684	-21.9105	eyja	25
 Austureyjarnes	64.1850	-20.6551	nes	25
 Austureyjartá	65.6888	-19.3954	oddi	25
 Austureyrar	64.0111	-20.3508	eyri	25
-Austurfell	65.0329	-15.0150	fell	25
+Austurfell	65.0328	-15.0121	fell	25
 Austurflá	65.7146	-19.4139	flói	25
 Austurflatir	64.0184	-20.1451	graslendi	25
 Austurfletir	65.5822	-17.1388	engjastykki	25
@@ -2353,7 +2353,7 @@ Austurgil	64.3484	-21.5449	gil	25
 Austurgil	65.5545	-17.6046	gil	25
 Austurgil	65.6151	-17.7123	gil	25
 Austurgilsdrag	65.4359	-18.7850	drag	25
-Austurgjáarstafn	64.4808	-15.4079	ás	25
+Austurgjáarstafn	64.4814	-15.4087	ás	25
 Austurgrandi	65.8379	-17.5300	árfarvegur	25
 Austurgróf (Víðagróf)	65.6208	-17.2824	gil	25
 Austurhagatagl	65.8482	-17.3611	graslendi	25
@@ -2362,16 +2362,16 @@ Austurhald	63.8048	-20.0753	graslendi	25
 Austurhallar	63.9741	-20.2748	graslendi	25
 Austurhamar	63.4666	-20.1716	hamar	25
 Austurheiði	63.8922	-20.2406	heiði	25
-Austurheiði	63.8556	-20.4013	hæð	25
+Austurheiði	63.8558	-20.4001	hæð	25
 Austurheiði	63.8172	-20.0539	heiði	25
 Austurheiði	64.0033	-20.5450	tún	25
 Austurhlíð	63.7031	-18.4637	hlíð	25
 Austurhlíð	64.9432	-23.0487	hlíð	25
-Austurhnausar	63.5632	-19.3525	hæð	25
-Austurhnúta	64.1064	-16.9189	fjall	25
-Austurhöfði	65.6143	-17.0183	höfði	25
-Austurhöfði	64.1360	-20.9995	hæð	25
-Austurhólar	63.6612	-19.9101	hóll	25
+Austurhnausar	63.5630	-19.3501	hæð	25
+Austurhnúta	64.1059	-16.9190	fjall	25
+Austurhöfði	65.6141	-17.0192	höfði	25
+Austurhöfði	64.1363	-20.9983	hæð	25
+Austurhólar	63.6611	-19.9085	hóll	25
 Austurhólf	65.5231	-18.1274	tún	25
 Austurhólmi (Austarihólmi)	65.6646	-19.4042	hólmi	25
 Austurhraun	64.0427	-20.2708	hraun	25
@@ -2517,7 +2517,7 @@ Ausuvatn	65.8169	-22.8060	stöðuvatn	25
 Ávík	66.0224	-21.4278	vík	25
 Axarárhraun	64.9239	-15.2667	klettabelti	25
 Axarbjarg	66.4052	-22.3734	bjarg	25
-Axarfjall	66.4013	-22.3917	fjall	25
+Axarfjall	66.4014	-22.3998	fjall	25
 Axarhamar	64.8976	-23.0328	klettabelti	25
 Axarhóll	63.9657	-20.6635	hæð	25
 Axarnes	64.8534	-14.6797	nes	25
@@ -2529,23 +2529,23 @@ Axlahlíð	64.8303	-23.4326	hlíð	25
 Axlahlíðarklettar	64.7561	-14.5769	klettabelti	25
 Axlahólmi	63.7962	-18.7304	hólmi	25
 Axlamýrar	65.8450	-17.8288	mýri	25
-Axlarás	65.2895	-21.0723	ás	25
+Axlarás	65.2920	-21.0743	ás	25
 Axlarbalar	65.5295	-20.3276	melur	25
 Axlarbalar	65.5214	-20.3360	graslendi	25
 Axlarbrekkur	65.2207	-21.3046	brekka	25
 Axlardalur	65.1917	-14.4334	laut	25
 Axlarendi	63.9268	-17.9215	öxl	25
-Axlarfell	65.1481	-16.7131	fell	25
+Axlarfell	65.1472	-16.7135	fell	25
 Axlarflói	64.7908	-21.5386	flói	25
 Axlargil	64.2546	-21.3053	gil	25
 Axlargil	64.5122	-21.6645	gil	25
 Axlargil	63.8030	-18.1904	gil	25
 Axlargil (Skálargil)	64.5550	-21.5186	gil	25
-Axlarhagahnjúkur	65.6537	-19.2937	hnjúkur	25
+Axlarhagahnjúkur	65.6533	-19.2911	hnjúkur	25
 Axlarhali	64.6377	-21.1939	öxl	25
 Axlarhall	65.8106	-17.6157	brekka	25
-Axlarhólar	64.8238	-23.4368	hóll	25
-Axlarhóll	65.0674	-21.2523	hóll	25
+Axlarhólar	64.8240	-23.4392	hóll	25
+Axlarhóll	65.0679	-21.2549	hóll	25
 Axlarholt	65.6017	-22.7645	holt	25
 Axlarhvammur	65.6033	-22.7637	hvammur	25
 Axlarjökull	64.7932	-15.5911	jökull	25
@@ -2575,15 +2575,15 @@ Axlir	66.4652	-22.5968	hjalli	25
 Axlir	65.5873	-22.5613	öxl	25
 Axlir	65.4350	-23.9268	öxl	25
 Axlir	64.8019	-21.4204	öxl	25
-Axlir	64.7735	-14.4918	hryggur	25
+Axlir	64.7741	-14.4983	hryggur	25
 Axlir	64.8695	-14.2531	holt	25
 Axlir	65.3444	-14.3298	hryggur	25
 Axlir	65.4883	-14.3442	öxl	25
-Axlir	65.5758	-14.2949	hæð	25
+Axlir	65.5755	-14.2945	hæð	25
 Axlir	65.3595	-14.7978	öxl	25
 Axlir	65.6398	-17.8981	öxl	25
 Axlir (Ketilsstaðaaxlir)	65.1935	-14.4347	öxl	25
-Axlir (Rauðholtsaxlir)	65.4700	-14.2660	ás	25
+Axlir (Rauðholtsaxlir)	65.4692	-14.2661	ás	25
 Á	63.7710	-18.4412	mannvirkjaleifar - hús	10
 Á	64.0366	-20.1692	eyðibýli	10
 Á Bjargi	65.5647	-14.0637	mannvirkjaleifar - hús	10
@@ -2592,7 +2592,7 @@ Axlir (Rauðholtsaxlir)	65.4700	-14.2660	ás	25
 Á Geirsstöðum (Geirishólahús)	65.4823	-13.8080	mannvirkjaleifar - hús	10
 Á Gerði (Hús)	65.0301	-14.6633	mannvirkjaleifar - hús	10
 Á Hálsi	65.0390	-14.8481	mannvirkjaleifar - annað	10
-Á Helli (Hellir)	64.9695	-13.8575	hæð	10
+Á Helli (Hellir)	64.9696	-13.8581	hæð	10
 Á hellunni	64.9463	-15.1880	vað	10
 Á hólmum	65.4255	-17.3646	vað	10
 Á Hraunum	64.8320	-14.2806	eyðibýli	10
@@ -2695,7 +2695,7 @@ Aðhald	64.1330	-21.0207	klettabelti	10
 Aðhald	64.1414	-20.5889	gerði	10
 Aðhald (Haldklettur)	65.6487	-17.1710	hraun	10
 Aðhald (Nátthagi)	65.8228	-17.3549	hagi	10
-Aðhaldsborg	65.5611	-16.8421	hóll	10
+Aðhaldsborg	65.5615	-16.8422	hóll	10
 Aðhaldsbrekka	64.1418	-20.5879	brekka	10
 Aðkomugöng 2	64.9151	-15.2717	mannvirkjaleifar - annað	10
 Æðahellir	63.4470	-20.2993	hellir	10
@@ -2709,9 +2709,9 @@ Aðkomugöng 2	64.9151	-15.2717	mannvirkjaleifar - annað	10
 Æðarflös	63.9952	-22.7470	sker	10
 Æðarfossar	65.9822	-17.4165	foss	10
 Æðarhellir (Æðahellir)	63.4470	-20.2993	hellir	10
-Æðarhöfði	65.4932	-14.3661	höfði	10
+Æðarhöfði	65.4931	-14.3664	höfði	10
 Æðarhóll	65.4047	-13.7469	hóll	10
-Æðarhóll	64.5922	-14.1635	hóll	10
+Æðarhóll	64.5922	-14.1640	hóll	10
 Æðarhólsskarð	64.5922	-14.1648	skarð	10
 Æðarholt	64.4891	-21.9646	holt	10
 Æðarhús	65.9773	-17.4137	mannvirkjaleifar - hús	10
@@ -2762,7 +2762,7 @@ Aðkomugöng 2	64.9151	-15.2717	mannvirkjaleifar - annað	10
 Æðarsker	65.9205	-19.4397	sker	10
 Æðarsker	64.5934	-14.1683	klettur	10
 Æðarsker (Kollusker)	65.2888	-13.9382	sker	10
-Æðarsker (Litli-Æðarhóll)	64.5921	-14.1609	hóll	10
+Æðarsker (Litli-Æðarhóll)	64.5920	-14.1615	hóll	10
 Æðarsker (Melsker)	65.3014	-22.6509	sker	10
 Æðarskersboðar	65.2785	-22.6366	boði	10
 Æðarskersbót	66.0939	-18.5650	fjara	10
@@ -2803,7 +2803,7 @@ Aðkomugöng 2	64.9151	-15.2717	mannvirkjaleifar - annað	10
 Ærhamar	65.4027	-14.5270	hamar	10
 Ærhamar	65.3535	-14.3944	klettur	10
 Ærhamar	65.5202	-14.1470	klettur	10
-Ærhamarshryggur	65.3543	-14.3959	hryggur	10
+Ærhamarshryggur	65.3535	-14.3943	hryggur	10
 Ærhamarssund	65.3548	-14.3938	votlendi	10
 Ærhellar	65.5873	-17.1393	hellir	10
 Ærhellir	63.9081	-20.4563	hellir	10
@@ -2814,14 +2814,14 @@ Aðkomugöng 2	64.9151	-15.2717	mannvirkjaleifar - annað	10
 Ærhjalli	65.2785	-15.1774	hjalli	10
 Ærhóll	65.4669	-17.4163	hóll	10
 Ærhóll	66.4306	-22.9280	hóll	10
-Ærhóll	65.3675	-13.8469	hóll	10
-Ærhóll	65.5081	-13.8424	hóll	10
+Ærhóll	65.3675	-13.8470	hóll	10
+Ærhóll	65.5079	-13.8424	hóll	10
 Ærhólmi	63.9807	-22.7496	sker	10
 Ærhólslág	65.5094	-13.8413	lág	10
 Ærhólsmýri	65.5087	-13.8447	mýri	10
 Ærholt	63.9796	-20.2699	holt	10
 Ærhraun	64.3988	-14.8012	hraun	10
-Ærhryggur (Ærhamarshryggur)	65.3543	-14.3959	hryggur	10
+Ærhryggur (Ærhamarshryggur)	65.3535	-14.3943	hryggur	10
 Ærhús	63.9848	-20.2399	mannvirkjaleifar - hús	10
 Ærhús	64.0456	-20.2716	mannvirkjaleifar - hús	10
 Ærhús	64.0229	-20.1662	mannvirkjaleifar - hús	10
@@ -2882,15 +2882,15 @@ Aðkomugöng 2	64.9151	-15.2717	mannvirkjaleifar - annað	10
 Ærhúshóll	65.1819	-14.6367	hóll	10
 Ærhúshóll	64.1719	-20.4843	hóll	10
 Ærhúshóll	65.4428	-18.2228	hóll	10
-Ærhúshóll	65.3140	-20.5466	hóll	10
-Ærhúshóll	64.0816	-20.1641	hóll	10
-Ærhúshóll	65.7649	-17.9183	hóll	10
-Ærhúshóll	65.7080	-17.7595	hóll	10
-Ærhúshóll	65.7070	-17.7276	hóll	10
+Ærhúshóll	65.3140	-20.5465	hóll	10
+Ærhúshóll	64.0819	-20.1642	hóll	10
+Ærhúshóll	65.7649	-17.9195	hóll	10
+Ærhúshóll	65.7078	-17.7599	hóll	10
+Ærhúshóll	65.7070	-17.7281	hóll	10
 Ærhúshóll	65.5292	-14.1547	hóll	10
 Ærhúshóll	65.1235	-14.5440	hóll	10
-Ærhúshóll	63.9475	-21.1478	hóll	10
-Ærhúshóll	64.0096	-20.5900	hóll	10
+Ærhúshóll	63.9475	-21.1482	hóll	10
+Ærhúshóll	64.0097	-20.5898	hóll	10
 Ærhúsholt	64.0501	-20.2812	holt	10
 Ærhúsholt	65.7075	-17.7285	holt	10
 Ærhúsholt (Flatholt)	64.1033	-20.3148	holt	10
@@ -2940,7 +2940,7 @@ Aðkomugöng 2	64.9151	-15.2717	mannvirkjaleifar - annað	10
 Ærmór	65.5306	-22.1834	mói	10
 Ærnabæli	63.8890	-16.6941	botn	10
 Ærrimi	63.8649	-20.5203	ás	10
-Ærrimi	63.9715	-20.3066	ás	10
+Ærrimi	63.9715	-20.3051	ás	10
 Ærrof	63.5724	-18.1272	rofabarð	10
 Ærsker	65.1782	-22.5396	sker	10
 Ærtótt	63.9670	-20.2148	mannvirkjaleifar - hús	10
@@ -2974,7 +2974,7 @@ Afakofi (Sjávarhús)	65.6104	-24.3457	mannvirkjaleifar - hús	10
 Áfangabrekkugreni	65.4585	-14.8908	greni	10
 Áfangadæl	63.9944	-20.6008	tún	10
 Áfangadæl	64.0151	-20.5367	tún	10
-Áfangahóll (Áningshóll)	64.3038	-15.2319	hóll	10
+Áfangahóll (Áningshóll)	64.3036	-15.2312	hóll	10
 Áfangaholt	65.7649	-17.1990	holt	10
 Áfangaholt	64.8069	-21.4729	holt	10
 Áfangaholt	63.5272	-18.4243	holt	10
@@ -2988,7 +2988,7 @@ Afbragðshóll	65.7066	-20.2677	hóll	10
 Afbrigðishóll (Afbragðshóll)	65.7066	-20.2677	hóll	10
 Afdalsklettar	64.3751	-15.0182	hamar	10
 Afeyjardæl	64.1502	-20.4633	laut	10
-Afeyjarhólar	64.1512	-20.4595	hóll	10
+Afeyjarhólar	64.1509	-20.4597	hóll	10
 Affall	65.2078	-14.4318	kvísl	10
 Affall	63.8554	-20.9384	vað	10
 Affall	65.6468	-14.3569	læna	10
@@ -3026,7 +3026,7 @@ Afstapaflói	64.4943	-21.0986	mýri	10
 Afstapaháls	64.4907	-21.0892	háls	10
 Afstapakverk	64.4923	-21.0979	brekka	10
 Afstapaþúfa	64.4943	-21.0837	klettur	10
-Afstapaþúfa	64.0163	-22.1623	hóll	10
+Afstapaþúfa	64.0162	-22.1625	hóll	10
 Afstapi	64.1990	-21.7397	rani	10
 Afstapi	63.8364	-18.4998	klettur	10
 Aftanblettur	65.7027	-19.1334	flesja	10
@@ -3046,7 +3046,7 @@ Agnesarhóll	63.9087	-20.9607	hóll	10
 Agnesarhylur	65.3621	-20.6055	hylur	10
 Agnesarklettur	65.5331	-20.9537	klettur	10
 Agnesartá	65.1021	-22.4609	hólmi	10
-Agnesarþúfa	63.9212	-22.6173	hóll	10
+Agnesarþúfa	63.9211	-22.6180	hóll	10
 Agnholt	65.3781	-17.3784	bali	10
 Agnkambur	65.5855	-17.1156	hryggur	10
 Agnúastaðasund	65.3648	-18.1382	mýri	10
@@ -3088,7 +3088,7 @@ Akranes	65.5314	-22.2329	nes	10
 Akranes	65.0830	-22.5126	nes	10
 Akranesflöt	65.0835	-22.5113	tún	10
 Akraneshólmi	65.5221	-22.7777	hólmi	10
-Akranesholt	65.5243	-22.7653	hnjúkur	10
+Akranesholt	65.5243	-22.7651	hnjúkur	10
 Akraneshryggur	65.0830	-22.5127	hryggur	10
 Akranessker	65.6915	-21.5586	sker	10
 Akranestá	65.0826	-22.5156	nes	10
@@ -3126,11 +3126,11 @@ Akur	63.8617	-21.1457	mannvirkjaleifar - hús	10
 Akur	65.6982	-17.5502	graslendi	10
 Akur	65.5564	-17.6714	bali	10
 Akur (Akrar)	65.7298	-17.8324	mannvirkjaleifar - hús	10
-Akurborg	65.1142	-22.5937	hóll	10
+Akurborg	65.1142	-22.5928	hóll	10
 Akurbrekka	65.2285	-21.0766	brekka	10
 Akurbrekka	66.1430	-17.2484	brekka	10
 Akurdalsborg	65.5722	-17.0309	hóll	10
-Akurdalshóll	65.5727	-17.0297	hóll	10
+Akurdalshóll	65.5730	-17.0304	hóll	10
 Akurdalur	65.5721	-17.0294	dalur	10
 Akurdammur	64.6447	-21.4450	hvammur	10
 Akurey	63.6669	-20.3799	mannvirkjaleifar - hús	10
@@ -3168,18 +3168,18 @@ Akurgerði	64.1061	-22.0145	mannvirkjaleifar - hús	10
 Akurgerðisholt	65.2865	-22.3610	holt	10
 Akurgilsbás	65.2379	-13.6164	vík	10
 Akurgilsfjara	65.2374	-13.6175	fjara	10
-Akurgilshnaus	65.2421	-13.6233	hryggur	10
+Akurgilshnaus	65.2424	-13.6228	hryggur	10
 Akurgilshvammur	65.2394	-13.6169	hvammur	10
 Akurhesthúsvöllur	65.2168	-21.8300	graslendi	10
 Akurhöfði	65.5432	-22.1660	höfði	10
-Akurhólar	64.1091	-19.9727	hóll	10
+Akurhólar	64.1096	-19.9727	hóll	10
 Akurhólar	64.0530	-20.4716	hóll	10
 Akurhóll	63.8243	-18.0396	hóll	10
 Akurhóll	64.6340	-22.3816	hóll	10
 Akurhóll	64.0723	-20.1104	tún	10
-Akurhóll	65.2363	-21.7968	hóll	10
-Akurhóll	65.3238	-18.2669	hóll	10
-Akurhóll	64.0029	-20.4771	hóll	10
+Akurhóll	65.2365	-21.7967	hóll	10
+Akurhóll	65.3235	-18.2678	hóll	10
+Akurhóll	64.0030	-20.4772	hóll	10
 Akurhóll	64.0495	-20.4708	hóll	10
 Akurhúsabás	64.0824	-22.6879	lending	10
 Akurhúsafjara	63.8349	-22.4355	fjara	10
@@ -3267,7 +3267,7 @@ Akurvík	66.0019	-21.3212	vík	10
 Álasker	65.2990	-22.9140	sker	10
 Álaskerjaboði	65.2980	-22.9231	boði	10
 Álaskerjahnúa	65.2976	-22.9177	nes	10
-Álaskyggnir (Álfaskyggnir)	64.1129	-21.7585	hóll	10
+Álaskyggnir (Álfaskyggnir)	64.1123	-21.7597	hóll	10
 Álaskyggnislágar (Álfaskyggnislágar)	64.1124	-21.7546	graslendi	10
 Álatjörn	65.2160	-20.7204	tjörn	10
 Álaugarey (Álögarey)	64.2499	-15.1934	nes	10
@@ -3361,7 +3361,7 @@ Aldísarlundur	65.5729	-18.0979	skógur	10
 Álfakirkja	65.3718	-17.3503	klettur	10
 Álfakirkja	64.5322	-21.7637	klettur	10
 Álfakirkja	64.0393	-22.5832	klöpp	10
-Álfakirkja	65.5166	-20.6486	hæð	10
+Álfakirkja	65.5158	-20.6479	hæð	10
 Álfakirkja	63.7259	-19.9248	bjarg	10
 Álfakirkja	65.1479	-21.8979	klettur	10
 Álfakirkja	64.9853	-14.6052	klettur	10
@@ -3389,12 +3389,12 @@ Aldísarlundur	65.5729	-18.0979	skógur	10
 Álfaklettur	65.5592	-14.3090	klettur	10
 Álfaklif	65.3493	-21.0700	klif	10
 Álfakór	64.4226	-21.5547	graslendi	10
-Álfamelur	64.9304	-14.0130	hæð	10
+Álfamelur	64.9305	-14.0127	hæð	10
 Álfamýri	65.5305	-22.7825	mýri	10
 Álfar	65.8514	-17.4155	hryggur	10
 Álfasíkisbakki	65.8415	-17.4965	bakki	10
 Álfasjór	63.5318	-18.4158	tjörn	10
-Álfaskyggnir	64.1129	-21.7585	hóll	10
+Álfaskyggnir	64.1123	-21.7597	hóll	10
 Álfaskyggnislágar	64.1124	-21.7546	graslendi	10
 Álfasteinabrekka	65.3625	-13.9090	brekka	10
 Álfasteinar	64.7675	-21.6821	steinn	10
@@ -3428,17 +3428,16 @@ Aldísarlundur	65.5729	-18.0979	skógur	10
 Álfgerðarholtstjörn	64.6080	-21.9461	tjörn	10
 Álfheiðarás	64.5390	-22.1228	holt	10
 Álfheiðarhellir	63.7624	-18.1308	hellir	10
-Álfheiðarhóll (Alviðarhóll)	63.7265	-19.9451	hóll	10
+Álfheiðarhóll (Alviðarhóll)	63.7264	-19.9452	hóll	10
 Álfheiðarskúti	64.6591	-14.3262	skúti	10
 Álfhildarlækur	65.7269	-17.2351	lækur	10
 Álfhildarlind (Álfhildarlækur)	65.7269	-17.2351	lækur	10
 Álfhólagil	64.9853	-13.9131	gil	10
 Álfhólamýri	65.2319	-21.7897	mýri	10
 Álfhólar	65.2286	-21.7885	mannvirkjaleifar - hús	10
-Álfhólar	65.2319	-21.7869	hóll	10
-Álfhólar	65.9517	-18.9556	hóll	10
-Álfhólar	64.9856	-13.9174	hóll	10
-Álfhólar	65.6805	-15.0898	hóll	10
+Álfhólar	65.9517	-18.9557	hóll	10
+Álfhólar	64.9851	-13.9206	hóll	10
+Álfhólar	65.6816	-15.0924	hóll	10
 Álfhólasel	63.6882	-20.4057	mannvirkjaleifar - hús	10
 Álfhóll	65.9011	-20.2782	mannvirkjaleifar - hús	10
 Álfhóll	66.0787	-15.0967	hóll	10
@@ -3449,33 +3448,33 @@ Aldísarlundur	65.5729	-18.0979	skógur	10
 Álfhóll	65.8969	-17.3702	holt	10
 Álfhóll	65.3713	-21.8950	hóll	10
 Álfhóll	64.6655	-22.0224	hóll	10
-Álfhóll	65.2937	-20.9377	hóll	10
+Álfhóll	65.2936	-20.9378	hóll	10
 Álfhóll	64.7615	-21.2952	hóll	10
-Álfhóll	64.2068	-20.5275	hóll	10
-Álfhóll	64.4198	-21.8009	hóll	10
-Álfhóll	65.1124	-22.6012	hóll	10
+Álfhóll	64.2068	-20.5271	hóll	10
+Álfhóll	64.4199	-21.8011	hóll	10
+Álfhóll	65.1122	-22.6011	hóll	10
 Álfhóll	65.6988	-21.5902	hóll	10
 Álfhóll	65.8721	-18.5857	hóll	10
 Álfhóll	65.0555	-21.7440	hóll	10
 Álfhóll	65.8487	-22.6447	afréttur	10
-Álfhóll	65.9490	-18.5083	hóll	10
-Álfhóll	65.7612	-19.2762	hóll	10
+Álfhóll	65.9492	-18.5081	hóll	10
+Álfhóll	65.7611	-19.2766	hóll	10
 Álfhóll	65.2579	-14.0092	mannvirkjaleifar - hús	10
-Álfhóll	65.2177	-21.8410	hóll	10
-Álfhóll	65.9005	-17.3161	hóll	10
-Álfhóll	63.9450	-21.1684	hóll	10
-Álfhóll	63.5458	-19.5964	hryggur	10
+Álfhóll	65.2177	-21.8415	hóll	10
+Álfhóll	65.9006	-17.3166	hóll	10
+Álfhóll	63.9449	-21.1683	hóll	10
+Álfhóll	63.5465	-19.5953	hryggur	10
 Álfhóll	64.1381	-21.1039	mannvirkjaleifar - hús	10
 Álfhóll	64.1112	-21.8702	hóll	10
-Álfhóll	64.0445	-20.9462	hóll	10
+Álfhóll	64.0446	-20.9466	hóll	10
 Álfhóll	64.1390	-20.5870	hóll	10
-Álfhóll	65.6886	-21.3918	hóll	10
+Álfhóll	65.6886	-21.3917	hóll	10
 Álfhóll	66.0358	-23.7120	hóll	10
-Álfhóll	65.7825	-21.3915	hóll	10
+Álfhóll	65.7826	-21.3912	hóll	10
 Álfhóll (Hesthúshóll)	63.9415	-17.7017	hóll	10
 Álfhólsengi	65.2941	-20.9443	graslendi	10
 Álfhólsgjá	65.6885	-21.3923	gjá	10
-Álfhólshólar	65.2951	-20.9372	hóll	10
+Álfhólshólar	65.2943	-20.9371	hóll	10
 Álfhólslón	65.2943	-20.9315	lón	10
 Álfhólsmýri	65.2180	-21.8391	mýri	10
 Álfhólsskákar	63.5444	-19.5980	tún	10
@@ -3483,13 +3482,13 @@ Aldísarlundur	65.5729	-18.0979	skógur	10
 Álfhraun	65.0247	-13.6732	klettabelti	10
 Álfhylur	65.1924	-20.7796	hylur	10
 Álfhylur	65.2173	-21.8424	hylur	10
-Álfhyrnuröðull	66.1287	-18.9043	hóll	10
+Álfhyrnuröðull	66.1287	-18.9045	hóll	10
 Alfífulág	64.9488	-23.1882	laut	10
 Álfkonuberg	65.6675	-23.5670	klettabelti	10
 Álfkonuberg	65.6734	-23.2672	klettabelti	10
 Álfkonubotn	65.3459	-14.8743	dæld	10
 Álfkonuhóll	65.6529	-17.5301	hóll	10
-Álfkonuhóll	64.4211	-21.8326	hóll	10
+Álfkonuhóll	64.4212	-21.8326	hóll	10
 Álfkonuhvammur	64.7119	-21.1323	hvammur	10
 Álfkonuklettur	65.7269	-21.6408	klettur	10
 Álfkonuklöpp	65.6059	-18.0808	klöpp	10
@@ -3508,14 +3507,13 @@ Alfstaðir	65.0559	-21.6953	mannvirkjaleifar - hús	10
 Álftablár	63.5571	-18.3734	tjarnasvæði	10
 Álftaból	63.9600	-20.8601	hóll	10
 Álftaborgir	65.8084	-22.5951	klettabelti	10
-Álftabúðahöfði	66.1169	-21.7578	höfði	10
+Álftabúðahöfði	66.1169	-21.7574	höfði	10
 Álftadæl	63.9823	-20.8556	tjörn	10
 Álftadæl	63.9514	-20.8684	tjörn	10
 Álftadæl	63.8999	-20.9222	graslendi	10
 Álftadæl	63.9478	-20.8014	graslendi	10
 Álftadæl	63.9664	-20.8879	mýri	10
-Álftadalsás	65.4930	-20.7066	ás	10
-Álftadalsás	65.4895	-20.7123	ás	10
+Álftadalsás	65.4911	-20.7084	ás	10
 Álftadalsbotn	65.4838	-20.7193	botn	10
 Álftadráttur	65.5812	-17.0723	hylur	10
 Álftafellsgreni	64.8653	-14.0010	greni	10
@@ -3539,7 +3537,7 @@ Alfstaðir	65.0559	-21.6953	mannvirkjaleifar - hús	10
 Álftaflögusker	65.4309	-22.2649	sker	10
 Álftaflói	65.6397	-22.7714	graslendi	10
 Álftafoss	65.7071	-21.8677	foss	10
-Álftagarður	66.1083	-16.8103	hóll	10
+Álftagarður	66.1081	-16.8101	hóll	10
 Álftahólmi	64.6198	-21.6410	hólmi	10
 Álftahólmi	66.1908	-16.0664	hólmi	10
 Álftahólmi	64.7619	-21.5829	hólmi	10
@@ -3554,7 +3552,7 @@ Alfstaðir	65.0559	-21.6953	mannvirkjaleifar - hús	10
 Álftakvíslarfoss	63.7765	-18.7243	foss	10
 Álftalækjarós	65.5601	-14.2704	árós	10
 Álftalaukstjörn	66.1197	-19.0362	tjörn	10
-Álftalautanef	64.1130	-21.1161	hóll	10
+Álftalautanef	64.1130	-21.1179	hóll	10
 Álftamýrarbúð	65.5134	-24.4973	mannvirkjaleifar - hús	10
 Álftanef	65.7692	-17.2683	nes	10
 Álftanefsbollar	65.7691	-17.2663	laut	10
@@ -3569,7 +3567,7 @@ Alfstaðir	65.0559	-21.6953	mannvirkjaleifar - hús	10
 Álftapollar	66.4548	-16.4920	tjarnasvæði	10
 Álftapollsgróf	65.6838	-17.3420	laut	10
 Álftapollur	64.7115	-21.5032	tjörn	10
-Álftarás	64.1787	-20.3657	ás	10
+Álftarás	64.1795	-20.3650	ás	10
 Álftarauga	65.5576	-14.2537	pyttur	10
 Álftardæl	64.0342	-20.4963	tjörn	10
 Álftardráttarsker	65.5862	-17.0771	sker	10
@@ -3667,7 +3665,7 @@ Alfstaðir	65.0559	-21.6953	mannvirkjaleifar - hús	10
 Álftavatn	65.4712	-14.6403	stöðuvatn	10
 Álftavatn	65.5156	-21.8545	stöðuvatn	10
 Álftavatn (Miðvatn)	65.4839	-20.8550	stöðuvatn	10
-Álftavatnsholt	65.4579	-14.4127	ás	10
+Álftavatnsholt	65.4559	-14.4135	ás	10
 Álftavatnslækur	64.8337	-23.0082	lækur	10
 Álftavík	63.9162	-21.2095	vík	10
 Álftavík	64.0152	-20.9850	vík	10
@@ -3675,8 +3673,8 @@ Alfstaðir	65.0559	-21.6953	mannvirkjaleifar - hús	10
 Álftavíkuflug	65.3911	-13.6568	klettabelti	10
 Álftavíkurgrafir	65.4022	-13.6793	mógröf	10
 Álftavíkurtangi	65.3877	-13.6496	tangi	10
-Álftavíkurtindur	65.3893	-13.6644	tindur	10
-Álfthöfði	65.3117	-14.3986	höfði	10
+Álftavíkurtindur	65.3895	-13.6646	tindur	10
+Álfthöfði	65.3120	-14.3991	höfði	10
 Álfthólmar	65.7757	-21.5608	hólmi	10
 Álftindsboði	64.7377	-13.4677	boði	10
 Álftnesingavað	64.1064	-21.8594	vað	10
@@ -3705,7 +3703,7 @@ Almannagjá	66.5566	-18.0037	vík	10
 Almannagjá	65.0882	-13.5474	gil	10
 Almannagjártún	65.9186	-17.3257	tún	10
 Almannakambsnes	65.9494	-17.8724	nes	10
-Almannakambur	65.9471	-17.8728	hryggur	10
+Almannakambur	65.9451	-17.8729	hryggur	10
 Almenningaból	63.7160	-19.3936	hellir	10
 Almenningarétt	63.7222	-19.4352	skál	10
 Almenningaréttin	63.7134	-19.4906	rétt	10
@@ -3760,12 +3758,12 @@ Altaristjörn	64.7096	-20.9966	tjörn	10
 Álútur	65.9420	-23.5413	steinn	10
 Álútur	65.4579	-14.4365	steinn	10
 Alvíð	63.9766	-20.8897	graslendi	10
-Alviðarhóll	63.7265	-19.9451	hóll	10
+Alviðarhóll	63.7264	-19.9452	hóll	10
 Alviðra	65.6090	-18.0868	klöpp	10
 Alviðra	64.7642	-21.2519	graslendi	10
 Alviðra	65.5800	-17.1318	tún	10
 Alviðra	64.7541	-21.5076	brún	10
-Alviðra	64.7490	-21.5103	hnjúkur	10
+Alviðra	64.7488	-21.5110	hnjúkur	10
 Alviðra	65.5443	-23.0025	kvos	10
 Alviðra	65.4669	-20.3364	slakki	10
 Alviðra	64.0357	-20.2090	hvammur	10
@@ -3775,7 +3773,7 @@ Alviðrubót	65.9248	-23.6067	vík	10
 Alviðrubryggja	65.9267	-23.6107	mannvirkjaleifar - bryggja	10
 Alviðrudalshús	64.2315	-20.2399	mannvirkjaleifar - hús	10
 Alviðrudalur	64.2262	-20.2332	dalur	10
-Alviðruhóll	65.4634	-18.2690	hóll	10
+Alviðruhóll	65.4633	-18.2706	hóll	10
 Alviðrusel	65.9599	-23.5592	mannvirkjaleifar - hús	10
 Alviðruvogur	65.3587	-13.7244	vogur	10
 Ámá	66.0849	-18.8463	mannvirkjaleifar - hús	10
@@ -3790,11 +3788,11 @@ Ameríkanahús	66.3916	-23.0351	mannvirkjaleifar - annað	10
 Amlatjörn	65.8554	-17.8221	tjörn	10
 Amlóði	65.5332	-24.4641	steinn	10
 Amorslaut	64.2073	-20.5245	laut	10
-Ampahóll	64.1337	-18.7878	hóll	10
+Ampahóll	64.1337	-18.7877	hóll	10
 Ampaklettur	63.9770	-17.5414	klettur	10
 Amparák	63.9775	-17.5409	klettur	10
 Amsturdammur	64.2891	-21.6757	mýri	10
-Amt	64.2157	-21.5244	hæð	10
+Amt	64.2161	-21.5227	hæð	10
 Amtmannsflöt	65.6368	-17.8226	bali	10
 Amtmannshólmi	64.4795	-21.5036	hólmi	10
 Amtmannskelda	65.2979	-21.0587	kelda	10
@@ -3861,7 +3859,7 @@ Andrésarbotn	65.3870	-14.8672	hvammur	10
 Andrésarbúð	65.3975	-20.9486	mannvirkjaleifar - hús	10
 Andrésardý	63.9099	-16.5832	síki	10
 Andrésarfen	64.7239	-21.0440	kelda	10
-Andrésarfjöll	65.5827	-20.6554	hóll	10
+Andrésarfjöll	65.5829	-20.6561	hóll	10
 Andrésarflaga	65.4177	-22.7394	sker	10
 Andrésarflatir	65.1997	-21.0637	graslendi	10
 Andrésarflöt	64.5931	-21.3598	tún	10
@@ -3894,13 +3892,13 @@ Angrossen (Angró)	65.2659	-13.9923	dys	10
 Áningarlaut (Grjótneshvammur)	65.7450	-19.5485	hvammur	10
 Áningarvörður	64.3308	-22.0634	varða	10
 Áningasteinn	65.2668	-14.3362	steinn	10
-Áningshóll	64.3038	-15.2319	hóll	10
+Áningshóll	64.3036	-15.2312	hóll	10
 Annar-Bolli	65.6520	-23.5771	hlíð	10
 Annargarðsfit	64.2989	-15.2954	bakki	10
 Annargarður	64.3178	-15.2464	garður	10
-Annarsgarðshóll	64.3178	-15.2497	hóll	10
+Annarsgarðshóll	64.3176	-15.2500	hóll	10
 Annir	65.2114	-21.1801	holt	10
-Antafjall	63.9695	-16.5518	fjall	10
+Antafjall	63.9699	-16.5517	fjall	10
 Antafjallstindur	64.0532	-16.5514	tindur	10
 Antasel	64.1205	-16.0919	klettur	10
 Antoníusargarður	64.6617	-14.2955	graslendi	10
@@ -3960,11 +3958,11 @@ Arasker	65.2959	-22.3662	sker	10
 Árasteinn	65.3076	-13.7822	klettur	10
 Arastekkur	65.1006	-21.0859	holt	10
 Arasvað	65.4185	-23.9580	hlíð	10
-Aratindur	66.0042	-23.7681	tindur	10
+Aratindur	66.0041	-23.7678	tindur	10
 Aratjörn	65.2637	-14.5672	tjörn	10
 Aratóft	66.5277	-17.9874	mannvirkjaleifar - hús	10
 Aratungur	66.2234	-22.5967	engjastykki	10
-Aravatnshaugur	66.0098	-20.1426	ás	10
+Aravatnshaugur	66.0099	-20.1428	ás	10
 Aravatnsskák (Skák)	66.0501	-20.1697	holt	10
 Árbæjarbrún	64.0183	-20.1929	brún	10
 Árbæjarfoss	63.8627	-20.3418	foss	10
@@ -4009,7 +4007,7 @@ Aravatnsskák (Skák)	66.0501	-20.1697	holt	10
 Árbás	65.1868	-13.8018	fjara	10
 Árbástótt	65.1866	-13.8034	mannvirkjaleifar - hús	10
 Árbaugsárfoss	65.8713	-17.8777	foss	10
-Árbaugsárhólar	65.8851	-17.8605	hóll	10
+Árbaugsárhólar	65.8868	-17.8584	hóll	10
 Árbaugsárhvammur	65.8890	-17.8553	hvammur	10
 Árbaugsárkrókur	65.8885	-17.8602	oddi	10
 Árblik	65.2613	-13.9988	mannvirkjaleifar - hús	10
@@ -4094,7 +4092,7 @@ Arga	64.0368	-20.5337	graslendi	10
 Árgerði	65.7838	-17.5847	mannvirkjaleifar - hús	10
 Árgerði	65.8328	-17.5412	eyðibýli	10
 Árgerðisbakkar	65.9592	-18.5369	bakki	10
-Arghóll (Vaghóll)	63.9657	-20.3748	hóll	10
+Arghóll (Vaghóll)	63.9657	-20.3744	hóll	10
 Árgil	64.3064	-20.3274	gil	10
 Árgil	65.3168	-20.5390	gil	10
 Árgil	66.4494	-22.4468	gil	10
@@ -4112,17 +4110,17 @@ Arghóll (Vaghóll)	63.9657	-20.3748	hóll	10
 Árhilla	65.4815	-23.5451	bakki	10
 Árhlaup	65.1658	-14.6963	engjastykki	10
 Árhnúkslág	64.7635	-20.8810	laut	10
-Árhnúkur	64.7630	-20.8817	hæð	10
+Árhnúkur	64.7635	-20.8817	hæð	10
 Árhöfðamelar	65.1572	-22.3703	melur	10
 Árhöfðaskógur	65.1563	-22.3648	skógur	10
 Árhöfði	65.1555	-22.3761	hæð	10
 Árhólamelur	65.7217	-17.2737	melur	10
-Árhólar	65.5010	-20.7091	hóll	10
+Árhólar	65.5009	-20.7090	hóll	10
 Árhólavað	65.7191	-17.2693	vað	10
-Árhóll	64.3776	-21.7382	hóll	10
-Árhóll	65.2284	-21.1394	hóll	10
-Árhóll	65.9751	-22.3814	hóll	10
-Árhóll	64.5928	-21.6234	hóll	10
+Árhóll	64.3772	-21.7382	hóll	10
+Árhóll	65.2282	-21.1400	hóll	10
+Árhóll	65.9752	-22.3814	hóll	10
+Árhóll	64.5927	-21.6232	hóll	10
 Árhóll	64.8556	-14.2749	hóll	10
 Árhóll	64.8752	-14.4738	klettur	10
 Árhólmar	64.5226	-22.0341	hólmi	10
@@ -4197,7 +4195,7 @@ Arkarlækjarhólmi	64.3795	-21.9160	hólmi	10
 Árkrókur	65.8172	-17.5442	bugða	10
 Árkross	65.1794	-16.2058	á	10
 Árkvarnarbringur	63.8334	-17.9662	tún	10
-Árkvarnarhóll	64.3207	-15.2415	hóll	10
+Árkvarnarhóll	64.3207	-15.2413	hóll	10
 Árkvarnarpyttur	63.8339	-17.9690	kelda	10
 Árkvörn	65.4073	-20.2629	hylur	10
 Árlón	63.8227	-20.9892	sjávarlón	10
@@ -4267,8 +4265,8 @@ Armóður	63.9781	-20.1627	hóll	10
 Ármótafoss	64.7777	-21.6228	foss	10
 Ármótafoss	64.9940	-13.9476	foss	10
 Ármótafoss	65.8281	-22.2793	foss	10
-Ármótahöfði	65.3719	-19.1087	höfði	10
-Ármótahólar	65.2094	-21.3860	hóll	10
+Ármótahöfði	65.3715	-19.1088	höfði	10
+Ármótahólar	65.2093	-21.3866	hóll	10
 Armótahóll	65.9485	-17.3368	hóll	10
 Ármótahólmi	66.0986	-16.4194	hólmi	10
 Ármótahólmi	64.6107	-21.6790	hólmi	10
@@ -4325,7 +4323,7 @@ Arnaból	63.5969	-19.9460	klettur	10
 Árnadys	63.9515	-21.1328	dys	10
 Árnaenni	65.5306	-13.7376	mýri	10
 Árnaflaga	66.0970	-16.8335	mýri	10
-Árnaflögubali	66.0978	-16.8351	hóll	10
+Árnaflögubali	66.0978	-16.8347	hóll	10
 Árnaflögumýri	66.0971	-16.8345	mýri	10
 Árnaflöt	64.4950	-21.1684	graslendi	10
 Árnaflúð	66.5398	-18.0225	sker	10
@@ -4353,13 +4351,13 @@ Arnaból	63.5969	-19.9460	klettur	10
 Árnahvammur (Huldulundur)	65.7216	-17.2319	skógur	10
 Árnahylur	65.3449	-20.2076	hylur	10
 Árnakinn	63.9026	-16.6527	brekka	10
-Árnakinnarhnaus	63.9042	-16.6511	höfði	10
+Árnakinnarhnaus	63.9046	-16.6501	höfði	10
 Árnaklettur	64.3135	-21.9905	klettur	10
 Árnaklettur	65.4451	-22.6404	klettur	10
 Árnakofatún	65.1919	-15.2442	tún	10
-Árnakollur	63.6123	-18.1646	hæð	10
+Árnakollur	63.6123	-18.1641	hæð	10
 Árnakoppur	63.4481	-20.1928	mýri	10
-Árnakrókshóll	64.0953	-21.6094	hóll	10
+Árnakrókshóll	64.0950	-21.6095	hóll	10
 Árnakróksrétt	64.0967	-21.6104	rétt	10
 Árnalækjarbrún	65.5812	-20.8678	brún	10
 Árnalátur	63.9999	-20.9016	lygna	10
@@ -4375,9 +4373,9 @@ Arnaldsstaðarteigur	65.0168	-14.9825	tún	10
 Árnanaust	65.7686	-17.2728	naust	10
 Árnanef	64.5876	-14.1702	klettur	10
 Árnaneshellir	64.3066	-15.1763	hellir	10
-Árnaneshóll	64.2904	-15.2350	hóll	10
+Árnaneshóll	64.2903	-15.2347	hóll	10
 Árnapartur (Héðinskofapartur)	65.5306	-24.4570	graslendi	10
-Arnarás	65.0351	-22.7952	ás	10
+Arnarás	65.0351	-22.7944	ás	10
 Arnarbælatjörn	66.4667	-16.2096	tjörn	10
 Arnarbæli	63.9167	-22.6225	klettur	10
 Arnarbæli	66.0760	-17.3569	mannvirkjaleifar - hús	10
@@ -4396,17 +4394,17 @@ Arnarbæli	63.9851	-16.4295	hamar	10
 Arnarbæli	63.9519	-17.6554	hvammur	10
 Arnarbæli	64.3930	-15.3434	klettur	10
 Arnarbæli	63.7518	-18.2374	skál	10
-Arnarbæli	63.9970	-22.3420	hóll	10
+Arnarbæli	63.9968	-22.3426	hóll	10
 Arnarbæli	65.5553	-14.1528	mannvirkjaleifar - annað	10
 Arnarbæli	65.7588	-23.4279	klettur	10
 Arnarbæli	63.9409	-21.1885	eyðibýli	10
 Arnarbæli	66.0269	-17.6745	bali	10
 Arnarbæli (Ærnabæli)	63.8890	-16.6941	botn	10
 Arnarbælisaurar	63.9504	-17.6606	skógur	10
-Arnarbælisdrangur	64.3359	-15.3919	drangur	10
+Arnarbælisdrangur	64.3356	-15.3916	drangur	10
 Arnarbælisfjárhús	65.1633	-22.4455	mannvirkjaleifar - hús	10
 Arnarbælishólar	64.3231	-15.2285	holt	10
-Arnarbælishólar (Arnarbæli)	63.9970	-22.3420	hóll	10
+Arnarbælishólar (Arnarbæli)	63.9968	-22.3426	hóll	10
 Arnarbælishorn	66.0267	-17.6779	bakki	10
 Arnarbælishvammar	64.3950	-15.3462	hvammur	10
 Arnarbælismýri	64.3933	-15.3411	mýri	10
@@ -4414,7 +4412,7 @@ Arnarbælismýri	64.3783	-15.2894	mýri	10
 Arnarbælisskjól	64.3359	-15.3914	hellir	10
 Arnarbælissund	64.3382	-15.3924	mýri	10
 Arnarbælistangi	64.3184	-15.4151	graslendi	10
-Arnarbælistindur	63.9507	-17.6558	tindur	10
+Arnarbælistindur	63.9507	-17.6561	tindur	10
 Arnarbælistún	65.1613	-22.4272	tún	10
 Arnarbælisvað	64.0257	-20.8115	vað	10
 Arnarbælisvatn	65.1727	-22.4285	stöðuvatn	10
@@ -4432,9 +4430,9 @@ Arnarborg	64.4727	-21.3386	klettur	10
 Arnarbrekka	64.7511	-21.5865	brekka	10
 Arnarbrík	65.5671	-20.5784	klettur	10
 Arnarbrík	65.7465	-14.3579	stapi	10
-Arnarbrík	65.6846	-20.6566	höfði	10
-Arnarbúð (Örnubúð)	65.7647	-14.4825	hnjúkur	10
-Arnarbunga	65.2166	-21.8721	bunga	10
+Arnarbrík	65.6846	-20.6565	höfði	10
+Arnarbúð (Örnubúð)	65.7646	-14.4829	hnjúkur	10
+Arnarbunga	65.2167	-21.8726	bunga	10
 Arnardalshamar	66.0920	-23.0153	klettabelti	10
 Arnardalshlíð	66.0862	-23.0589	hlíð	10
 Arnardalsrétt	66.0738	-23.0442	rétt	10
@@ -4454,12 +4452,12 @@ Arnareyjarsund	64.5976	-14.1834	sund	10
 Arnareyri	66.1494	-18.0835	mannvirkjaleifar - hús	10
 Arnarfell	64.2128	-21.0929	mannvirkjaleifar - hús	10
 Arnarfell	63.8639	-22.0549	mannvirkjaleifar - hús	10
-Arnarfell	64.8609	-13.9364	fjall	10
+Arnarfell	64.8614	-13.9372	fjall	10
 Arnarfellsendi	64.2267	-21.0585	rani	10
 Arnarfellshellir	63.8640	-22.0500	hellir	10
 Arnarfellshólmi	64.2106	-21.0958	hólmi	10
 Arnarfellsrétt	63.8599	-22.0655	rétt	10
-Arnarfellstagl	63.8643	-22.0540	hryggur	10
+Arnarfellstagl	63.8644	-22.0534	hryggur	10
 Arnarfellstjörn	63.8591	-22.0493	tjörn	10
 Arnarfellsvarða (Eiríksvarða)	63.8643	-22.0521	varða	10
 Arnarfoss	65.3076	-22.2258	foss	10
@@ -4478,10 +4476,10 @@ Arnarhamar	64.3134	-15.1556	hamar	10
 Arnarhjalli	65.6470	-22.6405	hjalli	10
 Arnarhjalli	65.4610	-23.8992	hjalli	10
 Arnarhnúa	65.8942	-17.5621	hóll	10
-Arnarhöfði	65.4426	-21.9511	höfði	10
+Arnarhöfði	65.4423	-21.9520	höfði	10
 Arnarhöfði (Arnarstapi)	65.2385	-21.0902	alda	10
 Arnarhólar	65.5879	-17.0783	gígur	10
-Arnarhólar	65.3652	-13.8566	hóll	10
+Arnarhólar	65.3654	-13.8550	hóll	10
 Arnarhólar	65.7303	-17.5269	hóll	10
 Arnarhólar	63.5407	-18.4283	hóll	10
 Arnarhóll	64.8845	-23.6167	mannvirkjaleifar - hús	10
@@ -4493,37 +4491,37 @@ Arnarhóll	65.6009	-17.2929	hóll	10
 Arnarhóll	65.3357	-17.3883	hóll	10
 Arnarhóll	66.0316	-18.2786	hóll	10
 Arnarhóll	66.0796	-19.1272	hóll	10
-Arnarhóll	65.4907	-18.1488	hóll	10
-Arnarhóll	65.3815	-20.6004	hóll	10
-Arnarhóll	65.2550	-20.8032	hóll	10
-Arnarhóll	64.3017	-20.5448	hóll	10
-Arnarhóll	64.3018	-20.2446	hóll	10
-Arnarhóll	64.2616	-20.2295	hóll	10
-Arnarhóll	64.2180	-20.5130	hóll	10
-Arnarhóll	65.7726	-19.3555	hóll	10
-Arnarhóll	65.0359	-14.5980	hóll	10
+Arnarhóll	65.4907	-18.1487	hóll	10
+Arnarhóll	65.3816	-20.6003	hóll	10
+Arnarhóll	65.2549	-20.8037	hóll	10
+Arnarhóll	64.3017	-20.5459	hóll	10
+Arnarhóll	64.3018	-20.2447	hóll	10
+Arnarhóll	64.2612	-20.2299	hóll	10
+Arnarhóll	64.2182	-20.5125	hóll	10
+Arnarhóll	65.7728	-19.3555	hóll	10
+Arnarhóll	65.0356	-14.5974	hóll	10
 Arnarhóll	65.1437	-20.6659	hóll	10
 Arnarhóll	65.5405	-17.9051	hóll	10
-Arnarhóll	64.1554	-20.4867	hóll	10
+Arnarhóll	64.1555	-20.4867	hóll	10
 Arnarhóll	64.5419	-21.6979	tún	10
-Arnarhóll	64.3281	-20.2917	hóll	10
-Arnarhóll	65.7248	-18.1434	hóll	10
-Arnarhóll	64.8709	-20.3177	hóll	10
-Arnarhóll	65.5845	-17.1302	hóll	10
+Arnarhóll	64.3283	-20.2924	hóll	10
+Arnarhóll	65.7243	-18.1424	hóll	10
+Arnarhóll	64.8708	-20.3179	hóll	10
+Arnarhóll	65.5844	-17.1298	hóll	10
 Arnarhóll	65.6263	-15.0602	hóll	10
 Arnarhóll	65.7451	-19.1730	hóll	10
 Arnarhóll	65.6134	-20.3300	hóll	10
 Arnarhóll	63.8264	-20.9085	hóll	10
-Arnarhóll	65.4857	-20.3686	hóll	10
+Arnarhóll	65.4858	-20.3685	hóll	10
 Arnarhóll	65.7037	-17.5345	hóll	10
-Arnarhóll	65.7004	-17.6927	hóll	10
-Arnarhóll	63.9117	-20.4671	hóll	10
+Arnarhóll	65.7006	-17.6926	hóll	10
+Arnarhóll	63.9118	-20.4673	hóll	10
 Arnarhóll	65.2480	-15.4845	hóll	10
 Arnarhóll	63.6389	-18.1710	hóll	10
 Arnarhóll	66.3382	-14.7957	hóll	10
-Arnarhóll	66.0311	-17.6771	hóll	10
-Arnarhóll	65.3543	-21.2981	hóll	10
-Arnarhóll	65.2298	-15.2061	hóll	10
+Arnarhóll	66.0310	-17.6774	hóll	10
+Arnarhóll	65.3542	-21.2985	hóll	10
+Arnarhóll	65.2297	-15.2057	hóll	10
 Arnarhóll	65.1659	-15.5555	hóll	10
 Arnarhóll (Smalahóll)	64.1640	-21.8499	hóll	10
 Arnarhóll (Vestari-Brúavíknahóll)	65.8975	-17.4266	hóll	10
@@ -4548,13 +4546,13 @@ Arnarholt	65.6518	-17.3139	holt	10
 Arnarholt	63.9558	-20.9771	holt	10
 Arnarholtsborg	64.6787	-21.6237	klettur	10
 Arnarholtsengjar	64.2358	-20.4222	graslendi	10
-Arnarholtshólar	64.2482	-21.8623	hóll	10
+Arnarholtshólar	64.2477	-21.8625	hóll	10
 Arnarholtsklettar	64.6761	-21.6287	klettur	10
 Arnarholtssel	64.7727	-21.6773	mannvirkjaleifar - hús	10
 Arnarholtsstykki	64.6830	-21.6221	graslendi	10
 Arnarhraun	65.5952	-14.4997	klettabelti	10
 Arnarhraun	64.7195	-14.3989	klettur	10
-Arnarhraun	65.2769	-14.3473	hæð	10
+Arnarhraun	65.2779	-14.3474	hæð	10
 Arnarhreiður	64.4942	-21.0835	laut	10
 Arnarhreiður	65.3711	-22.0170	klettur	10
 Arnarhreiður	64.7029	-21.4998	hóll	10
@@ -4616,7 +4614,7 @@ Arnarnes	65.9562	-23.6917	mannvirkjaleifar - hús	10
 Arnarneshamar	65.9652	-23.7139	hamar	10
 Arnarneshamar (Arnardalshamar)	66.0920	-23.0153	klettabelti	10
 Arnarneshólmi (Arnarnessker)	64.1029	-21.9339	sker	10
-Arnarneshryggur	65.9550	-23.6934	hryggur	10
+Arnarneshryggur	65.9553	-23.6924	hryggur	10
 Arnarneslækjarleirur	64.0957	-21.9285	leira	10
 Arnarneslækjarvað	64.0960	-21.9227	vað	10
 Arnarnesmýri	64.0947	-21.9199	mýri	10
@@ -4629,14 +4627,14 @@ Arnarnöfshylur	65.3778	-20.2284	hylur	10
 Arnarnúpur	64.4561	-22.0043	klettur	10
 Arnarpollur (Arnarhylur)	65.3422	-17.2727	hylur	10
 Arnarrétt (Árnarétt)	64.0480	-22.6410	rétt	10
-Arnarrindi	65.6491	-18.0008	hryggur	10
+Arnarrindi	65.6493	-17.9982	hryggur	10
 Arnarsæti	64.6999	-20.9569	hóll	10
 Arnarsetuhvammur	65.5411	-14.1442	hvammur	10
 Arnarsetuklettar	65.5412	-14.1420	klettur	10
 Arnarsetur	64.2118	-21.0794	klettur	10
 Arnarsetur	64.2251	-21.0686	klettur	10
 Arnarsetur	64.1290	-18.7966	höfði	10
-Arnarsetur	64.0624	-20.0351	höfði	10
+Arnarsetur	64.0626	-20.0351	höfði	10
 Arnarsetur	63.9387	-21.3164	klettur	10
 Arnarsetur	63.9588	-21.2893	hjalli	10
 Arnarsetur	63.9729	-21.2492	klettur	10
@@ -4668,7 +4666,7 @@ Arnarstapi	65.5276	-20.9619	stapi	10
 Arnarstapi	65.4630	-22.1093	eyja	10
 Arnarstapi	65.7590	-21.4525	stapi	10
 Arnarstapi	65.2385	-21.0902	alda	10
-Arnarstapi	65.3726	-20.9212	stapi	10
+Arnarstapi	65.3728	-20.9207	stapi	10
 Arnarstapi	64.6190	-21.6778	hamar	10
 Arnarstapi	64.7285	-21.4786	klettur	10
 Arnarstapi	65.5041	-21.8859	stapi	10
@@ -4693,16 +4691,16 @@ Arnarþúfa	64.7513	-21.5867	hóll	10
 Arnarþúfa	64.3979	-21.5625	hóll	10
 Arnarþúfa	66.0969	-16.3126	höfði	10
 Arnarþúfa	64.7943	-14.0409	klettur	10
-Arnarþúfa	64.9384	-23.3063	stapi	10
+Arnarþúfa	64.9385	-23.3066	stapi	10
 Arnarþúfa	65.5176	-13.7715	hóll	10
 Arnarþúfa	63.5799	-19.8660	tindur	10
-Arnarþúfa	64.7976	-13.8923	hryggur	10
+Arnarþúfa	64.7976	-13.8922	hryggur	10
 Arnarþúfa	63.8514	-20.8322	klettur	10
-Arnarþúfa	63.7773	-17.9715	hóll	10
+Arnarþúfa	63.7774	-17.9715	hóll	10
 Arnarþúfa	65.5886	-13.9848	klettur	10
 Arnarþúfa	64.2238	-21.0675	hóll	10
 Arnarþúfufoss	66.3630	-15.9514	foss	10
-Arnartindar	64.8056	-13.8771	tindur	10
+Arnartindar	64.8057	-13.8789	tindur	10
 Arnartóki	64.0105	-20.2355	klettur	10
 Arnartóki	64.1279	-18.7959	vík	10
 Arnartunga	64.8093	-22.9171	mannvirkjaleifar - hús	10
@@ -4781,10 +4779,10 @@ Arnbjargarmór	65.9332	-17.3180	tún	10
 Arnbjargarstapi	65.7200	-20.2751	klettur	10
 Arnbjarnarbrekka	65.2980	-20.8306	brekka	10
 Arnbjarnarhólmi	63.9632	-22.7369	hólmi	10
-Arnbjarnarhraun	65.2491	-14.4907	hæð	10
+Arnbjarnarhraun	65.2498	-14.4907	hæð	10
 Arnbjarnarvatn	66.1484	-19.0310	tjörn	10
 Arnbjörn	65.9228	-17.2792	hóll	10
-Arndísahólar	65.2406	-20.8437	hóll	10
+Arndísahólar	65.2405	-20.8441	hóll	10
 Arndísarhólar	65.1222	-21.0715	hóll	10
 Arndísarhólmi	65.4223	-22.2337	hólmi	10
 Arndísarhylur	65.2405	-20.8404	hylur	10
@@ -4795,7 +4793,7 @@ Arndísarstaðagrafreitur	65.6500	-17.5229	mannvirkjaleifar - hús	10
 Árnes	64.8267	-23.0138	mannvirkjaleifar - hús	10
 Árnes	66.5022	-16.4287	nes	10
 Árnes	66.0133	-21.5045	nes	10
-Árnes	64.7948	-20.8044	hryggur	10
+Árnes	64.7958	-20.8043	hryggur	10
 Árnes	65.4594	-14.2972	nes	10
 Árnes	64.2630	-21.8637	nes	10
 Árnes	65.0183	-22.7764	nes	10
@@ -4831,7 +4829,7 @@ Arnheiðarbotn	65.1005	-14.8387	botn	10
 Arnheiðarmelur	65.1323	-14.7599	melur	10
 Arnhöfðavík	65.3480	-20.9566	vík	10
 Arnhöfði	65.1550	-14.6207	klettur	10
-Arnhöfði	65.3488	-20.9580	höfði	10
+Arnhöfði	65.3494	-20.9587	höfði	10
 Arnhóll	65.7640	-19.2964	hóll	10
 Arnhóll	63.8473	-20.9855	hóll	10
 Arnhólmar (Efri-Arnhólmi)	65.5303	-22.5603	hólmi	10
@@ -4871,7 +4869,7 @@ Arnórsvatn	65.7727	-21.6348	stöðuvatn	10
 Arnstapaeyri (Arnarstapaeyri)	65.4441	-19.3271	eyri	10
 Arnstapar (Arnarstapar)	65.8070	-19.3806	sker	10
 Arnstapi	65.8535	-17.3878	hóll	10
-Arnstapi	65.1360	-21.0669	stapi	10
+Arnstapi	65.1362	-21.0670	stapi	10
 Arnþórsholtsgil (Geldingagil)	64.5716	-21.4380	gil	10
 Arnþórulág	65.3685	-18.2630	lág	10
 Arnþórulágarrimi	65.3690	-18.2718	rimi	10
@@ -4913,7 +4911,7 @@ Arnþórulágarrimi	65.3690	-18.2718	rimi	10
 Ársker (Eyrarsker)	65.5283	-13.8148	sker	10
 Árskersbót (Ásgeirsbót)	66.4053	-23.0930	fjara	10
 Árskógsrétt	65.9242	-18.3577	rétt	10
-Árskógur	65.4926	-14.5883	hryggur	10
+Árskógur	65.4930	-14.5887	hryggur	10
 Árstekkur	63.9419	-21.1711	hóll	10
 Ártalsholt	65.3331	-20.7701	holt	10
 Ártalssteinn	63.9795	-20.9885	steinn	10
@@ -4967,33 +4965,33 @@ Artimundarhóll	64.8618	-14.2831	hæð	10
 Ás	66.1193	-23.4335	hryggur	10
 Ás	63.8552	-20.4894	hæð	10
 Ás	65.5444	-19.2900	ás	10
-Ás	65.2618	-20.8135	ás	10
-Ás	64.2179	-20.3524	ás	10
-Ás	65.6633	-20.6637	ás	10
-Ás	64.4161	-21.8647	hæð	10
-Ás	64.1919	-20.4275	hæð	10
-Ás	63.9590	-20.5212	hryggur	10
-Ás	65.3076	-20.9347	ás	10
+Ás	65.2616	-20.8123	ás	10
+Ás	64.2176	-20.3524	ás	10
+Ás	65.6640	-20.6649	ás	10
+Ás	64.4159	-21.8643	hæð	10
+Ás	64.1920	-20.4273	hæð	10
+Ás	63.9583	-20.5218	hryggur	10
+Ás	65.3073	-20.9343	ás	10
 Ás	63.9075	-17.6802	hólmi	10
 Ás	64.4157	-21.8617	tún	10
 Ás	65.1374	-14.5102	mói	10
-Ás	65.3633	-18.2425	ás	10
-Ás	65.9415	-18.4249	ás	10
+Ás	65.3623	-18.2418	ás	10
+Ás	65.9414	-18.4255	ás	10
 Ás	66.0230	-16.6037	ás	10
 Ás	66.0745	-17.2876	ás	10
-Ás	65.2229	-21.7463	hryggur	10
-Ás	65.0630	-14.5759	ás	10
-Ás	65.5447	-14.1367	ás	10
-Ás	65.6428	-21.4831	ás	10
-Ás	65.6005	-14.5234	ás	10
+Ás	65.2239	-21.7436	hryggur	10
+Ás	65.0631	-14.5747	ás	10
+Ás	65.5445	-14.1381	ás	10
+Ás	65.6422	-21.4875	ás	10
+Ás	65.6008	-14.5229	ás	10
 Ás	65.6997	-17.6999	brekka	10
-Ás	65.6896	-17.6497	ás	10
-Ás	65.5707	-14.3967	ás	10
+Ás	65.6888	-17.6446	ás	10
+Ás	65.5707	-14.3963	ás	10
 Ás	63.9004	-21.4610	hraun	10
 Ás	65.9668	-17.3083	ás	10
 Ás	65.8985	-19.4160	mannvirkjaleifar - hús	10
-Ás	65.4336	-19.2569	ás	10
-Ás (Bæjarás)	65.5897	-14.3778	ás	10
+Ás	65.4331	-19.2567	ás	10
+Ás (Bæjarás)	65.5899	-14.3777	ás	10
 Ás (Gamlibær)	64.2589	-15.6392	mannvirkjaleifar - hús	10
 Ás I	65.6969	-19.4420	mannvirkjaleifar - hús	10
 Ás II	65.6957	-19.4447	mannvirkjaleifar - hús	10
@@ -5004,9 +5002,9 @@ Artimundarhóll	64.8618	-14.2831	hæð	10
 Ásagil (Ásgil)	64.0114	-20.1313	gil	10
 Ásagren	64.2648	-20.9817	skúti	10
 Ásahausar	64.7386	-21.6163	brún	10
-Ásahnjúkur	63.9271	-21.4087	hnjúkur	10
+Ásahnjúkur	63.9270	-21.4093	hnjúkur	10
 Ásahnúðar (Ytri-Hnúður)	64.3171	-22.0017	klöpp	10
-Ásahóll	64.8497	-14.4066	hóll	10
+Ásahóll	64.8497	-14.4070	hóll	10
 Ásaklettar	66.1192	-23.4298	klettabelti	10
 Ásaklettur	64.1266	-20.3260	klettur	10
 Ásakot	64.0625	-20.1666	mannvirkjaleifar - hús	10
@@ -5019,20 +5017,20 @@ Artimundarhóll	64.8618	-14.2831	hæð	10
 Ásamýri	63.9183	-20.3746	mýri	10
 Ásar	65.2093	-18.7186	ás	10
 Ásar	64.2618	-20.9843	hóll	10
-Ásar	64.6877	-20.9650	ás	10
+Ásar	64.6877	-20.9655	ás	10
 Ásar	65.0816	-21.0432	rani	10
 Ásar	65.1551	-20.6941	mói	10
-Ásar	64.6871	-14.6598	ás	10
-Ásar	64.4177	-21.7926	ás	10
-Ásar	64.5286	-21.5803	ás	10
-Ásar	65.1662	-21.5840	ás	10
+Ásar	64.6874	-14.6604	ás	10
+Ásar	64.4176	-21.7928	ás	10
+Ásar	64.5273	-21.5811	ás	10
+Ásar	65.1665	-21.5820	ás	10
 Ásar	66.0784	-16.3577	melur	10
-Ásar	65.7311	-17.9269	ás	10
-Ásar	65.5984	-14.5115	ás	10
-Ásar	64.8510	-14.4113	ás	10
+Ásar	65.7302	-17.9280	ás	10
+Ásar	65.5980	-14.5130	ás	10
+Ásar	64.8508	-14.4112	ás	10
 Ásar	64.1266	-20.3267	graslendi	10
-Ásar	63.8917	-20.5390	ás	10
-Ásar	65.6607	-19.4685	ás	10
+Ásar	63.8917	-20.5380	ás	10
+Ásar	65.6608	-19.4696	ás	10
 Ásaræsi	64.8551	-14.4109	mýri	10
 Ásasel	64.0913	-20.1225	mannvirkjaleifar - hús	10
 Ásasel	64.0860	-20.1077	sel	10
@@ -5053,11 +5051,11 @@ Artimundarhóll	64.8618	-14.2831	hæð	10
 Ásavik	65.9549	-18.6358	drag	10
 Ásbakkar	64.0030	-20.4580	bakki	10
 Ásbjarnarhnjúkur	65.0146	-18.8005	hnjúkur	10
-Ásbjarnarhóll	64.4051	-21.8496	hóll	10
+Ásbjarnarhóll	64.4051	-21.8494	hóll	10
 Ásbjarnarhvammur	65.6177	-22.7247	hvammur	10
 Ásbjarnarmýri	65.6362	-17.3614	mýri	10
 Ásbjarnarrófa	64.0749	-20.1605	graslendi	10
-Ásbjarnarstaðahólar	65.5909	-20.8146	hóll	10
+Ásbjarnarstaðahólar	65.5914	-20.8163	hóll	10
 Ásbjarnarstaðahólmi	65.5941	-20.8073	hólmi	10
 Ásbjarnarstaðasel	64.7497	-21.2993	mannvirkjaleifar - hús	10
 Ásbjarnarstaðir (Efri-Þuríðarstaðir)	63.6831	-19.5641	eyðibýli	10
@@ -5089,43 +5087,43 @@ Artimundarhóll	64.8618	-14.2831	hæð	10
 Ásdísarvík	64.4616	-22.1456	vík	10
 Ásdokk	66.0547	-16.3810	laut	10
 Ásdrög	65.2908	-21.0087	drag	10
-Ásdrög	64.2787	-20.2631	ás	10
+Ásdrög	64.2785	-20.2622	ás	10
 Ásendahellir	65.5856	-17.0880	hellir	10
 Ásendahólar	64.2395	-21.1774	hóll	10
 Ásendaholt	64.1480	-20.5135	holt	10
 Ásendapyttur	63.8529	-20.4922	hylur	10
-Ásendar	63.9657	-22.5604	ás	10
+Ásendar	63.9650	-22.5604	ás	10
 Ásendar	64.1581	-20.2890	graslendi	10
-Ásendar	64.0335	-20.7122	ás	10
+Ásendar	64.0339	-20.7099	ás	10
 Ásendavað	63.8526	-20.4932	vað	10
 Ásendavarða	65.3198	-20.6132	varða	10
 Ásendavarða	65.2389	-20.8034	varða	10
 Ásendi	65.4895	-17.2746	ás	10
 Ásendi	65.2224	-21.7483	ás	10
 Ásendi	64.1901	-20.4306	ás	10
-Ásendi	65.5848	-17.0870	ás	10
-Ásendi	64.2697	-20.4682	ás	10
-Ásendi	63.8418	-18.0540	hæð	10
+Ásendi	65.5838	-17.0871	ás	10
+Ásendi	64.2697	-20.4683	ás	10
+Ásendi	63.8417	-18.0542	hæð	10
 Ásendi	66.0337	-16.6037	ás	10
 Ásendi	65.4837	-13.8361	melur	10
 Ásendi	65.4948	-14.2605	ás	10
 Ásendi	65.3548	-14.3197	melur	10
-Ásendi	65.3567	-17.2619	ás	10
-Ásendi	65.1922	-14.6532	ás	10
-Ásendi	66.0528	-18.9970	ás	10
+Ásendi	65.3570	-17.2618	ás	10
+Ásendi	65.1921	-14.6534	ás	10
+Ásendi	66.0524	-18.9965	ás	10
 Ásendi	64.7847	-22.2776	ás	10
-Ásendi (Hellisásendi)	65.4353	-19.2746	ás	10
+Ásendi (Hellisásendi)	65.4343	-19.2742	ás	10
 Ásendi (Hlíðarendi)	65.6860	-17.4209	brekka	10
 Ásferja (Ferjuskarð)	65.6956	-19.4179	skarð	10
 Ásferjustaður (Ferjuskarð)	65.6956	-19.4179	skarð	10
 Ásgarðsbærinn	65.8723	-23.4799	byggðarkjarni	10
 Ásgarðsgrund	65.2072	-21.7638	grund	10
-Ásgarðshóll	64.5629	-21.7716	hóll	10
+Ásgarðshóll	64.5630	-21.7715	hóll	10
 Ásgarðshólmar	64.5581	-21.7937	hólmi	10
 Ásgarðsklettur	64.6490	-21.4329	klettur	10
 Ásgarðsmelur	65.7815	-19.2962	melur	10
 Ásgarðsnes	65.8725	-23.4801	nes	10
-Ásgarðsstapi	65.2200	-21.7614	stapi	10
+Ásgarðsstapi	65.2198	-21.7615	stapi	10
 Ásgarðstún	65.8469	-18.1990	rjóður	10
 Ásgarður	65.5000	-19.2767	mannvirkjaleifar - hús	10
 Ásgarður	63.8435	-20.5890	mannvirkjaleifar - hús	10
@@ -5176,14 +5174,14 @@ Artimundarhóll	64.8618	-14.2831	hæð	10
 Ásgrímsvarða	63.9599	-20.1404	varða	10
 Ásgrindur	63.8048	-19.5802	hæð	10
 Ásháaleiti (Háaleiti)	65.7906	-19.3011	melur	10
-Áshæð	65.1858	-14.6578	hæð	10
-Áshali	65.0717	-22.7352	ás	10
-Áshali	65.4547	-14.5913	hæð	10
+Áshæð	65.1865	-14.6573	hæð	10
+Áshali	65.0717	-22.7346	ás	10
+Áshali	65.4543	-14.5911	hæð	10
 Áshaus	65.7317	-21.7073	graslendi	10
 Áshildarhóll	63.9754	-20.6264	hóll	10
 Áshildarkókur	63.9702	-20.6311	graslendi	10
 Áshólmi	65.5922	-17.0891	hólmi	10
-Áshorn	66.0554	-16.3837	ás	10
+Áshorn	66.0555	-16.3835	ás	10
 Áshorn	63.7469	-20.0570	tunga	10
 Áshús	65.3941	-14.2973	mannvirkjaleifar - hús	10
 Áshús	64.3048	-20.3257	eyðibýli	10
@@ -5192,13 +5190,13 @@ Artimundarhóll	64.8618	-14.2831	hæð	10
 Áshústún	65.3934	-14.2971	tún	10
 Áshvammar	64.0532	-20.9557	hvammur	10
 Áshvilft	65.8698	-14.7666	slakki	10
-Ásinn	65.6069	-20.8722	ás	10
-Ásinn	64.5670	-21.7610	ás	10
+Ásinn	65.6072	-20.8703	ás	10
+Ásinn	64.5669	-21.7614	ás	10
 Ásinn	65.6511	-17.9963	brún	10
-Ásinn	65.7325	-21.7108	ás	10
+Ásinn	65.7332	-21.7106	ás	10
 Ásinn	65.3923	-14.3072	mannvirkjaleifar - hús	10
-Ásinn (Langás)	65.2363	-14.4216	ás	10
-Ásinn (Ranhólar)	65.3210	-20.6819	hóll	10
+Ásinn (Langás)	65.2364	-14.4216	ás	10
+Ásinn (Ranhólar)	65.3210	-20.6817	hóll	10
 Áskelda	64.5960	-22.0390	kelda	10
 Áskelsey	65.4419	-23.0051	eyja	10
 Áskelseyjarklettur	65.4414	-22.9878	klettur	10
@@ -5223,7 +5221,7 @@ Askvað	64.6984	-20.8801	vað	10
 Áslákshóll	63.6759	-19.6581	dys	10
 Ásláksmór	65.7627	-17.3865	engjastykki	10
 Ásláksstaðaholt	63.9692	-22.2934	holt	10
-Ásláksstaðaklofningar	63.9867	-22.3233	hóll	10
+Ásláksstaðaklofningar	63.9863	-22.3229	hóll	10
 Ásláksstaðamóar	65.6935	-18.1688	mói	10
 Ásláksstaðatjörn	64.0096	-22.3445	tjörn	10
 Ásláksstaðavör	64.0107	-22.3464	lending	10
@@ -5289,7 +5287,7 @@ Assistentahús	63.8647	-21.1542	mannvirkjaleifar - hús	10
 Ást	64.1867	-18.2458	hólmi	10
 Ásta	63.5304	-18.4477	hóll	10
 Ástagl	63.9614	-20.5183	brekka	10
-Ástagl	64.2197	-20.3503	ás	10
+Ástagl	64.2195	-20.3504	ás	10
 Ástangi	65.9236	-17.3226	oddi	10
 Ástarbali	64.8734	-13.7776	bali	10
 Ástargata (Brúarvegur)	64.7017	-20.9763	vegur	10
@@ -5311,7 +5309,7 @@ Assistentahús	63.8647	-21.1542	mannvirkjaleifar - hús	10
 Ástún	65.5639	-14.1791	tún	10
 Ástún	64.8337	-13.8699	mannvirkjaleifar - hús	10
 Ástvaldarhús (Braut)	65.8986	-19.4165	mannvirkjaleifar - hús	10
-Ásunnarhólar	64.2822	-15.5555	hóll	10
+Ásunnarhólar	64.2824	-15.5550	hóll	10
 Ásutóftardæl	63.8381	-21.0450	tjörn	10
 Ásvað (Bjarnastaðavað)	64.7034	-21.0377	vað	10
 Ásvalarey	65.5173	-22.9245	eyja	10
@@ -5332,7 +5330,7 @@ Atkelda	63.8850	-20.2508	kelda	10
 Atkelda	63.9854	-20.2695	kelda	10
 Atlagerði	64.0119	-22.3494	mannvirkjaleifar - hús	10
 Atlagerðisflúð	65.8898	-18.0302	á	10
-Atlagerðishóll	65.8908	-18.0263	hóll	10
+Atlagerðishóll	65.8909	-18.0262	hóll	10
 Atlagerðismýri	65.8909	-18.0298	tún	10
 Atlahólmi	65.4306	-22.1765	hólmi	10
 Atlalækjargil	65.3654	-14.7601	gil	10
@@ -5376,7 +5374,7 @@ Auðbrekkuhaus	65.7525	-18.3407	hnjúkur	10
 Auðbrekkumóar (Móar)	65.7489	-18.2931	mói	10
 Auðbrekkumýri	65.7439	-18.3079	tún	10
 Auðbrekkuskriða	65.7478	-18.3271	skriða	10
-Auðhildarhryggur	64.1335	-20.6131	hryggur	10
+Auðhildarhryggur	64.1337	-20.6120	hryggur	10
 Auðiblettur	64.3242	-20.3180	mói	10
 Auðkúlurétt	65.5034	-19.9579	rétt	10
 Auðnaboði	65.5873	-22.9527	boði	10
@@ -5417,16 +5415,16 @@ Auðunarblettur	64.6659	-21.2417	mýri	10
 Auðunarflag	64.6964	-22.2858	flói	10
 Auðunarhólar	64.6956	-22.2882	hóll	10
 Auðunarkot	65.5236	-22.0714	graslendi	10
-Auðunarnef	63.6748	-19.5518	hryggur	10
+Auðunarnef	63.6747	-19.5517	hryggur	10
 Auðunarstaðakot	65.3806	-20.6362	mannvirkjaleifar - hús	10
 Auðunarstaðir	65.9983	-14.6618	mannvirkjaleifar - hús	10
 Auðunarstekkur	64.7014	-22.2864	garður	10
 Auðunarstekkur	64.6954	-22.2877	stekkur	10
 Auðunartjörn	64.6953	-22.2822	tjörn	10
-Auðunn	63.6042	-18.3474	hóll	10
+Auðunn	63.6042	-18.3470	hóll	10
 Auðunnarlág	64.7006	-21.5028	lág	10
 Auðunnarsteinn	64.7006	-21.5028	steinn	10
-Auðunshóll	65.3813	-20.6416	hóll	10
+Auðunshóll	65.3812	-20.6415	hóll	10
 Auðunshús	63.6130	-19.9775	mannvirkjaleifar - hús	10
 Auga	63.9592	-21.2617	graslendi	10
 Augað	65.7772	-17.3400	lind	10
@@ -5464,7 +5462,7 @@ Aukatún	64.3383	-20.1808	graslendi	10
 Aukatún	64.2748	-20.4528	tún	10
 Aukatún	64.4095	-21.8389	graslendi	10
 Aukatún	63.9428	-20.2745	graslendi	10
-Aukatún	64.1952	-20.3967	hóll	10
+Aukatún	64.1951	-20.3965	hóll	10
 Aukatún	64.6713	-21.4151	tún	10
 Aukatún	64.6673	-21.3759	tún	10
 Aukatún	64.7532	-21.4075	tún	10
@@ -5522,7 +5520,7 @@ Aurbalar	64.8881	-14.4752	bali	10
 Aurból	63.6813	-19.4477	skúti	10
 Aurflög	65.4893	-24.4675	brún	10
 Aurhilla	63.5569	-19.7710	hjalli	10
-Aurhóll	65.4996	-23.2624	hóll	10
+Aurhóll	65.5000	-23.2616	hóll	10
 Aurhólmi	63.8182	-18.0326	hólmi	10
 Aurhólmi	63.5379	-19.6180	hólmi	10
 Aurholt	65.2319	-21.7928	barð	10
@@ -5557,7 +5555,7 @@ Ausa	65.8465	-17.9054	hvammur	10
 Ausa	65.8429	-23.3780	hlíð	10
 Ausa	63.7156	-19.7441	tún	10
 Ausa	65.4336	-22.2002	sker	10
-Ausa	65.9200	-18.5136	hóll	10
+Ausa	65.9199	-18.5138	hóll	10
 Ausa	65.7583	-19.1197	laut	10
 Ausa	65.9612	-18.6030	drag	10
 Ausa	66.0097	-19.0197	hvammur	10
@@ -5607,9 +5605,9 @@ Austari-Brennuvík	65.0179	-23.0126	vík	10
 Austari-Brimilshólmi	65.3567	-22.6022	hólmi	10
 Austari-Brúnkolla	65.0826	-22.7391	eyja	10
 Austari-Digravarða	66.0821	-16.8565	varða	10
-Austari-Fífuflói	65.2588	-21.0502	hóll	10
+Austari-Fífuflói	65.2581	-21.0494	hóll	10
 Austari-Flatarhóll	65.8324	-17.3531	hóll	10
-Austari-Flóahryggur	65.6441	-17.9248	hryggur	10
+Austari-Flóahryggur	65.6445	-17.9244	hryggur	10
 Austari-Gránusundstöng	65.8167	-17.4006	graslendi	10
 Austari-Grjóthóll	65.8414	-17.7294	hóll	10
 Austari-Hamarbrekka	65.9726	-17.2935	brekka	10
@@ -5631,14 +5629,14 @@ Austari-Leyningur	65.5647	-14.0784	dæld	10
 Austari-Markvík	65.6864	-20.6659	vík	10
 Austari-Merkjavarða (Austari-Hvítafellsvarða)	65.7307	-17.3125	varða	10
 Austari-Nesbreiða	65.3472	-17.2765	lygna	10
-Austari-Neshóll	65.5153	-20.5800	hóll	10
+Austari-Neshóll	65.5151	-20.5807	hóll	10
 Austari-Rauðhólstöng	65.8183	-17.3892	graslendi	10
 Austari-Réttarlaut	65.9542	-17.4931	laut	10
 Austari-Sanddalur	65.9471	-17.4742	dalur	10
 Austari-Skjaldareyjarhólmi (Skjaldarhólmi)	65.3757	-22.2415	hólmi	10
 Austari-Skjónustallur	65.4537	-21.0679	hamar	10
 Austari-Skollhóll	65.6957	-17.2824	hóll	10
-Austari-Skollhóll	65.2640	-19.2455	hóll	10
+Austari-Skollhóll	65.2642	-19.2452	hóll	10
 Austari-Stampar	65.9098	-17.4413	laut	10
 Austari-Staurshæð	65.6426	-17.9459	hæð	10
 Austari-Stiggeiratjörn	65.9091	-17.5265	tjörn	10
@@ -5652,7 +5650,7 @@ Austari-Tröllhöfðavík	66.0275	-18.4088	vík	10
 Austari-Vatnslaut	65.8851	-17.4422	laut	10
 Austari-Vegahólstjörn	65.3007	-21.0214	tjörn	10
 Austari-Veggjarendar	66.0889	-16.8230	klettabelti	10
-Austari-Vörðuhóll	66.2008	-17.0950	hóll	10
+Austari-Vörðuhóll	66.2001	-17.0954	hóll	10
 Austaribotn	66.0183	-17.1806	graslendi	10
 Austaribugar	65.6932	-17.6514	grund	10
 Austariflesja	65.6615	-17.2097	flesja	10
@@ -5700,19 +5698,19 @@ Austastavarða	63.9946	-20.1734	varða	10
 Austastavatn	63.8780	-20.3028	tjörn	10
 Austastavik	65.3903	-17.1940	graslendi	10
 Austasti tangi	63.6443	-18.2328	krókur	10
-Austasti-Hesthóll	66.0616	-16.8357	hóll	10
+Austasti-Hesthóll	66.0618	-16.8356	hóll	10
 Austasti-Höfði	63.9789	-20.2580	holt	10
-Austasti-Skyggnishóll	64.0049	-20.1932	hóll	10
+Austasti-Skyggnishóll	64.0049	-20.1933	hóll	10
 Austasti-Spakhóll	65.5910	-14.2660	hóll	10
 Austasti-Sundtangi	65.1815	-22.6009	tangi	10
-Austastiás	64.1878	-20.3083	ás	10
+Austastiás	64.1895	-20.3066	ás	10
 Austastibolli	65.7092	-20.2674	tjörn	10
 Austastigeiri	64.5480	-21.3392	graslendi	10
 Austastihamar	65.5304	-14.1789	klettur	10
-Austastihnaus (Efstihnaus)	65.4223	-20.8643	hóll	10
+Austastihnaus (Efstihnaus)	65.4223	-20.8647	hóll	10
 Austastihnjúkur	64.0831	-20.3880	hnjúkur	10
 Austastihnúkur	63.8760	-21.5670	hraunborg	10
-Austastihóll	64.0592	-20.5611	ás	10
+Austastihóll	64.0605	-20.5601	ás	10
 Austastihólmi	65.1446	-22.5061	hólmi	10
 Austastihólmi	65.9433	-17.5691	hólmi	10
 Austastihólmi	65.6655	-19.4019	hólmi	10
@@ -5739,19 +5737,19 @@ Austur-Alsholt	64.2718	-20.4379	holt	10
 Austur-Barnholt	64.2739	-20.4457	holt	10
 Austur-Búðarey (Suður-Búðarey)	64.4782	-22.2214	eyja	10
 Austur-Búr (Búr)	63.4639	-20.1728	klettabelti	10
-Austur-Fjárhúshóll	64.2707	-15.1891	hóll	10
+Austur-Fjárhúshóll	64.2707	-15.1886	hóll	10
 Austur-Flagtir	63.3608	-20.3608	brún	10
 Austur-Forvaði	66.5241	-16.0259	hóll	10
 Austur-Framtún	63.8307	-20.9324	tún	10
 Austur-Gjósta	64.2025	-20.4081	graslendi	10
-Austur-Há	63.4413	-20.2848	fjall	10
+Austur-Há	63.4416	-20.2861	fjall	10
 Austur-Hamrahóll	66.5428	-17.9855	hóll	10
 Austur-Hellnaborg	65.9071	-17.4885	klettur	10
 Austur-Hellnabrunnur	65.9061	-17.4968	mannvirkjaleifar - hús	10
 Austur-Hellnabrunnur vestari	65.9055	-17.4985	hellir	10
 Austur-Hellur	65.9054	-17.4972	mannvirkjaleifar - hús	10
 Austur-Hólmi	63.8211	-20.0691	hólmi	10
-Austur-Hrollaugshólar	64.1176	-16.0741	hóll	10
+Austur-Hrollaugshólar	64.1173	-16.0743	hóll	10
 Austur-Hrygghólmi	65.0723	-22.4986	hólmi	10
 Austur-Húsadalur	63.8670	-20.1938	dalur	10
 Austur-Hvanneyjarsker	64.2179	-15.1572	sker	10
@@ -5763,8 +5761,8 @@ Austur-Lambhagi	63.8443	-21.0288	graslendi	10
 Austur-Lambhagi	63.8398	-20.9451	hagi	10
 Austur-Landeyjarétt	63.6485	-20.1124	rétt	10
 Austur-Langastykki	64.6064	-21.4435	tún	10
-Austur-Langhóll	64.2717	-15.1912	hóll	10
-Austur-Langhóll	64.3286	-15.2497	hóll	10
+Austur-Langhóll	64.2720	-15.1906	hóll	10
+Austur-Langhóll	64.3285	-15.2497	hóll	10
 Austur-Sel	65.2498	-21.3258	sel	10
 Austur-Selbrekkur	63.9027	-20.4226	brekka	10
 Austur-Skáleyjarhólmi	65.0969	-22.4303	sker	10
@@ -5772,10 +5770,10 @@ Austur-Veita	63.9181	-21.3937	tún	10
 Austur-vogsvör (Nesvör)	63.8239	-21.6691	lending	10
 Austuráll	65.1051	-22.4639	sund	10
 Austurárfoss	64.9305	-21.0705	foss	10
-Austurás	64.1041	-20.5133	ás	10
+Austurás	64.1040	-20.5131	ás	10
 Austurás	64.0657	-20.6384	ás	10
-Austurás	64.0845	-20.3125	ás	10
-Austurásar	64.0691	-20.1722	ás	10
+Austurás	64.0847	-20.3124	ás	10
+Austurásar	64.0682	-20.1715	ás	10
 Austurbæjar-Seigla	64.2276	-20.2832	tún	10
 Austurbæjarbakkar	64.1209	-20.4193	bakki	10
 Austurbæjarbrunnur	65.4279	-22.7638	vatnsbrunnur	10
@@ -5811,7 +5809,7 @@ Austurbjalli	63.9924	-20.3383	hóll	10
 Austurboðar	65.4362	-22.6211	sker	10
 Austurboði	65.4233	-23.0969	boði	10
 Austurboði	63.8532	-21.1500	boði	10
-Austurbölti	64.0207	-16.9833	hæð	10
+Austurbölti	64.0206	-16.9836	hæð	10
 Austurbotn	64.8033	-21.3189	botn	10
 Austurbotn	63.8686	-20.3219	botn	10
 Austurbotnar	64.2578	-18.7288	botn	10
@@ -5823,7 +5821,7 @@ Austurbrekka	64.0787	-20.1722	tún	10
 Austurbrekka	64.3232	-15.2529	brekka	10
 Austurbrekka	64.2113	-20.2147	brekka	10
 Austurbrekkan	65.5327	-19.3904	brekka	10
-Austurbrekkuás	64.3056	-20.3307	ás	10
+Austurbrekkuás	64.3065	-20.3306	ás	10
 Austurbrekkur	64.3280	-15.2482	brekka	10
 Austurbrekkur	64.1156	-20.8250	brekka	10
 Austurbrot	65.7844	-16.0943	hraun	10
@@ -5833,7 +5831,7 @@ Austurbrúnir	64.1032	-19.9653	brún	10
 Austurbrunnur	64.9719	-21.5983	vatnsbrunnur	10
 Austurbryggja	63.9375	-21.0556	hylur	10
 Austurbugar	64.3178	-15.2540	engjastykki	10
-Austurbugshóll	63.8144	-20.0794	hóll	10
+Austurbugshóll	63.8144	-20.0791	hóll	10
 Austurbunki	63.3040	-20.6007	hraun	10
 Austurdalir	64.2110	-15.7304	graslendi	10
 Austurdalir	63.5784	-19.5989	graslendi	10
@@ -5884,12 +5882,12 @@ Austurgil (Bæjargil)	63.7263	-19.9448	gil	10
 Austurgilsfoss (Víðafoss)	65.6003	-17.2772	foss	10
 Austurgjögur	63.9891	-19.9739	graslendi	10
 Austurgræfur	63.8776	-16.6606	mýri	10
-Austurhæð	63.7810	-17.9697	hæð	10
+Austurhæð	63.7810	-17.9700	hæð	10
 Austurhæðir	63.5035	-18.3700	graslendi	10
 Austurhagabreiða	65.8680	-17.3756	lygna	10
 Austurhagabrú	65.8672	-17.3727	mannvirkjaleifar - hús	10
 Austurhagabrú (Hagabrú)	65.8593	-17.3808	mannvirkjaleifar - brú	10
-Austurháhaus	63.3885	-20.3192	höfði	10
+Austurháhaus	63.3882	-20.3193	höfði	10
 Austurhalar	66.0311	-18.4195	sker	10
 Austurhaldshús	63.8046	-20.0765	mannvirkjaleifar - hús	10
 Austurhaldstagl	63.8024	-20.0814	graslendi	10
@@ -5912,13 +5910,13 @@ Austurhólmar	65.4226	-17.3354	hólmi	10
 Austurhólmi	65.1553	-22.6357	hólmi	10
 Austurhólmi	65.1388	-22.4203	hólmi	10
 Austurhólsfit	64.3041	-15.3031	bakki	10
-Austurhólsrimi	64.3131	-15.2465	ás	10
+Austurhólsrimi	64.3129	-15.2459	ás	10
 Austurholt	63.4404	-19.1650	holt	10
 Austurholt	65.6007	-17.7776	holt	10
 Austurholt	63.9553	-20.3913	holt	10
 Austurhorn	65.4152	-22.6670	nes	10
-Austurhryggir	64.1033	-19.9594	hryggur	10
-Austurhryggur (Austurhryggir)	64.1033	-19.9594	hryggur	10
+Austurhryggir	64.1031	-19.9600	hryggur	10
+Austurhryggur (Austurhryggir)	64.1031	-19.9600	hryggur	10
 Austurhús	64.2744	-20.2019	stekkur	10
 Austurhús	65.0061	-14.9894	eyðibýli	10
 Austurhús	65.3318	-14.3800	mannvirkjaleifar - hús	10
@@ -5929,7 +5927,7 @@ Austurhúshóll	65.3315	-14.3804	hóll	10
 Austurhvammur	63.9810	-20.4133	hvammur	10
 Austurhvammur	64.1325	-16.0474	hvammur	10
 Austurhvammur	64.4231	-15.3916	hvammur	10
-Austurkambar	63.9632	-16.7812	hryggur	10
+Austurkambar	63.9626	-16.7786	hryggur	10
 Austurkambar	64.5165	-15.0773	klettur	10
 Austurkelda	63.8953	-20.4020	kelda	10
 Austurkílar	65.7522	-17.2593	graslendi	10
@@ -5949,7 +5947,7 @@ Austurklauf	64.7409	-21.6944	laut	10
 Austurkleif (Kleifar)	64.9176	-23.8881	lending	10
 Austurklif	66.0288	-16.4994	klif	10
 Austurklöpp	64.3327	-15.2518	klöpp	10
-Austurköst	64.7436	-21.7006	hryggur	10
+Austurköst	64.7444	-21.7014	hryggur	10
 Austurkot	64.1069	-22.0101	eyðibýli	10
 Austurkotsflatir	63.9850	-20.7961	graslendi	10
 Austurkotslátur	63.9902	-20.7934	klettur	10
@@ -5972,7 +5970,7 @@ Austurmói	64.3240	-20.2838	mói	10
 Austurmói	64.5702	-21.4998	tún	10
 Austurmói	63.8143	-20.0645	tún	10
 Austurmúli	64.9385	-23.0430	múli	10
-Austurmúli	63.8453	-17.9683	fjall	10
+Austurmúli	63.8458	-17.9674	fjall	10
 Austurmýrar	64.1307	-16.0500	mýri	10
 Austurmýrar	64.9719	-21.5939	mýri	10
 Austurmýrarbotn	65.8181	-17.3316	tún	10
@@ -5997,7 +5995,7 @@ Austurpartur niðuraf	64.6056	-21.4542	tún	10
 Austurræma	65.7370	-19.4875	tún	10
 Austurrani	63.8393	-18.0605	graslendi	10
 Austurrani	63.4903	-19.2804	rani	10
-Austurrani	63.8797	-20.2999	hóll	10
+Austurrani	63.8799	-20.2997	hóll	10
 Austurriðahólmi	64.8995	-20.5586	hólmi	10
 Austurriðatangi	64.9013	-20.5552	nes	10
 Austurríki	65.6744	-19.4919	tún	10
@@ -6122,7 +6120,7 @@ Austurtunga	63.9061	-16.5867	tún	10
 Austurtunga	66.1977	-17.1038	tún	10
 Austurtungnaskúti	64.5184	-15.3009	hellir	10
 Austurtúnshóll	64.7214	-20.9805	hóll	10
-Austurtúnshóll	64.1467	-20.2263	hóll	10
+Austurtúnshóll	64.1467	-20.2267	hóll	10
 Austururð	63.4663	-20.1715	urð	10
 Austururð	63.8028	-16.6358	urð	10
 Austurvaðlar	65.1549	-22.4776	vaðall	10
@@ -6173,7 +6171,7 @@ Ausugil	65.5845	-20.7700	gil	10
 Ausugil	65.8457	-23.3790	gil	10
 Ausugil	63.7146	-19.7422	gil	10
 Ausuhorn	65.8420	-23.3821	klettabelti	10
-Ausuhryggir	66.0358	-18.2576	hryggur	10
+Ausuhryggir	66.0361	-18.2534	hryggur	10
 Ausuhvammsholt	65.6246	-20.2413	mói	10
 Ausuhvammssund	65.6238	-20.2367	drag	10
 Ausuhvammur	65.6243	-20.2421	hvammur	10
@@ -6217,7 +6215,7 @@ Axargjóta	65.6971	-23.4899	gjóta	10
 Axarhóll	63.9681	-20.6439	hóll	10
 Axarhóll	63.9674	-22.3670	hóll	10
 Axarhóll	65.2067	-22.4982	holt	10
-Axarhóll	65.2560	-22.3655	hóll	10
+Axarhóll	65.2558	-22.3659	hóll	10
 Axarhraun	65.5583	-14.5463	klettur	10
 Axarhraunsgreni	65.5608	-14.5451	greni	10
 Axarhraunsþúfa	65.5581	-14.5465	klettur	10
@@ -6252,14 +6250,14 @@ Axlarhagi	65.6383	-19.3317	mannvirkjaleifar - hús	10
 Axlarhjallar	65.6015	-24.3367	hjalli	10
 Axlarhjalli	65.5848	-18.0092	hjalli	10
 Axlarhnjúkur (Axlarkollur)	65.7835	-19.7179	hnjúkur	10
-Axlarhóll	63.7998	-18.1882	hóll	10
+Axlarhóll	63.7997	-18.1880	hóll	10
 Axlarhöll	64.8929	-14.4444	lægð	10
 Axlarhólmi	64.0852	-21.0040	hólmi	10
 Axlarholt	65.6326	-22.6430	holt	10
 Axlarholtshjalli	65.6328	-22.6414	hjalli	10
-Axlarhorn	66.1019	-16.2944	höfði	10
+Axlarhorn	66.1022	-16.2957	höfði	10
 Axlarhorn	64.7910	-21.5346	öxl	10
-Axlarhryggur	63.9241	-17.9279	hryggur	10
+Axlarhryggur	63.9258	-17.9284	hryggur	10
 Axlarhvammur	65.3575	-18.0993	hvammur	10
 Axlarhvammur	65.2926	-21.0762	hvammur	10
 Axlarhvammur	65.6943	-17.8467	hvammur	10
@@ -6276,7 +6274,7 @@ Axlarrétt	65.6312	-22.6455	rétt	10
 Axlarsel	64.8281	-21.4795	sel	10
 Axlarsel	65.6015	-22.7611	sel	10
 Axlarskarð	64.7303	-21.7150	skarð	10
-Axlarsker	63.9301	-17.9321	hæð	10
+Axlarsker	63.9303	-17.9330	hæð	10
 Axlarsker	65.5971	-22.7781	skerjaklasi	10
 Axlarsneið	64.7603	-21.4927	gil	10
 Axlarsteinn	63.4303	-20.2553	klettur	10
@@ -6294,7 +6292,7 @@ Axlir	65.3899	-20.0433	öxl	10
 Axlir	65.7075	-17.5118	öxl	10
 Axlir	66.0849	-16.3342	melur	10
 Axlir	65.6307	-22.6448	öxl	10
-Axlir	65.8564	-17.4329	hæð	10
+Axlir	65.8554	-17.4339	hæð	10
 Axlir	65.0280	-22.8144	bakki	10
-Axlir	65.4151	-14.3644	ás	10
-Axlir	64.8962	-14.4497	hryggur	10
+Axlir	65.4171	-14.3642	ás	10
+Axlir	64.8974	-14.4534	hryggur	10

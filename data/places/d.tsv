@@ -5,14 +5,14 @@ Drangajökull	66.1497	-22.2468	jökull	2000
 Dalvík	65.9724	-18.5339	byggðarkjarni	1000
 Deildargrunn	66.5319	-24.4188	fiskimið	1000
 Djúpavík	65.9457	-21.5581	vík	1000
-Dagmálafjall	65.5183	-13.6599	fjall	500
-Dalfjall	65.9733	-16.2266	fjall	500
-Dalöldur	63.8366	-19.7045	fjall	500
-Dalsfjall	64.4305	-15.0176	fjall	500
+Dagmálafjall	65.5177	-13.6575	fjall	500
+Dalfjall	65.9780	-16.2529	fjall	500
+Dalöldur	63.8361	-19.6655	fjall	500
+Dalsfjall	64.4344	-15.0192	fjall	500
 Dalsheiði	66.0216	-15.6403	heiði	500
 Dalsheiði	66.1489	-22.5467	heiði	500
 Dalsmynni	65.8791	-17.9817	sveit	500
-Deild	66.1926	-23.4658	fjall	500
+Deild	66.1931	-23.4569	fjall	500
 Deildarvatn	66.3336	-15.8585	stöðuvatn	500
 Desjarmýrarafrétt	65.4410	-13.7942	afréttur	500
 Dimmuborgir	65.5883	-16.9034	hraun	500
@@ -20,17 +20,17 @@ Djöflasandur	64.9064	-19.6935	sandur	500
 Djúpá	64.0315	-17.6676	á	500
 Djúpidalur	65.3983	-18.4414	dalur	500
 Djúpifjörður	65.5502	-22.3134	fjörður	500
-Dögunarfell	66.4282	-22.4163	fell	500
+Dögunarfell	66.4290	-22.4176	fell	500
 Dornbanki	66.8437	-25.9476	fiskimið	500
-Draflastaðafjall	65.8327	-17.9670	fjall	500
-Dragafjall	65.3364	-14.1307	fjall	500
+Draflastaðafjall	65.8348	-17.9555	fjall	500
+Dragafjall	65.3357	-14.1301	fjall	500
 Drangaskörð	66.1793	-21.7549	skarð	500
 Drangavík	66.1668	-21.7476	vík	500
-Drangavíkurfjall	66.1445	-21.7988	fjall	500
+Drangavíkurfjall	66.1363	-21.8050	fjall	500
 Drangsnes	65.6895	-21.4415	byggðarkjarni	500
 Dufandalsheiði	65.5966	-23.6673	heiði	500
 Dumbshaf (Íslandshaf)	66.9443	-16.7432	haf	500
-Dýjafjallshnjúkur	65.7535	-18.5246	fjall	500
+Dýjafjallshnjúkur	65.7534	-18.5251	fjall	500
 Dyngjufjalladalur	65.0998	-16.9250	dalur	500
 Dyngjufjöll	65.0639	-16.7722	fjallgarður	500
 Dyngjur	64.0942	-19.1826	alda	500
@@ -49,7 +49,7 @@ Djúpalónssandur	64.7523	-23.9013	sandur	250
 Djúpkrókur (Kögurgrunn)	66.8780	-24.3229	fiskimið	250
 Drangar (Flugbrautin)	64.7462	-24.4788	fiskimið	250
 Drangey	65.9465	-19.6911	eyja	250
-Drápuhlíðarfjall	64.9780	-22.7266	fjall	250
+Drápuhlíðarfjall	64.9742	-22.7216	fjall	250
 Drekagil	65.0417	-16.6059	gil	250
 Drekahraun	64.2847	-18.5770	hraun	250
 Dverghamrar	63.8492	-17.8613	hamar	250
@@ -79,9 +79,9 @@ Dalsá	64.9520	-14.1557	á	100
 Dalsá (Dalkotsá)	65.4682	-20.9180	á	100
 Dalsá (Djúpadalsá)	65.5538	-19.2798	á	100
 Dalsá (Litlafljót)	64.7427	-20.8772	á	100
-Dalsfjall	66.1510	-22.5611	fjall	100
+Dalsfjall	66.1703	-22.5710	fjall	100
 Dalslækur	65.9180	-15.2880	lækur	100
-Darri	66.0767	-18.1295	fjall	100
+Darri	66.0597	-18.1538	fjall	100
 Darri	66.0643	-23.8141	fiskimið	100
 Dauðsmannskvísl	64.8962	-19.7004	á	100
 Dauðsmannskvísl	65.0409	-20.2910	kvísl	100
@@ -112,11 +112,11 @@ Djúpendi	66.8067	-24.3426	fiskimið	100
 Djúpeyjar	65.2763	-22.6000	eyjaklasi	100
 Djúpilækur	66.0021	-15.0148	lækur	100
 Djúpivogur	64.3651	-21.4555	vogur	100
-Dofinsfjöll	64.8600	-20.8717	fjall	100
+Dofinsfjöll	64.8754	-20.8567	fjall	100
 Dragatorfa	65.8030	-16.0675	graslendi	100
 Draghálsá	64.4738	-21.4369	á	100
 Drangaáll	66.4555	-21.8231	fiskimið	100
-Drangafjall	65.5934	-18.5881	fjall	100
+Drangafjall	65.5854	-18.6063	fjall	100
 Drangahraun	64.7484	-23.7846	hraun	100
 Drangahraun	63.2531	-20.4784	fiskimið	100
 Drangavíkurá	66.1518	-21.8169	á	100
@@ -129,14 +129,14 @@ Drykkjará	65.9302	-18.8390	á	100
 Dufansdalsá	65.6150	-23.6061	á	100
 Dufgusdalur	64.8886	-22.8285	dalur	100
 Dunká (Bakká)	64.9787	-21.9507	á	100
-Dvergasteinsfjall	66.0156	-23.0650	fjall	100
+Dvergasteinsfjall	66.0163	-23.0987	fjall	100
 Dýna	65.6439	-17.4672	mýri	100
 Dýna	65.5166	-17.2477	mýri	100
 Dyngjufjallgarður	65.4372	-15.7512	fjallgarður	100
 Dyngjuhraun (Dyngnahraun)	63.9693	-22.0945	hraun	100
 Dyngjusandur	64.9527	-16.6008	sandur	100
 Dyngnahraun	63.9693	-22.0945	hraun	100
-Dynjandisfjall	66.1889	-22.5019	fjall	100
+Dynjandisfjall	66.1673	-22.3769	fjall	100
 Dýralækir	63.4863	-18.6118	lækur	100
 Dýralækjakvísl	63.4439	-18.6006	lækur	100
 Dýrastaðaá	64.8379	-21.3997	á	100
@@ -155,21 +155,21 @@ Dælur	63.9611	-20.2887	dalur	50
 Dagmálaás	65.5203	-17.1878	ás	50
 Dagmálaás	65.5037	-14.3862	ás	50
 Dagmálaás	64.2631	-20.2677	hryggur	50
-Dagmálaás	65.5338	-14.4346	ás	50
-Dagmálaás	65.7380	-17.2120	ás	50
-Dagmálaás	65.5017	-14.3886	ás	50
+Dagmálaás	65.5436	-14.4319	ás	50
+Dagmálaás	65.7432	-17.2190	ás	50
+Dagmálaás	65.4965	-14.3933	ás	50
 Dagmálabotnar	65.2554	-13.9660	botn	50
 Dagmálabrún	65.3469	-14.2859	alda	50
 Dagmálabrún	65.3291	-14.3079	hamar	50
-Dagmálabunga	65.3792	-21.3175	fell	50
+Dagmálabunga	65.3698	-21.3182	fell	50
 Dagmáladalslækur	65.3536	-14.2686	lækur	50
 Dagmáladalur	65.3483	-14.2712	dalur	50
 Dagmálafell	66.0295	-23.1298	vik	50
-Dagmálafjall	63.6363	-19.7906	fjall	50
-Dagmálafjall	66.2202	-15.0756	fjall	50
-Dagmálafjall	65.0865	-14.7229	fjall	50
-Dagmálafjall	64.3417	-21.4358	fjall	50
-Dagmálafjall (Gönguskarðsöxl)	65.8383	-17.7719	fjall	50
+Dagmálafjall	63.6369	-19.7945	fjall	50
+Dagmálafjall	66.2208	-15.0755	fjall	50
+Dagmálafjall	65.0823	-14.7186	fjall	50
+Dagmálafjall	64.3409	-21.4197	fjall	50
+Dagmálafjall (Gönguskarðsöxl)	65.8367	-17.7692	fjall	50
 Dagmálagil	65.1074	-21.6782	gil	50
 Dagmálagil	64.2791	-20.1323	gil	50
 Dagmálagil	65.6165	-23.4570	gil	50
@@ -182,11 +182,11 @@ Dagmálagil	65.3280	-21.8341	gil	50
 Dagmálahamar	64.2898	-21.5269	klettabelti	50
 Dagmálaheiði	63.9918	-20.7218	heiði	50
 Dagmálahlíð	65.5975	-22.4765	hlíð	50
-Dagmálahnjúkur	65.5999	-17.9418	hnjúkur	50
-Dagmálahnjúkur	66.1768	-18.8262	hnjúkur	50
-Dagmálahnjúkur	65.9575	-19.0629	hnjúkur	50
+Dagmálahnjúkur	65.5994	-17.9254	hnjúkur	50
+Dagmálahnjúkur	66.1722	-18.8295	hnjúkur	50
+Dagmálahnjúkur	65.9602	-19.0595	hnjúkur	50
 Dagmálahnúkur	64.7423	-21.2649	tjörn	50
-Dagmálahólar	64.0526	-22.6755	hóll	50
+Dagmálahólar	64.0539	-22.6657	hóll	50
 Dagmálahóll	65.7578	-16.6078	hóll	50
 Dagmálahóll	64.0253	-19.9784	hóll	50
 Dagmálahóll	66.3987	-15.8052	hóll	50
@@ -216,14 +216,14 @@ Dalá	66.3588	-22.9718	á	50
 Dalaá	65.2552	-13.6350	á	50
 Dalaá	64.4532	-15.5726	á	50
 Dalaafrétt	65.2779	-13.6240	afréttur	50
-Dalabæjarfjall	66.1639	-18.9739	fjall	50
+Dalabæjarfjall	66.1630	-18.9663	fjall	50
 Dalabotnar	64.6077	-19.2536	botn	50
 Dalabrýr (Brýr)	64.9477	-14.1829	brún	50
 Daladalur	65.2580	-13.6429	dalur	50
 Dalaengi	64.9580	-14.2007	engi	50
-Dalafell	64.0422	-21.2093	fell	50
-Dalafjall	65.5147	-14.1480	fjall	50
-Dalafjall (Dalsfjall)	65.9336	-17.7114	fjall	50
+Dalafell	64.0481	-21.2097	fell	50
+Dalafjall	65.5141	-14.1433	fjall	50
+Dalafjall (Dalsfjall)	65.9221	-17.7313	fjall	50
 Dalagil	65.7452	-19.2900	gil	50
 Dalagil	63.7469	-20.0514	gil	50
 Dalagilslækur (Marklækur)	65.7550	-19.3001	lækur	50
@@ -236,7 +236,7 @@ Dalaleið	66.1385	-18.9390	vegur	50
 Dalaleið (Dalavegur)	66.1566	-19.0219	gönguslóði	50
 Dalallækur (Uppsalalækur)	65.2765	-14.3285	lækur	50
 Dalamynni	63.7417	-19.8647	botn	50
-Dalaseti	66.1711	-18.9640	fjall	50
+Dalaseti	66.1661	-18.9558	fjall	50
 Dalaskarð (Dalaleið)	66.1385	-18.9390	vegur	50
 Dalaskarðsfláar	65.2632	-13.6710	hlíð	50
 Dalaskriður	65.2395	-13.6207	skriða	50
@@ -247,14 +247,14 @@ Dalbæjarfjara	63.6527	-17.8052	fjara	50
 Dalbæjarkelda	64.0973	-20.3282	kelda	50
 Dalbotn	63.9249	-19.0380	botn	50
 Dalbotn	65.2329	-13.9378	botn	50
-Dalbotnsfjall	65.6842	-23.7936	fjall	50
-Dalbotnsfjall	66.0449	-23.7471	fjall	50
+Dalbotnsfjall	65.6874	-23.7901	fjall	50
+Dalbotnsfjall	66.0422	-23.7445	fjall	50
 Dalbrekka	65.5534	-22.8164	brekka	50
 Dalbrekkur	65.5709	-24.2565	brekka	50
 Dalbrún	65.5664	-20.6638	brún	50
 Dalbrún	65.4654	-13.9145	brún	50
 Dalbrún	65.4881	-23.6133	brún	50
-Dalfjall	65.6606	-16.8194	fjall	50
+Dalfjall	65.6665	-16.8060	fjall	50
 Dalgata	64.0311	-20.4512	slóði	50
 Dalgata	65.8716	-17.4238	vegur	50
 Dalgata	65.8881	-17.4313	gönguslóði	50
@@ -262,12 +262,12 @@ Dalgil	63.9544	-20.5090	lækur	50
 Dalgilslækur	65.8420	-17.8784	lækur	50
 Dalgróf (Dalsgróf)	65.4386	-17.3508	lækur	50
 Dalhraun	65.6620	-16.7917	hraun	50
-Dalhúsafjall	64.9654	-14.6852	fjall	50
+Dalhúsafjall	64.9648	-14.6742	fjall	50
 Dalhúsahjalli	64.9659	-14.6909	hjalli	50
 Dalhúsaskógur	65.2332	-14.3269	skógur	50
 Dalhúsavegur	65.2545	-14.3554	gönguslóði	50
 Dalir (Efridalir)	66.3615	-14.8189	dalur	50
-Dálkur	64.1718	-18.8855	hryggur	50
+Dálkur	64.1641	-18.9078	hryggur	50
 Dalkvísl	63.5406	-19.5165	kvísl	50
 Dallækur	64.4104	-21.9188	lækur	50
 Dallandsá	65.4013	-13.7057	á	50
@@ -290,10 +290,10 @@ Dalsdalur	66.1164	-22.5085	dalur	50
 Dalsdalur	66.0052	-23.5917	dalur	50
 Dalsdalur	65.5539	-19.2494	dalur	50
 Dalsdalur	65.8569	-23.7970	dalur	50
-Dalsfjall	65.5161	-24.0196	fjall	50
-Dalsfjall	65.9336	-17.7114	fjall	50
-Dalsfjall	63.9361	-17.8675	fjall	50
-Dalsfjall	65.8070	-23.2724	fjall	50
+Dalsfjall	65.5139	-24.0225	fjall	50
+Dalsfjall	65.9221	-17.7313	fjall	50
+Dalsfjall	63.9318	-17.8537	fjall	50
+Dalsfjall	65.8072	-23.2495	fjall	50
 Dalsgil	65.9680	-17.8523	gil	50
 Dalsgötur	65.4546	-19.3160	slóði	50
 Dalsgróf	65.4386	-17.3508	lækur	50
@@ -307,13 +307,13 @@ Dalslækur	66.0644	-17.1534	lækur	50
 Dalslækur	66.0907	-17.2437	lækur	50
 Dalslækur	65.5438	-14.5427	lækur	50
 Dalsmelar	66.1851	-15.4868	melur	50
-Dalsmynnisfell	64.8585	-22.4287	hæð	50
+Dalsmynnisfell	64.8577	-22.4288	hæð	50
 Dalsmynnislækur	64.8071	-21.4613	lækur	50
 Dalsmýri	65.4461	-17.3521	mýri	50
 Dalsselsáll	63.6228	-20.0798	lækur	50
 Dalsskógar	64.4280	-15.0512	skógur	50
 Dalsvaðall	65.5508	-23.9873	vaðall	50
-Daltunguás	66.2379	-16.3206	ás	50
+Daltunguás	66.2354	-16.3140	ás	50
 Daltúnslækur	64.6564	-21.2530	lækur	50
 Dalur	65.2943	-20.0771	dalur	50
 Dalur	66.3584	-22.9723	dalur	50
@@ -355,7 +355,7 @@ Deildardalur	65.5469	-22.7879	dalur	50
 Deildardalur	65.8618	-19.2678	dalur	50
 Deildardalur	66.3414	-15.8288	dalur	50
 Deildardalur	65.3641	-22.0026	dalur	50
-Deildarfjall	65.5565	-24.0473	fjall	50
+Deildarfjall	65.5500	-24.0567	fjall	50
 Deildarfjöll	66.3543	-15.7937	fjallgarður	50
 Deildargil	65.5639	-22.1016	gil	50
 Deildargil	63.4667	-19.0884	gil	50
@@ -375,7 +375,7 @@ Deildarmelur	65.5090	-21.3320	melur	50
 Deildarskarð	65.5818	-21.4909	skarð	50
 Deildarvatn	66.3989	-15.9866	stöðuvatn	50
 Deililækur	65.8179	-17.6915	lækur	50
-Deilir	66.1601	-23.3879	fjall	50
+Deilir	66.1570	-23.3764	fjall	50
 Dekk	63.9555	-17.7943	hjalli	50
 Dekkjagil	63.9600	-17.8043	gil	50
 Derrisá	65.8098	-18.4844	á	50
@@ -391,20 +391,20 @@ Digranes	66.5144	-15.9839	nes	50
 Digranesháls	64.1134	-21.8720	háls	50
 Digravörðudrag	65.1354	-15.1204	drag	50
 Digrihjalli	65.5916	-20.8616	hjalli	50
-Digrihnjúkur	66.0187	-17.9899	hnjúkur	50
-Digrihnjúkur	65.9960	-17.9446	hnjúkur	50
+Digrihnjúkur	66.0179	-17.9804	hnjúkur	50
+Digrihnjúkur	65.9976	-17.9446	hnjúkur	50
 Digrihnúkur	64.4129	-21.5254	tindur	50
 Digrilækur	64.4029	-21.4676	lækur	50
-Digrimúli	66.0870	-20.3022	fjall	50
-Digrimúli	64.8828	-22.5386	fjall	50
-Digritindur	64.9104	-14.0881	fjall	50
+Digrimúli	66.0812	-20.2987	fjall	50
+Digrimúli	64.9025	-22.5379	fjall	50
+Digritindur	64.9111	-14.0886	fjall	50
 Digruvörðusökkur	64.5369	-21.4808	mýri	50
 Dígulstunga (Dagverðartunga)	65.7265	-18.3506	nes	50
 Digurstunga (Dagverðartunga)	65.7265	-18.3506	nes	50
 Dílalækur	63.5437	-19.5959	lækur	50
 Dimma	64.0970	-21.7986	lækur	50
 Dimmadalsá	65.5025	-13.9054	á	50
-Dimmadalsás	65.9853	-16.9306	ás	50
+Dimmadalsás	65.9821	-16.9348	ás	50
 Dimmagil	65.6817	-16.7630	gil	50
 Dimmagil	65.5887	-15.6729	gil	50
 Dimmagil	63.4934	-18.8875	gil	50
@@ -430,8 +430,8 @@ Dimmugljúfur	65.9810	-15.5574	gljúfur	50
 Dímonargarður	63.6733	-19.9430	garður	50
 Dímonarvegur	63.7157	-19.8913	vegur	50
 Dindilbotnar	63.9516	-18.6011	botn	50
-Dísarstaðafell	64.8434	-14.2929	fjall	50
-Dísarstaðafell (Ásunnarstaðafell)	64.8487	-14.3299	fjall	50
+Dísarstaðafell	64.8437	-14.2921	fjall	50
+Dísarstaðafell (Ásunnarstaðafell)	64.8449	-14.3031	fjall	50
 Dísarstaðaskurður	63.9242	-20.9762	skurður	50
 Dísastaðakelda (Hraunslækur)	63.9219	-20.9584	lækur	50
 Dísulækur	65.1346	-20.7746	lækur	50
@@ -445,12 +445,12 @@ Djúpá	64.3675	-21.8906	á	50
 Djúpadalsá	65.7787	-23.4141	á	50
 Djúpadalsá	64.9720	-14.4426	á	50
 Djúpadalsárgil	65.4851	-18.1945	gil	50
-Djúpadalsborgir	64.3512	-21.2397	hæð	50
-Djúpadalsfjall	65.5877	-22.2476	fjall	50
-Djúpadalsfjall	65.7733	-23.4068	fjall	50
+Djúpadalsborgir	64.3495	-21.2249	hæð	50
+Djúpadalsfjall	65.5923	-22.2254	fjall	50
+Djúpadalsfjall	65.7754	-23.3870	fjall	50
 Djúpadalsgil	64.5466	-21.3327	gil	50
 Djúpadalsgötur (Stígagötur)	66.2021	-16.4581	gönguslóði	50
-Djúpadalshæðir (Djúpadalsborgir)	64.3512	-21.2397	hæð	50
+Djúpadalshæðir (Djúpadalsborgir)	64.3495	-21.2249	hæð	50
 Djúpadalshlíð	65.5729	-22.3006	hlíð	50
 Djúpadalsklettar	65.4159	-18.3943	klettabelti	50
 Djúpadalslækur	65.2634	-21.0343	lækur	50
@@ -525,10 +525,10 @@ Djúpiskurður	65.1936	-21.0503	lækur	50
 Djúpiskurður	64.9773	-22.6059	lækur	50
 Djúpiskurður	65.3090	-22.2347	lækur	50
 Djúpiskurður	65.2617	-22.3602	lækur	50
-Djúpseyrarfjall	65.6931	-23.4647	fjall	50
+Djúpseyrarfjall	65.6929	-23.4663	fjall	50
 Djúpseyrargil	65.6883	-23.4169	gil	50
 Djúpugil	64.0911	-20.0941	lækur	50
-Djúpuhlíðarfjall	66.3484	-22.6229	fjall	50
+Djúpuhlíðarfjall	66.3493	-22.6198	fjall	50
 Djúpuskurðir	65.1496	-20.7695	lækur	50
 Dögurðardalsá (Dagverðardalsá)	66.0878	-21.7747	á	50
 Dögurðartunga (Dagverðartunga)	65.7265	-18.3506	nes	50
@@ -545,7 +545,7 @@ Drag	65.7002	-17.5447	drag	50
 Drag	65.0533	-15.5075	drag	50
 Dragá	64.5169	-21.5413	á	50
 Dragaás	65.1267	-20.0062	ás	50
-Dragafell	64.5026	-21.5004	fell	50
+Dragafell	64.5031	-21.5060	fell	50
 Dragaflá	65.5298	-20.7537	mýri	50
 Dragagil	65.7686	-23.6056	gil	50
 Dragagil	64.4418	-21.7536	gil	50
@@ -557,7 +557,7 @@ Dragatunga	65.9880	-15.4662	á	50
 Dragatunga	65.3034	-21.9517	tunga	50
 Dragatungur (Dragatunga)	65.3034	-21.9517	tunga	50
 Drageyrargil	64.5188	-21.5822	gil	50
-Drageyraröxl	64.5103	-21.5726	fjall	50
+Drageyraröxl	64.5080	-21.5801	fjall	50
 Drageyri	64.5212	-21.5326	eyri	50
 Draghólar	66.1335	-15.2598	hóll	50
 Drangá	63.8614	-18.0444	á	50
@@ -581,17 +581,17 @@ Drangmelalækur (Melalækur)	63.6226	-18.1498	lækur	50
 Drangsdalur	64.4027	-21.7248	dalur	50
 Drangsgil	63.9351	-16.5524	gil	50
 Drangsgil (Vegagil)	64.5831	-21.3581	gil	50
-Drangshlíðarfjall	63.5311	-19.5435	fjall	50
+Drangshlíðarfjall	63.5316	-19.5344	fjall	50
 Drangshlíðarheiði	63.5434	-19.5087	heiði	50
 Drangsholtsskurður	64.4823	-22.0972	lækur	50
 Drangsnes	65.7492	-14.6858	nes	50
 Drangsteinabrún	64.6600	-20.9586	brún	50
-Drangur	64.9402	-23.4291	fjall	50
+Drangur	64.9372	-23.4249	fjall	50
 Drápa	65.6043	-23.3774	á	50
 Drápshjalli	66.1853	-22.4300	hjalli	50
 Drápskriðulækur	64.2870	-21.6319	lækur	50
 Drápugilslækur	63.7160	-19.7557	lækur	50
-Dráttarhlíð	64.1282	-21.0414	fjall	50
+Dráttarhlíð	64.1326	-21.0356	fjall	50
 Dráttarhryggur	66.0612	-15.5644	hæð	50
 Dratthalastaðalækur	65.5404	-14.3278	lækur	50
 Dratthalavatn (Stóraverslón)	64.4826	-18.7006	stöðuvatn	50
@@ -640,11 +640,11 @@ Drífandi	63.7733	-18.2253	á	50
 Drífandi	63.7270	-19.9028	lækur	50
 Drífandisá	66.3642	-22.3454	á	50
 Drífandisdalur	66.3700	-22.3256	dalur	50
-Driffell	63.9264	-22.1504	fell	50
+Driffell	63.9265	-22.1521	fell	50
 Drift (Driftin)	64.1655	-20.9794	brún	50
 Driftarendi	64.1827	-20.9546	brekka	50
 Driftin	64.1655	-20.9794	brún	50
-Dritfell	65.4058	-15.3130	fell	50
+Dritfell	65.4012	-15.3151	fell	50
 Drög	65.8123	-23.3630	botn	50
 Drög	65.2955	-21.9605	drag	50
 Drög (Þverdalsdrög)	66.3317	-22.9816	drög	50
@@ -654,16 +654,16 @@ Drumbafljót	65.1493	-21.0672	lækur	50
 Drumbarönd	65.5951	-16.8312	graslendi	50
 Drumboddstaðagil	64.2108	-20.2996	gil	50
 Drumbsdalastígur	63.8713	-22.1076	gönguslóði	50
-Dufansdalsnúpur	65.6090	-23.5962	fjall	50
+Dufansdalsnúpur	65.6014	-23.6160	fjall	50
 Dufansdalur	65.6175	-23.6052	dalur	50
-Dúfunefsfell	64.8957	-19.4780	fell	50
+Dúfunefsfell	64.8948	-19.4771	fell	50
 Dugguós (Gudduós)	64.0930	-21.6549	lækur	50
 Dugguósgljúfur	64.0942	-21.6404	gljúfur	50
 Dumbudalur	65.8942	-22.7435	dalur	50
 Dunhagaskarð	65.7670	-18.3089	skarð	50
 Dunkurdalur	64.9948	-21.9507	dalur	50
 Dúnuhjalli	66.3546	-22.9643	hjalli	50
-Dvergalda	64.7826	-17.6526	fjall	50
+Dvergalda	64.7848	-17.6550	fjall	50
 Dvergasteinsá	65.9984	-23.0565	á	50
 Dvergasteinsdalur	65.9991	-23.1053	dalur	50
 Dvergsstaðalækur	65.5335	-18.1433	lækur	50
@@ -686,8 +686,8 @@ Dýjadalur	65.6171	-22.1830	dalur	50
 Dýjadalur	65.7004	-19.8333	dalur	50
 Dýjadalur	65.9875	-18.6201	dalur	50
 Dýjadalur	65.6992	-19.4942	dalur	50
-Dýjafjall	65.7457	-14.4252	fjall	50
-Dýjafjall	64.8200	-13.9988	tindur	50
+Dýjafjall	65.7471	-14.4242	fjall	50
+Dýjafjall	64.8177	-13.9852	tindur	50
 Dýjaflói	65.3556	-20.2711	mýri	50
 Dýjahlíð	65.9878	-14.9810	hlíð	50
 Dýjahlíð	65.5333	-20.2746	hlíð	50
@@ -695,7 +695,7 @@ Dýjahlíð	65.5251	-18.8566	hlíð	50
 Dýjahlíðarflói	65.9953	-15.0106	mýri	50
 Dýjahnjúksjökull	66.0831	-18.2496	jökull	50
 Dýjahnjúksskál	66.0835	-18.2382	skál	50
-Dýjahnjúkur	66.0958	-18.2376	hnjúkur	50
+Dýjahnjúkur	66.0921	-18.2365	hnjúkur	50
 Dýjakotsgróf	65.9322	-17.3040	lækur	50
 Dýjakrókalækur	63.7218	-19.7216	lækur	50
 Dýjakrókar	64.3025	-21.6510	mýri	50
@@ -714,19 +714,19 @@ Dýjasund	64.4199	-21.6193	mýri	50
 Dýlækur	63.9552	-16.4516	lækur	50
 Dyljárselslækur	64.2677	-21.6593	lækur	50
 Dýnás	65.6450	-17.4697	ás	50
-Dynfjall (Dýnufjall)	65.7640	-20.1619	fjall	50
-Dyngja	64.7663	-21.6337	fjall	50
-Dyngja	65.4104	-15.7981	fjall	50
-Dyngja	65.3707	-21.2451	fjall	50
+Dynfjall (Dýnufjall)	65.7653	-20.1636	fjall	50
+Dyngja	64.7704	-21.6275	fjall	50
+Dyngja	65.4122	-15.7976	fjall	50
+Dyngja	65.3703	-21.2474	fjall	50
 Dyngjuá	65.7504	-18.4568	á	50
 Dyngjudalur	65.3943	-15.7946	dalur	50
 Dyngjudyr	65.3892	-15.8031	skarð	50
-Dyngjufell	64.7322	-17.5972	fell	50
+Dyngjufell	64.7318	-17.5972	fell	50
 Dyngjufjallaháls	65.1334	-16.5695	háls	50
 Dyngjuháls	65.1620	-15.9317	háls	50
 Dyngjuháls	64.8225	-17.3207	háls	50
 Dyngjuháls	63.9463	-22.0744	háls	50
-Dyngjuhólar	65.3929	-15.8016	hóll	50
+Dyngjuhólar	65.3930	-15.8033	hóll	50
 Dyngjuhorn	64.1130	-19.2990	hyrna	50
 Dyngjur	65.9716	-17.5388	graslendi	50
 Dyngjur	63.8787	-17.8009	hraun	50
@@ -739,7 +739,7 @@ Dynjandisdalur	66.2020	-22.5725	dalur	50
 Dynjandisdalur	65.7489	-23.1889	dalur	50
 Dynjandisskarð	66.1796	-22.5746	skarð	50
 Dýnuás (Dýnás)	65.6450	-17.4697	ás	50
-Dýnufjall	65.7640	-20.1619	fjall	50
+Dýnufjall	65.7653	-20.1636	fjall	50
 Dýnugil	65.3417	-21.8951	lækur	50
 Dyrahnúkur	64.3410	-21.4627	holt	50
 Dýralækjasker	63.4692	-18.5887	sker	50
@@ -760,7 +760,7 @@ Dysjardalur	65.0443	-13.6954	dalur	50
 Dysjarhjalli	65.2659	-13.7060	hjalli	50
 Dysjarmýrarlækur (Desjamýrarlækur)	65.6092	-15.3447	lækur	50
 Dysjarvegur	65.0546	-13.6967	vegur	50
-Daðahnaus	64.2285	-15.8589	hryggur	25
+Daðahnaus	64.2291	-15.8602	hryggur	25
 Daðahnúta	64.1286	-16.1443	klettabelti	25
 Dægradvöl	63.7692	-18.1467	mýri	25
 Dælar	64.1316	-20.3600	tún	25
@@ -790,14 +790,14 @@ Dælur	63.8335	-18.2015	kelda	25
 Dælur	64.1705	-21.4827	mýri	25
 Dagbjartaraurar	64.2669	-15.5682	tún	25
 Dagdvelja	65.4669	-18.8626	gil	25
-Dagmálaás	63.9503	-20.7681	ás	25
-Dagmálaás	64.0458	-20.3399	ás	25
-Dagmálaás	64.7659	-21.4734	ás	25
-Dagmálaás	64.2154	-20.3564	hryggur	25
-Dagmálaás	65.2879	-14.5011	ás	25
+Dagmálaás	63.9510	-20.7660	ás	25
+Dagmálaás	64.0455	-20.3403	ás	25
+Dagmálaás	64.7641	-21.4756	ás	25
+Dagmálaás	64.2152	-20.3558	hryggur	25
+Dagmálaás	65.2892	-14.5008	ás	25
 Dagmálaás	64.8356	-21.2522	graslendi	25
-Dagmálaás	65.4520	-14.5939	ás	25
-Dagmálaás	64.1390	-20.2408	ás	25
+Dagmálaás	65.4521	-14.5953	ás	25
+Dagmálaás	64.1381	-20.2412	ás	25
 Dagmálaborg	65.1371	-20.7213	klettur	25
 Dagmálabotnar	65.5243	-13.6622	botn	25
 Dagmálabreið	65.4634	-20.9677	brekka	25
@@ -807,20 +807,20 @@ Dagmálabrún	65.6143	-20.8263	brún	25
 Dagmálabrún	65.5952	-20.8497	brún	25
 Dagmálabrún	65.5344	-20.9084	brún	25
 Dagmálabunga	65.5869	-22.6995	hæð	25
-Dagmálabunga	65.3298	-21.8211	hæð	25
-Dagmálabunga (Dagmálabungur)	65.7219	-19.2826	bunga	25
-Dagmálabungur	64.6037	-22.1309	bunga	25
-Dagmálabungur	65.7219	-19.2826	bunga	25
+Dagmálabunga	65.3307	-21.8186	hæð	25
+Dagmálabunga (Dagmálabungur)	65.7198	-19.2782	bunga	25
+Dagmálabungur	64.6024	-22.1332	bunga	25
+Dagmálabungur	65.7198	-19.2782	bunga	25
 Dagmáladalur	65.1388	-20.7221	hvammur	25
 Dagmáladalur	64.2914	-21.5132	dalur	25
 Dagmálaey	65.1115	-22.5910	eyja	25
-Dagmálafell	64.2865	-21.3602	fell	25
-Dagmálafell	64.1770	-21.0538	hnjúkur	25
-Dagmálafjall	64.0714	-21.1107	fjall	25
-Dagmálafjall	64.7920	-22.0012	fjall	25
-Dagmálafjall	64.2750	-21.4211	fjall	25
-Dagmálafjall	65.3354	-13.8866	fjall	25
-Dagmálafjall	66.2481	-15.0660	fjall	25
+Dagmálafell	64.2851	-21.3503	fell	25
+Dagmálafell	64.1763	-21.0537	hnjúkur	25
+Dagmálafjall	64.0717	-21.1104	fjall	25
+Dagmálafjall	64.7933	-21.9963	fjall	25
+Dagmálafjall	64.2738	-21.4200	fjall	25
+Dagmálafjall	65.3351	-13.8882	fjall	25
+Dagmálafjall	66.2475	-15.0615	fjall	25
 Dagmálaflói	65.1387	-20.8548	flói	25
 Dagmálaflói	64.6021	-21.3295	mýri	25
 Dagmálaflói	65.4007	-14.7805	flói	25
@@ -836,22 +836,22 @@ Dagmálagjá	65.4235	-20.5038	hvammur	25
 Dagmálagljúfur	64.2807	-20.1281	gljúfur	25
 Dagmálahlíð	65.3911	-14.2935	hlíð	25
 Dagmálahlíðar	64.5951	-15.1074	hlíð	25
-Dagmálahnaus	65.1394	-14.4750	höfði	25
+Dagmálahnaus	65.1384	-14.4706	höfði	25
 Dagmálahnjúkar	65.1018	-13.5679	hnjúkur	25
-Dagmálahnjúkur	65.5811	-19.8158	hnjúkur	25
-Dagmálahólar	66.0958	-19.0494	hóll	25
+Dagmálahnjúkur	65.5822	-19.8190	hnjúkur	25
+Dagmálahólar	66.0968	-19.0499	hóll	25
 Dagmálahóll	64.2005	-20.6831	hóll	25
 Dagmálahóll	64.0246	-20.0100	hóll	25
-Dagmálahóll	65.5902	-16.8093	hóll	25
-Dagmálahóll	63.7754	-19.9202	hóll	25
-Dagmálahóll	65.8562	-17.8489	hóll	25
-Dagmálahóll (Dagverðarholt)	63.7713	-20.0437	hóll	25
+Dagmálahóll	65.5893	-16.8107	hóll	25
+Dagmálahóll	63.7741	-19.9211	hóll	25
+Dagmálahóll	65.8567	-17.8456	hóll	25
+Dagmálahóll (Dagverðarholt)	63.7711	-20.0433	hóll	25
 Dagmálaholt	64.2729	-20.3460	holt	25
 Dagmálaholt	64.2554	-15.4466	holt	25
 Dagmálaholt	64.0226	-20.2873	holt	25
 Dagmálaholt	64.6654	-22.0015	holt	25
 Dagmálaholt	64.5320	-21.9769	holt	25
-Dagmálahorn	66.2576	-22.1888	tindur	25
+Dagmálahorn	66.2566	-22.1931	tindur	25
 Dagmálahraun	65.0313	-14.1770	urð	25
 Dagmálakelda	64.6595	-21.1088	mýri	25
 Dagmálakeldubarð	64.6570	-21.1031	holt	25
@@ -866,9 +866,9 @@ Dagmálaskálar	65.5957	-17.9313	skál	25
 Dagmálaskarð	64.9350	-23.1969	skarð	25
 Dagmálaskarð	65.2775	-22.1491	skarð	25
 Dagmálaskarð	63.9303	-19.9118	skarð	25
-Dagmálasker	63.7480	-18.5742	hæð	25
+Dagmálasker	63.7480	-18.5747	hæð	25
 Dagmálasléttur	63.6445	-19.8598	heiði	25
-Dagmálatindur (Miðtindur)	65.2523	-13.9579	tindur	25
+Dagmálatindur (Miðtindur)	65.2522	-13.9571	tindur	25
 Dagmálatjörn	64.2684	-20.3395	tjörn	25
 Dagmálatoppur	65.7897	-17.8468	brún	25
 Dagmálatorfur	64.2625	-20.1674	torfa	25
@@ -879,9 +879,9 @@ Dagsláttumýri	64.0253	-20.6278	mýri	25
 Dagverðará	65.1406	-21.9122	á	25
 Dagverðarárhlíð	64.7725	-23.7458	hlíð	25
 Dagverðareyrar	64.4524	-21.1124	eyri	25
-Dagverðargerðishöfði	65.3792	-14.4050	bunga	25
+Dagverðargerðishöfði	65.3787	-14.4067	bunga	25
 Dagverðargerðisnes	65.3734	-14.4035	votlendi	25
-Dagverðarholt	63.7713	-20.0437	hóll	25
+Dagverðarholt	63.7711	-20.0433	hóll	25
 Dagverðarmýri	64.5436	-15.1277	mýri	25
 Dagverðarmýri	65.1438	-21.9189	mýri	25
 Dalabotnagil	63.4197	-18.7532	gil	25
@@ -901,8 +901,8 @@ Dalaskarðshnúkur	64.0540	-21.2103	holt	25
 Dalasker	63.8943	-16.6523	melur	25
 Dalatá	66.1872	-18.9485	tangi	25
 Dalatangalækur	63.9556	-17.6361	lækur	25
-Dalatangi	63.9569	-17.6368	hæð	25
-Dalaturn	65.2665	-13.6186	tindur	25
+Dalatangi	63.9581	-17.6348	hæð	25
+Dalaturn	65.2661	-13.6202	tindur	25
 Dalbæjarsund	64.1111	-20.3187	tún	25
 Dalbakkaflöt	64.2920	-20.1171	tún	25
 Dalbakkagil	64.2908	-20.1196	gil	25
@@ -924,7 +924,7 @@ Dalbrekkur	65.6141	-23.6493	brekka	25
 Dalbrún	64.4429	-21.7422	brún	25
 Dalbrúnir	65.3993	-20.7915	brún	25
 Dalbrúnir	63.7828	-18.2958	brún	25
-Dalbúkur	65.6708	-18.9882	fjall	25
+Dalbúkur	65.6696	-18.9855	fjall	25
 Daldrög	66.2823	-16.1901	hvammur	25
 Dalgata	65.8767	-17.4287	slóði	25
 Dalgil	64.2763	-20.3693	gil	25
@@ -932,7 +932,7 @@ Dalgróf	65.4630	-17.3586	laut	25
 Dalhólar	64.1741	-21.5607	hóll	25
 Dalhólar	63.8429	-21.6703	hóll	25
 Dalholt	65.1779	-20.7533	holt	25
-Dalholt	64.2321	-20.2146	ás	25
+Dalholt	64.2337	-20.2163	ás	25
 Dalhúsagjá	64.9249	-15.0754	skorningur	25
 Dalhúsahæð	64.9631	-14.6785	dys	25
 Dalhúsamýrar	64.9749	-14.6961	votlendi	25
@@ -958,17 +958,17 @@ Dallandspartur	65.3964	-13.7044	graslendi	25
 Dalleira	65.6497	-16.7796	votlendi	25
 Dalmannaflöt	64.1048	-20.8013	graslendi	25
 Dalmóar	66.2330	-16.3282	mói	25
-Dalmýrarhaus	63.8280	-18.5599	fell	25
+Dalmýrarhaus	63.8290	-18.5617	fell	25
 Dalmýri	63.8136	-18.0651	tún	25
 Dalmýri	63.8160	-18.0621	mýri	25
 Dalsakka	64.3057	-21.9470	lækur	25
 Dalsárgljúfur	63.8021	-18.4653	gljúfur	25
 Dalsás	63.6397	-19.9521	ás	25
-Dalsás	65.5002	-14.2493	ás	25
+Dalsás	65.5001	-14.2496	ás	25
 Dalsás	65.3538	-14.3096	ás	25
 Dalsás	65.3477	-14.3090	ás	25
-Dalsás	65.4763	-14.3082	ás	25
-Dalsás	65.3874	-14.2877	ás	25
+Dalsás	65.4655	-14.3159	ás	25
+Dalsás	65.3863	-14.2878	ás	25
 Dalsásdæld	65.3483	-14.3103	drag	25
 Dalsbotn	65.7106	-19.2312	botn	25
 Dalsbotn	65.6791	-19.2018	botn	25
@@ -983,7 +983,7 @@ Dalsbrúnir	65.3861	-13.6697	brún	25
 Dalsbunga	65.3128	-20.0678	alda	25
 Dalsflesjur	66.0503	-20.0461	flesja	25
 Dalsgil	66.0455	-23.7352	gil	25
-Dalshæðir	65.4110	-19.1072	ás	25
+Dalshæðir	65.4090	-19.1000	ás	25
 Dalshlíð	66.0500	-20.0396	hlíð	25
 Dalshlíð	65.0687	-13.6858	hlíð	25
 Dalsholt	65.2382	-20.8970	holt	25
@@ -1061,23 +1061,23 @@ Dauðavatn	65.4977	-22.1619	stöðuvatn	25
 Dauðhóll	64.9856	-21.8338	hóll	25
 Dauðsengi	66.0493	-20.1325	votlendi	25
 Dauðsmannsgil	64.9062	-19.6473	gil	25
-Dauðsmannshólar	65.6554	-18.2239	hóll	25
-Dauðukolluhnúa	64.9502	-21.6341	hnjúkur	25
+Dauðsmannshólar	65.6546	-18.2260	hóll	25
+Dauðukolluhnúa	64.9512	-21.6333	hnjúkur	25
 Daufhylsbrekka	65.8587	-17.3611	brekka	25
 Davíðsgjá	64.2395	-21.0472	gjá	25
 Deiglur	65.4933	-17.2767	mýri	25
 Deild	65.7804	-21.4462	graslendi	25
 Deild	64.3110	-20.1002	graslendi	25
-Deildarás	64.5118	-22.2130	ás	25
+Deildarás	64.5101	-22.2101	ás	25
 Deildarey	65.1487	-22.4041	eyja	25
-Deildarfjall	65.6840	-14.9721	fell	25
+Deildarfjall	65.6842	-14.9729	fell	25
 Deildargil	65.5643	-23.9145	gil	25
 Deildargil	64.6786	-20.9403	gil	25
 Deildargil	65.6464	-23.8664	gil	25
 Deildargil	63.7270	-19.9747	gil	25
 Deildarháls	63.8594	-21.9992	skarð	25
 Deildarhlíð	65.3890	-14.7235	brekka	25
-Deildarhólar	64.5123	-22.0788	hóll	25
+Deildarhólar	64.5126	-22.0784	hóll	25
 Deildarhvolf	65.5348	-22.6710	hvammur	25
 Deildarklettar	65.5337	-22.6775	klettur	25
 Deildarlægðir (Deildarlautir)	65.5380	-22.6696	laut	25
@@ -1093,15 +1093,15 @@ Deildarvatn	64.5047	-22.2053	stöðuvatn	25
 Deildarvatn	65.2349	-22.3680	stöðuvatn	25
 Deildarvatnsmór	66.4050	-15.9813	mói	25
 Deiligil	65.8161	-17.6950	gil	25
-Deilir	64.6725	-17.8741	tindur	25
-Deilir	65.8244	-19.0092	fjall	25
+Deilir	64.6743	-17.8737	tindur	25
+Deilir	65.8233	-19.0106	fjall	25
 Deilishlíð	66.1612	-23.3993	hlíð	25
 Deilutorfa	63.9095	-16.5894	laut	25
 Dekkið (Rof)	63.9382	-20.1724	graslendi	25
 Dellivík	65.6262	-20.3260	vík	25
 Dengholt	66.1512	-17.2230	holt	25
 Depill	65.3875	-17.3566	graslendi	25
-Derrir	65.8023	-18.5025	fjall	25
+Derrir	65.8029	-18.5037	fjall	25
 Derrisdalur	65.8079	-18.4836	dalur	25
 Derrisjökull	65.8185	-18.5006	jökull	25
 Deseyjarengi	64.7775	-21.4872	tún	25
@@ -1123,21 +1123,21 @@ Digravörðubreiðar	65.3870	-20.7181	mýri	25
 Digravörðuháls	65.4315	-14.2002	háls	25
 Digravörðuholt	65.3784	-20.8553	holt	25
 Digriklettur	63.8909	-17.8247	klettur	25
-Digrimúli	64.7152	-21.5676	fjall	25
+Digrimúli	64.7152	-21.5720	fjall	25
 Digristjarnir	64.5870	-22.3186	tjarnasvæði	25
 Digruvörðuhraun	65.2655	-14.5369	hraun	25
-Digruvörðuhryggur	64.4294	-21.2949	hryggur	25
-Digruvörðuhryggur	64.4764	-21.2433	hryggur	25
+Digruvörðuhryggur	64.4334	-21.2895	hryggur	25
+Digruvörðuhryggur	64.4762	-21.2444	hryggur	25
 Digruvörðutún	64.6884	-21.0485	tún	25
 Digurholt	65.1033	-21.0698	holt	25
 Diktamói	64.3323	-15.1838	mói	25
 Dílalækur	65.5596	-21.9956	lækur	25
 Dílar	64.1021	-21.8606	graslendi	25
 Dílatangavík	64.5450	-21.9179	vík	25
-Dilknesholt (Holt)	64.2838	-15.1932	hóll	25
+Dilknesholt (Holt)	64.2844	-15.1930	hóll	25
 Dilknesskógur	64.4254	-15.0368	skógur	25
 Dimmadalsalda	63.8646	-21.5149	alda	25
-Dimmadalshæð	63.9299	-21.4204	hæð	25
+Dimmadalshæð	63.9296	-21.4207	hæð	25
 Dimmadalsklöpp	63.8707	-21.4953	klöpp	25
 Dimmadalsstafn	65.4960	-13.9336	hlíð	25
 Dimmadalsvarp	65.5025	-13.8998	skarð	25
@@ -1146,8 +1146,8 @@ Dimmagil	66.4166	-16.4708	gil	25
 Dimmagil	65.4913	-13.7702	gil	25
 Dimmagil	65.3325	-17.1253	gil	25
 Dimmagilsflötur	66.4156	-16.4842	graslendi	25
-Dimmagilshæð	66.1256	-16.3506	hæð	25
-Dimmagilshóll	65.7315	-15.0684	hóll	25
+Dimmagilshæð	66.1253	-16.3472	hæð	25
+Dimmagilshóll	65.7312	-15.0676	hóll	25
 Dimmagilsjökull	64.7911	-15.5532	jökull	25
 Dimmagilslækur	65.8854	-17.3031	lækur	25
 Dimmagilslaut	66.1891	-16.4508	laut	25
@@ -1162,24 +1162,24 @@ Dimmidalur	63.8640	-21.5111	lægð	25
 Dimmikrókur	63.5773	-19.8005	krókur	25
 Dimmudalur	65.8374	-21.4269	skál	25
 Dimmugljúfur	64.9646	-15.7597	gljúfur	25
-Dimmugrófarás	64.2974	-20.1448	ás	25
-Dímon	64.1289	-19.9035	fjall	25
-Dímon	64.0099	-20.4080	hóll	25
-Dímon (Stóri-Dímon)	63.6757	-19.9430	fjall	25
+Dimmugrófarás	64.2987	-20.1409	ás	25
+Dímon	64.1276	-19.9036	fjall	25
+Dímon	64.0113	-20.4069	hóll	25
+Dímon (Stóri-Dímon)	63.6757	-19.9424	fjall	25
 Dímonarhólmi (Langhólmi)	63.6679	-19.9798	torfa	25
 Dímonsgil	64.1257	-19.9105	gil	25
 Dísarstaðapartur	63.9190	-20.9706	graslendi	25
 Dísarstaðavegur	63.9234	-20.9595	vegur	25
 Dísastaðahjalli	64.8370	-14.2719	hjalli	25
-Dísin	66.0997	-18.8648	hnjúkur	25
-Dísuás	65.1368	-20.7727	ás	25
+Dísin	66.0989	-18.8637	hnjúkur	25
+Dísuás	65.1328	-20.7733	ás	25
 Dísubreið	65.7105	-21.4306	mýri	25
 Dísugil	64.9191	-21.7693	gil	25
 Dísugil	63.8116	-18.4376	gil	25
 Dísugjá	65.4580	-21.6567	lækur	25
 Dísumýri	63.8070	-18.4449	mýri	25
 Dísurif	63.9064	-20.1949	mýri	25
-Dísusker	63.8141	-18.4285	hæð	25
+Dísusker	63.8161	-18.4262	hæð	25
 Djáknagil	64.8053	-14.1212	gil	25
 Djáknapollseyri	64.0592	-20.1198	eyri	25
 Djöflaey	64.4901	-15.3122	alda	25
@@ -1192,14 +1192,14 @@ Djúpadalsbjarg	65.4984	-14.3997	klettur	25
 Djúpadalsbrekkur	65.5044	-24.4211	brekka	25
 Djúpadalsbrún	64.8580	-23.2940	dys	25
 Djúpadalsgil (Djúpagil)	65.3273	-13.7357	gil	25
-Djúpadalshæðir	64.5965	-14.8933	hæð	25
+Djúpadalshæðir	64.5991	-14.8896	hæð	25
 Djúpadalsholt	66.5001	-16.5420	holt	25
 Djúpadalshraun	63.8843	-21.5092	hraun	25
-Djúpadalshryggur	66.1477	-16.3828	hryggur	25
+Djúpadalshryggur	66.1500	-16.3786	hryggur	25
 Djúpadalslækur	64.5261	-21.4994	lækur	25
 Djúpadalspollur	65.8489	-23.8385	vík	25
 Djúpadalssund	64.5560	-21.3067	mýri	25
-Djúpadalsvarp	64.9785	-14.4090	hryggur	25
+Djúpadalsvarp	64.9759	-14.4087	hryggur	25
 Djúpadokk	65.4618	-14.5697	lág	25
 Djúpadrag	65.3764	-19.1925	drag	25
 Djúpaflóð	63.8438	-20.9494	tjarnasvæði	25
@@ -1241,7 +1241,7 @@ Djúpagróf	64.1414	-15.9746	laut	25
 Djúpagróf	65.5850	-17.4801	gil	25
 Djúpagróf	65.3708	-17.3834	lækur	25
 Djúpagróf	64.7368	-14.8087	gil	25
-Djúpagrófshæðir	65.0561	-20.9872	hæð	25
+Djúpagrófshæðir	65.0548	-20.9890	hæð	25
 Djúpahlíð	66.3509	-22.6320	hlíð	25
 Djúpahraun	64.0194	-20.9261	hraun	25
 Djúpahraun	64.0263	-20.9137	hraun	25
@@ -1249,7 +1249,7 @@ Djúpahraun	64.0386	-20.9147	hraun	25
 Djúpahvammslækur	65.2263	-21.7245	lækur	25
 Djúpahvammslækur	65.6652	-15.1033	lækur	25
 Djúpakegragil	64.4854	-21.0858	gil	25
-Djúpakegrahóll	64.4864	-21.0776	hóll	25
+Djúpakegrahóll	64.4864	-21.0796	hóll	25
 Djúpalækjarnes	66.0410	-15.0078	nes	25
 Djúpalágarholt	65.3866	-20.7246	holt	25
 Djúpalaut	65.7557	-18.2471	laut	25
@@ -1257,7 +1257,7 @@ Djúpalaut	65.4010	-18.2445	laut	25
 Djúpalaut	65.1882	-22.5764	laut	25
 Djúpalaut	65.4457	-19.2877	laut	25
 Djúpalón	64.9220	-20.2679	stöðuvatn	25
-Djúpamóshæð	66.1370	-16.3908	hæð	25
+Djúpamóshæð	66.1362	-16.3873	hæð	25
 Djúpamóskinn	66.1358	-16.3922	skógur	25
 Djúpamýri	64.2530	-20.3844	mýri	25
 Djúpamýri	64.0967	-20.1731	mýri	25
@@ -1284,7 +1284,7 @@ Djúpavatn	65.8080	-22.8278	stöðuvatn	25
 Djúpavatn	66.0997	-20.1508	stöðuvatn	25
 Djúpavatn	63.9212	-22.0948	stöðuvatn	25
 Djúpavatn	64.7274	-21.7885	stöðuvatn	25
-Djúpavatnsás	65.0978	-20.8077	ás	25
+Djúpavatnsás	65.0984	-20.7981	ás	25
 Djúpavatnslækur	65.0944	-20.8086	lækur	25
 Djúpavík	64.1971	-21.7489	vík	25
 Djúpavík	63.8285	-21.0374	sjávarlón	25
@@ -1384,7 +1384,7 @@ Djúpugrófargil	64.1427	-15.9750	gil	25
 Djúpugrófarholt	64.2596	-21.1818	holt	25
 Djúpulækir	65.7883	-21.7726	lækur	25
 Djúpulágar	63.8956	-20.0474	lág	25
-Djúpulágarhæðir	65.2619	-20.9457	hæð	25
+Djúpulágarhæðir	65.2616	-20.9442	hæð	25
 Djúpulautir	65.6529	-19.0821	laut	25
 Djúpurðir	64.9899	-14.9424	urð	25
 Djúpuvíkurbakki	65.7656	-17.2668	bakki	25
@@ -1394,7 +1394,7 @@ Dokk	64.6730	-15.2352	hryggur	25
 Dokk	66.1082	-16.8520	graslendi	25
 Dokk	65.7680	-17.9400	lág	25
 Dokk	66.2010	-17.0897	drag	25
-Dökkafell	64.6822	-15.4037	fell	25
+Dökkafell	64.6816	-15.4061	fell	25
 Dómadalshraun (Námshraun)	64.0012	-19.0517	hraun	25
 Dómadalsvatn	64.0350	-19.1512	stöðuvatn	25
 Dómagnýpa	65.3654	-15.5228	öxl	25
@@ -1403,7 +1403,7 @@ Dómhæð	63.8456	-21.6159	mannvirkjaleifar - annað	25
 Dómhólssund	65.4992	-14.5724	drag	25
 Dömp	64.4900	-22.0954	hóll	25
 Dómslækjarnes	65.6221	-15.0707	graslendi	25
-Dór	64.3837	-18.2611	fjall	25
+Dór	64.3844	-18.2603	fjall	25
 Dorraskriða	65.7628	-23.5732	skriða	25
 Dórumelar (Melar)	63.8870	-16.7087	mýri	25
 Drættir	64.0519	-20.9877	graslendi	25
@@ -1423,7 +1423,7 @@ Dragalág	65.2391	-22.2464	flói	25
 Dragalda	64.8968	-15.7102	alda	25
 Dragamót	64.8941	-15.7295	rani	25
 Draganes	64.3753	-21.5823	nes	25
-Dragás	64.9672	-19.7036	ás	25
+Dragás	64.9660	-19.7039	ás	25
 Dragatangi	64.9053	-20.2138	nes	25
 Dragavöllur	64.4823	-21.4982	tún	25
 Dragháls	64.8842	-15.7345	háls	25
@@ -1436,7 +1436,7 @@ Dragseil	65.5122	-22.7510	mýri	25
 Dragsholt	64.6730	-22.2562	holt	25
 Drangadalir	64.9692	-14.9694	dalur	25
 Drangadalskjaftur	64.9686	-14.9769	dalsmynni	25
-Drangafjall	66.1765	-21.7880	fjall	25
+Drangafjall	66.1764	-21.7828	fjall	25
 Drangaflatir	65.5701	-22.9928	hvilft	25
 Drangaflói	65.0404	-22.4070	mýri	25
 Drangagil	65.0347	-22.4276	gil	25
@@ -1452,17 +1452,17 @@ Drangamýrar	64.3244	-15.2193	mýri	25
 Dranganes	65.0129	-14.9770	nes	25
 Drangar	65.4587	-20.9807	klettur	25
 Drangar	65.9153	-18.8954	klettabelti	25
-Drangar	65.5569	-14.3764	hryggur	25
+Drangar	65.5558	-14.3789	hryggur	25
 Drangar	65.5428	-14.6501	klettabelti	25
 Drangar	65.4993	-23.5000	klettabelti	25
-Drangárdalaöxl	63.8777	-18.0580	tindur	25
+Drangárdalaöxl	63.8788	-18.0633	tindur	25
 Drangárdalir	63.8713	-18.0561	dalur	25
 Drangársléttur	63.8650	-18.0752	mýri	25
 Drangaskálar	65.4487	-18.3526	skál	25
 Drangaskarð	65.1634	-13.6854	skarð	25
 Drangaskarð (Drangaskörð)	65.3235	-13.7632	skarð	25
 Drangaskörð	65.3235	-13.7632	skarð	25
-Drangatindur	65.8248	-23.2142	tindur	25
+Drangatindur	65.8209	-23.2158	tindur	25
 Drangavík	65.0478	-22.4378	vík	25
 Drangavíkurhlíð	66.1545	-21.7363	hlíð	25
 Drangavíkurhólmar	66.1675	-21.7374	hólmi	25
@@ -1496,13 +1496,13 @@ Dráttarholt	64.1890	-20.7273	holt	25
 Dráttarmýri	64.1720	-20.5769	mýri	25
 Dráttartangar	64.1869	-20.7278	nes	25
 Dratthalastaðablá	65.5295	-14.3288	flói	25
-Dratthalastaðafell	65.5460	-14.3152	fell	25
+Dratthalastaðafell	65.5477	-14.3142	fell	25
 Dráttur	64.0082	-19.9242	afréttur	25
 Draugabotn	63.7316	-20.1431	dý	25
 Draugadalur	65.3587	-20.6367	dalur	25
 Draugadalur	65.5950	-18.5754	dalur	25
 Draugadalur	65.6626	-18.3393	skál	25
-Draugafell	64.5813	-19.2236	fell	25
+Draugafell	64.5816	-19.2221	fell	25
 Draugaflá	65.3876	-20.0837	mýri	25
 Draugagil	64.1799	-16.2115	gil	25
 Draugagil	65.5180	-21.6690	gil	25
@@ -1530,17 +1530,17 @@ Draugasæti	65.4113	-21.7009	stallur	25
 Draugaskörð	64.0271	-22.6728	skarð	25
 Draugatjarnir	64.8839	-22.8957	tjarnasvæði	25
 Draughólalágar	65.7134	-17.2704	laut	25
-Draughólar	64.2353	-20.4530	hóll	25
-Draughólar	65.2419	-21.2872	hóll	25
+Draughólar	64.2361	-20.4547	hóll	25
+Draughólar	65.2424	-21.2859	hóll	25
 Draughólasund	64.2329	-20.4578	mýri	25
 Draughólsjökull	65.4651	-18.4020	jökull	25
-Draugshorn	65.8027	-23.5197	hnjúkur	25
+Draugshorn	65.8028	-23.5221	hnjúkur	25
 Draugslág	65.7292	-19.5265	lág	25
 Draugur	64.6365	-21.9652	klettur	25
 Draugur	65.8899	-18.0100	mannvirkjaleifar - annað	25
 Dreifðarholt	66.1175	-17.1853	holt	25
 Drekavötn	66.4150	-22.9762	stöðuvatn	25
-Drellir (Deilir)	65.8244	-19.0092	fjall	25
+Drellir (Deilir)	65.8233	-19.0106	fjall	25
 Drengjahlaup	65.8128	-17.3122	brekka	25
 Drengjaholt	65.5922	-23.9648	holt	25
 Drífa	66.0602	-23.7777	lækur	25
@@ -1571,9 +1571,9 @@ Drög	65.3784	-19.2250	tún	25
 Drög	65.9414	-23.2193	drag	25
 Drög	65.6001	-14.3613	lægð	25
 Drög (Bóludrög)	65.4476	-19.1526	drag	25
-Dröghólar (Draughólar)	65.2419	-21.2872	hóll	25
-Dropi	63.8922	-19.5979	fell	25
-Drottning	63.9993	-21.6445	fjall	25
+Dröghólar (Draughólar)	65.2424	-21.2859	hóll	25
+Dropi	63.8921	-19.5984	fell	25
+Drottning	63.9995	-21.6444	fjall	25
 Drullulækur	64.6638	-21.1391	lækur	25
 Drullumýri	64.0854	-20.9058	mýri	25
 Drumbabót	63.7108	-20.1188	sandur	25
@@ -1583,9 +1583,9 @@ Drumboddsstaðamelar	64.2371	-20.3216	melur	25
 Drumbsdalir	63.8713	-22.1068	dalur	25
 Drykkjarsteinsdalur	63.8615	-22.2942	dalur	25
 Drykkjartjörn	64.2326	-21.2451	tjörn	25
-Dúðuás	64.1917	-20.2365	ás	25
+Dúðuás	64.1901	-20.2385	ás	25
 Dufandisfellsskál	66.4332	-22.4163	skál	25
-Dufansdalsmúli	65.6160	-23.5706	múli	25
+Dufansdalsmúli	65.6136	-23.5741	múli	25
 Dufansdalsskarð	65.6033	-23.6697	skarð	25
 Dufla	65.2533	-21.1596	mýri	25
 Duflakelda	65.2448	-20.7770	kelda	25
@@ -1612,8 +1612,8 @@ Dýbarð	65.2943	-20.8302	brún	25
 Dýhall	65.9865	-18.5548	dý	25
 Dýhólagil	65.9076	-17.9459	drag	25
 Dýhólahvolf	65.3640	-21.3831	hvilft	25
-Dýhólar	65.4858	-20.9152	hóll	25
-Dýhólar	65.3620	-21.3794	hóll	25
+Dýhólar	65.4850	-20.9126	hóll	25
+Dýhólar	65.3625	-21.3840	hóll	25
 Dýhóll	65.5356	-20.2076	hóll	25
 Dýhólsflói	65.2707	-22.3423	flói	25
 Dýislaut	65.7339	-19.3917	laut	25
@@ -1630,8 +1630,8 @@ Dýjabrún	63.9029	-16.5907	brún	25
 Dýjabrún	65.2038	-22.2065	brún	25
 Dýjadalir	64.9031	-23.2353	dalur	25
 Dýjadalir	64.6476	-20.9938	dalur	25
-Dýjadalshæðir	64.7848	-21.3740	hæð	25
-Dýjadalshnúkur	64.2794	-21.7555	hnjúkur	25
+Dýjadalshæðir	64.7849	-21.3786	hæð	25
+Dýjadalshnúkur	64.2769	-21.7484	hnjúkur	25
 Dýjadalslækur	64.7847	-21.3675	lækur	25
 Dýjadalstunga	65.9865	-18.6180	tunga	25
 Dýjadalur	64.7836	-21.5776	dalur	25
@@ -1663,10 +1663,10 @@ Dýjahlíð	65.3794	-20.4171	hlíð	25
 Dýjahlíð	65.3476	-20.5246	hlíð	25
 Dýjahlíðargil	64.9137	-21.4107	gil	25
 Dýjahnaus	65.2172	-13.7122	brún	25
-Dýjahnjúkur	65.8729	-18.4373	hnjúkur	25
+Dýjahnjúkur	65.8725	-18.4382	hnjúkur	25
 Dýjahnúkur	64.7960	-21.5864	holt	25
 Dýjahöll	65.5768	-18.1831	mýri	25
-Dýjahryggur	65.1988	-21.9131	hryggur	25
+Dýjahryggur	65.1993	-21.9168	hryggur	25
 Dýjahvammslækur	65.7661	-17.8668	lækur	25
 Dýjahvammur	65.4569	-15.9147	hvammur	25
 Dýjakrókar	64.2539	-19.7546	laut	25
@@ -1720,17 +1720,17 @@ Dýjaselstjörn	66.0764	-20.2531	tjörn	25
 Dýjaskógur	65.2645	-14.3350	skógur	25
 Dýjasund	65.4158	-19.2511	mýri	25
 Dýjasund (Tjarnarsund)	65.4212	-19.2610	mýri	25
-Dýjatindur	64.8120	-13.9788	tindur	25
+Dýjatindur	64.8121	-13.9790	tindur	25
 Dýjaveitur	65.7471	-18.2931	mýri	25
 Dýlækur	63.5730	-18.3749	lækur	25
 Dymbilstaðaborg	64.8012	-21.2737	holt	25
 Dýna	66.0687	-17.1986	mýri	25
-Dyngja	64.0882	-21.6393	bunga	25
-Dyngja	64.2689	-21.4898	hryggur	25
-Dyngja	64.2638	-21.4293	bunga	25
+Dyngja	64.0895	-21.6351	bunga	25
+Dyngja	64.2699	-21.4971	hryggur	25
+Dyngja	64.2638	-21.4300	bunga	25
 Dyngjuflói	65.2977	-15.1015	flói	25
 Dyngjugil	64.2671	-21.4856	gil	25
-Dyngjuhnjúkur	65.7586	-18.4845	hnjúkur	25
+Dyngjuhnjúkur	65.7600	-18.4932	hnjúkur	25
 Dyngjuholt	65.0223	-22.2685	holt	25
 Dyngjulækjardrög	65.3259	-20.4846	drög	25
 Dyngjulautir	65.9728	-17.5241	laut	25
@@ -1747,7 +1747,7 @@ Dýpraskarð	63.9765	-21.2459	skarð	25
 Dyr	65.1696	-13.7636	brún	25
 Dyradæl	64.0012	-20.5369	tún	25
 Dyradæl	64.0238	-20.5461	graslendi	25
-Dyradalshnjúkur	64.1283	-21.2951	fjall	25
+Dyradalshnjúkur	64.1268	-21.2928	fjall	25
 Dyradalur	64.1124	-21.3050	dalur	25
 Dýraflöt	65.4337	-23.0185	graslendi	25
 Dyragil	63.7790	-18.5126	gil	25
@@ -1759,9 +1759,9 @@ Dýrásar	64.3073	-21.6835	hryggur	25
 Dyraskörð	66.4522	-22.4188	skarð	25
 Dýrastaðanes	64.8178	-21.3875	nes	25
 Dyravað	64.6112	-21.6509	vað	25
-Dyrfjallatindur	65.5240	-13.9155	tindur	25
+Dyrfjallatindur	65.5240	-13.9165	tindur	25
 Dyrhamar	64.0069	-16.7046	hamar	25
-Dýrhundstindur	64.8571	-14.5299	tindur	25
+Dýrhundstindur	64.8565	-14.5351	tindur	25
 Dys	64.3527	-21.5864	hæð	25
 Dys	64.9390	-22.8422	dys	25
 Dys	64.7290	-14.4557	hyrna	25
@@ -1775,7 +1775,7 @@ Dýskurður	65.5081	-20.3632	skurður	25
 Dýtorfa	64.2229	-15.9495	graslendi	25
 Daðagerði	65.5468	-18.0782	mannvirkjaleifar - hús	10
 Daðagerði	65.5470	-18.0772	mannvirkjaleifar - hús	10
-Daðahóll	65.2221	-21.7293	hóll	10
+Daðahóll	65.2220	-21.7291	hóll	10
 Daðastaðaleiti (Leiti)	65.6919	-17.3610	mói	10
 Daðastaðasel	65.6939	-17.4045	mannvirkjaleifar - hús	10
 Daðastaðir	65.1116	-20.7394	mannvirkjaleifar - hús	10
@@ -1783,7 +1783,7 @@ Daðastaðir	65.8500	-19.6985	mannvirkjaleifar - hús	10
 Daðastaðir (Dúða)	63.7167	-19.8653	eyðibýli	10
 Daddahóll	65.5227	-14.2812	hóll	10
 Dægra	64.2994	-21.9916	mannvirkjaleifar - hús	10
-Dægradvöl	65.4199	-20.5987	hóll	10
+Dægradvöl	65.4200	-20.5984	hóll	10
 Dægrusker	64.2996	-21.9971	sker	10
 Dægrusnoppa	64.2982	-21.9928	nes	10
 Dæl	63.9746	-20.9134	mýri	10
@@ -1856,25 +1856,25 @@ Daggarður	64.2993	-22.0448	sund	10
 Daggarður	64.3101	-22.1046	sker	10
 Daggartjörn	64.1063	-20.4464	tjörn	10
 Daghólf	65.8404	-18.1985	hagi	10
-Dagmálaás	64.2520	-20.2703	ás	10
-Dagmálaás	65.1262	-20.6420	ás	10
-Dagmálaás	64.1120	-19.9522	ás	10
+Dagmálaás	64.2519	-20.2682	ás	10
+Dagmálaás	65.1263	-20.6415	ás	10
+Dagmálaás	64.1120	-19.9523	ás	10
 Dagmálaás	65.9746	-17.3518	melur	10
-Dagmálaás	65.5221	-14.5488	ás	10
-Dagmálaás	65.3910	-14.2910	ás	10
-Dagmálaás	64.0911	-20.3055	ás	10
-Dagmálaás	64.1567	-20.1887	ás	10
-Dagmálaás	64.0801	-20.3002	ás	10
-Dagmálaás	64.0624	-20.9606	ás	10
-Dagmálaás	64.0625	-20.9562	ás	10
-Dagmálaás	65.2653	-14.4737	ás	10
+Dagmálaás	65.5212	-14.5498	ás	10
+Dagmálaás	65.3916	-14.2910	ás	10
+Dagmálaás	64.0916	-20.3043	ás	10
+Dagmálaás	64.1569	-20.1885	ás	10
+Dagmálaás	64.0803	-20.3002	ás	10
+Dagmálaás	64.0629	-20.9614	ás	10
+Dagmálaás	64.0627	-20.9563	ás	10
+Dagmálaás	65.2670	-14.4724	ás	10
 Dagmálaásgreni	65.5256	-14.4407	greni	10
 Dagmálabakki	64.1708	-20.3683	bakki	10
 Dagmálabarð	63.9606	-20.3127	brún	10
 Dagmálaborg	65.2263	-21.0444	varða	10
 Dagmálaborg	65.5647	-17.0224	hóll	10
 Dagmálaborg	64.9319	-23.3064	klettur	10
-Dagmálaborg	65.0867	-22.5013	hóll	10
+Dagmálaborg	65.0865	-22.5014	hóll	10
 Dagmálabotn	65.5276	-14.1409	botn	10
 Dagmálabotn	64.8520	-14.3655	botn	10
 Dagmálabotnar	65.5046	-13.7673	botn	10
@@ -1882,8 +1882,8 @@ Dagmálabrekkur	64.5208	-21.2647	brekka	10
 Dagmálabrot	65.6287	-17.3089	vað	10
 Dagmálabrún	65.5719	-20.7958	brún	10
 Dagmálabrúnahorn	65.6032	-20.8422	brún	10
-Dagmálabunga	64.5836	-21.6601	hæð	10
-Dagmálabunga	65.4839	-21.8732	bunga	10
+Dagmálabunga	64.5838	-21.6598	hæð	10
+Dagmálabunga	65.4842	-21.8721	bunga	10
 Dagmálabunga	64.7442	-21.9188	bunga	10
 Dagmálabunga	65.9577	-17.3072	bunga	10
 Dagmáladalur	65.1389	-20.8608	mýri	10
@@ -1906,26 +1906,26 @@ Dagmálagljúfur	64.1570	-20.1794	gljúfur	10
 Dagmálagróf	65.8929	-17.2899	gróf	10
 Dagmálagrunn	65.6932	-21.3013	fiskimið	10
 Dagmálagrunn	65.6812	-21.3707	sker	10
-Dagmálahæð	63.9180	-21.3653	hæð	10
+Dagmálahæð	63.9176	-21.3677	hæð	10
 Dagmálahamrar	64.3660	-15.2368	hamar	10
 Dagmálahellir	65.5492	-22.8460	hellir	10
 Dagmálahjalli	65.3278	-21.8216	hjalli	10
 Dagmálahlíð	65.9618	-16.5220	hlíð	10
 Dagmálahlíð	65.6453	-16.9042	hlíð	10
 Dagmálahnjúkur	64.5944	-15.0973	holt	10
-Dagmálahnjúkur	64.2911	-21.5070	hnjúkur	10
+Dagmálahnjúkur	64.2910	-21.5069	hnjúkur	10
 Dagmálahnjúkur	64.9603	-15.1251	hnjúkur	10
-Dagmálahnjúkur	65.0416	-14.5438	hnjúkur	10
+Dagmálahnjúkur	65.0408	-14.5427	hnjúkur	10
 Dagmálahnjúkur	65.5764	-14.0168	hnjúkur	10
 Dagmálahnjúkur (Dagmálanibba)	65.9114	-18.4890	tindur	10
 Dagmálahnúkar	65.0092	-14.9008	klettur	10
-Dagmálahnúkar	66.0440	-21.6588	hnjúkur	10
+Dagmálahnúkar	66.0442	-21.6588	hnjúkur	10
 Dagmálahnúkur	63.9283	-19.9080	hnjúkur	10
 Dagmálahólar	63.9393	-20.4256	hóll	10
 Dagmálahólar	63.9539	-20.3699	hóll	10
-Dagmálahólar	65.2782	-21.0737	hóll	10
-Dagmálahólar	64.2730	-15.4044	hóll	10
-Dagmálahólar	65.5791	-17.7674	hóll	10
+Dagmálahólar	65.2782	-21.0724	hóll	10
+Dagmálahólar	64.2731	-15.4054	hóll	10
+Dagmálahólar	65.5788	-17.7666	hóll	10
 Dagmálahóll	64.6042	-21.3197	hóll	10
 Dagmálahóll	64.4207	-21.9336	hóll	10
 Dagmálahóll	65.6283	-17.3112	hóll	10
@@ -1933,34 +1933,34 @@ Dagmálahóll	66.0039	-17.3351	hóll	10
 Dagmálahóll	64.2329	-21.0151	hóll	10
 Dagmálahóll	65.4455	-17.4004	hóll	10
 Dagmálahóll	64.2561	-21.1173	hóll	10
-Dagmálahóll	65.3441	-20.5885	hóll	10
-Dagmálahóll	65.1065	-21.0238	hóll	10
-Dagmálahóll	65.1402	-20.8608	hóll	10
-Dagmálahóll	65.1585	-21.0436	hóll	10
-Dagmálahóll	65.3272	-18.2867	hóll	10
-Dagmálahóll	64.0195	-20.1345	hóll	10
-Dagmálahóll	65.1303	-21.0498	hóll	10
-Dagmálahóll	65.0658	-21.0352	hóll	10
-Dagmálahóll	65.3975	-20.6699	hóll	10
-Dagmálahóll	65.1621	-20.7712	hóll	10
-Dagmálahóll	63.9604	-20.3118	hóll	10
-Dagmálahóll	63.7731	-18.4883	hóll	10
-Dagmálahóll	65.1216	-21.0713	hóll	10
-Dagmálahóll	63.9745	-20.2474	hóll	10
-Dagmálahóll	64.0675	-20.0676	hóll	10
-Dagmálahóll	64.0828	-20.1689	hóll	10
-Dagmálahóll	65.2472	-21.7989	hóll	10
-Dagmálahóll	64.3152	-15.2369	hóll	10
-Dagmálahóll	64.3263	-15.2484	hóll	10
-Dagmálahóll	64.3461	-15.3854	hóll	10
+Dagmálahóll	65.3440	-20.5882	hóll	10
+Dagmálahóll	65.1068	-21.0229	hóll	10
+Dagmálahóll	65.1404	-20.8607	hóll	10
+Dagmálahóll	65.1583	-21.0427	hóll	10
+Dagmálahóll	65.3275	-18.2867	hóll	10
+Dagmálahóll	64.0195	-20.1338	hóll	10
+Dagmálahóll	65.1303	-21.0495	hóll	10
+Dagmálahóll	65.0658	-21.0350	hóll	10
+Dagmálahóll	65.3975	-20.6703	hóll	10
+Dagmálahóll	65.1622	-20.7713	hóll	10
+Dagmálahóll	63.9604	-20.3114	hóll	10
+Dagmálahóll	63.7732	-18.4880	hóll	10
+Dagmálahóll	65.1216	-21.0714	hóll	10
+Dagmálahóll	63.9745	-20.2473	hóll	10
+Dagmálahóll	64.0675	-20.0670	hóll	10
+Dagmálahóll	64.0827	-20.1686	hóll	10
+Dagmálahóll	65.2473	-21.7993	hóll	10
+Dagmálahóll	64.3151	-15.2366	hóll	10
+Dagmálahóll	64.3261	-15.2482	hóll	10
+Dagmálahóll	64.3458	-15.3856	hóll	10
 Dagmálahóll	65.5651	-17.0245	tún	10
-Dagmálahóll	65.7063	-21.5893	hóll	10
+Dagmálahóll	65.7061	-21.5884	hóll	10
 Dagmálahóll	64.8577	-14.2331	hóll	10
-Dagmálahóll	65.9378	-17.2851	hóll	10
-Dagmálahóll	65.7071	-17.7210	hóll	10
-Dagmálahóll	65.8819	-17.4131	hóll	10
-Dagmálahóll	64.0247	-20.5153	hóll	10
-Dagmálahóll	64.0063	-20.1495	hóll	10
+Dagmálahóll	65.9377	-17.2846	hóll	10
+Dagmálahóll	65.7071	-17.7212	hóll	10
+Dagmálahóll	65.8822	-17.4134	hóll	10
+Dagmálahóll	64.0249	-20.5151	hóll	10
+Dagmálahóll	64.0064	-20.1494	hóll	10
 Dagmálahólmi	65.1028	-22.4500	hólmi	10
 Dagmálahólmi	65.0626	-22.4907	hólmi	10
 Dagmálahólmi	63.9751	-20.9706	hólmi	10
@@ -2028,8 +2028,8 @@ Dagmálaskarð	64.6778	-21.5866	skarð	10
 Dagmálaskarð	65.7187	-19.5126	skarð	10
 Dagmálasker	64.7956	-22.7181	sker	10
 Dagmálasker	65.2566	-13.5887	sker	10
-Dagmálasker	63.9180	-17.6541	hæð	10
-Dagmálasker	63.9490	-17.6846	hæð	10
+Dagmálasker	63.9178	-17.6543	hæð	10
+Dagmálasker	63.9489	-17.6851	hæð	10
 Dagmálasteinar	63.8775	-16.6387	steinn	10
 Dagmálasteinar	65.8083	-18.5872	steinn	10
 Dagmálasteinn	65.2657	-20.6893	steinn	10
@@ -2081,10 +2081,10 @@ Dagmálavík	65.9385	-21.3128	vík	10
 Dagmálavík	65.2907	-14.4981	vík	10
 Dagmálavogur	65.5079	-13.6073	lending	10
 Dagmálavörður	65.6688	-19.4918	varða	10
-Dagmálshóll	66.0281	-20.1179	hóll	10
+Dagmálshóll	66.0282	-20.1180	hóll	10
 Dagmálshólmi	63.9271	-21.3150	hólmi	10
 Dagmálvarða (Moshólavarða)	65.1358	-22.1373	varða	10
-Dágon	63.8365	-22.2374	drangur	10
+Dágon	63.8365	-22.2372	drangur	10
 Dagsbrún	64.9299	-13.6939	mannvirkjaleifar - hús	10
 Dagsbrún	65.2644	-13.9934	mannvirkjaleifar - hús	10
 Dagsbrún	64.8357	-13.8820	mannvirkjaleifar - hús	10
@@ -2130,14 +2130,14 @@ Dagteigur	63.8859	-20.2552	graslendi	10
 Dagteigur	63.8400	-18.0661	tún	10
 Dagteigur	63.8222	-18.0064	tún	10
 Dagteigur	63.5756	-19.7982	teigur	10
-Dagverðarborg (Dagverðarborgir)	65.1426	-21.9242	fell	10
-Dagverðarborgir	65.1426	-21.9242	fell	10
+Dagverðarborg (Dagverðarborgir)	65.1428	-21.9248	fell	10
+Dagverðarborgir	65.1428	-21.9248	fell	10
 Dagverðardalsárfoss	66.0875	-21.7518	foss	10
 Dagverðarnes	63.8902	-20.0424	mannvirkjaleifar - hús	10
 Dagverðarnessel	65.1754	-22.4571	mannvirkjaleifar - hús	10
 Dagverðarseilar	65.1446	-21.9143	graslendi	10
 Dahomey	64.5668	-21.7428	graslendi	10
-Dalaás (Dalás)	64.2035	-20.1762	ás	10
+Dalaás (Dalás)	64.2047	-20.1742	ás	10
 Dalabær	66.1749	-18.9916	mannvirkjaleifar - hús	10
 Dalabakkar	63.9200	-20.0123	bakki	10
 Dalablár	65.5459	-14.1465	votlendi	10
@@ -2169,11 +2169,11 @@ Dalalækur	63.4870	-18.3162	lækur	10
 Dalamót	66.1038	-16.3550	dalsmynni	10
 Dalamót	64.4957	-21.8226	botn	10
 Dalamótatjörn	64.4929	-21.8294	tjörn	10
-Dalarás (Dalás)	64.2035	-20.1762	ás	10
+Dalarás (Dalás)	64.2047	-20.1742	ás	10
 Dalarétt	65.5331	-14.1323	rétt	10
 Dalarétt (Gamlarétt)	65.1136	-13.8330	rétt	10
 Dalárfoss	63.5279	-19.4533	foss	10
-Dalás	64.2035	-20.1762	ás	10
+Dalás	64.2047	-20.1742	ás	10
 Dalasel	65.5213	-14.1633	eyðibýli	10
 Dalastykki	65.9540	-17.4537	kjarr	10
 Dalatjörn	65.7172	-19.4942	tjörn	10
@@ -2199,11 +2199,11 @@ Dalbotn	63.8516	-17.9711	botn	10
 Dalbotn	66.2443	-16.3094	botn	10
 Dalbotn	63.8201	-18.0775	botn	10
 Dalbotn	66.4267	-22.9143	botn	10
-Dalbotnshóll	65.7982	-23.4703	hóll	10
+Dalbotnshóll	65.7989	-23.4708	hóll	10
 Dalbotnstjörn	65.7976	-23.4722	tjörn	10
 Dalbrekka	64.7761	-20.8272	brekka	10
 Dalbrekka	65.7897	-21.3680	brekka	10
-Dalbrekka	65.5702	-17.6985	hóll	10
+Dalbrekka	65.5699	-17.6970	hóll	10
 Dalbrekkur	66.1104	-16.4226	brekka	10
 Dalbrekkur	64.1935	-15.8175	brekka	10
 Dalbrekkutjörn	65.6086	-23.6499	tjörn	10
@@ -2214,8 +2214,8 @@ Dalbrúnir	64.5386	-21.9212	klettabelti	10
 Dalbúkur	65.0915	-22.4450	sund	10
 Dalengi	64.2554	-21.8989	engi	10
 Daleyri	65.1331	-21.0716	eyri	10
-Dalfjall	63.4421	-20.3071	fjall	10
-Dalfjallshryggur	63.4444	-20.3046	hryggur	10
+Dalfjall	63.4426	-20.3074	fjall	10
+Dalfjallshryggur	63.4433	-20.3058	hryggur	10
 Dalflaga	66.2350	-16.3075	mói	10
 Dalflatarkimar	64.7346	-20.8968	laut	10
 Dalflói	65.2563	-20.8815	mýri	10
@@ -2227,7 +2227,7 @@ Dalgeirsstaðir	64.7155	-21.1270	laut	10
 Dalgil	65.8422	-17.8776	gil	10
 Dalgilsmelur	65.8418	-17.8744	melur	10
 Dalgilsvangi	65.8421	-17.8758	brekka	10
-Dalhæð	65.1771	-20.7552	hæð	10
+Dalhæð	65.1773	-20.7551	hæð	10
 Dalhaft	64.1034	-21.7391	bakki	10
 Dalhaus	64.7004	-20.9767	brún	10
 Dalhögg	65.8255	-21.3197	hryggur	10
@@ -2288,9 +2288,9 @@ Dalsárdrög	64.4233	-19.3511	drög	10
 Dalsárós	65.4528	-20.5978	árós	10
 Dalsárós	66.1136	-17.8839	alda	10
 Dalsárvað	65.3625	-13.7236	vað	10
-Dalsás	65.3625	-14.3107	ás	10
-Dalsás	64.0818	-20.5363	ás	10
-Dalsás (Söðull)	65.4981	-14.3052	ás	10
+Dalsás	65.3604	-14.3109	ás	10
+Dalsás	64.0816	-20.5382	ás	10
+Dalsás (Söðull)	65.4978	-14.3053	ás	10
 Dalsástjörn	65.4745	-14.3120	tjörn	10
 Dalsborg	66.1850	-15.4756	mannvirkjaleifar - hús	10
 Dalsbotn	65.3699	-13.7236	botn	10
@@ -2304,7 +2304,7 @@ Dalsfoss	64.7539	-20.9519	foss	10
 Dalsfoss	65.3460	-14.3059	foss	10
 Dalsfosshylur	65.2890	-20.0753	hylur	10
 Dalshöfði	63.9116	-17.8394	hóll	10
-Dalshóll	65.5177	-20.6344	hóll	10
+Dalshóll	65.5176	-20.6348	hóll	10
 Dalsholt	65.2237	-20.7972	dalur	10
 Dalsholt	66.2059	-16.3779	holt	10
 Dalshraun	64.3059	-15.1480	holt	10
@@ -2413,7 +2413,7 @@ Dalverpi	65.6469	-17.9027	skál	10
 Dalvöllur	63.5463	-19.6083	tún	10
 Dammborg	64.8134	-22.7793	klettur	10
 Dammbrekka	65.8827	-17.9727	tún	10
-Dammhóll	65.6464	-18.0221	hóll	10
+Dammhóll	65.6464	-18.0220	hóll	10
 Dammshóll	65.0912	-13.5579	eyðibýli	10
 Dammsholt	64.0331	-20.6584	holt	10
 Dammskógur	65.8821	-17.9723	skógrækt	10
@@ -2475,7 +2475,7 @@ Dap	65.1424	-14.5270	mýri	10
 Dap	65.2175	-14.4452	mýri	10
 Dap	65.3259	-14.3872	lind	10
 Darri	66.4118	-22.5573	hnjúkur	10
-Darri	66.3381	-23.1671	tindur	10
+Darri	66.3379	-23.1664	tindur	10
 Dartbali	65.2492	-15.1936	bali	10
 Dauðabjarg	65.9452	-19.6878	bjarg	10
 Dauðadalur	64.7039	-21.2970	dalur	10
@@ -2513,9 +2513,9 @@ Dauðsmannsflaga (Höfðingjaflaga)	65.3789	-22.7917	sker	10
 Dauðsmannshaugur	65.9492	-19.6831	urð	10
 Dauðsmannshella	66.0723	-20.0469	klettur	10
 Dauðsmannshóll	64.5340	-20.9418	hóll	10
-Dauðsmannshóll	65.2560	-20.9302	hóll	10
+Dauðsmannshóll	65.2562	-20.9297	hóll	10
 Dauðsmannshóll	65.2275	-20.8009	hóll	10
-Dauðsmannshóll	65.5004	-18.2604	hóll	10
+Dauðsmannshóll	65.5004	-18.2609	hóll	10
 Dauðsmannsholt	65.2190	-21.2975	holt	10
 Dauðsmannsholt	65.3513	-21.3117	holt	10
 Dauðsmannshvammur	64.6862	-21.5622	hvammur	10
@@ -2526,7 +2526,7 @@ Dauðsmannspyttur (Dauðsmannspollur)	65.4724	-19.3530	laug	10
 Dauðsmannssteinar	64.9072	-21.1722	steinn	10
 Dauðsmannssteinn	65.6239	-15.3331	steinn	10
 Dauðsmannssteinn	64.7180	-21.7014	steinn	10
-Dauðsmannsþúfa	65.3777	-21.0812	hæð	10
+Dauðsmannsþúfa	65.3779	-21.0811	hæð	10
 Dauðsmannsþúfa	65.5883	-20.2489	hæð	10
 Dauðsmannsþúfutangi	65.3776	-21.0813	nes	10
 Dauðsmannstjörn	64.9171	-23.8574	tjörn	10
@@ -2542,7 +2542,7 @@ Daufhylspollur	65.8582	-17.3633	hylur	10
 Daufhylsvað	65.8580	-17.3635	vað	10
 Davíðsheystæði	65.9662	-17.5075	mannvirkjaleifar - hús	10
 Davíðshóll	65.5758	-17.7642	hóll	10
-Davíðshússhólar	65.9231	-17.5781	hóll	10
+Davíðshússhólar	65.9232	-17.5778	hóll	10
 Davíðskofaslétta	65.8380	-17.4204	tún	10
 Davíðskofi	65.8381	-17.4199	mannvirkjaleifar - hús	10
 Davíðsslétta	65.1251	-13.8098	tún	10
@@ -2550,14 +2550,14 @@ Davíðstjörn	63.6488	-18.0076	tjörn	10
 Deigaspilda	64.2690	-20.4535	graslendi	10
 Deigla	64.7077	-21.0978	tún	10
 Deiglur	66.0284	-16.4598	mýri	10
-Deigulmóhóll	64.5085	-21.2664	hóll	10
+Deigulmóhóll	64.5085	-21.2667	hóll	10
 Deild	65.1166	-22.1511	sker	10
-Deild	65.5971	-22.5443	hryggur	10
+Deild	65.5970	-22.5463	hryggur	10
 Deild	65.5333	-22.6782	nes	10
 Deild	64.5149	-22.0741	graslendi	10
 Deild	63.8353	-21.0605	mannvirkjaleifar - hús	10
 Deild	64.1104	-22.0222	eyðibýli	10
-Deild	65.4728	-23.6134	hæð	10
+Deild	65.4733	-23.6125	hæð	10
 Deild	66.1928	-23.4789	klettur	10
 Deildanes	65.7401	-23.2650	nes	10
 Deildarárflögur	65.5965	-22.9287	sker	10
@@ -2572,7 +2572,7 @@ Deildarfoss	65.4144	-14.6445	foss	10
 Deildargilsdrög	64.6600	-20.9129	laut	10
 Deildargjá (Hrafnagjá)	65.4760	-23.6090	gjá	10
 Deildarhnúfa (Deildarsker)	65.5339	-22.6821	hólmi	10
-Deildarhóll	65.3621	-20.6515	hóll	10
+Deildarhóll	65.3622	-20.6519	hóll	10
 Deildarhvammar	65.4937	-21.9639	hvammur	10
 Deildarhvammur	65.3811	-14.7256	hvammur	10
 Deildarhvammur	65.4085	-14.6368	hvammur	10
@@ -2609,15 +2609,15 @@ Delatangi	64.2934	-15.2357	nes	10
 Demantskelda	65.4816	-22.3525	kelda	10
 Dembulág	63.7347	-20.1288	mýri	10
 Demlusteinn	64.1878	-15.7940	steinn	10
-Denghóll	66.1603	-17.1945	hóll	10
+Denghóll	66.1603	-17.1940	hóll	10
 Depill	64.4074	-17.3965	hryggur	10
-Des	64.7795	-21.4907	hóll	10
+Des	64.7796	-21.4904	hóll	10
 Des (Miðmundamelur)	65.4992	-13.8004	melur	10
 Desin	63.9284	-20.3112	graslendi	10
 Desjamýri	65.6089	-15.3463	mannvirkjaleifar - hús	10
 Desjamýri	65.8663	-17.8663	votlendi	10
 Desjarárfoss	64.9912	-15.7044	foss	10
-Desjarbarð	64.4072	-21.8191	hóll	10
+Desjarbarð	64.4072	-21.8190	hóll	10
 Destrikti	63.9153	-16.8169	mannvirkjaleifar - hús	10
 Dettandi	63.9022	-20.4666	lækur	10
 Dettavellir	65.4588	-17.3937	brekka	10
@@ -2683,7 +2683,7 @@ Digravarða	63.8977	-20.9511	varða	10
 Digravarða	65.4383	-14.1967	melur	10
 Digravarða	65.5198	-14.5773	varða	10
 Digravarða	65.4742	-14.6086	varða	10
-Digravarða	63.6432	-18.2783	hóll	10
+Digravarða	63.6430	-18.2802	hóll	10
 Digravarða	65.1250	-22.0786	varða	10
 Digravarða	65.1439	-15.4048	varða	10
 Digravarða	65.6918	-19.4912	varða	10
@@ -2695,21 +2695,21 @@ Digravörðuhryggur	64.4350	-21.2733	hryggur	10
 Digri-Oddur	64.0285	-20.2677	klettur	10
 Digrihamar	65.4870	-20.7259	klettur	10
 Digrihnaus	65.9913	-18.2174	melur	10
-Digrihnjúkur	65.9272	-18.6396	hnjúkur	10
+Digrihnjúkur	65.9272	-18.6393	hnjúkur	10
 Digrihnjúkur	66.1130	-18.7143	hnjúkur	10
-Digrihnúkur (Digrihnjúkur)	65.9272	-18.6396	hnjúkur	10
+Digrihnúkur (Digrihnjúkur)	65.9272	-18.6393	hnjúkur	10
 Digrihóll	63.9471	-20.8494	hóll	10
 Digrihóll	65.1848	-14.9137	hóll	10
 Digrihóll	63.9427	-20.8986	hóll	10
-Digrihóll	64.0507	-20.9667	hóll	10
-Digrihóll	64.0085	-20.8543	hóll	10
+Digrihóll	64.0505	-20.9670	hóll	10
+Digrihóll	64.0085	-20.8545	hóll	10
 Digriklettur	65.9020	-17.4907	klettur	10
 Digriklettur	63.7681	-18.1564	klettur	10
 Digriklettur	63.4994	-18.3785	hóll	10
 Digrilækur	65.7974	-17.5778	lækur	10
-Digrimúli	64.9048	-23.2282	stapi	10
-Digrimúli	65.4413	-21.7661	múli	10
-Digrimúli	65.3794	-22.0088	múli	10
+Digrimúli	64.9042	-23.2289	stapi	10
+Digrimúli	65.4423	-21.7664	múli	10
+Digrimúli	65.3785	-22.0097	múli	10
 Digritangi	65.0280	-14.1321	tangi	10
 Digritangi	65.0003	-13.9070	tangi	10
 Digritangi	64.9871	-13.6855	tangi	10
@@ -2719,18 +2719,18 @@ Digruvörðuflói	65.6924	-19.4928	flói	10
 Digruvörðuhæð	64.7574	-20.8584	hæð	10
 Digruvörðuhólar	65.2305	-20.1520	hóll	10
 Digruvörðuholt	65.2256	-21.3996	holt	10
-Digruvörðuhryggur	64.5312	-21.4975	hæð	10
-Digurhóll	65.2195	-20.9237	hóll	10
-Digurhóll	65.2553	-20.7994	hóll	10
-Digurhóll	65.2630	-20.6104	hóll	10
-Digurhóll	65.2490	-20.9094	hóll	10
-Digurhóll	65.1380	-20.6145	hóll	10
+Digruvörðuhryggur	64.5318	-21.4963	hæð	10
+Digurhóll	65.2196	-20.9244	hóll	10
+Digurhóll	65.2553	-20.7996	hóll	10
+Digurhóll	65.2629	-20.6103	hóll	10
+Digurhóll	65.2490	-20.9097	hóll	10
+Digurhóll	65.1382	-20.6148	hóll	10
 Digurhólsdrag	65.2482	-20.9121	drag	10
 Digurholt	64.3019	-15.4416	mannvirkjaleifar - hús	10
 Digurholt	64.3027	-15.4407	holt	10
 Digurholtsbakki	64.2886	-15.4096	bakki	10
 Digurholtshali	64.3041	-15.4374	graslendi	10
-Digurholtsstrýta	65.1017	-21.0655	hóll	10
+Digurholtsstrýta	65.1017	-21.0658	hóll	10
 Díki	65.5975	-18.0698	síki	10
 Díki	66.0356	-19.0045	síki	10
 Diktafoss (Geitafoss)	65.6851	-17.5418	foss	10
@@ -2739,7 +2739,7 @@ Dílaklettur	65.5589	-21.9979	klettur	10
 Dílar	65.5595	-21.9990	mýri	10
 Dílarnir	64.5433	-21.9136	sandur	10
 Dílaskarfanes	64.9858	-23.3070	nes	10
-Dílatangahæð	64.5475	-21.9113	hæð	10
+Dílatangahæð	64.5478	-21.9113	hæð	10
 Dílatangaholt	64.5478	-21.9098	holt	10
 Dílatangasker	64.5460	-21.9193	eyja	10
 Dílatangatún	64.5468	-21.9132	graslendi	10
@@ -2836,11 +2836,11 @@ Dísuklettur	64.1917	-20.1651	klettur	10
 Dísukofahóll	65.4516	-14.3011	hóll	10
 Dísuréttir	63.8857	-21.6586	rétt	10
 Dísuskarð	64.1914	-20.1650	skarð	10
-Dísuskarðsás	64.1911	-20.1655	ás	10
+Dísuskarðsás	64.1906	-20.1660	ás	10
 Dísustykki	63.9097	-21.0694	stykki	10
 Dísuvað	63.9926	-20.1227	vað	10
 Dísuvegur	65.8812	-17.9749	vegur	10
-Djáknaás	64.2749	-20.4640	ás	10
+Djáknaás	64.2743	-20.4643	ás	10
 Djáknadalur	63.7353	-20.0988	laut	10
 Djáknadý	65.3136	-20.9031	mýri	10
 Djáknadys	64.6581	-14.4438	dys	10
@@ -2938,7 +2938,7 @@ Djúpagilsborg	64.8618	-22.8570	klettur	10
 Djúpagilsbotn	65.1112	-20.6619	botn	10
 Djúpagilsbotn	65.4703	-20.7507	botn	10
 Djúpagilsbotn	64.8642	-22.8529	botn	10
-Djúpagilshæð	64.9001	-14.6679	hæð	10
+Djúpagilshæð	64.9002	-14.6690	hæð	10
 Djúpagilsmýri	64.8631	-22.8580	mýri	10
 Djúpagilsurðir	64.2844	-21.6010	urð	10
 Djúpagróf	64.2673	-21.1564	mannvirkjaleifar - hús	10
@@ -3023,7 +3023,7 @@ Djúpalaut	65.9990	-18.9880	laut	10
 Djúpalaut	64.0334	-20.8259	laut	10
 Djúpalaut (Djúpalág)	66.2301	-16.4117	laut	10
 Djúpalónsálar	63.7002	-18.4101	árfarvegur	10
-Djúpalónshóll	64.7526	-23.8980	hóll	10
+Djúpalónshóll	64.7528	-23.8973	hóll	10
 Djúpamósgerði	66.1381	-16.3947	mannvirkjaleifar - hús	10
 Djúpanef	63.8753	-21.7232	nes	10
 Djúpanes	65.4742	-17.7514	nes	10
@@ -3065,7 +3065,7 @@ Djúpavað	63.8694	-17.8201	vað	10
 Djúpavað	65.8504	-17.2996	vað	10
 Djúpavað (Hólsvað)	63.9966	-20.0045	vað	10
 Djúpavaðsbakki	64.3511	-14.8822	bakki	10
-Djúpavaðshóll	64.6926	-21.6880	hóll	10
+Djúpavaðshóll	64.6925	-21.6882	hóll	10
 Djúpavatn	65.8528	-17.4211	hylur	10
 Djúpavatn	65.5442	-22.1397	stöðuvatn	10
 Djúpavatn	65.6478	-22.8312	stöðuvatn	10
@@ -3300,8 +3300,8 @@ Djúpulág	65.3625	-20.7509	laut	10
 Djúpulág	65.2617	-20.9510	laut	10
 Djúpulág	65.3967	-20.7056	laut	10
 Djúpulágarhóll	65.7116	-18.3205	hóll	10
-Djúpulágarhóll	65.2626	-20.9501	hóll	10
-Djúpulágarholt	65.3635	-20.7480	hóll	10
+Djúpulágarhóll	65.2626	-20.9496	hóll	10
+Djúpulágarholt	65.3641	-20.7520	hóll	10
 Djúpulágarholt	65.3956	-20.7073	holt	10
 Djúpulágavarða	63.8948	-20.0382	varða	10
 Djúpulaut	64.1244	-21.7640	laut	10
@@ -3421,8 +3421,8 @@ Dragavöllur	64.4327	-21.7559	graslendi	10
 Dragbakki	63.9855	-20.4866	bakki	10
 Dragbítur	65.8578	-17.4386	lækur	10
 Draghálsstekkur	64.4827	-21.4802	stekkur	10
-Draghóll	65.2274	-20.9530	hóll	10
-Draghóll	65.2681	-18.0295	hóll	10
+Draghóll	65.2273	-20.9531	hóll	10
+Draghóll	65.2673	-18.0285	hóll	10
 Draghóll	63.8711	-21.0518	hóll	10
 Dragi (Haukagilsdragi)	64.7428	-21.0771	hæð	10
 Dragið	65.7419	-18.2406	laut	10
@@ -3458,7 +3458,7 @@ Drangar	65.7439	-14.8416	hlíð	10
 Drangar	64.4321	-14.7987	klettur	10
 Drangar	63.4501	-20.2710	sker	10
 Drangar	65.5577	-14.1051	klettur	10
-Drangar	65.4961	-21.9613	drangur	10
+Drangar	65.4959	-21.9618	drangur	10
 Drangar	65.8368	-23.2189	tún	10
 Drangar	65.5731	-22.9969	drangur	10
 Drangárfoss	63.8739	-18.0805	foss	10
@@ -3546,7 +3546,7 @@ Drangur	63.9678	-16.8229	klettur	10
 Drangur	65.1328	-14.6489	drangur	10
 Drangur	65.0060	-14.9787	hjalli	10
 Drangur	64.8809	-14.2244	drangur	10
-Drangur	65.6346	-17.7924	drangur	10
+Drangur	65.6347	-17.7922	drangur	10
 Drangur	66.0970	-17.1572	drangur	10
 Drangur	65.5852	-17.7113	klettur	10
 Drangur	64.9957	-13.8950	drangur	10
@@ -3623,7 +3623,7 @@ Drápubakki	63.7853	-20.2167	bakki	10
 Drápufoss	63.7595	-20.0237	foss	10
 Drápugilstorfa	63.7158	-19.7570	kvos	10
 Drápuhlíð	64.9930	-22.7489	mannvirkjaleifar - hús	10
-Drápuhóll	63.7587	-20.0248	hóll	10
+Drápuhóll	63.7595	-20.0249	hóll	10
 Drápuker	65.5667	-17.0557	tjörn	10
 Drápuklettur	65.0148	-13.6982	klettur	10
 Drápurás	63.5230	-18.3728	mýri	10
@@ -3727,7 +3727,7 @@ Draugar	63.9598	-17.5829	klettur	10
 Draugar	63.9016	-22.7079	klettur	10
 Draugarétt	64.6953	-20.8732	mannvirkjaleifar - hús	10
 Draugarúst	64.9223	-23.2327	mannvirkjaleifar - hús	10
-Draugás	65.0782	-22.4577	ás	10
+Draugás	65.0780	-22.4572	ás	10
 Draugaskarð	65.6314	-17.3517	skarð	10
 Draugaskora	64.5976	-14.1851	skora	10
 Draugaskot	65.4115	-21.6993	læna	10
@@ -3759,20 +3759,20 @@ Draugavatn	65.3677	-21.9772	stöðuvatn	10
 Draugavogur	65.5093	-22.1735	vogur	10
 Draughólar	65.3476	-18.2465	hóll	10
 Draughólar	65.3492	-18.2425	hóll	10
-Draughólar	65.7120	-17.2663	hóll	10
-Draughólar	65.3835	-19.2368	hóll	10
+Draughólar	65.7112	-17.2660	hóll	10
+Draughólar	65.3838	-19.2375	hóll	10
 Draughólaslétta	65.3492	-18.2415	tún	10
 Draughóll	65.4664	-18.4004	hóll	10
 Draughóll	65.1812	-22.3583	klettabelti	10
 Draughóll	63.9648	-22.7326	hóll	10
 Draughóll	65.7172	-18.3677	hóll	10
-Draughóll	64.0765	-22.6868	hóll	10
+Draughóll	64.0764	-22.6871	hóll	10
 Draughóll	63.9681	-21.2441	hóll	10
 Draughóll	63.9917	-21.1693	hóll	10
 Draughóll	65.4088	-19.2763	hóll	10
 Draughóll	65.4082	-19.2004	hóll	10
-Draughóll (Grænhóll)	64.5602	-21.7571	hóll	10
-Draughólskampur	63.9634	-22.7338	hryggur	10
+Draughóll (Grænhóll)	64.5604	-21.7572	hóll	10
+Draughólskampur	63.9637	-22.7336	hryggur	10
 Draughús	65.1880	-13.7256	mannvirkjaleifar - hús	10
 Draugsagjá	64.0294	-20.5855	pyttur	10
 Draugsauga	65.8788	-17.5510	pollur	10
@@ -3807,7 +3807,7 @@ Dreifingabakki (Dreifingar)	64.8033	-21.4464	tún	10
 Dreifingar	64.8033	-21.4464	tún	10
 Drekabæli (Ormsbæli)	64.5969	-14.1623	klettur	10
 Drekaflöt	65.8375	-17.3718	kjarr	10
-Drekahryggur	65.7801	-23.9527	hryggur	10
+Drekahryggur	65.7798	-23.9540	hryggur	10
 Drekaskógur	64.4029	-21.5802	graslendi	10
 Dreki	64.2322	-18.6458	klettur	10
 Dreki	65.8375	-17.3727	klettur	10
@@ -3827,7 +3827,7 @@ Drengir	63.4523	-20.2418	sker	10
 Drengjabolli	65.9333	-18.0623	bolli	10
 Drengjabót	63.4524	-20.2427	vík	10
 Drengjadæl	64.0249	-20.5288	laut	10
-Drengjahóll	63.9483	-21.1450	hóll	10
+Drengjahóll	63.9480	-21.1451	hóll	10
 Drengjahóll (Dringhóll)	63.8507	-21.0642	hóll	10
 Drengjaholt	65.6799	-23.2485	holt	10
 Drengjatunga	65.1912	-14.0291	graslendi	10
@@ -3882,14 +3882,14 @@ Drönglar	63.7810	-18.0149	klettur	10
 Dröngull	65.6137	-24.2986	varða	10
 Dropagerði	65.7656	-17.9031	mýri	10
 Drophellir	64.1844	-15.8789	hellir	10
-Drophellishnaus	64.1845	-15.8791	hryggur	10
+Drophellishnaus	64.1846	-15.8792	hryggur	10
 Drophellistorfa	64.1361	-16.0732	graslendi	10
 Droplaugarmelur	65.1333	-14.7573	melur	10
 Drottning	65.1660	-18.3598	varða	10
 Drottning	64.7001	-21.5017	steinn	10
 Drottningarbolli	65.8741	-17.4434	laut	10
 Drottningarhóll	65.5507	-17.6551	hóll	10
-Drottningarhóll	65.5706	-17.7318	hóll	10
+Drottningarhóll	65.5704	-17.7310	hóll	10
 Drottningarhylur	64.7344	-21.5760	hylur	10
 Drottningarsæti	66.1571	-19.0434	bakki	10
 Drottningarsteinn	63.7528	-20.0703	steinn	10
@@ -4007,7 +4007,7 @@ Dunkur	64.0181	-20.1733	varða	10
 Dunkurrétt	65.0078	-21.9344	rétt	10
 Dúnlág	65.9729	-17.3866	laut	10
 Dúnlaut	65.6081	-20.8767	laut	10
-Durnir	66.0980	-22.6572	hóll	10
+Durnir	66.0978	-22.6570	hóll	10
 Durnisbás	63.4490	-20.2838	brún	10
 Durtarflaga (Birnisflaga)	66.1223	-21.6725	sker	10
 Dust	65.8421	-18.1945	torfa	10
@@ -4016,7 +4016,7 @@ Dvergabýli	64.9917	-15.0545	mannvirkjaleifar - hús	10
 Dvergadalur	63.8317	-21.0163	tún	10
 Dvergahlaði	65.7502	-21.7069	hryggur	10
 Dvergahvammur	64.6916	-20.8320	hvammur	10
-Dvergaspeni	65.6546	-19.7426	hóll	10
+Dvergaspeni	65.6544	-19.7424	hóll	10
 Dvergasteinar	65.4177	-14.3250	steinn	10
 Dvergasteinar	65.6806	-23.2489	steinn	10
 Dvergasteinar	63.8360	-21.0599	mannvirkjaleifar - hús	10
@@ -4094,43 +4094,43 @@ Dý (Grænablettsdý)	63.9842	-20.4080	dý	10
 Dý (Mosadý)	66.3907	-23.0516	lægð	10
 Dýabotn	65.1449	-14.4965	mýri	10
 Dýahvammur	65.6262	-14.9917	dý	10
-Dýajhólmi	64.2298	-20.4392	hóll	10
-Dýás	65.1814	-14.4733	ás	10
-Dýás	64.2108	-20.3287	ás	10
-Dýás	65.1097	-14.7132	ás	10
+Dýajhólmi	64.2299	-20.4390	hóll	10
+Dýás	65.1811	-14.4730	ás	10
+Dýás	64.2106	-20.3288	ás	10
+Dýás	65.1097	-14.7136	ás	10
 Dýásnöf	65.1108	-14.7141	nes	10
 Dýauga	63.7252	-19.9761	dý	10
 Dýaugu	63.5468	-19.6170	skurður	10
 Dýblissa (Dýflissa)	65.8524	-17.3819	klettur	10
-Dýborg	65.0923	-22.4984	hóll	10
+Dýborg	65.0924	-22.4982	hóll	10
 Dýborgarmýri	65.0918	-22.4980	mýri	10
 Dýeyri	65.3162	-19.0858	eyri	10
 Dýflissa	65.8524	-17.3819	klettur	10
-Dýhæðir	65.7118	-18.2370	hóll	10
+Dýhæðir	65.7115	-18.2370	hóll	10
 Dýhagatjörn	65.6974	-17.6050	tjörn	10
 Dýhagi	65.6971	-17.6071	engjastykki	10
 Dýhjallasnoppa	65.5883	-20.8895	hjalli	10
 Dýhjallatjörn	65.5856	-20.8913	tjörn	10
 Dýhjalli	65.5862	-20.8903	hjalli	10
 Dýhólar	64.3024	-15.0105	mýri	10
-Dýhólar	65.6427	-17.8733	hóll	10
+Dýhólar	65.6422	-17.8762	hóll	10
 Dýhólar	65.9085	-17.9465	dý	10
-Dýhólar	64.1732	-20.2324	hóll	10
+Dýhólar	64.1740	-20.2315	hóll	10
 Dýhóll	65.6783	-18.3904	hóll	10
 Dýhóll	64.7132	-21.3496	hóll	10
 Dýhóll	63.9615	-20.7676	hóll	10
 Dýhóll	65.2687	-22.3417	hóll	10
 Dýhóll	66.1079	-18.3052	hóll	10
 Dýhóll	65.7467	-18.3312	hóll	10
-Dýhóll	64.1580	-20.3888	hóll	10
-Dýhóll	65.3779	-21.0166	hóll	10
-Dýhóll	65.0832	-21.0246	hóll	10
-Dýhóll	64.1166	-19.9603	hóll	10
-Dýhóll	64.3366	-15.2455	hóll	10
-Dýhóll	64.4606	-14.6583	hóll	10
-Dýhóll	65.8100	-18.5953	hóll	10
-Dýhóll	66.0951	-17.1895	hóll	10
-Dýhóll	63.9254	-20.3386	hóll	10
+Dýhóll	64.1580	-20.3886	hóll	10
+Dýhóll	65.3780	-21.0171	hóll	10
+Dýhóll	65.0832	-21.0249	hóll	10
+Dýhóll	64.1166	-19.9598	hóll	10
+Dýhóll	64.3364	-15.2458	hóll	10
+Dýhóll	64.4609	-14.6585	hóll	10
+Dýhóll	65.8101	-18.5951	hóll	10
+Dýhóll	66.0952	-17.1889	hóll	10
+Dýhóll	63.9253	-20.3384	hóll	10
 Dýhóll	65.7720	-21.7538	hóll	10
 Dýhólsflöt	65.7724	-21.7538	graslendi	10
 Dýholt	65.2343	-21.7635	holt	10
@@ -4162,7 +4162,7 @@ Dýjabakki	64.3493	-15.3865	bakki	10
 Dýjabakki	63.5508	-19.6155	brekka	10
 Dýjabakki	65.1362	-15.3817	hvammur	10
 Dýjabali	65.1931	-22.4468	tún	10
-Dýjabarð	65.2940	-20.6660	hæð	10
+Dýjabarð	65.2933	-20.6644	hæð	10
 Dýjabarð	64.7733	-22.2955	dý	10
 Dýjablettur	64.7552	-20.8493	graslendi	10
 Dýjabörð	64.5363	-21.3669	bakki	10
@@ -4227,11 +4227,11 @@ Dýjahlíð	65.4205	-20.2374	hlíð	10
 Dýjahlíð	65.7097	-22.6182	hlíð	10
 Dýjahlíð	65.8753	-22.6430	drag	10
 Dýjahlíð	64.7289	-21.4030	hlíð	10
-Dýjahnaus	64.8584	-13.9590	bunga	10
-Dýjahnaus	65.2584	-14.0219	hóll	10
-Dýjahnjúkur	66.0819	-18.6872	hnjúkur	10
+Dýjahnaus	64.8589	-13.9581	bunga	10
+Dýjahnaus	65.2588	-14.0224	hóll	10
+Dýjahnjúkur	66.0816	-18.6883	hnjúkur	10
 Dýjahnjúkur	65.9902	-18.6219	hnjúkur	10
-Dýjahnjúkur	66.0121	-17.7237	hnjúkur	10
+Dýjahnjúkur	66.0114	-17.7258	hnjúkur	10
 Dýjahnúkaflár	64.7849	-21.5880	mýri	10
 Dýjahnúkar	64.7854	-21.5857	hnjúkur	10
 Dýjahólf	65.3604	-18.2387	tún	10
@@ -4286,7 +4286,7 @@ Dýjakotsdý	65.9318	-17.2868	dý	10
 Dýjakotsholt	65.9335	-17.2856	holt	10
 Dýjakriki	64.1248	-21.7801	bakki	10
 Dýjakrókabakkar	65.5681	-14.3462	bakki	10
-Dýjakrókahóll	64.0656	-21.9095	hóll	10
+Dýjakrókahóll	64.0657	-21.9092	hóll	10
 Dýjakrókamýri	64.0981	-20.4303	mýri	10
 Dýjakrókar	65.2862	-20.8346	drag	10
 Dýjakrókar	64.2637	-20.4762	mýri	10
@@ -4310,7 +4310,7 @@ Dýjakrókar	64.1341	-20.9914	urð	10
 Dýjakrókar	64.0736	-20.7518	mýri	10
 Dýjakrókar	63.8775	-22.0459	krókur	10
 Dýjakrókar (Krókar)	64.0751	-21.8610	krókur	10
-Dýjakrókshóll	65.2255	-20.8532	hóll	10
+Dýjakrókshóll	65.2256	-20.8535	hóll	10
 Dýjakrókshvammur	63.9183	-17.8346	hvammur	10
 Dýjakróksmelur	65.0252	-14.6155	melur	10
 Dýjakróksmýri	63.9169	-17.8337	graslendi	10
@@ -4386,7 +4386,7 @@ Dýjareitur	66.1965	-17.1025	mýri	10
 Dýjareitur	65.6351	-17.1747	geiri	10
 Dýjareitur litli (Litli-Dýjareitur)	66.0372	-17.3204	mýri	10
 Dýjareiturinn hjá Sauðhól	65.6894	-17.2285	dý	10
-Dýjargrashóll	65.2257	-20.8545	hóll	10
+Dýjargrashóll	65.2258	-20.8543	hóll	10
 Dýjarimi	63.9207	-20.3307	kelda	10
 Dýjarimi	63.6162	-18.0763	graslendi	10
 Dýjarof	63.5515	-18.5116	rofabarð	10
@@ -4424,7 +4424,7 @@ Dyljarsel	64.2674	-21.6591	sel	10
 Dýnásvarða	65.6578	-17.4789	varða	10
 Dyngja	64.7936	-22.5699	klettur	10
 Dyngja	65.5985	-21.6480	holt	10
-Dyngja	64.2511	-20.2952	hóll	10
+Dyngja	64.2510	-20.2949	hóll	10
 Dyngja	65.3873	-20.2319	skál	10
 Dyngja	64.9002	-13.6209	graslendi	10
 Dyngjubarð	64.2620	-20.1843	graslendi	10
@@ -4435,10 +4435,10 @@ Dyngjugarður	65.5232	-22.6323	mannvirkjaleifar - hús	10
 Dyngjugil	65.3211	-20.5065	gil	10
 Dyngjuhellir	65.7809	-17.2747	hellir	10
 Dyngjuhóll	65.9723	-17.5311	hóll	10
-Dyngjuhóll	64.0702	-21.8914	hóll	10
-Dyngjuhóll	65.1517	-21.9874	hóll	10
-Dyngjuhólmadyngja	63.6673	-18.2076	bunga	10
-Dyngjuhólmi	63.6653	-18.2090	hóll	10
+Dyngjuhóll	64.0704	-21.8915	hóll	10
+Dyngjuhóll	65.1520	-21.9866	hóll	10
+Dyngjuhólmadyngja	63.6676	-18.2073	bunga	10
+Dyngjuhólmi	63.6660	-18.2091	hóll	10
 Dyngjuhólsrústir	65.1515	-21.9884	mannvirkjaleifar - annað	10
 Dyngjuholtsflöt	64.0650	-21.8932	graslendi	10
 Dyngjuhorn	64.7721	-21.6293	rani	10
@@ -4529,7 +4529,7 @@ Dyrasteinn	65.7459	-17.6345	steinn	10
 Dyratindur	65.4495	-23.1300	sker	10
 Dyratjörn	64.2412	-20.3833	tjörn	10
 Dýratorfa	63.8469	-17.9936	tunga	10
-Dýratorfuhaus	63.8476	-17.9955	hóll	10
+Dýratorfuhaus	63.8475	-17.9958	hóll	10
 Dýratorfur	64.1903	-21.7643	torfa	10
 Dyravaðsbakkalág	64.6129	-21.6519	laut	10
 Dyravaðsbakkar	64.6104	-21.6483	bakki	10
@@ -4548,7 +4548,7 @@ Dyrgja	63.9587	-20.5120	hóll	10
 Dyrgja	65.0354	-14.6215	steinn	10
 Dyrgjuhóll	64.6800	-21.5907	hóll	10
 Dýrhagalækir	65.6969	-17.6059	lækur	10
-Dýrhóll	64.5450	-21.6287	hóll	10
+Dýrhóll	64.5450	-21.6284	hóll	10
 Dýrhóll	65.8715	-23.4835	eyðibýli	10
 Dyrhólmar	65.3951	-22.6460	hólmi	10
 Dyrhólmi	64.2348	-21.1495	hólmi	10
@@ -4586,13 +4586,13 @@ Dys	65.3979	-22.7833	dys	10
 Dys	64.6264	-21.6852	dys	10
 Dys	64.1434	-20.5922	grafreitur	10
 Dys	65.4758	-23.5492	klöpp	10
-Dys (Des)	64.7795	-21.4907	hóll	10
+Dys (Des)	64.7796	-21.4904	hóll	10
 Dys (Dysin)	63.9189	-20.7697	dys	10
 Dys Lénharðs fógeta	63.9072	-21.2983	dys	10
 Dysbás	65.4148	-13.6475	vogur	10
 Dyseyri	64.6965	-20.8763	eyri	10
 Dyshóll	63.9722	-20.8330	hóll	10
-Dyshóll	65.3794	-20.9221	hóll	10
+Dyshóll	65.3793	-20.9221	hóll	10
 Dyshóll	63.9322	-21.0303	hóll	10
 Dysholt	65.4889	-20.9198	holt	10
 Dysin	64.6518	-21.4125	dys	10
@@ -4607,7 +4607,7 @@ Dysjaflói	65.7568	-16.0637	mýri	10
 Dysjagrandi	64.0801	-21.9952	landgrunn	10
 Dysjahjalli	64.4213	-14.8629	hjalli	10
 Dysjahjalli	65.3402	-15.0083	hjalli	10
-Dysjahólar	65.5254	-22.1218	hóll	10
+Dysjahólar	65.5256	-22.1220	hóll	10
 Dysjaholt	65.3766	-20.7209	holt	10
 Dysjalaut	66.1130	-19.0716	laut	10
 Dysjamelur	65.5112	-20.5945	melur	10
@@ -4616,7 +4616,7 @@ Dysjamýri	64.0839	-21.9850	mýri	10
 Dysjar	64.9548	-20.3315	dys	10
 Dysjar	65.5972	-14.4737	dys	10
 Dysjar (Hermannadysjar)	66.1132	-19.0711	hóll	10
-Dysjarhóll	65.7502	-17.9286	hóll	10
+Dysjarhóll	65.7502	-17.9291	hóll	10
 Dysjarholt	66.5290	-16.0227	holt	10
 Dysjarholt	65.4260	-14.2624	holt	10
 Dysjarholt (Dísarholt)	64.9570	-23.1521	holt	10
@@ -4624,7 +4624,7 @@ Dysjarhvammur (Dysjuhvammur)	65.5185	-13.7685	hvammur	10
 Dysjarklettur	64.2867	-15.0597	klettur	10
 Dysjarmell (Dysjarmelur)	65.7255	-14.4415	melur	10
 Dysjarmelur	65.7255	-14.4415	melur	10
-Dysjarvarp	65.0557	-13.6929	hryggur	10
+Dysjarvarp	65.0558	-13.6926	hryggur	10
 Dysjavarir	64.0804	-21.9910	naust	10
 Dysjuhvammur	65.5185	-13.7685	hvammur	10
 Dysjusteinar	64.6924	-20.8708	steinn	10
