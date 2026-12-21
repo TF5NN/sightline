@@ -170,10 +170,14 @@ function paletteFrom(element) {
  * Make an element into a look-around view.
  * @param {HTMLElement} element  an empty element; the view fills it, at 4:3
  * @param {HTMLElement} facing where "Looking NNE · 20° · 10° up" is written
- * @param {{ viewUrl?: () => string }} [options]  where the shared terrain code's view.js is
+ * @param {{ viewUrl?: () => string, initialMode?: 'shaded' | 'sat' | 'osm', onTileStatus?: (info: { mode: string, loaded: number, total: number }) => void }} [options]
  * @returns {{
  *   horizonOptions: () => Promise<object>,
- *   show: (horizon: object, marks: Mark[], yaw: number) => Promise<void>,
+ *   show: (horizon: object, marks: Mark[], yaw: number, mesh?: object | null) => Promise<boolean>,
+ *   setMode: (mode: 'shaded' | 'sat' | 'osm') => void,
+ *   getMode: () => string,
+ *   hasMesh: () => boolean,
+ *   setCamera: (next: { yaw?: number, pitch?: number, field?: number }) => void,
  *   refresh: () => void,
  * }}
  */
@@ -181,12 +185,15 @@ export function createLookAround(element, facing, options = {}) {
   let camera = { yaw: 0, pitch: 12, field: FIELD };
   let horizon = null;
   let marks = [];
+  let meshData = null;
+  let mode = options.initialMode ?? 'shaded'; // 'shaded' | 'sat' | 'osm'
   let drag = null; // one finger (or the mouse) down: turning
   let pinch = null; // two fingers down: zooming
   const pointers = new Map(); // pointerId -> where it is
   const ns = 'http://www.w3.org/2000/svg';
   const back = document.createElementNS(ns, 'svg');
   const front = document.createElementNS(ns, 'svg');
+  const meshCanvas = document.createElement('canvas');
   const canvas = document.createElement('canvas');
   for (const svg of [back, front]) {
     svg.setAttribute('viewBox', `0 0 ${WIDTH} ${HEIGHT}`);
@@ -194,14 +201,20 @@ export function createLookAround(element, facing, options = {}) {
   }
   back.classList.add('look-back');
   front.classList.add('look-front');
+  meshCanvas.classList.add('look-mesh');
+  meshCanvas.hidden = true;
   canvas.classList.add('look-terrain');
   canvas.hidden = true;
-  element.replaceChildren(back, canvas, front);
+  element.replaceChildren(back, meshCanvas, canvas, front);
 
-  // The shared drawing code, loaded on first use: null when it cannot be had, and then the old drawing.
+  // The shared drawing code (view.js from TF5NN/terrain), loaded on first use.
   let shared = null; // Promise<{ module, settings } | null>
-  let terrainView = null; // view.js's view, once made
-  let drawn = 'flat'; // how the terrain is drawn: 'terrain' (view.js on the canvas) or 'flat' (one shape in the svg)
+  let terrainView = null; // view.js's classic view, fallback when mesh isn't available
+  let meshView = null; // view.js's 3D polar mesh WebGL view, once made
+  let meshFailed = false;
+  let drawn = 'flat'; // 'mesh' | 'terrain' | 'flat'
+  const isDark = () => document.documentElement.dataset.theme === 'dark';
+
   function loadShared() {
     if (!shared && options.viewUrl) {
       const attempt = import(/* @vite-ignore */ options.viewUrl())
@@ -216,19 +229,41 @@ export function createLookAround(element, facing, options = {}) {
     return shared ?? Promise.resolve(null);
   }
 
-  /** Draw the marks (and, without view.js, the flat terrain) for the camera as it is. */
+  function ensureMeshView(module) {
+    if (meshView || meshFailed || typeof module?.createMeshView !== 'function') return meshView;
+    try {
+      meshView = module.createMeshView(meshCanvas, {
+        mode,
+        palette: paletteFrom(element),
+        dark: isDark(),
+        onDraw: drawMarks,
+        onTileStatus: options.onTileStatus,
+      });
+      if (!meshView) meshFailed = true;
+    } catch (error) {
+      console.warn('Could not start 3D terrain mesh WebGL renderer; falling back to classic view', error);
+      meshFailed = true;
+    }
+    return meshView;
+  }
+
+  /** Draw the marks (and, without a WebGL view, the flat terrain) for the camera as it is. */
   function drawMarks() {
     if (!horizon) return;
-    const parts = layers(camera, horizon, marks, { ground: drawn !== 'terrain' });
+    const parts = layers(camera, horizon, marks, { ground: drawn === 'flat' });
     back.innerHTML = parts.back;
     front.innerHTML = parts.front;
     facing.textContent = facingWords(camera);
     element.setAttribute('aria-label', t('look.aria', { direction: t(`compass.${compass(camera.yaw)}`), pitch: Math.round(camera.pitch) }));
   }
   function draw() {
-    // With view.js the marks are drawn when it draws the terrain, in the same frame, so the two never part.
-    if (drawn === 'terrain') terrainView.setCamera({ yaw: camera.yaw, pitch: camera.pitch, fieldDegrees: camera.field });
-    else drawMarks();
+    if (drawn === 'mesh' && meshView) {
+      meshView.setCamera({ yaw: camera.yaw, pitch: camera.pitch, fieldDegrees: camera.field });
+    } else if (drawn === 'terrain' && terrainView) {
+      terrainView.setCamera({ yaw: camera.yaw, pitch: camera.pitch, fieldDegrees: camera.field });
+    } else {
+      drawMarks();
+    }
   }
   const move = (yaw, pitch) => {
     camera = { ...camera, yaw: turn(yaw), pitch: pitchWithin(pitch) };
@@ -307,8 +342,34 @@ export function createLookAround(element, facing, options = {}) {
   });
   // The terrain's colours follow the light and dark theme.
   document.addEventListener('themechange', () => {
-    if (terrainView) terrainView.setSettings({ palette: paletteFrom(element) });
+    const pal = paletteFrom(element);
+    if (terrainView) terrainView.setSettings({ palette: pal });
+    if (meshView) meshView.setTheme({ palette: pal, dark: isDark() });
   });
+
+  function applyRendererVisibility(hasClassic) {
+    const useMesh = Boolean(meshData && meshView);
+    if (useMesh) {
+      drawn = 'mesh';
+      meshCanvas.hidden = false;
+      canvas.hidden = true;
+      meshView.setTheme({ palette: paletteFrom(element), dark: isDark() });
+      meshView.setMode(mode);
+      meshView.setCamera({ yaw: camera.yaw, pitch: camera.pitch, fieldDegrees: camera.field });
+    } else if (hasClassic) {
+      drawn = 'terrain';
+      meshCanvas.hidden = true;
+      canvas.hidden = false;
+      terrainView?.setCamera({ yaw: camera.yaw, pitch: camera.pitch, fieldDegrees: camera.field });
+    } else {
+      drawn = 'flat';
+      meshCanvas.hidden = true;
+      canvas.hidden = true;
+    }
+    drawMarks();
+  }
+
+  let classicReady = false;
 
   return {
     /** The options for the terrain's horizon() that the drawing needs: with depth when view.js is there. */
@@ -316,23 +377,41 @@ export function createLookAround(element, facing, options = {}) {
       const s = await loadShared();
       return s ? s.module.horizonOptions(s.settings) : { closeDetail: true };
     },
+    getMode: () => mode,
+    hasMesh: () => drawn === 'mesh',
+    setMode(nextMode) {
+      mode = nextMode;
+      if (horizon) applyRendererVisibility(classicReady);
+    },
+    setCamera(next) {
+      camera = {
+        yaw: next.yaw !== undefined ? turn(next.yaw) : camera.yaw,
+        pitch: next.pitch !== undefined ? pitchWithin(next.pitch) : camera.pitch,
+        field: next.field !== undefined ? fieldWithin(next.field) : camera.field,
+      };
+      draw();
+    },
     /** Draw it again as it is, in the page's language (after the EN / IS switch). */
     refresh: drawMarks,
-    async show(newHorizon, newMarks, yaw) {
+    async show(newHorizon, newMarks, yaw, newMesh = null) {
       horizon = newHorizon;
       marks = newMarks;
+      meshData = newMesh;
       const s = await loadShared();
-      drawn = s && horizon.depth ? 'terrain' : 'flat';
-      canvas.hidden = drawn !== 'terrain';
-      if (drawn === 'terrain') {
+      const mv = meshData && s ? ensureMeshView(s.module) : null;
+      classicReady = Boolean(!mv && s && horizon.depth);
+      if (mv) {
+        mv.setTheme({ palette: paletteFrom(element), dark: isDark() });
+        mv.setMesh(meshData);
+      } else if (classicReady) {
         const settings = { ...s.settings, palette: paletteFrom(element) };
         terrainView ??= s.module.createView(canvas, { settings, camera: { yaw, pitch: 12, fieldDegrees: FIELD }, onDraw: drawMarks });
         terrainView.setSettings({ palette: settings.palette });
         terrainView.setScene(s.module.buildScene(horizon, settings));
       }
-      camera = { ...camera, field: FIELD }; // each look starts unzoomed
-      move(yaw, 12);
-      drawMarks();
+      camera = { yaw: turn(yaw), pitch: 12, field: FIELD }; // each look starts unzoomed
+      applyRendererVisibility(classicReady);
+      return drawn === 'mesh';
     },
   };
 }

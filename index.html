@@ -249,9 +249,19 @@
 
     <dialog id="look-dialog" aria-labelledby="look-title">
       <button id="look-close" class="dialog-close" type="button" aria-label="Close look around" data-i18n-attr="aria-label:look.close">×</button>
-      <h2 id="look-title" data-i18n="look.title">Look around from A</h2>
+      <div class="look-head">
+        <h2 id="look-title" data-i18n="look.title">Look around from A</h2>
+        <div id="look-styles" class="look-styles" role="group" aria-label="Terrain look" data-i18n-attr="aria-label:look.style.label" hidden>
+          <button type="button" data-look-style="shaded" data-i18n="look.style.shaded" aria-pressed="true">Shaded 3D</button>
+          <button type="button" data-look-style="sat" data-i18n="look.style.sat">Satellite</button>
+          <button type="button" data-look-style="osm" data-i18n="look.style.osm">OSM</button>
+        </div>
+      </div>
       <div id="look-view" class="look-view" role="img" tabindex="0"></div>
-      <p id="look-facing" class="look-facing"></p>
+      <div class="look-meta">
+        <p id="look-facing" class="look-facing"></p>
+        <p id="look-credit" class="look-credit"></p>
+      </div>
       <p class="look-note">
         <span data-i18n="look.note1">Drag to look around, pinch to zoom. This is the terrain's skyline from point A at its antenna height, drawn from coarse
         terrain data (Iceland only). Stations on the layers that are showing, and point B, stand where they are:
