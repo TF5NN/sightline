@@ -168,6 +168,7 @@ export function parseShard(text) {
     const lat = Number(parts[1]);
     const lon = Number(parts[2]);
     if (!name || !Number.isFinite(lat) || !Number.isFinite(lon)) continue;
+    const eleRaw = parts[5] ? Number(parts[5]) : NaN;
     entries.push({
       name,
       folded: foldPlace(name),
@@ -175,6 +176,7 @@ export function parseShard(text) {
       lon,
       kind: parts[3] ?? '',
       scale: Number(parts[4]) || 10,
+      ele: Number.isFinite(eleRaw) ? eleRaw : null,
     });
   }
   return entries;
@@ -193,18 +195,20 @@ export function relativeWhere(ref, point) {
 }
 
 /**
- * Search loaded place entries and local stations for `query`.
- * Ranks exact > prefix > word-prefix > substring, then prominence and closeness to `center`.
+ * Search loaded place entries, optional OSM peak/settlement entries, and local stations for `query`.
+ * When an IS 50V place matches an OSM node of the same name within 2 km, snaps to the OSM coordinate
+ * (so pins land directly on the OSM map label/peak icon) and attaches OSM elevation if present.
  *
  * @param {{
  *   query: string,
  *   entries?: ReturnType<typeof parseShard>,
+ *   osmEntries?: ReturnType<typeof parseShard>,
  *   stations?: any[],
  *   center?: { lat: number, lon: number } | null,
  *   limit?: number,
  * }} options
  */
-export function searchPlaces({ query, entries = [], stations = [], center = null, limit = 8 }) {
+export function searchPlaces({ query, entries = [], osmEntries = [], stations = [], center = null, limit = 8 }) {
   const direct = parseDirectLocation(query);
   if (direct) return [direct];
 
@@ -247,24 +251,76 @@ export function searchPlaces({ query, entries = [], stations = [], center = null
       lon: s.lon,
       kind: 'station',
       scale: 1200,
+      ele: null,
       source: /** @type {'station'} */ ('station'),
       station: s,
       rank: best.rank,
     });
   }
 
+  // Index matching OSM nodes by folded name so IS 50V results snap cleanly to OSM map markers.
+  const osmByFolded = new Map();
+  const osmMatched = [];
+  for (let i = 0; i < osmEntries.length; i++) {
+    const o = osmEntries[i];
+    const s = scoreItem(o.folded, o.name.length, o.scale, o.lat, o.lon);
+    if (!s) continue;
+    const rec = { entry: o, score: s, used: false };
+    osmMatched.push(rec);
+    if (!osmByFolded.has(o.folded)) osmByFolded.set(o.folded, []);
+    osmByFolded.get(o.folded).push(rec);
+  }
+
   for (let i = 0; i < entries.length; i++) {
     const e = entries[i];
     const s = scoreItem(e.folded, e.name.length, e.scale, e.lat, e.lon);
     if (!s) continue;
+    let lat = e.lat;
+    let lon = e.lon;
+    let ele = e.ele ?? null;
+    const candidates = osmByFolded.get(e.folded);
+    if (candidates) {
+      let bestOsm = null;
+      let bestDist = 2000; // snap when OSM node with same name is within 2 km
+      for (const rec of candidates) {
+        const d = haversineDistance(e, rec.entry);
+        if (d < bestDist) {
+          bestDist = d;
+          bestOsm = rec;
+        }
+      }
+      if (bestOsm) {
+        lat = bestOsm.entry.lat;
+        lon = bestOsm.entry.lon;
+        ele = bestOsm.entry.ele;
+        bestOsm.used = true;
+      }
+    }
     matches.push({
       name: e.name,
-      lat: e.lat,
-      lon: e.lon,
+      lat,
+      lon,
       kind: e.kind,
       scale: e.scale,
+      ele,
       source: /** @type {'place'} */ ('place'),
       rank: s.rank,
+    });
+  }
+
+  // Include any matching OSM peaks/settlements that had no IS 50V twin nearby.
+  for (const rec of osmMatched) {
+    if (rec.used) continue;
+    const o = rec.entry;
+    matches.push({
+      name: o.name,
+      lat: o.lat,
+      lon: o.lon,
+      kind: o.kind,
+      scale: o.scale,
+      ele: o.ele,
+      source: /** @type {'place'} */ ('place'),
+      rank: rec.score.rank,
     });
   }
 
@@ -273,10 +329,10 @@ export function searchPlaces({ query, entries = [], stations = [], center = null
 }
 
 /**
- * Lazy loader for first-letter shards under `baseUrl` (default `data/places/`).
+ * Lazy loader for first-letter shards under `baseUrl` (default `data/places/`) plus `osm.tsv`.
  * @param {{ baseUrl?: string, fetchImpl?: typeof fetch, version?: string }} [options]
  */
-export function createPlaceSearcher({ baseUrl = 'data/places/', fetchImpl = globalThis.fetch, version = '2' } = {}) {
+export function createPlaceSearcher({ baseUrl = 'data/places/', fetchImpl = globalThis.fetch, version = '3' } = {}) {
   const shards = new Map(); // key -> Promise<entries>
   const suffix = version ? `?v=${version}` : '';
 
@@ -298,7 +354,7 @@ export function createPlaceSearcher({ baseUrl = 'data/places/', fetchImpl = glob
   }
 
   /**
-   * Search stations + the relevant first-letter shard for `query`.
+   * Search stations + the relevant first-letter IS 50V shard + OSM peak/settlement overlay.
    * @param {{ query: string, stations?: any[], center?: { lat: number, lon: number } | null, limit?: number }} options
    */
   async function search({ query, stations = [], center = null, limit = 8 }) {
@@ -306,8 +362,11 @@ export function createPlaceSearcher({ baseUrl = 'data/places/', fetchImpl = glob
     if (direct) return [direct];
     const q = foldPlace(query);
     if (q.length < 2) return [];
-    const entries = await loadShard(shardKey(q));
-    return searchPlaces({ query, entries, stations, center, limit });
+    const [entries, osmEntries] = await Promise.all([
+      loadShard(shardKey(q)),
+      loadShard('osm').catch(() => []),
+    ]);
+    return searchPlaces({ query, entries, osmEntries, stations, center, limit });
   }
 
   return { search, loadShard };
