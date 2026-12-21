@@ -147,24 +147,35 @@ export async function runCoverageSweep({
     const { from, to, startIdx, endIdx } = ringSlices[ri];
     if (startIdx >= endIdx) continue;
 
-    // Active rays that can still reach past `from`.
+    // Active rays that can still reach past `from`, and the farthest distance any active ray needs.
     const active = [];
+    let ringMaxReach = from;
     for (let r = 0; r < numRays; r++) {
-      if (rayLimit[r] > from) active.push(r);
+      if (rayLimit[r] > from) {
+        active.push(r);
+        if (rayLimit[r] > ringMaxReach) ringMaxReach = rayLimit[r];
+      }
     }
     if (active.length === 0) break;
+
+    let effectiveEnd = endIdx;
+    if (from >= 45000 && ringMaxReach < to) {
+      effectiveEnd = startIdx;
+      while (effectiveEnd < endIdx && distances[effectiveEnd] <= ringMaxReach) effectiveEnd += 1;
+      if (effectiveEnd <= startIdx) break;
+    }
 
     // Within ring 0 (0..5 km), split into close-in detail (<= 500 m) and near (500 m..5 km).
     // From 5..45 km use fine (100 m tiles); beyond 45 km use blended medium (1 km, already in RAM).
     const subBands =
       from === 0
         ? [
-            { layer: 'detail', s: startIdx, e: Math.min(detailEnd, endIdx) },
-            { layer: 'near', s: Math.min(detailEnd, endIdx), e: endIdx },
+            { layer: 'detail', s: startIdx, e: Math.min(detailEnd, effectiveEnd) },
+            { layer: 'near', s: Math.min(detailEnd, effectiveEnd), e: effectiveEnd },
           ]
         : from >= 45000
-          ? [{ layer: 'medium', s: startIdx, e: endIdx }]
-          : [{ layer: 'fine', s: startIdx, e: endIdx }];
+          ? [{ layer: 'medium', s: startIdx, e: effectiveEnd }]
+          : [{ layer: 'fine', s: startIdx, e: effectiveEnd }];
 
     for (const band of subBands) {
       const count = band.e - band.s;

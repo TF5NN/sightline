@@ -16,7 +16,7 @@ const DEG = Math.PI / 180;
 const RAD_TO_DEG = 180 / Math.PI;
 
 export const MIN_COVERAGE_RADIUS = 5000;
-export const MAX_COVERAGE_RADIUS = 100000;
+export const MAX_COVERAGE_RADIUS = 350000;
 export const DEFAULT_RAYS = 720; // 0.5 degree azimuth spacing
 
 /**
@@ -76,7 +76,8 @@ export function buildDistances(radiusMetres) {
     [550, 5000, 50],
     [5100, 20000, 125],
     [20250, 45000, 250],
-    [45500, MAX_COVERAGE_RADIUS, 500],
+    [45500, 100000, 500],
+    [101000, MAX_COVERAGE_RADIUS, 1000],
   ];
   for (const [start, end, step] of zones) {
     const limit = Math.min(end, radiusMetres);
@@ -85,6 +86,31 @@ export function buildDistances(radiusMetres) {
   }
   if (ds.length === 0 || ds[ds.length - 1] < radiusMetres) ds.push(radiusMetres);
   return Float32Array.from(ds);
+}
+
+/**
+ * Farthest distance (metres) across all rays where margin (budget - pathLoss) >= 0 dB.
+ * Returns 0 when no sample clears the link budget.
+ *
+ * @param {{ distances: Float32Array, pathLoss: Float32Array, numRays: number, budget: number }} options
+ * @returns {number}
+ */
+export function reachedRadius({ distances, pathLoss, numRays, budget }) {
+  if (!Number.isFinite(budget) || numRays <= 0 || distances.length === 0) return 0;
+  const nSteps = distances.length;
+  let maxIdx = -1;
+  for (let r = 0; r < numRays; r++) {
+    const base = r * nSteps;
+    // Walk inward from the farthest step down to current best index.
+    for (let i = nSteps - 1; i > maxIdx; i--) {
+      if (budget - pathLoss[base + i] >= 0) {
+        maxIdx = i;
+        break;
+      }
+    }
+    if (maxIdx === nSteps - 1) break;
+  }
+  return maxIdx >= 0 ? distances[maxIdx] : 0;
 }
 
 /**
@@ -390,8 +416,9 @@ export function rasterizeCoverage({
   const nSteps = distances.length;
   const maxD = distances[nSteps - 1];
   // Build a small lookup table from distance -> step index for O(1) radial lookup.
-  const LUT_STEP = 25;
-  const lutLen = Math.ceil(maxD / LUT_STEP) + 2;
+  const LUT_STEP = radiusMetres > 120000 ? 100 : 25;
+  const lutLimit = Math.min(maxD, radiusMetres);
+  const lutLen = Math.ceil(lutLimit / LUT_STEP) + 2;
   const lutIdx = new Uint16Array(lutLen);
   let cur = 0;
   for (let k = 0; k < lutLen; k++) {

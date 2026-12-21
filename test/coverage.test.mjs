@@ -9,6 +9,7 @@ import {
   farthestReachable,
   linkBudget,
   rasterizeCoverage,
+  reachedRadius,
   sweepRay,
 } from '../js/coverage-math.js';
 import { STANDARD_K, bullingtonLoss, earthBulge, freeSpaceLoss, linkEstimate } from '../js/radio.js';
@@ -36,7 +37,7 @@ test('linkBudget and autoRadius match radio.js and clamp sensibly', () => {
   const { budget, oneWay } = linkBudget(radio2m);
   near(budget, 149.99, 0.02);
   assert.equal(oneWay, null);
-  assert.equal(autoRadius(radio2m), 100000); // free-space range > 100 km -> clamped
+  assert.equal(autoRadius(radio2m), 350000); // free-space range > 350 km -> clamped to 350 km
 
   // Weak 5 GHz link runs out of free-space budget around ~20 km -> auto radius shrinks
   const wifi = {
@@ -222,4 +223,20 @@ test('sweepRay matches linkEstimate free-space + Bullington on flat sea', () => 
   near(pathLoss[distances.length - 1], expected, 0.05, '20 km flat sea');
   const b = coverageBounds(64.15, -21.94, 20000);
   assert.ok(b.east - b.west > b.north - b.south, 'high latitude bounds are wider in longitude degrees');
+});
+
+test('reachedRadius finds farthest positive-margin distance for tight canvas fitting', () => {
+  const distances = buildDistances(350000);
+  assert.equal(distances[distances.length - 1], 350000);
+  const numRays = 4;
+  const n = distances.length;
+  const pathLoss = new Float32Array(numRays * n).fill(200);
+  // Ray 2 stays under budget (150 dB) out to ~42 km, others die by 10 km.
+  for (let i = 0; i < n; i++) {
+    if (distances[i] <= 10000) pathLoss[0 * n + i] = 140;
+    if (distances[i] <= 42000) pathLoss[2 * n + i] = 148;
+  }
+  const reached = reachedRadius({ distances, pathLoss, numRays, budget: 150 });
+  assert.ok(reached >= 41750 && reached <= 42000, `expected ~42 km, got ${reached}`);
+  assert.equal(reachedRadius({ distances, pathLoss, numRays, budget: 100 }), 0);
 });
