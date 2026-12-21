@@ -1,12 +1,14 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
+  STANDARD_K,
   STATUS_BLOCKED,
   STATUS_CLEAR,
   STATUS_GRAZING,
   analysePath,
   bullingtonLoss,
   dbmToWatts,
+  deltaBullingtonLoss,
   detailStretches,
   diffractionLoss,
   diffractionParameter,
@@ -17,6 +19,8 @@ import {
   linkEstimate,
   loraSensitivity,
   mergeStretches,
+  smoothBullingtonLoss,
+  sphericalEarthLoss,
   subtractStretches,
   verdictFor,
   wattsToDbm,
@@ -350,4 +354,62 @@ test('two receive-only ends do not produce NaN', () => {
   });
   assert.equal(link.margin, -Infinity);
   assert.equal(link.verdict.key, 'unlikely');
+});
+
+test('ITU-R P.1812-6 smoothBullingtonLoss matches bullingtonLoss on curved sea (O(1) Attachment 4)', () => {
+  const apKm = (STANDARD_K * 6371008.8) / 1000;
+  for (const [dKm, hA, hB] of [
+    [20, 50, 10],
+    [130, 515, 1.5],
+    [220, 515, 1.5],
+  ]) {
+    const { distances, ground } = flatPath(dKm * 1000, 500, 0);
+    const path = analysePath({ distances, ground, heightA: hA, heightB: hB, freqMHz: 145.5, k: STANDARD_K });
+    const numeric = bullingtonLoss({ distances, terrain: path.terrain, tipA: path.tipA, tipB: path.tipB, freqMHz: 145.5 }).total;
+    const closed = smoothBullingtonLoss(dKm, hA, hB, apKm, 0.1455);
+    near(closed, numeric, 0.1, `${dKm} km`);
+  }
+});
+
+test('ITU-R P.1812-6 Delta-Bullington adds linear spherical-Earth loss beyond the sea horizon', () => {
+  const apKm = (STANDARD_K * 6371008.8) / 1000;
+  const { distances, ground } = flatPath(220000, 1000, 0);
+  const path = analysePath({ distances, ground, heightA: 515, heightB: 1.5, freqMHz: 145.5, k: STANDARD_K });
+  const db = deltaBullingtonLoss({ distances, ground, terrain: path.terrain, heightA: 515, heightB: 1.5, freqMHz: 145.5, k: STANDARD_K });
+  near(db.total, sphericalEarthLoss(220, 515, 1.5, apKm, 0.1455, 1), 0.15);
+  assert.ok(db.delta > 35, `expected >35 dB spherical-Earth excess at 220 km sea, got ${db.delta}`);
+  const link = linkEstimate({
+    distances,
+    ground,
+    radio: { freqMHz: 145.5, powerW: 50, gainA: 6, gainB: 6, cableA: 0, cableB: 0, heightA: 515, heightB: 1.5, sensitivity: -119, k: STANDARD_K },
+  });
+  assert.ok(link.margin < -15, `220 km over ocean should be unlikely, got ${link.margin} dB`);
+});
+
+test('ITU-R P.1812-6 Delta-Bullington preserves Check 1 (143 km Blafjoll over 635 m mountain)', () => {
+  const total = 142550;
+  const n = 2851;
+  const distances = Float64Array.from({ length: n + 1 }, (_, i) => (total * i) / n);
+  const ground = new Float32Array(n + 1).fill(50);
+  ground[0] = 650;
+  ground[n] = 190;
+  const peak = Math.round((106120 / total) * n);
+  const lineAtPeak = 650 + ((190 - 650) * distances[peak]) / total;
+  const bulgeAtPeak = earthBulge(distances[peak], total - distances[peak], STANDARD_K);
+  const peakH = lineAtPeak + 635 - bulgeAtPeak;
+  for (let i = Math.max(1, peak - 100); i <= Math.min(n - 1, peak + 100); i++) {
+    ground[i] = 50 + (peakH - 50) * (1 - Math.abs(i - peak) / 100);
+  }
+  const duck = linkEstimate({
+    distances,
+    ground,
+    radio: { freqMHz: 145.5, powerA: 5, powerB: 25, gainA: -3, gainB: 6, cableA: 0, cableB: 1.5, heightA: 1.5, heightB: 10, sensA: -119, sensB: -119, k: STANDARD_K },
+  });
+  const yagi = linkEstimate({
+    distances,
+    ground,
+    radio: { freqMHz: 145.5, powerA: 5, powerB: 25, gainA: 6.5, gainB: 6, cableA: 0, cableB: 1.5, heightA: 1.5, heightB: 10, sensA: -119, sensB: -119, k: STANDARD_K },
+  });
+  assert.equal(duck.verdict.key, 'marginal', `rubber duck should be marginal, got ${duck.margin} dB`);
+  assert.equal(yagi.verdict.key, 'good', `3-el yagi should be good, got ${yagi.margin} dB`);
 });

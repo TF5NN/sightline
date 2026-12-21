@@ -255,6 +255,221 @@ export function bullingtonLoss({ distances, terrain, tipA, tipB, freqMHz }) {
   return { knifeEdge, allowance, total: knifeEdge + allowance, distance: where };
 }
 
+/**
+ * Smooth-Earth surface heights (hstd, hsrd in metres AMSL) and effective antenna
+ * heights (hte, hre in metres above the smooth surface) per ITU-R P.1812-6 Eqs. (85)-(91).
+ */
+export function smoothEarthHeights(distances, ground, heightA, heightB) {
+  const n = distances.length;
+  const last = n - 1;
+  const dtot = distances[last] / 1000; // km
+  const g0 = Number.isFinite(ground[0]) ? ground[0] : 0;
+  const gn = Number.isFinite(ground[last]) ? ground[last] : 0;
+  if (n < 3 || !(dtot > 0)) {
+    return { hstd: g0, hsrd: gn, hte: Math.max(1, heightA), hre: Math.max(1, heightB) };
+  }
+  const hts = g0 + heightA;
+  const hrs = gn + heightB;
+
+  let v1 = 0;
+  let v2 = 0;
+  let prevD = distances[0] / 1000;
+  let prevH = g0;
+  for (let i = 1; i < n; i++) {
+    const h1 = ground[i];
+    if (!Number.isFinite(h1)) continue;
+    const d1 = distances[i] / 1000;
+    const dd = d1 - prevD;
+    v1 += dd * (h1 + prevH);
+    v2 += dd * (h1 * (2 * d1 + prevD) + prevH * (d1 + 2 * prevD));
+    prevD = d1;
+    prevH = h1;
+  }
+  const hst = (2 * v1 * dtot - v2) / (dtot * dtot);
+  const hsr = (v2 - v1 * dtot) / (dtot * dtot);
+
+  let hobs = -Infinity;
+  let alphaObt = -Infinity;
+  let alphaObr = -Infinity;
+  for (let i = 1; i < last; i++) {
+    const h = ground[i];
+    if (!Number.isFinite(h)) continue;
+    const dKm = distances[i] / 1000;
+    const rem = dtot - dKm;
+    if (!(dKm > 0) || !(rem > 0)) continue;
+    const hh = h - (hts * rem + hrs * dKm) / dtot;
+    if (hh > hobs) hobs = hh;
+    const at = hh / dKm;
+    const ar = hh / rem;
+    if (at > alphaObt) alphaObt = at;
+    if (ar > alphaObr) alphaObr = ar;
+  }
+
+  let hstp = hst;
+  let hsrp = hsr;
+  if (hobs > 0 && alphaObt + alphaObr > 0) {
+    const gt = alphaObt / (alphaObt + alphaObr);
+    const gr = alphaObr / (alphaObt + alphaObr);
+    hstp = hst - hobs * gt;
+    hsrp = hsr - hobs * gr;
+  }
+
+  const hstd = hstp >= g0 ? g0 : hstp;
+  const hsrd = hsrp > gn ? gn : hsrp;
+  return {
+    hstd,
+    hsrd,
+    hte: Math.max(1, hts - hstd),
+    hre: Math.max(1, hrs - hsrd),
+  };
+}
+
+/** First-term spherical-Earth diffraction loss (dB) per ITU-R P.1812-6 Eqs. (29)-(36), vertical polarisation. */
+function sphericalEarthFirstTermInner(epsr, sigma, dKm, hte, hre, adftKm, fGHz) {
+  const sTerm = (18 * sigma) / fGHz;
+  const K0 = 0.036 * Math.pow(adftKm * fGHz, -1 / 3) * Math.pow((epsr - 1) ** 2 + sTerm * sTerm, -0.25);
+  const K = K0 * Math.sqrt(epsr * epsr + sTerm * sTerm);
+  const K2 = K * K;
+  const beta = (1 + 1.6 * K2 + 0.67 * K2 * K2) / (1 + 4.5 * K2 + 1.53 * K2 * K2);
+  const X = 21.88 * beta * Math.pow(fGHz / (adftKm * adftKm), 1 / 3) * dKm;
+  const yScale = 0.9575 * beta * Math.pow((fGHz * fGHz) / adftKm, 1 / 3);
+  const Yt = yScale * hte;
+  const Yr = yScale * hre;
+  const Fx = X >= 1.6 ? 11 + 10 * Math.log10(X) - 17.6 * X : -20 * Math.log10(X) - 5.6488 * Math.pow(X, 1.425);
+  const floor = 2 + 20 * Math.log10(K);
+  const gy = (Y) => {
+    const B = beta * Y;
+    const raw = B > 2 ? 17.6 * Math.sqrt(B - 1.1) - 5 * Math.log10(B - 1.1) - 8 : 20 * Math.log10(B + 0.1 * B * B * B);
+    return Math.max(raw, floor);
+  };
+  return -(Fx + gy(Yt) + gy(Yr));
+}
+
+function sphericalEarthFirstTerm(dKm, hte, hre, adftKm, fGHz, omega) {
+  const land = sphericalEarthFirstTermInner(22, 0.003, dKm, hte, hre, adftKm, fGHz);
+  if (omega <= 0) return land;
+  const sea = sphericalEarthFirstTermInner(80, 5.0, dKm, hte, hre, adftKm, fGHz);
+  return omega >= 1 ? sea : omega * sea + (1 - omega) * land;
+}
+
+/**
+ * Smooth spherical-Earth diffraction loss L_dsph (dB) per ITU-R P.1812-6 Eqs. (22)-(27).
+ * @param {number} dKm path length in km
+ * @param {number} hte effective transmitter height in m
+ * @param {number} hre effective receiver height in m
+ * @param {number} apKm effective Earth radius in km
+ * @param {number} fGHz frequency in GHz
+ * @param {number} [omega] fraction of path over sea [0..1]
+ */
+export function sphericalEarthLoss(dKm, hte, hre, apKm, fGHz, omega = 0) {
+  if (!(dKm > 0) || !(apKm > 0) || apKm > 1e6 || !(fGHz > 0)) return 0;
+  const h1 = Math.max(0.1, hte);
+  const h2 = Math.max(0.1, hre);
+  const dlos = Math.sqrt(2 * apKm) * (Math.sqrt(0.001 * h1) + Math.sqrt(0.001 * h2));
+  if (dKm >= dlos) return Math.max(0, sphericalEarthFirstTerm(dKm, h1, h2, apKm, fGHz, omega));
+
+  const m = (250 * dKm * dKm) / (apKm * (h1 + h2));
+  if (!(m > 1e-7)) return 0;
+  const c = (h1 - h2) / (h1 + h2);
+  const arg = Math.max(-1, Math.min(1, ((3 * c) / 2) * Math.sqrt((3 * m) / (m + 1) ** 3)));
+  const b = 2 * Math.sqrt((m + 1) / (3 * m)) * Math.cos(Math.PI / 3 + Math.acos(arg) / 3);
+  const dse1 = (dKm / 2) * (1 + b);
+  const dse2 = dKm - dse1;
+  const hse = ((h1 - (500 * dse1 * dse1) / apKm) * dse2 + (h2 - (500 * dse2 * dse2) / apKm) * dse1) / dKm;
+  const lam = 0.2998 / fGHz;
+  const hreq = 17.456 * Math.sqrt((dse1 * dse2 * lam) / dKm);
+  if (hse > hreq) return 0;
+
+  const aem = 500 * (dKm / (Math.sqrt(h1) + Math.sqrt(h2))) ** 2;
+  const ldft = Math.max(0, sphericalEarthFirstTerm(dKm, h1, h2, aem, fGHz, omega));
+  return Math.max(0, (1 - hse / hreq) * ldft);
+}
+
+/**
+ * Closed-form smooth-Earth Bullington loss L_bulls (dB) per ITU-R P.1812-6 Attachment 4 Eqs. (105)-(112).
+ * O(1) counterpart to bullingtonLoss() on a flat zero-height profile with Earth curvature apKm.
+ */
+export function smoothBullingtonLoss(dKm, hte, hre, apKm, fGHz) {
+  if (!(dKm > 0) || !(apKm > 0) || apKm > 1e6 || !(fGHz > 0)) return 0;
+  const h1 = Math.max(0.1, hte);
+  const h2 = Math.max(0.1, hre);
+  const lam = 0.2998 / fGHz;
+  const dlos = Math.sqrt(2 * apKm) * (Math.sqrt(0.001 * h1) + Math.sqrt(0.001 * h2));
+
+  let lus = 0;
+  if (dKm < dlos) {
+    const m = (250 * dKm * dKm) / (apKm * (h1 + h2));
+    if (!(m > 1e-7)) return 0;
+    const c = (h1 - h2) / (h1 + h2);
+    const arg = Math.max(-1, Math.min(1, ((3 * c) / 2) * Math.sqrt((3 * m) / (m + 1) ** 3)));
+    const b = 2 * Math.sqrt((m + 1) / (3 * m)) * Math.cos(Math.PI / 3 + Math.acos(arg) / 3);
+    const dse1 = (dKm / 2) * (1 + b);
+    const dse2 = dKm - dse1;
+    const hse = ((h1 - (500 * dse1 * dse1) / apKm) * dse2 + (h2 - (500 * dse2 * dse2) / apKm) * dse1) / dKm;
+    const numax = -hse * Math.sqrt((0.002 * dKm) / (lam * dse1 * dse2));
+    lus = knifeEdgeLoss(numax);
+  } else {
+    const ce = 1 / apKm;
+    const stm = 500 * ce * dKm - 2 * Math.sqrt(500 * ce * h1);
+    const srm = 500 * ce * dKm - 2 * Math.sqrt(500 * ce * h2);
+    const ds = (h2 - h1 + srm * dKm) / (stm + srm);
+    const rem = dKm - ds;
+    if (ds > 0 && rem > 0) {
+      const nus = (h1 + stm * ds - (h1 * rem + h2 * ds) / dKm) * Math.sqrt((0.002 * dKm) / (lam * ds * rem));
+      lus = knifeEdgeLoss(nus);
+    }
+  }
+  if (lus <= 0) return 0;
+  return lus + (1 - Math.exp(-lus / 6)) * (10 + 0.02 * dKm);
+}
+
+/**
+ * Complete ITU-R P.1812-6 Delta-Bullington diffraction loss:
+ *   L_d = L_bullington_actual + max(L_spherical_earth - L_bullington_smooth, 0)
+ *
+ * Preserves isolated mountain-ridge diffraction while adding linear smooth spherical-Earth
+ * diffraction beyond the radio horizon over open sea and broad highland terrain.
+ */
+export function deltaBullingtonLoss({ distances, ground, terrain, heightA, heightB, freqMHz, k = STANDARD_K, bullington }) {
+  const n = distances.length;
+  const last = n - 1;
+  const g0 = Number.isFinite(ground[0]) ? ground[0] : 0;
+  const gn = Number.isFinite(ground[last]) ? ground[last] : 0;
+  const bull =
+    bullington ??
+    bullingtonLoss({ distances, terrain, tipA: g0 + heightA, tipB: gn + heightB, freqMHz });
+
+  const dKm = distances[last] / 1000;
+  const apKm = (k * MEAN_EARTH_RADIUS) / 1000;
+  const fGHz = freqMHz / 1000;
+  if (!(dKm > 0) || !(apKm > 0) || apKm > 1e6 || n < 3) {
+    return { bullington: bull, sphericalEarth: 0, smoothBullington: 0, delta: 0, total: bull.total, hte: Math.max(1, heightA), hre: Math.max(1, heightB), omega: 0 };
+  }
+
+  let seaCount = 0;
+  let validCount = 0;
+  for (let i = 1; i < last; i++) {
+    if (!Number.isFinite(ground[i])) continue;
+    validCount += 1;
+    if (ground[i] <= 0.5) seaCount += 1;
+  }
+  const omega = validCount > 0 ? seaCount / validCount : 0;
+  const { hte, hre } = smoothEarthHeights(distances, ground, heightA, heightB);
+  const sphericalEarth = sphericalEarthLoss(dKm, hte, hre, apKm, fGHz, omega);
+  const smoothBullington = smoothBullingtonLoss(dKm, hte, hre, apKm, fGHz);
+  const delta = Math.max(0, sphericalEarth - smoothBullington);
+  return {
+    bullington: bull,
+    sphericalEarth,
+    smoothBullington,
+    delta,
+    total: bull.total + delta,
+    hte,
+    hre,
+    omega,
+  };
+}
+
 export const VERDICTS = [
   { min: 20, word: 'Solid', key: 'solid' },
   { min: 10, word: 'Good', key: 'good' },
@@ -300,11 +515,20 @@ export function linkEstimate({ distances, ground, radio }) {
     tipB: path.tipB,
     freqMHz: radio.freqMHz,
   });
-  // Two ways of charging for terrain. Separate ridges are charged best one by
-  // one (the edges above); one broad mountain is charged best by the single
-  // equivalent ridge plus the ITU allowance. Neither should be undercut, so
-  // the larger of the two is used.
-  const terrainLoss = Math.max(diffraction.total, bullington.total);
+  const deltaBullington = deltaBullingtonLoss({
+    distances,
+    ground,
+    terrain: path.terrain,
+    heightA: radio.heightA,
+    heightB: radio.heightB,
+    freqMHz: radio.freqMHz,
+    k: radio.k ?? STANDARD_K,
+    bullington,
+  });
+  // Two ways of charging for terrain: separate sharp ridges (Deygout up to 3 edges)
+  // and ITU-R P.1812-6 Delta-Bullington (Bullington + broad-terrain allowance +
+  // smooth spherical-Earth diffraction beyond the horizon). The larger wins.
+  const terrainLoss = Math.max(diffraction.total, deltaBullington.total);
   const fsl = freeSpaceLoss(radio.freqMHz, path.total);
 
   // Everything between the two radios' sockets: the same in both directions.
@@ -332,8 +556,9 @@ export function linkEstimate({ distances, ground, radio }) {
     path,
     diffraction,
     bullington,
+    deltaBullington,
     terrainLoss,
-    terrainMethod: terrainLoss === 0 ? 'none' : bullington.total > diffraction.total ? 'allowance' : 'edges',
+    terrainMethod: terrainLoss === 0 ? 'none' : deltaBullington.total > diffraction.total ? 'allowance' : 'edges',
     freeSpaceLoss: fsl,
     aToB,
     bToA,

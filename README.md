@@ -57,10 +57,13 @@ ellipsoid, so the app corrects it with a coarse EGM96 table (`js/geoid-data.js`)
   the signal bends over.
 - Terrain loss is worked out two ways and the larger is used: knife-edge
   diffraction (ITU-R P.526 approximation) on the worst obstacle and the worst
-  one on each side of it; and the Bullington single-ridge method with the
-  ITU allowance for broad, real terrain, `(1 - exp(-L/6)) * (10 + 0.02 d_km)`.
-  The allowance was added after the first real-world check (a 143 km, 145 MHz
-  path over a mountain, which the bare knife edge rated 13 dB too kindly).
+  one on each side of it; and the ITU-R P.1812-6 Delta-Bullington method
+  (Bullington single ridge with the ITU allowance for broad, real terrain,
+  `(1 - exp(-L/6)) * (10 + 0.02 d_km)`, plus the smooth spherical-Earth
+  diffraction excess beyond the radio horizon). The allowance was added after
+  the first real-world check (a 143 km, 145 MHz path over a mountain, which the
+  bare knife edge rated 13 dB too kindly), and the spherical-Earth delta keeps
+  long over-sea and trans-horizon paths from fading unrealistically slowly.
 - Margin = transmit power + gains - cable losses - free-space loss - terrain
   loss - receiver sensitivity. Verdict bands: 20 dB solid, 10 dB good, 0 dB
   marginal, below that unlikely. These bands are a starting proposal. With a

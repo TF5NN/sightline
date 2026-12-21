@@ -201,6 +201,10 @@ export const STRINGS = {
     en: 'Terrain loss is {ridge} over the ridge plus {allowance} allowance for broad, real terrain.',
     is: 'Landslagsdeyfingin er {ridge} yfir hrygginn auk {allowance} viðbótar fyrir breitt, raunverulegt landslag.',
   },
+  'note.spherical': {
+    en: 'Terrain loss is {ridge} over the ridge, {allowance} for broad terrain, plus {earth} from Earth curvature beyond the horizon.',
+    is: 'Landslagsdeyfingin er {ridge} yfir hrygginn, {allowance} fyrir breitt landslag og {earth} vegna sveigju jarðar handan sjóndeildarhrings.',
+  },
   'dir.aToB': { en: 'A to B', is: 'A til B' },
   'dir.bToA': { en: 'B to A', is: 'B til A' },
 

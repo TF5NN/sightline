@@ -1201,7 +1201,18 @@ function showLinkResults() {
   }
   if (link.terrainMethod === 'allowance') {
     const b = link.bullington;
-    notes.push(t('note.allowance', { ridge: fmtDb(b.knifeEdge), allowance: fmtDb(b.allowance) }));
+    const sph = link.deltaBullington?.delta ?? 0;
+    if (sph >= 0.1) {
+      notes.push(
+        t('note.spherical', {
+          ridge: fmtDb(b.knifeEdge),
+          allowance: fmtDb(b.allowance),
+          earth: fmtDb(sph),
+        }),
+      );
+    } else {
+      notes.push(t('note.allowance', { ridge: fmtDb(b.knifeEdge), allowance: fmtDb(b.allowance) }));
+    }
   }
   el.linkNote.textContent = notes.join(' ');
 }
